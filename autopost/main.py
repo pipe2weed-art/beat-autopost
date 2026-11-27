@@ -16,7 +16,12 @@ URL_RE = re.compile(r"https?://|www\.|\b[\w-]+\.(com|net|org|th|io|co|gov|edu)\b
 
 def check(paths: list[str]) -> int:
     from .store import Job
-    files = [Path(p) for p in paths] or sorted(config.QUEUE_DIR.rglob("*.json"))
+    files = []
+    for p in paths:
+        p = Path(p)
+        files += sorted(p.rglob("*.json")) if p.is_dir() else [p]
+    if not paths:
+        files = sorted(config.QUEUE_DIR.rglob("*.json"))
     bad = 0
     ids = {}
     known_ids = set()

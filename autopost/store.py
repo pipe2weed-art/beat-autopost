@@ -295,7 +295,8 @@ class Runtime:
         self.data["deferred"].setdefault(mode, []).append({"at": util.iso(util.now()), "update": update})
 
     def take_deferred(self) -> list[dict]:
-        return [d["update"] for d in self.data["deferred"].pop(config.MODE, [])]
+        """[{at, update}] held for this mode (removed from the list: each is handled once)."""
+        return list(self.data["deferred"].pop(config.MODE, []))
 
     def save(self) -> None:
         cutoff = util.now() - dt.timedelta(days=config.STATE_KEEP_DAYS)

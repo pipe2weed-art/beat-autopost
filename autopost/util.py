@@ -66,7 +66,7 @@ def read_json(path: Path, default=None):
         return json.loads(Path(path).read_text(encoding="utf-8"))
     except FileNotFoundError:
         return default
-    except json.JSONDecodeError:
+    except (json.JSONDecodeError, UnicodeDecodeError, IsADirectoryError):
         return default
 
 
@@ -128,5 +128,5 @@ def cut16(text: str, limit: int) -> str:
 
 
 def norm_text(text: str) -> str:
-    """For matching our own post on Facebook: whitespace-insensitive, first 200 characters."""
-    return re.sub(r"\s+", " ", str(text or "")).strip()[:200]
+    """For matching our own post on Facebook: the whole text, ignoring spacing differences."""
+    return re.sub(r"\s+", " ", str(text or "")).strip()

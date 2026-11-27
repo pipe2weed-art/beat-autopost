@@ -114,39 +114,39 @@ class FB:
         data = self._call("GET", photo_id, {"fields": "page_story_id"})
         return str(data.get("page_story_id") or "")
 
-    def exists(self, object_id: str) -> bool:
-        try:
-            self._call("GET", object_id, {"fields": "id"})
-            return True
-        except FBError as err:
-            if err.gone:
-                return False
-            raise
+    def _pages(self, path: str, params: dict, max_pages: int = 5):
+        """All items of a list edge, following Facebook's paging (any failure raises)."""
+        data = self._call("GET", path, params)
+        for _ in range(max_pages):
+            yield from data.get("data", []) or []
+            after = ((data.get("paging") or {}).get("cursors") or {}).get("after")
+            if not after or not (data.get("paging") or {}).get("next"):
+                return
+            data = self._call("GET", path, dict(params, after=after))
 
-    def find_post(self, message: str, exclude=()) -> dict | None:
-        """Our own post with this text, scheduled or already live: {post_id, scheduled_ts, link}.
-        Used before every create so a lost status file or an unclear error never makes a second post.
+    def find_post(self, message: str, planned_ts: int | None, exclude=()) -> dict | None:
+        """Our own post with exactly this text: {post_id, scheduled_ts, link}, or None.
+        A scheduled post counts only if it is set for planned_ts (within 90 s); a live post only if it
+        was created in the 30 days before planned_ts or later. Both lists must be read: if either one
+        cannot be read this raises, so the caller never takes "not found" for granted.
         `exclude` = post ids that belong to other jobs."""
         want = util.norm_text(message)
         if not want:
             return None
-        errors = 0
-        for edge, fields in (("scheduled_posts", "id,message,scheduled_publish_time"),
-                             ("posts", "id,message,created_time,permalink_url")):
-            try:
-                data = self._call("GET", f"{self.page_id}/{edge}", {"fields": fields, "limit": "40"})
-            except FBError:
-                errors += 1
+        for p in self._pages(f"{self.page_id}/scheduled_posts",
+                             {"fields": "id,message,scheduled_publish_time", "limit": "50"}):
+            ts = p.get("scheduled_publish_time")
+            if str(p.get("id", "")) in exclude or util.norm_text(p.get("message")) != want:
                 continue
-            for p in data.get("data", []) or []:
-                if str(p.get("id", "")) in exclude:
-                    continue
-                if util.norm_text(p.get("message")) == want:
-                    ts = p.get("scheduled_publish_time")
-                    return {"post_id": str(p.get("id", "")), "scheduled_ts": int(ts) if ts else None,
-                            "link": self._link(p.get("permalink_url"))}
-        if errors == 2:
-            raise FBError("เช็กโพสต์บนเพจไม่ได้")
+            if planned_ts and ts and abs(int(ts) - int(planned_ts)) > 90:
+                continue
+            return {"post_id": str(p.get("id", "")), "scheduled_ts": int(ts) if ts else None, "link": ""}
+        since = int(planned_ts or time.time()) - 30 * 86400
+        for p in self._pages(f"{self.page_id}/posts",
+                             {"fields": "id,message,created_time,permalink_url", "limit": "50", "since": str(since)}):
+            if str(p.get("id", "")) in exclude or util.norm_text(p.get("message")) != want:
+                continue
+            return {"post_id": str(p.get("id", "")), "scheduled_ts": None, "link": self._link(p.get("permalink_url"))}
         return None
 
     def find_comment(self, object_id: str, message: str) -> str | None:

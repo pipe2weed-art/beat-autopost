@@ -177,6 +177,10 @@ class Runner:
                         self.say(f"⚠️ ระบบสะดุดตอนทำงาน {self.title(job)} ({e(type(err).__name__)})\n"
                                  "จะลองใหม่รอบถัดไป ถ้าเจอซ้ำ ส่งข้อความนี้ให้ Claude ดู", job=job)
                 self.flush(st)
+            for st in self.others.values():
+                if st.get("cancel_requested"):
+                    req = st["cancel_requested"]
+                    self.user_stop(st, req.get("act", "cancel"), req.get("reply_to"))
             self.orphans()
             self.daily_summary()
         except Exception:
@@ -207,7 +211,15 @@ class Runner:
             # setup not finished (no Telegram secrets yet): nothing can reach the owner
             print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set yet", flush=True)
             return
-        pending = self.rt.take_deferred()
+        pending = []
+        for item in self.rt.take_deferred():
+            u, at = item["update"], util.parse_time(item.get("at")) or self.now
+            data = str((u.get("callback_query") or {}).get("data") or "")
+            act = (self.rt.data["keys"].get(data[2:]) or {}).get("act") if data.startswith("k:") else None
+            if act in ("now", "pick") and self.now - at > dt.timedelta(hours=3):
+                self.say("ปุ่มที่กดไว้ตอนโหมดทดลองนานเกิน 3 ชม. แล้ว ระบบไม่ทำตาม ถ้ายังต้องการ บอก Claude ได้")
+                continue
+            pending.append(u)
         try:
             fresh = self.tg.updates(int(self.rt.data["tg_offset"]))
         except TGError as err:
@@ -348,14 +360,26 @@ class Runner:
         self.log(st, f"image from telegram msg {msg_id}")
 
     # ------------------------------------------------------------------ taking a scheduled post back
+    def locate(self, st: dict):
+        """Find this status's post in the page's lists by its exact text and time.
+        Returns {post_id, scheduled_ts, link} or None (both lists read and it is in neither). Raises FBError."""
+        fb = self.fb(self.fb_page(st))
+        exclude = self.known_posts(st["id"])
+        if not st.get("msg_norm"):
+            raise FBError("ไม่มีข้อความของโพสต์ไว้เทียบ")
+        planned = st.get("publish_ts")
+        if not planned:
+            posted = util.parse_time(st.get("live_at") or st.get("posted_at")) or self.now
+            planned = int(posted.timestamp())
+        return fb.find_post(st["msg_norm"], planned, exclude)
+
     def resolve_post_id(self, st: dict) -> str:
         if st.get("post_id") or st.get("dry") or not st.get("object_id"):
             return st.get("post_id") or ""
-        fb = self.fb(self.fb_page(st))
         try:
-            pid = fb.photo_post_id(st["object_id"])
+            pid = self.fb(self.fb_page(st)).photo_post_id(st["object_id"])
             if not pid and st.get("msg_norm"):
-                found = fb.find_post(st["msg_norm"], self.known_posts(st["id"]))
+                found = self.locate(st)
                 pid = found["post_id"] if found else ""
         except FBError as err:
             self.log(st, f"could not find the post id: {err}")
@@ -364,8 +388,14 @@ class Runner:
             st["post_id"] = pid
         return pid
 
+    def gone_from_page(self, st: dict):
+        """After Facebook said 'does not exist' (which can also mean 'no permission'): check the page's lists.
+        Returns None if confirmed gone, else the found post. Raises FBError if the lists cannot be read."""
+        return self.locate(st)
+
     def take_back(self, st: dict) -> str:
-        """Pull a scheduled post off Facebook. Returns removed / live / later (try again) / too_late."""
+        """Pull a scheduled post off Facebook. Returns removed / live / later (try again) / too_late.
+        'removed' is only returned after a delete worked or the page's own lists confirm the post is gone."""
         if st.get("dry") or not (st.get("post_id") or st.get("object_id")):
             st.update(object_id="", post_id="", publish_ts=None)
             return "removed"
@@ -374,28 +404,27 @@ class Runner:
             return "too_late"
         fb = self.fb(self.fb_page(st))
         pid = self.resolve_post_id(st)
-        if not pid:
-            # a scheduled photo whose post id Facebook has not given yet; it cannot be live before its
-            # time (checked above), so make sure it still exists and take the photo back
+        info = None
+        if pid:
             try:
-                if not fb.exists(st["object_id"]):
-                    st.update(object_id="", post_id="", publish_ts=None)
-                    return "removed"
+                info = fb.post_info(pid)
             except FBError as err:
-                self.log(st, f"could not check the photo before taking it back: {err}")
+                if not err.gone:
+                    self.log(st, f"could not check the post before taking it back: {err}")
+                    return "later"
+        if info is None:  # no post id yet, or "does not exist": ask the page's lists
+            try:
+                found = self.gone_from_page(st)
+            except FBError as err:
+                self.log(st, f"could not check the page before taking the post back: {err}")
                 return "later"
-            info = {"published": False}
-        else:
-            info = None
-        try:
-            info = info or fb.post_info(pid)
-        except FBError as err:
-            if err.gone:  # already removed on the page
-                self.log(st, "scheduled post was already gone")
+            if found is None:
+                self.log(st, "scheduled post is no longer on the page")
                 st.update(object_id="", post_id="", publish_ts=None)
                 return "removed"
-            self.log(st, f"could not check the post before taking it back: {err}")
-            return "later"
+            pid = found["post_id"]
+            st["post_id"] = pid
+            info = {"published": found["scheduled_ts"] is None, "link": found.get("link", "")}
         if info["published"] is not False:
             if info["published"]:
                 st.update(state="live", link=info.get("link", ""), live_at=util.iso(self.now))
@@ -411,12 +440,7 @@ class Runner:
                 st.update(object_id="", post_id="", publish_ts=None)
                 return "removed"
             except FBError as err:
-                if err.gone:
-                    continue
                 last = err
-        if last is None:  # both ids were already gone
-            st.update(object_id="", post_id="", publish_ts=None)
-            return "removed"
         self.log(st, f"could not delete scheduled post: {last}")
         return "later"
 
@@ -754,10 +778,8 @@ class Runner:
                   msg_norm=util.norm_text(job.message), publish_ts=ts, link=found.get("link", ""), attempts=0)
         st.pop("unsure", None)
         st.pop("allow_late", None)
-        if ts:
-            same_time = when is not None and abs(ts - when.timestamp()) < 90
-            st["state"] = "scheduled"
-            st["hash"] = job.hash if same_time else "other-time"  # a different time: the next run replaces it
+        if ts:  # find_post only returns a scheduled post set for this job's time
+            st.update(state="scheduled", hash=job.hash)
         else:
             st.update(state="live", hash=job.hash, live_at=util.iso(self.now))
         self.log(st, f"found our post already on the page ({found['post_id']}), not posting again")
@@ -783,7 +805,7 @@ class Runner:
                                 f"ของ {e(job.page_name)} ใน GitHub Secrets โพสต์ของเพจนี้เลยยังไม่ออก", hours=12)
                 return
             try:
-                found = fb.find_post(job.message, self.known_posts(job.id))
+                found = fb.find_post(job.message, int(job.publish_at.timestamp()), self.known_posts(job.id))
             except FBError as err:
                 found = None
                 if st.get("unsure"):  # an earlier try may have worked: do not post again blind
@@ -798,6 +820,13 @@ class Runner:
             except FBError as err:
                 self.fb_failed(job, st, err)
                 return
+            if not res["post_id"]:  # a photo without its post id: look it up now (best effort)
+                try:
+                    found = fb.find_post(job.message, ts or int(util.now().timestamp()), self.known_posts(job.id))
+                    if found:
+                        res["post_id"] = found["post_id"]
+                except FBError:
+                    pass
         st.update(state="scheduled" if ts else "live", object_id=res["object_id"], post_id=res["post_id"],
                   hash=job.hash, publish_ts=ts, posted_at=util.iso(self.now), dry=config.DRY_RUN, attempts=0,
                   link="", fb_page=job.page, msg_norm=util.norm_text(job.message))
@@ -859,27 +888,38 @@ class Runner:
             st.update(state="live", live_at=util.iso(at))
             return
         late = self.now - at
-        pid = self.resolve_post_id(st)
-        try:
-            if not pid:
-                if st.get("object_id") and not self.fb(self.fb_page(st, job)).exists(st["object_id"]):
-                    raise FBError("Object does not exist", 100, 33)
-                raise FBError("ยังหา id ของโพสต์ไม่เจอ")
-            info = self.fb(self.fb_page(st, job)).post_info(pid)
-        except FBError as err:
-            if err.gone:
-                st.update(state="cancelled", by_user=True, object_id="", post_id="", publish_ts=None)
-                self.log(st, "the scheduled post was deleted on Facebook")
-                self.say(f"🗑 โพสต์ตั้งเวลาของ {self.title(job)} ถูกลบออกจาก Facebook แล้ว ระบบจะไม่โพสต์ซ้ำ",
-                         [[self.btn("↩️ โพสต์ใหม่", "undo", job.id)]], job=job)
-                return
+
+        def cannot_check(err):
             self.log(st, f"could not check if live: {err}")
             if late > MIN * config.PUBLISH_CHECK_ALERT_MIN and self.once(st, "readfail"):
                 self.say(f"⚠️ เช็กไม่ได้ว่า {self.title(job)} ขึ้นเพจหรือยัง ({e(err)})\nระบบจะเช็กต่อ ดูเองที่เพจได้",
                          job=job)
             if late > dt.timedelta(hours=24):
                 st["state"] = "failed"
-            return
+
+        pid = self.resolve_post_id(st)
+        info = None
+        if pid:
+            try:
+                info = self.fb(self.fb_page(st, job)).post_info(pid)
+            except FBError as err:
+                if not err.gone:
+                    cannot_check(err)
+                    return
+        if info is None:  # no post id, or "does not exist": the page's own lists decide
+            try:
+                found = self.locate(st)
+            except FBError as err:
+                cannot_check(err)
+                return
+            if found is None:
+                st.update(state="cancelled", by_user=True, object_id="", post_id="", publish_ts=None)
+                self.log(st, "the scheduled post was deleted on Facebook")
+                self.say(f"🗑 โพสต์ตั้งเวลาของ {self.title(job)} ไม่อยู่บน Facebook แล้ว (ถูกลบที่เพจ) ระบบจะไม่โพสต์ซ้ำ",
+                         [[self.btn("↩️ โพสต์ใหม่", "undo", job.id)]], job=job)
+                return
+            st["post_id"] = found["post_id"]
+            info = {"published": found["scheduled_ts"] is None, "link": found.get("link", "")}
         if info["published"] or (info["published"] is None and late > MIN * 5):
             st.update(state="live", link=info["link"], live_at=util.iso(self.now))
             self.log(st, "live")
@@ -973,6 +1013,14 @@ class Runner:
         v = self.find_video(job, words)
         return (v["link"], None) if v else (None, "คลิปที่มีคำว่า " + " + ".join(words))
 
+    def comment_wait(self, job, st: dict, cs: dict, need: list[str]) -> None:
+        cs["waiting"] = need
+        if self.now - util.parse_time(cs["since"]) > dt.timedelta(hours=config.COMMENT_GIVE_UP_HOURS):
+            cs["state"] = "gave_up"
+            self.log(st, "comment gave up: " + "; ".join(need))
+            self.say(f"💬 เลิกรอคอมเมนต์ของ {self.title(job)} แล้ว (รอครบ {config.COMMENT_GIVE_UP_HOURS} ชม.)\n"
+                     f"ยังไม่เจอ: {e('; '.join(need))}", job=job)
+
     def try_comment(self, job, st: dict, c: dict, cs: dict) -> None:
         if c["after"] and self.now < c["after"]:
             return
@@ -1001,12 +1049,7 @@ class Runner:
             if missing:
                 need.append(missing)
         if need:
-            cs["waiting"] = need
-            if self.now - util.parse_time(cs["since"]) > dt.timedelta(hours=config.COMMENT_GIVE_UP_HOURS):
-                cs["state"] = "gave_up"
-                self.log(st, "comment gave up: " + "; ".join(need))
-                self.say(f"💬 เลิกรอคอมเมนต์ของ {self.title(job)} แล้ว (รอครบ {config.COMMENT_GIVE_UP_HOURS} ชม.)\n"
-                         f"ยังไม่เจอ: {e('; '.join(need))}", job=job)
+            self.comment_wait(job, st, cs, need)
             return
         text = c["text"]
         if link:
@@ -1021,6 +1064,7 @@ class Runner:
             except FBError as err:
                 if cs.get("unsure"):
                     self.log(st, f"cannot check comments after an unclear error, waiting: {err}")
+                    self.comment_wait(job, st, cs, ["เช็กคอมเมนต์เดิมใต้โพสต์ (Facebook ไม่ตอบ)"])
                     return
             if not cid:
                 try:

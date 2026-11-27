@@ -27,7 +27,7 @@ def reset_world():
     W.clear()
     W.update(now=None, seq=1000, posts={}, deleted=[], comments=[], creates=[], fail_next=[], videos=[],
              sent=[], updates=[], update_seq=1, tg_fail=False, timeout_after_create=False, read_fail=0,
-             no_post_id=False, delete_fail=0)
+             no_post_id=False, delete_fail=0, gone_lies=set(), fail_edge="")
 
 
 def T(s: str) -> dt.datetime:
@@ -104,14 +104,18 @@ def make_fakes(fb, tg):
             if method == "GET" and len(parts) == 2 and parts[1] == "comments":
                 return {"data": [{"id": c["id"], "message": c["text"], "from": {"id": self.page_id}}
                                  for c in W["comments"] if c["on"] == parts[0]]}
+            if method == "GET" and len(parts) == 2 and parts[1] == W["fail_edge"]:
+                raise FBError("Facebook ตอบว่า: permission (code 10)", 10)
             if method == "GET" and len(parts) == 2 and parts[1] == "scheduled_posts":
                 return {"data": [{"id": k, "message": v["text"], "scheduled_publish_time": v["ts"]}
                                  for k, v in W["posts"].items()
                                  if v["alive"] and v["page"] == parts[0] and v["ts"] and v["ts"] > now_ts]}
             if method == "GET" and len(parts) == 2 and parts[1] == "posts":
+                since = int(params.get("since") or 0)
                 return {"data": [{"id": k, "message": v["text"], "permalink_url": f"https://www.facebook.com/{k}"}
                                  for k, v in W["posts"].items()
-                                 if v["alive"] and v["page"] == parts[0] and (not v["ts"] or v["ts"] <= now_ts)]}
+                                 if v["alive"] and v["page"] == parts[0] and (not v["ts"] or v["ts"] <= now_ts)
+                                 and (v["ts"] or v["created"]) >= since]}
             if method == "GET" and len(parts) == 2 and parts[1] in ("video_reels", "videos"):
                 return {"data": [dict(v) for v in W["videos"] if v.get("edge", "video_reels") == parts[1]
                                  and v["page"] == parts[0]]}
@@ -128,7 +132,7 @@ def make_fakes(fb, tg):
                         return {"id": parts[0], "page_story_id": pid if live else None}
                     raise FBError("Facebook ตอบว่า: Tried accessing nonexisting field (is_published) (code 100)", 100)
                 p = W["posts"].get(parts[0])
-                if not p or not p["alive"]:
+                if not p or not p["alive"] or parts[0] in W["gone_lies"]:
                     raise gone()
                 live = p["ts"] is None or p["ts"] <= now_ts
                 return {"is_published": live, "permalink_url": f"https://www.facebook.com/{parts[0]}" if live else None}
@@ -781,7 +785,8 @@ def scenario_r_deleted_by_owner_and_no_post_id():
     s.job(news_job())
     assert s.run("2026-11-29T08:40:00") == 0
     st = s.status("d1-news")
-    assert st["state"] == "scheduled" and not st["post_id"]
+    assert st["state"] == "scheduled" and st["post_id"]  # looked up right after posting
+    W["read_fail"] = 0
     # goes live; the post id is found, the comment goes out
     assert s.run("2026-11-29T12:05:00") == 0
     st = s.status("d1-news")
@@ -799,7 +804,7 @@ def scenario_r_deleted_by_owner_and_no_post_id():
     W["posts"][pid2]["alive"] = False
     assert s.run("2026-11-29T18:05:00") == 0
     assert s.status("d1-del")["state"] == "cancelled"
-    find(s.new_msgs(), "ถูกลบออกจาก Facebook")
+    find(s.new_msgs(), "ไม่อยู่บน Facebook แล้ว")
 
 
 def scenario_r_comments_by_key():
@@ -884,6 +889,57 @@ SCENARIOS += [scenario_r_move_and_rename, scenario_r_unclear_create_and_lost_sta
               scenario_r_bad_fields_and_flags, scenario_r_cancel_paths, scenario_r_deleted_by_owner_and_no_post_id,
               scenario_r_comments_by_key, scenario_r_bad_new_image_keeps_post, scenario_r_long_caption_and_page_change,
               scenario_r_fb_call_and_token_scrub]
+
+
+def scenario_r2_second_review():
+    s = Sim("second review: gone lies, half-failed check, old twins, orphan cancel, bad bytes")
+    # N1: Facebook says "does not exist" for a post that is really there (permissions): never post twice
+    s.job(news_job())
+    assert s.run("2026-11-29T08:40:00") == 0
+    pid = s.status("d1-news")["post_id"]
+    W["gone_lies"].add(pid)
+    s.job(news_job(message="แก้คำผิด"))
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert len(alive_posts()) == 1 and W["posts"][alive_posts()[0]]["text"] == "แก้คำผิด", alive_posts()
+    # N2: unclear create, then only one of the two lists can be read: wait
+    s.job(news_job(id="d1-b", message="งาน B"))
+    W["fail_next"] = [2]
+    assert s.run("2026-11-29T09:20:00") == 0
+    W["fail_edge"] = "scheduled_posts"
+    assert s.run("2026-11-29T09:50:00") == 0
+    assert sum(1 for p in W["posts"].values() if p["text"] == "งาน B") == 0
+    W["fail_edge"] = ""
+    assert s.run("2026-11-29T10:20:00") == 0
+    assert sum(1 for p in W["posts"].values() if p["text"] == "งาน B") == 1
+    # N3: an old live post and a post scheduled at another time with the same text are not "ours"
+    W["seq"] += 1
+    W["posts"][f"111_{W['seq']}"] = {"page": "111", "ts": None, "created": T("2026-10-01T10:00:00").timestamp(),
+                                     "text": "ข้อความซ้ำ", "photo": None, "alive": True}
+    W["seq"] += 1
+    W["posts"][f"111_{W['seq']}"] = {"page": "111", "ts": int(T("2026-12-05T12:00:00").timestamp()),
+                                     "created": W["now"].timestamp(), "text": "ข้อความซ้ำ", "photo": None, "alive": True}
+    s.job(news_job(id="d1-twin", message="ข้อความซ้ำ", publish_at="2026-11-29T18:00:00+07:00"))
+    n = len(W["creates"])
+    assert s.run("2026-11-29T10:30:00") == 0
+    assert len(W["creates"]) == n + 1 and s.status("d1-twin")["state"] == "scheduled"
+    # N4: cancel on an orphan keeps trying
+    s.remove_job("d1-twin")
+    assert s.run("2026-11-29T11:00:00") == 0
+    ask = find(s.new_msgs(), "ไม่เจอไฟล์งาน")
+    s.press(ask, "ถอน")
+    W["delete_fail"] = 2
+    assert s.run("2026-11-29T11:30:00") == 0
+    find(s.new_msgs(), "กำลังยกเลิก")
+    assert s.run("2026-11-29T12:00:00") == 0
+    assert s.status("d1-twin")["state"] == "cancelled"
+    # a file that is not UTF-8 does not stop the run
+    (s.dir / "queue" / "2026-11-29" / "bytes.json").write_bytes(b"\xff\xfe\x00garbage")
+    s.job(news_job(id="d1-after", message="หลังไฟล์เสีย", publish_at="2026-11-29T20:00:00+07:00"))
+    assert s.run("2026-11-29T12:30:00") == 0
+    assert s.status("d1-after")["state"] == "scheduled"
+
+
+SCENARIOS += [scenario_r2_second_review]
 
 if __name__ == "__main__":
     only = sys.argv[1:]
