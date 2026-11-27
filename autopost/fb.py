@@ -114,6 +114,16 @@ class FB:
         data = self._call("GET", photo_id, {"fields": "page_story_id"})
         return str(data.get("page_story_id") or "")
 
+    def exists(self, object_id: str) -> bool:
+        """False only when Facebook says the object does not exist (which may also mean no access)."""
+        try:
+            self._call("GET", object_id, {"fields": "id"})
+            return True
+        except FBError as err:
+            if err.gone:
+                return False
+            raise
+
     def _pages(self, path: str, params: dict, max_pages: int = 5):
         """All items of a list edge, following Facebook's paging (any failure raises)."""
         data = self._call("GET", path, params)

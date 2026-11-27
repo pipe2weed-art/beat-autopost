@@ -419,7 +419,23 @@ class Runner:
                 self.log(st, f"could not check the page before taking the post back: {err}")
                 return "later"
             if found is None:
-                self.log(st, "scheduled post is no longer on the page")
+                # not in the lists (they may not show every scheduled photo): delete what we know of anyway;
+                # only when every known id is gone as well is the post really gone
+                last, deleted = None, False
+                for oid in [x for x in (pid, st.get("object_id")) if x]:
+                    try:
+                        fb.delete(oid)
+                        deleted = True
+                        break
+                    except FBError as err:
+                        if not err.gone:
+                            last = err
+                if last is not None and not deleted:
+                    self.log(st, f"could not delete scheduled post: {last}")
+                    return "later"
+                self.log(st, "scheduled post taken back" if deleted else "scheduled post is no longer on the page")
+                if deleted:
+                    st["removed_ids"] = (st.get("removed_ids", []) + [x for x in (pid, st.get("object_id")) if x])[-10:]
                 st.update(object_id="", post_id="", publish_ts=None)
                 return "removed"
             pid = found["post_id"]
@@ -913,6 +929,19 @@ class Runner:
                 cannot_check(err)
                 return
             if found is None:
+                # not in the lists; before calling it deleted, ask about every id we know
+                try:
+                    alive = [x for x in (pid, st.get("object_id")) if x and self.fb(self.fb_page(st, job)).exists(x)]
+                except FBError as err:
+                    cannot_check(err)
+                    return
+                if alive:
+                    if late > MIN * 5:  # it is there and its time has passed: treat as live, comment on what we have
+                        st.update(state="live", live_at=util.iso(self.now))
+                        if not st.get("post_id"):
+                            st["comment_on"] = alive[0]
+                        self.log(st, f"live (found {alive[0]} directly)")
+                    return
                 st.update(state="cancelled", by_user=True, object_id="", post_id="", publish_ts=None)
                 self.log(st, "the scheduled post was deleted on Facebook")
                 self.say(f"🗑 โพสต์ตั้งเวลาของ {self.title(job)} ไม่อยู่บน Facebook แล้ว (ถูกลบที่เพจ) ระบบจะไม่โพสต์ซ้ำ",
@@ -1035,7 +1064,7 @@ class Runner:
                 target = None
                 need.append("คลิปที่มีคำว่า " + " + ".join(c["on"]))
         else:
-            target = self.resolve_post_id(st) or st.get("object_id")
+            target = self.resolve_post_id(st) or st.get("comment_on") or st.get("object_id")
             if not target:
                 need.append("id ของโพสต์นี้")
         link = c["link"]

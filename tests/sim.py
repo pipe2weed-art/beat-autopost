@@ -27,7 +27,7 @@ def reset_world():
     W.clear()
     W.update(now=None, seq=1000, posts={}, deleted=[], comments=[], creates=[], fail_next=[], videos=[],
              sent=[], updates=[], update_seq=1, tg_fail=False, timeout_after_create=False, read_fail=0,
-             no_post_id=False, delete_fail=0, gone_lies=set(), fail_edge="")
+             no_post_id=False, delete_fail=0, gone_lies=set(), fail_edge="", hide_scheduled_photos=False)
 
 
 def T(s: str) -> dt.datetime:
@@ -109,7 +109,8 @@ def make_fakes(fb, tg):
             if method == "GET" and len(parts) == 2 and parts[1] == "scheduled_posts":
                 return {"data": [{"id": k, "message": v["text"], "scheduled_publish_time": v["ts"]}
                                  for k, v in W["posts"].items()
-                                 if v["alive"] and v["page"] == parts[0] and v["ts"] and v["ts"] > now_ts]}
+                                 if v["alive"] and v["page"] == parts[0] and v["ts"] and v["ts"] > now_ts
+                                 and not (W["hide_scheduled_photos"] and v["photo"])]}
             if method == "GET" and len(parts) == 2 and parts[1] == "posts":
                 since = int(params.get("since") or 0)
                 return {"data": [{"id": k, "message": v["text"], "permalink_url": f"https://www.facebook.com/{k}"}
@@ -940,6 +941,34 @@ def scenario_r2_second_review():
 
 
 SCENARIOS += [scenario_r2_second_review]
+
+
+def scenario_r3_hidden_scheduled_photos():
+    s = Sim("scheduled photos missing from the list, no post_id")
+    W["no_post_id"] = True
+    W["hide_scheduled_photos"] = True
+    s.job(news_job())
+    assert s.run("2026-11-29T08:40:00") == 0
+    assert not s.status("d1-news")["post_id"]
+    # edit: the old photo must really be deleted before the new one goes up
+    s.job(news_job(message="แก้แล้ว"))
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert len(alive_posts()) == 1 and W["posts"][alive_posts()[0]]["text"] == "แก้แล้ว", alive_posts()
+    # cancel really deletes
+    prev = [m for m in W["sent"] if "ตั้งเวลาแล้ว" in m["text"]][-1]
+    s.press(prev, "ยกเลิก")
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert not alive_posts() and s.status("d1-news")["state"] == "cancelled"
+    # a scheduled photo that goes live is not called "deleted"; its comment goes out
+    s.job(news_job(id="d1-p2", message="ภาพสอง", publish_at="2026-11-29T15:00:00+07:00"))
+    assert s.run("2026-11-29T10:00:00") == 0
+    assert s.run("2026-11-29T15:10:00") == 0
+    st = s.status("d1-p2")
+    assert st["state"] == "done", st
+    assert any("NASA" in c["text"] for c in W["comments"])
+
+
+SCENARIOS += [scenario_r3_hidden_scheduled_photos]
 
 if __name__ == "__main__":
     only = sys.argv[1:]
