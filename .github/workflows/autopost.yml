@@ -57,6 +57,7 @@ jobs:
         run: python -m autopost
 
       - name: Save status
+        id: save
         if: always()
         run: |
           git config user.name "beat-autopost-bot"
@@ -73,3 +74,14 @@ jobs:
           done
           echo "::error::บันทึกสถานะไม่สำเร็จ"
           exit 1
+
+      - name: Tell Telegram that saving failed
+        if: failure() && steps.save.outcome == 'failure'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] || exit 0
+          curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
+            --form-string "text=⚠️ Beat Autopost บันทึกสถานะลง GitHub ไม่สำเร็จ ส่งข้อความนี้ให้ Claude ดู (ระบบจะเช็กหน้าเพจก่อนโพสต์ทุกครั้ง จึงไม่โพสต์ซ้ำ)"

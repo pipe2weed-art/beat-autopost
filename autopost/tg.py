@@ -6,7 +6,7 @@ import time
 
 import requests
 
-from . import config
+from . import config, util
 
 MAX_TEXT = 4000
 
@@ -36,7 +36,7 @@ class TG:
         try:
             r = requests.post(url, data=params or {}, files=files, timeout=60)
             data = r.json()
-        except (requests.RequestException, ValueError) as e:
+        except (requests.RequestException, ValueError) as e:  # never str(e): it holds the URL with the token
             if retry:
                 time.sleep(3)
                 return self._call(method, params, files, retry=False)
@@ -45,7 +45,7 @@ class TG:
             if retry and data.get("error_code") == 429:
                 time.sleep(int((data.get("parameters") or {}).get("retry_after", 3)) + 1)
                 return self._call(method, params, files, retry=False)
-            raise TGError(f"Telegram ตอบว่า ({method}): {data.get('description')}")
+            raise TGError(f"Telegram ตอบว่า ({method}): {util.scrub(data.get('description'))}")
         return data.get("result")
 
     @staticmethod
@@ -55,7 +55,7 @@ class TG:
         return json.dumps({"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in row] for row in buttons]})
 
     def send(self, text: str, buttons=None, reply_to=None) -> int | None:
-        params = {"chat_id": self.chat, "text": text[:MAX_TEXT], "parse_mode": "HTML",
+        params = {"chat_id": self.chat, "text": util.cut16(text, MAX_TEXT), "parse_mode": "HTML",
                   "disable_web_page_preview": "true"}
         if reply_to:
             params["reply_to_message_id"] = str(reply_to)
@@ -69,12 +69,12 @@ class TG:
             if "parse" not in str(err).lower():
                 raise
             params.pop("parse_mode")  # a formatting slip must not lose the message
-            params["text"] = plain(text)[:MAX_TEXT]
+            params["text"] = util.cut16(plain(text), MAX_TEXT)
             res = self._call("sendMessage", params)
         return (res or {}).get("message_id")
 
     def send_photo(self, path, caption: str, buttons=None) -> int | None:
-        params = {"chat_id": self.chat, "caption": caption[:1024], "parse_mode": "HTML"}
+        params = {"chat_id": self.chat, "caption": util.cut16(caption, 1024), "parse_mode": "HTML"}
         mk = self._markup(buttons)
         if mk:
             params["reply_markup"] = mk
@@ -85,7 +85,7 @@ class TG:
             if "parse" not in str(err).lower():
                 raise
             params.pop("parse_mode")
-            params["caption"] = plain(caption)[:1024]
+            params["caption"] = util.cut16(plain(caption), 1024)
             res = self._call("sendPhoto", params, files={"photo": ("card.jpg", data, "image/jpeg")})
         return (res or {}).get("message_id")
 
@@ -99,7 +99,10 @@ class TG:
         path = (info or {}).get("file_path")
         if not path:
             raise TGError("Telegram ไม่ให้ไฟล์ภาพ")
-        r = requests.get(f"https://api.telegram.org/file/bot{self.token}/{path}", timeout=120)
+        try:
+            r = requests.get(f"https://api.telegram.org/file/bot{self.token}/{path}", timeout=120)
+        except requests.RequestException as e:  # the URL holds the token: report the type only
+            raise TGError(f"โหลดภาพจาก Telegram ไม่ได้ ({type(e).__name__})") from None
         if r.status_code != 200:
             raise TGError(f"โหลดภาพจาก Telegram ไม่ได้ (HTTP {r.status_code})")
         return r.content

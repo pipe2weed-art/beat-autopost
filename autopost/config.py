@@ -11,17 +11,21 @@ GRAPH_VERSION = os.environ.get("GRAPH_API_VERSION", "").strip() or "v27.0"
 
 
 def _flag(name: str, default: bool) -> bool:
-    value = os.environ.get(name)
-    if value is None or value.strip() == "":
-        return default
-    return value.strip().lower() in ("1", "true", "yes", "on")
+    """Only clear words count; anything else (empty, a typo) keeps the safe default."""
+    value = (os.environ.get(name) or "").strip().lower()
+    if value in ("1", "true", "yes", "on"):
+        return True
+    if value in ("0", "false", "no", "off"):
+        return False
+    return default
 
 
 # test_examples forces a dry run on the sample jobs in examples/
 EXAMPLES = _flag("TEST_EXAMPLES", False)
-# Safe default: if the DRY_RUN variable is missing, nothing is sent to Facebook.
+# Safe default: if DRY_RUN is missing or misspelled, nothing is sent to Facebook.
 DRY_RUN = True if EXAMPLES else _flag("DRY_RUN", True)
 RESET_EXAMPLES = EXAMPLES and _flag("RESET_EXAMPLES", False)
+MODE = "examples" if EXAMPLES else ("dry" if DRY_RUN else "live")
 
 QUEUE_DIR = ROOT / ("examples" if EXAMPLES else "queue")
 if EXAMPLES:
@@ -43,7 +47,9 @@ REMIND_BEFORE_MIN = 60          # remind about a missing image this long before 
 WAIT_IMAGE_UNTIL_HOURS = 6      # after publish_at, stop waiting for an image after this long
 COMMENT_GIVE_UP_HOURS = 48
 PUBLISH_CHECK_ALERT_MIN = 20    # alert if a scheduled post is still not live this long after
-KEEP_DAYS = 3                   # queue folders older than this are ignored
+KEEP_DAYS = 3                   # jobs whose folder date and publish date are both older are ignored
+STATE_KEEP_DAYS = 35            # Telegram buttons / message links live this long (posts can be 29 days ahead)
+TAKE_BACK_BEFORE_MIN = 3        # never pull a scheduled post back this close to (or after) its time
 SUMMARY_HOUR = 22
 MAX_FB_ATTEMPTS = 3
 

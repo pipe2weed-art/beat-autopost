@@ -1,18 +1,30 @@
-"""Facebook Graph API calls for one Page. In DRY_RUN nothing is written; reads still work."""
+"""Facebook Graph API calls for one Page. Callers never write in DRY_RUN; reads still work."""
 import time
 
 import requests
 
-from . import config
+from . import config, util
 
 
 class FBError(Exception):
-    def __init__(self, message: str, code=None):
+    def __init__(self, message: str, code=None, subcode=None, ambiguous=False):
         super().__init__(message)
         self.code = code
+        self.subcode = subcode
+        self.ambiguous = ambiguous  # the request may have worked even though we got an error
+
+    @property
+    def gone(self) -> bool:
+        """The object does not exist (deleted on the page, or never made)."""
+        return self.code == 100 and (self.subcode == 33 or "does not exist" in str(self).lower())
+
+    @property
+    def auth(self) -> bool:
+        return self.code == 190
 
 
-TRANSIENT_CODES = {1, 2, 4, 17, 32, 341, 368}
+RATE_CODES = {4, 17, 32, 341, 368, 613}   # Facebook refused before doing anything: safe to try later
+UNSURE_CODES = {1, 2}                       # "unknown error" / "service unavailable": may or may not have happened
 
 
 class FB:
@@ -28,11 +40,14 @@ class FB:
         return bool(self.page_id and self.token)
 
     def _call(self, method: str, path: str, params=None, files=None, retry=True):
+        """GET and DELETE are retried once. POST is never retried here: a POST that timed out may have
+        worked, so it comes back as an 'ambiguous' error and the runner checks the page before trying again."""
         if not self.ready:
             raise FBError(f"ยังไม่ได้ใส่ FB_PAGE_ID/FB_PAGE_TOKEN ของ {config.PAGES.get(self.page, self.page)}")
         params = dict(params or {})
         params["access_token"] = self.token
         url = f"{self.base}/{path.lstrip('/')}"
+        can_retry = retry and method in ("GET", "DELETE")
         try:
             if method == "GET":
                 r = requests.get(url, params=params, timeout=60)
@@ -41,22 +56,24 @@ class FB:
             else:
                 r = requests.post(url, data=params, files=files, timeout=120)
         except requests.RequestException as e:
-            if retry:
+            if can_retry:
                 time.sleep(3)
                 return self._call(method, path, params, files, retry=False)
-            raise FBError(f"ต่อ Facebook ไม่ได้: {type(e).__name__}") from None
+            raise FBError(f"ต่อ Facebook ไม่ได้ ({type(e).__name__})", ambiguous=method == "POST") from None
         try:
             data = r.json()
         except ValueError:
             data = {}
         if r.status_code >= 400 or (isinstance(data, dict) and "error" in data):
             err = (data or {}).get("error", {}) if isinstance(data, dict) else {}
-            code = err.get("code")
-            msg = err.get("message") or f"HTTP {r.status_code}"
-            if retry and (code in TRANSIENT_CODES or r.status_code >= 500):
+            code, sub = err.get("code"), err.get("error_subcode")
+            msg = util.scrub(err.get("message") or f"HTTP {r.status_code}")
+            unsure = r.status_code >= 500 or code in UNSURE_CODES
+            if can_retry and (unsure or code in RATE_CODES):
                 time.sleep(5)
                 return self._call(method, path, params, files, retry=False)
-            raise FBError(f"Facebook ตอบว่า: {msg} (code {code})", code)
+            raise FBError(f"Facebook ตอบว่า: {msg} (code {code})", code, sub,
+                          ambiguous=method == "POST" and unsure)
         return data
 
     # --- writes (callers skip these in DRY_RUN) ---
@@ -87,13 +104,60 @@ class FB:
 
     # --- reads ---
     def post_info(self, post_id: str) -> dict:
-        """{'published': True/False/None, 'link': permalink or ''}."""
+        """{'published': True/False/None, 'link': permalink or ''}. Raises FBError (see .gone)."""
         data = self._call("GET", post_id, {"fields": "is_published,permalink_url"})
         val = data.get("is_published")
-        link = str(data.get("permalink_url") or "")
-        if link.startswith("/"):
-            link = "https://www.facebook.com" + link
-        return {"published": bool(val) if val is not None else None, "link": link}
+        return {"published": bool(val) if val is not None else None, "link": self._link(data.get("permalink_url"))}
+
+    def photo_post_id(self, photo_id: str) -> str:
+        """The page post behind a photo (Facebook may not fill it in until the post is live)."""
+        data = self._call("GET", photo_id, {"fields": "page_story_id"})
+        return str(data.get("page_story_id") or "")
+
+    def exists(self, object_id: str) -> bool:
+        try:
+            self._call("GET", object_id, {"fields": "id"})
+            return True
+        except FBError as err:
+            if err.gone:
+                return False
+            raise
+
+    def find_post(self, message: str, exclude=()) -> dict | None:
+        """Our own post with this text, scheduled or already live: {post_id, scheduled_ts, link}.
+        Used before every create so a lost status file or an unclear error never makes a second post.
+        `exclude` = post ids that belong to other jobs."""
+        want = util.norm_text(message)
+        if not want:
+            return None
+        errors = 0
+        for edge, fields in (("scheduled_posts", "id,message,scheduled_publish_time"),
+                             ("posts", "id,message,created_time,permalink_url")):
+            try:
+                data = self._call("GET", f"{self.page_id}/{edge}", {"fields": fields, "limit": "40"})
+            except FBError:
+                errors += 1
+                continue
+            for p in data.get("data", []) or []:
+                if str(p.get("id", "")) in exclude:
+                    continue
+                if util.norm_text(p.get("message")) == want:
+                    ts = p.get("scheduled_publish_time")
+                    return {"post_id": str(p.get("id", "")), "scheduled_ts": int(ts) if ts else None,
+                            "link": self._link(p.get("permalink_url"))}
+        if errors == 2:
+            raise FBError("เช็กโพสต์บนเพจไม่ได้")
+        return None
+
+    def find_comment(self, object_id: str, message: str) -> str | None:
+        """The id of our own comment with this text under the object, if it is already there."""
+        want = util.norm_text(message)
+        data = self._call("GET", f"{object_id}/comments",
+                          {"fields": "id,message,from", "limit": "100", "filter": "stream", "order": "reverse_chronological"})
+        for c in data.get("data", []) or []:
+            if str((c.get("from") or {}).get("id", "")) == self.page_id and util.norm_text(c.get("message")) == want:
+                return str(c.get("id", ""))
+        return None
 
     def videos(self) -> list[dict]:
         """The Page's own videos and reels, newest first: {id, description, link, created}."""
@@ -110,13 +174,10 @@ class FB:
                 vid = str(v.get("id", ""))
                 if not vid or vid in found:
                     continue
-                link = str(v.get("permalink_url") or "")
-                if link.startswith("/"):
-                    link = "https://www.facebook.com" + link
-                if not link:
-                    link = f"https://www.facebook.com/{vid}"
-                found[vid] = {"id": vid, "description": " ".join(str(v.get(k) or "") for k in ("title", "description")).strip(),
-                              "link": link, "created": str(v.get("created_time") or "")}
+                found[vid] = {"id": vid,
+                              "description": " ".join(str(v.get(k) or "") for k in ("title", "description")).strip(),
+                              "link": self._link(v.get("permalink_url")) or f"https://www.facebook.com/{vid}",
+                              "created": str(v.get("created_time") or "")}
         self._videos = sorted(found.values(), key=lambda v: v["created"], reverse=True)
         return self._videos
 
@@ -128,7 +189,11 @@ class FB:
         for v in self.videos():
             if since and v["created"] and v["created"] < since:
                 continue
-            text = v["description"].lower()
-            if all(w in text for w in words):
+            if all(w in v["description"].lower() for w in words):
                 return v
         return None
+
+    @staticmethod
+    def _link(link) -> str:
+        link = str(link or "")
+        return "https://www.facebook.com" + link if link.startswith("/") else link

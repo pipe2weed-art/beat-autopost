@@ -97,3 +97,36 @@ def rel(path: Path) -> str:
         return str(Path(path).resolve().relative_to(config.ROOT.resolve()))
     except ValueError:
         return str(path)
+
+
+def scrub(text) -> str:
+    """Remove any secret value from text before it is logged, saved or sent."""
+    text = str(text)
+    secrets = [config.TG_TOKEN] + [config.page_token(p) for p in config.PAGES]
+    for value in secrets:
+        if value and len(value) > 8:
+            text = text.replace(value, "***")
+    return re.sub(r"bot\d+:[A-Za-z0-9_-]{20,}", "bot***", text)
+
+
+def len16(text: str) -> int:
+    """Length the way Telegram counts it (UTF-16 code units: emoji count 2)."""
+    return len(text.encode("utf-16-le")) // 2
+
+
+def cut16(text: str, limit: int) -> str:
+    if len16(text) <= limit:
+        return text
+    out, used = [], 0
+    for ch in text:
+        n = 2 if ord(ch) > 0xFFFF else 1
+        if used + n > limit - 1:
+            break
+        out.append(ch)
+        used += n
+    return "".join(out) + "…"
+
+
+def norm_text(text: str) -> str:
+    """For matching our own post on Facebook: whitespace-insensitive, first 200 characters."""
+    return re.sub(r"\s+", " ", str(text or "")).strip()[:200]

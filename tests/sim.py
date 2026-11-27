@@ -26,7 +26,8 @@ W = {}  # the fake world, survives module reloads
 def reset_world():
     W.clear()
     W.update(now=None, seq=1000, posts={}, deleted=[], comments=[], creates=[], fail_next=[], videos=[],
-             sent=[], updates=[], update_seq=1, tg_fail=False)
+             sent=[], updates=[], update_seq=1, tg_fail=False, timeout_after_create=False, read_fail=0,
+             no_post_id=False, delete_fail=0)
 
 
 def T(s: str) -> dt.datetime:
@@ -47,16 +48,22 @@ def modules(env: dict):
 def make_fakes(fb, tg):
     FBError = fb.FBError
 
+    def gone():
+        return FBError("Facebook ตอบว่า: Object does not exist (code 100)", 100, 33)
+
     class FakeFB(fb.FB):
         def _call(self, method, path, params=None, files=None, retry=True):
             params = dict(params or {})
             assert self.token, "no token"
             now_ts = W["now"].timestamp()
             parts = path.strip("/").split("/")
+            if method == "GET" and W["read_fail"]:
+                W["read_fail"] -= 1
+                raise FBError("Facebook ตอบว่า: rate limit (code 4)", 4)
             if method == "POST" and len(parts) == 2 and parts[1] in ("photos", "feed"):
                 if W["fail_next"]:
                     code = W["fail_next"].pop(0)
-                    raise FBError(f"Facebook ตอบว่า: fake error (code {code})", code)
+                    raise FBError(f"Facebook ตอบว่า: fake error (code {code})", code, ambiguous=code in (1, 2))
                 W["seq"] += 1
                 post_id = f"{parts[0]}_{W['seq']}"
                 ts = int(params["scheduled_publish_time"]) if params.get("scheduled_publish_time") else None
@@ -65,17 +72,24 @@ def make_fakes(fb, tg):
                     assert ts - now_ts >= 600, "Facebook needs at least 10 minutes"
                 W["posts"][post_id] = {"page": parts[0], "ts": ts, "created": now_ts,
                                        "text": params.get("caption") or params.get("message"),
-                                       "photo": parts[1] == "photos", "alive": True}
+                                       "photo": f"photo{W['seq']}" if parts[1] == "photos" else None, "alive": True}
                 W["creates"].append(post_id)
+                if W["timeout_after_create"]:
+                    W["timeout_after_create"] = False
+                    raise FBError("ต่อ Facebook ไม่ได้ (ReadTimeout)", ambiguous=True)
                 if parts[1] == "photos":
-                    return {"id": f"photo{W['seq']}", "post_id": post_id}
+                    return {"id": f"photo{W['seq']}"} if W["no_post_id"] else {"id": f"photo{W['seq']}", "post_id": post_id}
                 return {"id": post_id}
             if method == "DELETE":
-                p = W["posts"].get(parts[0])
+                if W["delete_fail"]:
+                    W["delete_fail"] -= 1
+                    raise FBError("Facebook ตอบว่า: temporary (code 2)", 2)
+                pid = self._post_of(parts[0])
+                p = W["posts"].get(pid)
                 if not p or not p["alive"]:
-                    raise FBError("Facebook ตอบว่า: does not exist (code 100)", 100)
+                    raise gone()
                 p["alive"] = False
-                W["deleted"].append(parts[0])
+                W["deleted"].append(pid)
                 return {"success": True}
             if method == "POST" and len(parts) == 2 and parts[1] == "comments":
                 obj = parts[0]
@@ -85,18 +99,47 @@ def make_fakes(fb, tg):
                 else:
                     assert any(v["id"] == obj for v in W["videos"]), f"unknown object {obj}"
                 W["seq"] += 1
-                W["comments"].append({"on": obj, "text": params["message"]})
+                W["comments"].append({"on": obj, "text": params["message"], "id": f"c{W['seq']}"})
                 return {"id": f"c{W['seq']}"}
-            if method == "GET" and len(parts) == 1:
-                p = W["posts"].get(parts[0])
-                if not p or not p["alive"]:
-                    raise FBError("Facebook ตอบว่า: does not exist (code 100)", 100)
-                live = p["ts"] is None or p["ts"] <= now_ts
-                return {"is_published": live, "permalink_url": f"https://www.facebook.com/{parts[0]}" if live else None}
+            if method == "GET" and len(parts) == 2 and parts[1] == "comments":
+                return {"data": [{"id": c["id"], "message": c["text"], "from": {"id": self.page_id}}
+                                 for c in W["comments"] if c["on"] == parts[0]]}
+            if method == "GET" and len(parts) == 2 and parts[1] == "scheduled_posts":
+                return {"data": [{"id": k, "message": v["text"], "scheduled_publish_time": v["ts"]}
+                                 for k, v in W["posts"].items()
+                                 if v["alive"] and v["page"] == parts[0] and v["ts"] and v["ts"] > now_ts]}
+            if method == "GET" and len(parts) == 2 and parts[1] == "posts":
+                return {"data": [{"id": k, "message": v["text"], "permalink_url": f"https://www.facebook.com/{k}"}
+                                 for k, v in W["posts"].items()
+                                 if v["alive"] and v["page"] == parts[0] and (not v["ts"] or v["ts"] <= now_ts)]}
             if method == "GET" and len(parts) == 2 and parts[1] in ("video_reels", "videos"):
                 return {"data": [dict(v) for v in W["videos"] if v.get("edge", "video_reels") == parts[1]
                                  and v["page"] == parts[0]]}
+            if method == "GET" and len(parts) == 1:
+                if parts[0].startswith("photo"):
+                    pid = self._post_of(parts[0])
+                    if not W["posts"].get(pid, {}).get("alive"):
+                        raise gone()
+                    if params.get("fields") == "id":
+                        return {"id": parts[0]}
+                    if "page_story_id" in params.get("fields", ""):
+                        p = W["posts"].get(pid)
+                        live = p and (p["ts"] is None or p["ts"] <= now_ts)
+                        return {"id": parts[0], "page_story_id": pid if live else None}
+                    raise FBError("Facebook ตอบว่า: Tried accessing nonexisting field (is_published) (code 100)", 100)
+                p = W["posts"].get(parts[0])
+                if not p or not p["alive"]:
+                    raise gone()
+                live = p["ts"] is None or p["ts"] <= now_ts
+                return {"is_published": live, "permalink_url": f"https://www.facebook.com/{parts[0]}" if live else None}
             raise AssertionError(f"unexpected call {method} {path}")
+
+        @staticmethod
+        def _post_of(oid):
+            for k, v in W["posts"].items():
+                if v["photo"] == oid:
+                    return k
+            return oid
 
     class FakeTG(tg.TG):
         def _call(self, method, params=None, files=None, retry=True):
@@ -113,7 +156,10 @@ def make_fakes(fb, tg):
                                   if params.get("reply_markup") else [],
                                   "reply_to": params.get("reply_to_message_id"), "at": W["now"].isoformat()})
                 if method == "sendPhoto":
-                    assert len(params["caption"]) <= 1024
+                    assert len(params["caption"].encode("utf-16-le")) // 2 <= 1024
+                for row in (json.loads(params["reply_markup"])["inline_keyboard"] if params.get("reply_markup") else []):
+                    for b in row:
+                        assert len(b["callback_data"].encode()) <= 64
                 return {"message_id": W["seq"]}
             if method == "getUpdates":
                 off = int(params.get("offset", 0))
@@ -124,6 +170,8 @@ def make_fakes(fb, tg):
 
         def download(self, file_id):
             assert file_id.startswith("file-")
+            if file_id.startswith("file-bad"):
+                raise tg.TGError("โหลดภาพจาก Telegram ไม่ได้ (HTTP 404)")
             return (REPO / "examples/img/poster.jpg").read_bytes()
 
     return FakeFB, FakeTG
@@ -132,6 +180,7 @@ def make_fakes(fb, tg):
 class Sim:
     def __init__(self, name, dry=False, examples=False):
         self.name = name
+        self.dry_value = None
         self.dir = Path(tempfile.mkdtemp(prefix="autopost-sim-"))
         shutil.copytree(REPO / "fonts", self.dir / "fonts")
         shutil.copytree(REPO / "examples", self.dir / "examples")
@@ -141,7 +190,7 @@ class Sim:
 
     def env(self, reset=False):
         e = {"AUTOPOST_ROOT": str(self.dir), "TELEGRAM_BOT_TOKEN": "x", "TELEGRAM_CHAT_ID": CHAT,
-             "DRY_RUN": "true" if self.dry else "false"}
+             "DRY_RUN": self.dry_value if self.dry_value is not None else ("true" if self.dry else "false")}
         for p, pid in PAGE_IDS.items():
             e[f"FB_PAGE_ID_{p.upper()}"] = pid
             e[f"FB_PAGE_TOKEN_{p.upper()}"] = "tok"
@@ -191,15 +240,16 @@ class Sim:
         W["updates"].append({"update_id": W["update_seq"], **body})
         W["update_seq"] += 1
 
-    def reply_photo(self, to_msg_id, chat=CHAT, as_document=False):
+    def reply_photo(self, to_msg_id, chat=CHAT, as_document=False, bad=False):
         W["seq"] += 1
-        m = {"message_id": W["seq"], "chat": {"id": int(chat)}}
+        m = {"message_id": W["seq"], "chat": {"id": int(chat)}, "from": {"id": int(chat)}}
         if to_msg_id:
             m["reply_to_message"] = {"message_id": to_msg_id}
         if as_document:
             m["document"] = {"file_id": f"file-{W['seq']}", "mime_type": "image/png"}
         else:
-            m["photo"] = [{"file_id": f"file-small-{W['seq']}"}, {"file_id": f"file-{W['seq']}"}]
+            big = f"file-bad-{W['seq']}" if bad else f"file-{W['seq']}"
+            m["photo"] = [{"file_id": f"file-small-{W['seq']}"}, {"file_id": big}]
         self._upd({"message": m})
         return W["seq"]
 
@@ -530,7 +580,7 @@ def scenario_example_reply_in_normal_run():
     s.reply_photo(r3["id"])
     s.examples, s.dry = False, True
     assert s.run("2026-11-29T09:00:00") == 0
-    find(s.new_msgs(), "ได้ภาพแล้ว จะใช้ตอนรันงานนั้นรอบถัดไป")
+    assert not s.new_msgs()  # kept for the next examples run
     s.examples = True
     assert s.run("2026-11-29T09:30:00") == 0
     find(s.new_msgs(), "ตั้งเวลาแล้ว", "ตัวอย่าง 3")
@@ -550,6 +600,290 @@ def scenario_check_cli():
 SCENARIOS = [scenario_normal_day, scenario_edits_and_cancel, scenario_late_and_missed, scenario_errors,
              scenario_pick_and_security, scenario_dry_run, scenario_examples, scenario_example_reply_in_normal_run,
              scenario_check_cli]
+
+
+# ------------------------------------------------------------------ findings from the independent review
+def scenario_r_move_and_rename():
+    s = Sim("move folder / rename id")
+    s.job(news_job())
+    assert s.run("2026-11-29T08:40:00") == 0
+    # Claude moves the post to the next day and moves the file to that folder
+    s.remove_job("d1-news")
+    s.job(news_job(publish_at="2026-11-30T12:00:00+07:00"))
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert len(alive_posts()) == 1, alive_posts()
+    assert s.status("d1-news")["publish_ts"] == int(T("2026-11-30T12:00:00").timestamp())
+    # Claude renames the id (same text): the new job finds the post, nothing is posted twice
+    s.remove_job("d1-news")
+    s.job(news_job(id="d1-news-renamed", publish_at="2026-11-30T12:00:00+07:00"))
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert len(alive_posts()) == 1 and len(W["creates"]) == 2, (alive_posts(), W["creates"])
+    assert s.status("d1-news-renamed")["state"] == "scheduled"
+    assert s.status("d1-news")["state"] == "moved"
+    find(s.new_msgs(), "เจอโพสต์", "ไม่โพสต์ซ้ำ")
+    none(s.new_msgs(), "ไม่เจอไฟล์งาน")
+    # a job file simply deleted: ask, never delete on our own
+    s.job(upload_job(id="d1-gone", image={"mode": "photo_url", "url": "repo:examples/img/space.jpg"}))
+    assert s.run("2026-11-29T10:10:00") == 0
+    s.remove_job("d1-gone")
+    assert s.run("2026-11-29T10:40:00") == 0
+    ask = find(s.new_msgs(), "ไม่เจอไฟล์งาน", "สารานุกรม Grey")
+    assert len(alive_posts()) == 2
+    assert s.run("2026-11-29T11:10:00") == 0
+    none(s.new_msgs(), "ไม่เจอไฟล์งาน")
+    s.press(ask, "ถอน")
+    assert s.run("2026-11-29T11:40:00") == 0
+    assert len(alive_posts()) == 1 and s.status("d1-gone")["state"] == "cancelled"
+
+
+def scenario_r_unclear_create_and_lost_status():
+    s = Sim("timeout after create, lost status")
+    s.job(news_job())
+    W["timeout_after_create"] = True
+    assert s.run("2026-11-29T08:40:00") == 0
+    assert len(W["creates"]) == 1 and s.status("d1-news")["state"] == "ready"
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert len(W["creates"]) == 1 and s.status("d1-news")["state"] == "scheduled"
+    # status lost (git push failed): the next run finds the post instead of posting again
+    shutil.rmtree(s.dir / "status")
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert len(W["creates"]) == 1 and len(alive_posts()) == 1
+    # unclear error and the page cannot be checked: wait, do not post blind
+    s.job(news_job(id="d1-two", message="อีกโพสต์"))
+    W["fail_next"] = [2]
+    assert s.run("2026-11-29T10:00:00") == 0
+    W["read_fail"] = 10
+    assert s.run("2026-11-29T10:30:00") == 0
+    assert len(W["creates"]) == 1
+    W["read_fail"] = 0
+    assert s.run("2026-11-29T11:00:00") == 0
+    assert len(W["creates"]) == 2
+    # comments: lost status never comments twice
+    assert s.run("2026-11-29T12:05:00") == 0
+    n = len(W["comments"])
+    for c in s.status("d1-news")["comments"].values():
+        c["state"] = "pending"
+    st = s.status("d1-news")
+    for c in st["comments"].values():
+        c["state"] = "pending"
+    st["state"] = "live"
+    (s.dir / "status" / "d1-news.json").write_text(json.dumps(st, ensure_ascii=False))
+    assert s.run("2026-11-29T12:35:00") == 0
+    assert len(W["comments"]) == n, W["comments"]
+
+
+def scenario_r_never_delete_live():
+    s = Sim("read fails / last minutes")
+    s.job(news_job())
+    assert s.run("2026-11-29T08:40:00") == 0
+    # edit while Facebook reads fail: keep the old post, try later
+    s.job(news_job(message="แก้ครั้งที่ 1"))
+    W["read_fail"] = 10
+    assert s.run("2026-11-29T09:10:00") == 0
+    W["read_fail"] = 0
+    assert not W["deleted"] and len(alive_posts()) == 1
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert len(W["deleted"]) == 1 and W["posts"][alive_posts()[0]]["text"] == "แก้ครั้งที่ 1"
+    # edit 2 minutes before the time: too late, the post goes out as it is
+    s.job(news_job(message="แก้ครั้งที่ 2"))
+    assert s.run("2026-11-29T11:58:00") == 0
+    assert len(W["deleted"]) == 1
+    find(s.new_msgs(), "ใกล้เวลาโพสต์เกินไป")
+    assert s.run("2026-11-29T12:05:00") == 0
+    assert len(W["deleted"]) == 1 and s.status("d1-news")["state"] == "done"
+    none(s.new_msgs(), "ถูกแก้หลังโพสต์")  # already told once
+
+
+def scenario_r_bad_fields_and_flags():
+    s = Sim("bad fields")
+    s.job(news_job())
+    s.job(news_job(id="d1-badtime", publish_at="พรุ่งนี้เที่ยง"))
+    s.job(news_job(id="d1-badcomments", comments=["just text"]))
+    s.job(news_job(id="d1-badimage", image="https://x"))
+    assert s.run("2026-11-29T08:40:00") == 0
+    assert s.status("d1-news")["state"] == "scheduled"
+    assert sum("ไฟล์งานมีปัญหา" in m["text"] for m in W["sent"]) == 3
+    # a scheduled file breaks -> post held; fixed -> scheduled again
+    (s.dir / "queue" / "2026-11-29" / "d1-news.json").write_text("{broken", encoding="utf-8")
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert not alive_posts() and s.status("d1-news")["state"] == "new"
+    find(s.new_msgs(), "ไฟล์ของ", "เสีย")
+    s.job(news_job())
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert len(alive_posts()) == 1
+    # spelling variants of cancel work, also for comment-only jobs
+    s.job(news_job(status="canceled"))
+    s.job({"version": 1, "id": "d1-cc", "page": "sleeper", "post": False, "status": "cancelled", "title": "c",
+           "comments": [{"text": "x", "on": ["voynich"]}]})
+    W["videos"].append({"id": "v1", "page": "111", "description": "Voynich", "created_time": "2026-11-29T00:00:00+0000"})
+    assert s.run("2026-11-29T10:10:00") == 0
+    assert not alive_posts() and not W["comments"]
+    # DRY_RUN typo stays dry
+    s2 = Sim("dry typo")
+    s2.dry_value = "ture"
+    s2.job(news_job())
+    assert s2.run("2026-11-29T08:40:00") == 0
+    assert not W["creates"]
+    find(s2.new_msgs(), "ทดลอง")
+
+
+def scenario_r_cancel_paths():
+    s = Sim("cancel across modes")
+    s.job(news_job())
+    assert s.run("2026-11-29T08:40:00") == 0
+    prev = find(s.new_msgs(), "ตั้งเวลาแล้ว")
+    # an examples test run reads the cancel: it is kept for the real run
+    s.press(prev, "ยกเลิก")
+    s.examples = True
+    assert s.run("2026-11-29T09:00:00") == 0
+    s.examples = False
+    assert len(alive_posts()) == 1
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert not alive_posts() and s.status("d1-news")["state"] == "cancelled"
+    undo = find(s.new_msgs(), "ยกเลิก", "แล้ว")
+    s.press(undo, "เอากลับมา")
+    assert s.run("2026-11-29T09:20:00") == 0
+    assert len(alive_posts()) == 1
+    prev = [m for m in W["sent"] if "ตั้งเวลาแล้ว" in m["text"]][-1]
+    # owner switches DRY_RUN on, then presses cancel: told it waits, done when live again
+    s.press(prev, "ยกเลิก")
+    s.dry = True
+    assert s.run("2026-11-29T09:30:00") == 0
+    find(s.new_msgs(), "DRY_RUN เป็น true")
+    assert len(alive_posts()) == 1
+    s.dry = False
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert not alive_posts()
+    # delete keeps failing: the owner is told, and it is retried until it works
+    s.press(find(W["sent"][::-1], "ยกเลิก", "แล้ว"), "เอากลับมา")
+    assert s.run("2026-11-29T09:50:00") == 0
+    prev = [m for m in W["sent"] if "ตั้งเวลาแล้ว" in m["text"]][-1]
+    s.press(prev, "ยกเลิก")
+    W["delete_fail"] = 4
+    assert s.run("2026-11-29T10:00:00") == 0
+    find(s.new_msgs(), "กำลังยกเลิก")
+    assert len(alive_posts()) == 1
+    assert s.run("2026-11-29T10:30:00") == 0  # still failing (2 tries per run)
+    assert s.run("2026-11-29T11:00:00") == 0
+    assert not alive_posts()
+    find(s.new_msgs(), "ยกเลิก", "แล้ว")
+    # runtime lost: old buttons do nothing
+    s.press(find(W["sent"][::-1], "ยกเลิก", "แล้ว"), "เอากลับมา")
+    (s.dir / "state" / "runtime.json").unlink()
+    W["updates"] = W["updates"][-1:]
+    assert s.run("2026-11-29T11:10:00") == 0
+    assert s.status("d1-news")["state"] == "cancelled"
+
+
+def scenario_r_deleted_by_owner_and_no_post_id():
+    s = Sim("owner deleted / photo without post_id")
+    W["no_post_id"] = True
+    s.job(news_job())
+    assert s.run("2026-11-29T08:40:00") == 0
+    st = s.status("d1-news")
+    assert st["state"] == "scheduled" and not st["post_id"]
+    # goes live; the post id is found, the comment goes out
+    assert s.run("2026-11-29T12:05:00") == 0
+    st = s.status("d1-news")
+    assert st["state"] == "done" and st["post_id"], st
+    assert len(W["comments"]) == 1
+    # owner deletes a scheduled post by hand
+    s.job(news_job(id="d1-del", message="จะโดนลบ", publish_at="2026-11-29T18:00:00+07:00"))
+    assert s.run("2026-11-29T12:30:00") == 0
+    pid = [k for k, v in W["posts"].items() if v["text"] == "จะโดนลบ"][0]
+    W["posts"][pid]["alive"] = False
+    s.job(news_job(id="d1-del", message="จะโดนลบ (แก้)", publish_at="2026-11-29T18:00:00+07:00"))
+    assert s.run("2026-11-29T13:00:00") == 0
+    assert s.status("d1-del")["state"] == "scheduled"  # treated as already gone, new version scheduled
+    pid2 = [k for k, v in W["posts"].items() if v["text"] == "จะโดนลบ (แก้)"][0]
+    W["posts"][pid2]["alive"] = False
+    assert s.run("2026-11-29T18:05:00") == 0
+    assert s.status("d1-del")["state"] == "cancelled"
+    find(s.new_msgs(), "ถูกลบออกจาก Facebook")
+
+
+def scenario_r_comments_by_key():
+    s = Sim("comments added later / inserted")
+    s.job(news_job(comments=[{"text": "A"}]))
+    assert s.run("2026-11-29T08:40:00") == 0
+    assert s.run("2026-11-29T12:05:00") == 0
+    assert [c["text"] for c in W["comments"]] == ["A"] and s.status("d1-news")["state"] == "done"
+    s.job(news_job(comments=[{"text": "B"}, {"text": "A"}, {"text": "C"}]))
+    assert s.run("2026-11-29T12:35:00") == 0
+    assert [c["text"] for c in W["comments"]] == ["A", "B", "C"], W["comments"]
+    assert s.status("d1-news")["state"] == "done"
+    none(s.new_msgs(), "ถูกแก้หลังโพสต์")  # comments are not part of the post itself
+
+
+def scenario_r_bad_new_image_keeps_post():
+    s = Sim("bad replacement image")
+    s.job(upload_job())
+    assert s.run("2026-11-29T08:40:00") == 0
+    req = find(s.new_msgs(), "ขอภาพ")
+    s.reply_photo(req["id"])
+    assert s.run("2026-11-29T09:10:00") == 0
+    prev = find(s.new_msgs(), "ตั้งเวลาแล้ว")
+    s.reply_photo(prev["id"], bad=True)
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert len(alive_posts()) == 1 and not W["deleted"]
+    find(s.new_msgs(), "ทำภาพของ", "โพสต์เดิมที่ตั้งเวลาไว้ยังอยู่")
+    s.reply_photo(prev["id"])
+    assert s.run("2026-11-29T10:10:00") == 0
+    assert len(alive_posts()) == 1 and len(W["deleted"]) == 1
+
+
+def scenario_r_long_caption_and_page_change():
+    s = Sim("long caption, page change")
+    s.job(news_job(title="😀" * 200, message="🔥" * 900))
+    assert s.run("2026-11-29T08:40:00") == 0
+    find(s.new_msgs(), "ตั้งเวลาแล้ว")
+    old = alive_posts()[0]
+    s.job(news_job(title="😀" * 200, message="🔥" * 900, page="lore"))
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert W["posts"][old]["alive"] is False
+    assert [W["posts"][p]["page"] for p in alive_posts()] == ["222"]
+
+
+def scenario_r_fb_call_and_token_scrub():
+    """The real fb._call / tg.download with requests patched: POST is never retried, no token in messages."""
+    import requests as rq
+    s = Sim("fb call")
+    config, util, store, fb, tg, media, runner = modules(s.env())
+    calls = []
+
+    def boom(*a, **k):
+        calls.append(a[0])
+        raise rq.ConnectionError("HTTPSConnectionPool(... /bot1234567:SECRETSECRETSECRETSECRET99/x)")
+
+    old_post, old_get = rq.post, rq.get
+    rq.post, rq.get = boom, boom
+    try:
+        f = fb.FB("sleeper")
+        try:
+            f.create_text("x", None)
+        except fb.FBError as err:
+            assert err.ambiguous and len(calls) == 1
+        calls.clear()
+        try:
+            f.post_info("1")
+        except fb.FBError as err:
+            assert not err.ambiguous and len(calls) == 2
+        t = tg.TG()
+        t.token = "1234567:SECRETSECRETSECRETSECRET99"
+        t._call = lambda *a, **k: {"file_path": "p.jpg"}
+        try:
+            t.download("abc")
+        except tg.TGError as err:
+            assert "SECRET" not in str(err)
+    finally:
+        rq.post, rq.get = old_post, old_get
+    assert "SECRET" not in util.scrub("x bot1234567:SECRETSECRETSECRETSECRET99 y")
+
+
+SCENARIOS += [scenario_r_move_and_rename, scenario_r_unclear_create_and_lost_status, scenario_r_never_delete_live,
+              scenario_r_bad_fields_and_flags, scenario_r_cancel_paths, scenario_r_deleted_by_owner_and_no_post_id,
+              scenario_r_comments_by_key, scenario_r_bad_new_image_keeps_post, scenario_r_long_caption_and_page_change,
+              scenario_r_fb_call_and_token_scrub]
 
 if __name__ == "__main__":
     only = sys.argv[1:]

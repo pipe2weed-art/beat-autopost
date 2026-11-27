@@ -6,7 +6,14 @@ Job states (status file "state"):
   ready     = has everything but could not go to Facebook yet (error, too far ahead, retry next run)
   ask_late  = too late to post on time, asked on Telegram whether to post now
   comments  = comment-only job (post: false), waiting for the clip
-  final: cancelled, skipped, missed, failed
+  final: cancelled, skipped, missed, failed, moved (the job was renamed and its post now belongs to the new id)
+
+Safety rules that the code below keeps:
+  * before creating a post or a comment, look on the page for one with the same text; if it is there, use it
+  * a scheduled post is only taken back after Facebook says it is not live yet, and never in the last
+    TAKE_BACK_BEFORE_MIN minutes before its time
+  * a new image is made before the old scheduled post is taken back, so a bad image never loses the post
+  * nothing is written to Facebook in DRY_RUN or examples mode
 """
 import datetime as dt
 import hashlib
@@ -16,17 +23,18 @@ import traceback
 from . import config, media, util
 from .fb import FB, FBError
 from .media import MediaError
-from .store import FINAL_STATES, Runtime, load_jobs, load_status, save_status
+from .store import (FINAL_STATES, Runtime, fill_status, load_jobs, load_status, new_status, other_statuses,
+                    save_status_dict)
 from .tg import TG, TGError
 
 MIN = dt.timedelta(minutes=1)
-HOUR = dt.timedelta(hours=1)
 TOOLS = {"chatgpt": "ChatGPT", "gemini": "Gemini", "flow": "Flow"}
 ICON = {"new": "⏳", "ready": "⏳", "wait_image": "🎨", "ask_late": "❓", "scheduled": "📅", "live": "✅",
-        "done": "✅", "comments": "💬", "cancelled": "🗑", "skipped": "⏭", "missed": "❌", "failed": "❌"}
+        "done": "✅", "comments": "💬", "cancelled": "🗑", "skipped": "⏭", "missed": "❌", "failed": "❌",
+        "moved": "↪️"}
 STATE_TH = {"new": "รอคิว", "ready": "รอลองใหม่", "wait_image": "รอภาพ", "ask_late": "รอตอบว่าจะโพสต์ไหม",
             "scheduled": "ตั้งเวลาแล้ว", "live": "ขึ้นแล้ว", "done": "ขึ้นแล้ว", "comments": "รอคลิป",
-            "cancelled": "ยกเลิก", "skipped": "ข้าม", "missed": "พลาด", "failed": "ไม่สำเร็จ"}
+            "cancelled": "ยกเลิก", "skipped": "ข้าม", "missed": "พลาด", "failed": "ไม่สำเร็จ", "moved": "ย้ายไปงานใหม่"}
 
 
 def e(text) -> str:
@@ -48,9 +56,12 @@ class Runner:
         self.rt = Runtime()
         self.tg = TG()
         self.fbs = {}
-        self.jobs, self.by_id, self.st, self.saved = [], {}, {}, {}
+        self.jobs, self.by_id, self.st = [], {}, {}
+        self.others = {}       # status files of jobs not loaded this run (removed, renamed, broken)
+        self.saved = {}        # id -> hash of the status as last written
         self.tg_broken = False
         self.crashed = False
+        self.stop_tried = set()  # cancel already tried this run (do not hit Facebook twice in one run)
 
     # ------------------------------------------------------------------ helpers
     def fb(self, page: str) -> FB:
@@ -58,7 +69,7 @@ class Runner:
             self.fbs[page] = FB(page)
         return self.fbs[page]
 
-    def say(self, text, buttons=None, reply_to=None, job=None, kind="info", photo=None):
+    def say(self, text, buttons=None, reply_to=None, job=None, kind="info", photo=None, job_id=None):
         if config.EXAMPLES:
             text = "🧪 <i>ตัวอย่างทดสอบ</i>\n" + text
         elif config.DRY_RUN:
@@ -69,11 +80,17 @@ class Runner:
             else:
                 mid = self.tg.send(text, buttons, reply_to)
         except TGError as err:
-            print("telegram:", err, flush=True)
+            print("telegram:", util.scrub(err), flush=True)
             self.tg_broken = True
             return None
-        if job is not None:
-            self.rt.map_msg(mid, job.id, kind, util.rel(job.status_path()))
+        jid = job.id if job is not None else job_id
+        if jid:
+            self.rt.map_msg(mid, jid, kind)
+        for row in buttons or []:  # tie each button to the message it sits on
+            for _, data in row:
+                key = self.rt.data["keys"].get(data[2:])
+                if key is not None:
+                    key["msg"] = mid
         return mid
 
     def btn(self, label: str, act: str, job_id: str, **extra):
@@ -84,7 +101,7 @@ class Runner:
         if key in st["notified"]:
             return False
         st["notified"].append(key)
-        st["notified"] = st["notified"][-60:]
+        st["notified"] = st["notified"][-80:]
         return True
 
     def alert_once(self, key: str, text: str, hours: int = 24 * 7) -> None:
@@ -95,19 +112,36 @@ class Runner:
         if self.say(text):
             self.rt.data["alerts"][key] = {"at": util.iso(self.now)}
 
-    def log(self, job, st: dict, text: str) -> None:
+    def log(self, st: dict, text: str) -> None:
+        text = util.scrub(text)
         st["log"].append(f"{util.iso(self.now)} {text}")
-        print(f"[{job.id}] {text}", flush=True)
+        print(f"[{st['id']}] {text}", flush=True)
 
-    def flush(self, job, force=False) -> None:
-        st = self.st[job.id]
-        snap = util.content_hash({"post": st}) if not force else None
-        if force or snap != self.saved.get(job.id):
-            save_status(job, st)
-            self.saved[job.id] = util.content_hash({"post": st})
+    def get_st(self, job_id: str):
+        return self.st.get(job_id) or self.others.get(job_id)
 
-    def title(self, job) -> str:
-        return f"<b>{e(job.title)}</b>"
+    def flush(self, st: dict, force=False) -> None:
+        snap = util.content_hash({"post": st})
+        if force or snap != self.saved.get(st["id"]):
+            save_status_dict(st)
+            self.saved[st["id"]] = util.content_hash({"post": st})
+
+    @staticmethod
+    def title(st_or_job) -> str:
+        t = st_or_job.title if hasattr(st_or_job, "title") else (st_or_job.get("title") or st_or_job.get("id"))
+        return f"<b>{e(util.short(t, 90))}</b>"
+
+    def fb_page(self, st: dict, job=None) -> str:
+        return st.get("fb_page") or (job.page if job else st.get("page", ""))
+
+    def known_posts(self, but: str) -> set:
+        """Facebook post ids of the other jobs in the queue, so two jobs with the same text never share a post.
+        (Posts of jobs that left the queue are not excluded: a renamed job should find its old post.)"""
+        out = set()
+        for st in self.st.values():
+            if st["id"] != but:
+                out.update(x for x in (st.get("post_id"), st.get("object_id")) if x)
+        return out
 
     # ------------------------------------------------------------------ main
     def run(self) -> int:
@@ -115,41 +149,43 @@ class Runner:
             if config.RESET_EXAMPLES:
                 shutil.rmtree(config.STATUS_DIR, ignore_errors=True)
                 print("reset example results", flush=True)
-            self.jobs, load_errors = load_jobs(self.now)
+            self.jobs, bad = load_jobs(self.now)
             for job in self.jobs:
                 self.by_id[job.id] = job
                 st = load_status(job)
+                self.saved[job.id] = util.content_hash({"post": st})  # before the updates below, so they get saved
+                st.update(page=job.page, title=job.title, file=job.file)
                 if config.EXAMPLES:
                     st.setdefault("base_time", job.data.get("_base_time"))
                 self.st[job.id] = st
-                self.saved[job.id] = util.content_hash({"post": st})
-            print(f"{util.iso(self.now)} mode={'examples' if config.EXAMPLES else 'queue'} "
-                  f"dry_run={config.DRY_RUN} jobs={len(self.jobs)}", flush=True)
-            for err in load_errors:
-                print("file problem:", err, flush=True)
-                self.alert_once("file:" + short_hash(err), f"⚠️ ไฟล์งานมีปัญหา ข้ามไฟล์นี้ก่อน\n{e(err)}")
+            for st in other_statuses(set(self.by_id)):
+                self.others[st["id"]] = st
+                self.saved[st["id"]] = util.content_hash({"post": st})
+            print(f"{util.iso(self.now)} mode={config.MODE} jobs={len(self.jobs)}", flush=True)
             self.read_telegram()
+            self.bad_files(bad)
             order = sorted(self.jobs, key=lambda j: (j.publish_at or self.now, not j.post))
             for job in order:
+                st = self.st[job.id]
                 try:
-                    self.step(job)
+                    self.step(job, st)
                 except Exception as err:  # one broken job must not stop the others
                     traceback.print_exc()
                     self.crashed = True
-                    st = self.st[job.id]
-                    self.log(job, st, f"ERROR {type(err).__name__}: {err}")
+                    self.log(st, f"ERROR {type(err).__name__}: {err}")
                     if self.once(st, "crash:" + short_hash(job.hash, type(err).__name__)):
                         self.say(f"⚠️ ระบบสะดุดตอนทำงาน {self.title(job)} ({e(type(err).__name__)})\n"
                                  "จะลองใหม่รอบถัดไป ถ้าเจอซ้ำ ส่งข้อความนี้ให้ Claude ดู", job=job)
-                self.flush(job)
+                self.flush(st)
+            self.orphans()
             self.daily_summary()
         except Exception:
             traceback.print_exc()
             self.crashed = True
         finally:
-            for job in self.jobs:
+            for st in list(self.st.values()) + list(self.others.values()):
                 try:
-                    self.flush(job)
+                    self.flush(st)
                 except Exception:
                     traceback.print_exc()
             self.rt.save()
@@ -158,33 +194,54 @@ class Runner:
         return 1 if (self.crashed or self.tg_broken) else 0
 
     # ------------------------------------------------------------------ Telegram in
-    def mine(self, chat_id) -> bool:
-        return bool(config.TG_CHAT) and str(chat_id) == str(config.TG_CHAT)
+    def mine(self, chat: dict, sender: dict) -> bool:
+        chat_id = str((chat or {}).get("id", ""))
+        if not config.TG_CHAT or chat_id != str(config.TG_CHAT):
+            return False
+        if not chat_id.startswith("-"):  # a private chat: the sender must be the owner too
+            return str((sender or {}).get("id", chat_id)) == chat_id
+        return True
 
     def read_telegram(self) -> None:
         if not self.tg.ready:
-            # setup not finished yet (no Telegram secrets): nothing can reach the owner, nothing to fail loudly about
+            # setup not finished (no Telegram secrets yet): nothing can reach the owner
             print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set yet", flush=True)
             return
+        pending = self.rt.take_deferred()
         try:
-            updates = self.tg.updates(int(self.rt.data["tg_offset"]))
+            fresh = self.tg.updates(int(self.rt.data["tg_offset"]))
         except TGError as err:
-            print("telegram:", err, flush=True)
+            print("telegram:", util.scrub(err), flush=True)
             self.tg_broken = True
-            return
-        for u in updates:
+            fresh = []
+        for u in fresh:
             self.rt.data["tg_offset"] = max(int(self.rt.data["tg_offset"]), int(u["update_id"]) + 1)
+        for u in pending + fresh:
             try:
                 if "callback_query" in u:
-                    self.on_button(u["callback_query"])
+                    self.on_button(u)
                 elif "message" in u:
-                    self.on_message(u["message"])
+                    self.on_message(u)
             except Exception:
                 traceback.print_exc()
                 self.crashed = True
 
-    def on_message(self, m: dict) -> None:
-        if not self.mine((m.get("chat") or {}).get("id")):
+    def other_mode(self, mode: str, update: dict, reply_to) -> bool:
+        """True when the update belongs to another mode; it is kept for a run in that mode."""
+        if not mode or mode == config.MODE:
+            return False
+        self.rt.defer(mode, update)
+        if mode == "live" and config.MODE == "dry":
+            self.say("⏸ ตอนนี้ DRY_RUN เป็น true ระบบเลยยังทำคำสั่งนี้กับโพสต์จริงไม่ได้\n"
+                     "จะทำให้ทันทีที่เปลี่ยน DRY_RUN กลับเป็น false ถ้ารีบ ลบหรือแก้เองได้ที่ Meta Business Suite",
+                     reply_to=reply_to)
+        elif mode == "dry" and config.MODE == "live":
+            self.say("ข้อความนี้มาจากช่วงทดลอง (DRY_RUN) ใช้กับโพสต์จริงไม่ได้", reply_to=reply_to)
+        return True
+
+    def on_message(self, u: dict) -> None:
+        m = u["message"]
+        if not self.mine(m.get("chat"), m.get("from")):
             return
         mid = m.get("message_id")
         doc = m.get("document") or {}
@@ -197,15 +254,17 @@ class Runner:
         if file_id:
             ref = self.rt.lookup((m.get("reply_to_message") or {}).get("message_id"))
             if ref:
-                self.attach(ref["job"], file_id, mid, ref)
+                if self.other_mode(ref.get("mode"), u, mid):
+                    return
+                self.attach(ref["job"], file_id, mid)
                 return
             waiting = [j for j in self.jobs if self.st[j.id]["state"] in ("wait_image", "ask_late")
                        and j.mode == "upload" and not self.st[j.id].get("image")]
             if len(waiting) == 1:
-                self.attach(waiting[0].id, file_id, mid, {})
+                self.attach(waiting[0].id, file_id, mid)
             elif waiting:
                 rows = [[self.btn(util.short(f"{util.th_time(j.publish_at)} {j.title}", 40), "pick", j.id,
-                                  file=file_id, msg=mid)] for j in waiting[:8]]
+                                  file=file_id, img_msg=mid)] for j in waiting[:8]]
                 self.say("ภาพนี้ของโพสต์ไหน เลือกได้เลย", rows, reply_to=mid)
             else:
                 self.say("ได้ภาพแล้ว แต่ไม่รู้ว่าเป็นของโพสต์ไหน\n"
@@ -221,93 +280,229 @@ class Runner:
         elif low.startswith("/start") or low.startswith("/help") or text == "วิธีใช้":
             self.say(HELP, reply_to=mid)
 
-    def on_button(self, q: dict) -> None:
+    def on_button(self, u: dict) -> None:
+        q = u["callback_query"]
         msg = q.get("message") or {}
-        if not self.mine((msg.get("chat") or {}).get("id")):
+        if not self.mine(msg.get("chat"), q.get("from")):
             self.tg.answer(q.get("id", ""))
             return
         data = str(q.get("data") or "")
-        payload = self.rt.data["keys"].get(data[2:]) if data.startswith("k:") else None
+        key = data[2:] if data.startswith("k:") else ""
+        payload = self.rt.data["keys"].get(key)
         msg_id = msg.get("message_id")
-        if not payload:
+        if not payload or (payload.get("msg") and msg_id and str(payload["msg"]) != str(msg_id)):
             self.tg.answer(q.get("id", ""), "ปุ่มนี้หมดอายุแล้ว")
             return
+        if self.other_mode(payload.get("mode"), u, msg_id):
+            self.tg.answer(q.get("id", ""), "รับแล้ว")
+            return
         self.tg.answer(q.get("id", ""), "รับแล้ว")
-        self.rt.data["keys"].pop(data[2:], None)
+        self.rt.data["keys"].pop(key, None)
         if msg_id:
             self.tg.clear_buttons(msg_id)
         act = payload.get("act")
-        job = self.by_id.get(payload.get("job"))
-        if job is None:
+        job_id = payload.get("job")
+        job = self.by_id.get(job_id)
+        st = self.get_st(job_id)
+        if st is None:
             self.say("งานนี้ไม่อยู่ในคิวแล้ว", reply_to=msg_id)
             return
-        st = self.st[job.id]
         if act in ("cancel", "skip"):
-            self.user_stop(job, st, act, msg_id)
+            self.user_stop(st, act, msg_id)
         elif act == "undo":
-            if st["state"] in ("cancelled", "skipped") and st.get("by_user"):
-                st.update(state="new", by_user=False, object_id="", post_id="")
-                self.log(job, st, "brought back by user")
-                self.say(f"↩️ เอา {self.title(job)} กลับมาแล้ว ระบบจะทำต่อให้", reply_to=msg_id, job=job)
+            if st["state"] in ("cancelled", "skipped") and st.get("by_user") and job is not None:
+                st.update(state="new", by_user=False, object_id="", post_id="", publish_ts=None)
+                st.pop("cancel_requested", None)
+                self.log(st, "brought back by user")
+                self.say(f"↩️ เอา {self.title(st)} กลับมาแล้ว ระบบจะทำต่อให้", reply_to=msg_id, job_id=job_id)
             else:
-                self.say("ทำไม่ได้แล้ว งานนี้เปลี่ยนสถานะไปแล้ว", reply_to=msg_id)
+                self.say("ทำไม่ได้แล้ว งานนี้เปลี่ยนสถานะไปแล้ว หรือไฟล์ไม่อยู่ในคิว", reply_to=msg_id)
         elif act == "now":
             st["allow_late"] = True
             if st["state"] in ("ask_late", "missed"):
                 st["state"] = "new"
-            self.log(job, st, "user said post now")
+            self.log(st, "user said post now")
         elif act == "pick":
-            self.attach(job.id, payload.get("file"), payload.get("msg"), {})
+            self.attach(job_id, payload.get("file"), payload.get("img_msg"))
 
-    def attach(self, job_id: str, file_id: str, msg_id, ref: dict) -> None:
-        image = {"file_id": file_id, "msg": msg_id, "at": util.iso(self.now)}
+    def attach(self, job_id: str, file_id: str, msg_id) -> None:
         job = self.by_id.get(job_id)
-        if job is None:
-            # a job from the other mode (examples <-> real queue) or one that left the queue
-            path = config.ROOT / ref.get("status", "") if ref.get("status") else None
-            st = util.read_json(path) if path else None
-            if isinstance(st, dict) and st.get("state") not in FINAL_STATES | {"live", "done"}:
-                st["image"], st["fresh_image"] = image, True
-                util.write_json(path, st)
-                self.say("📥 ได้ภาพแล้ว จะใช้ตอนรันงานนั้นรอบถัดไป", reply_to=msg_id)
-            else:
-                self.say("งานของข้อความนั้นปิดไปแล้ว ภาพนี้ไม่ได้ใช้", reply_to=msg_id)
+        st = self.st.get(job_id)
+        if job is None or st is None:
+            self.say("งานของข้อความนั้นไม่อยู่ในคิวแล้ว ภาพนี้ไม่ได้ใช้", reply_to=msg_id)
             return
-        st = self.st[job_id]
         state = st["state"]
         if state in ("live", "done"):
             self.say(f"{self.title(job)} ขึ้นเพจไปแล้ว เปลี่ยนภาพให้ไม่ได้\nถ้าจะเปลี่ยน ต้องแก้เองที่เพจ", reply_to=msg_id)
             return
-        if state in ("cancelled", "skipped"):
+        if state in ("cancelled", "skipped", "moved"):
             buttons = [[self.btn("↩️ เอากลับมา", "undo", job.id)]] if st.get("by_user") else None
-            self.say(f"{self.title(job)} ถูก{STATE_TH[state]}ไปแล้ว ยังไม่ได้ใช้ภาพนี้", buttons, reply_to=msg_id, job=job)
+            self.say(f"{self.title(job)} {STATE_TH[state]}ไปแล้ว ยังไม่ได้ใช้ภาพนี้", buttons, reply_to=msg_id, job=job)
             return
         if state == "scheduled":
             st["replace"] = True
         if state in ("missed", "failed"):
             st["state"], st["attempts"] = "new", 0
-        st["image"], st["fresh_image"] = image, True
-        self.log(job, st, f"image from telegram msg {msg_id}")
+        st["image"] = {"file_id": file_id, "msg": msg_id, "at": util.iso(self.now)}
+        st["fresh_image"] = True
+        self.log(st, f"image from telegram msg {msg_id}")
 
-    def user_stop(self, job, st: dict, act: str, msg_id) -> None:
+    # ------------------------------------------------------------------ taking a scheduled post back
+    def resolve_post_id(self, st: dict) -> str:
+        if st.get("post_id") or st.get("dry") or not st.get("object_id"):
+            return st.get("post_id") or ""
+        fb = self.fb(self.fb_page(st))
+        try:
+            pid = fb.photo_post_id(st["object_id"])
+            if not pid and st.get("msg_norm"):
+                found = fb.find_post(st["msg_norm"], self.known_posts(st["id"]))
+                pid = found["post_id"] if found else ""
+        except FBError as err:
+            self.log(st, f"could not find the post id: {err}")
+            return ""
+        if pid:
+            st["post_id"] = pid
+        return pid
+
+    def take_back(self, st: dict) -> str:
+        """Pull a scheduled post off Facebook. Returns removed / live / later (try again) / too_late."""
+        if st.get("dry") or not (st.get("post_id") or st.get("object_id")):
+            st.update(object_id="", post_id="", publish_ts=None)
+            return "removed"
+        ts = st.get("publish_ts")
+        if ts and util.now().timestamp() >= ts - config.TAKE_BACK_BEFORE_MIN * 60:
+            return "too_late"
+        fb = self.fb(self.fb_page(st))
+        pid = self.resolve_post_id(st)
+        if not pid:
+            # a scheduled photo whose post id Facebook has not given yet; it cannot be live before its
+            # time (checked above), so make sure it still exists and take the photo back
+            try:
+                if not fb.exists(st["object_id"]):
+                    st.update(object_id="", post_id="", publish_ts=None)
+                    return "removed"
+            except FBError as err:
+                self.log(st, f"could not check the photo before taking it back: {err}")
+                return "later"
+            info = {"published": False}
+        else:
+            info = None
+        try:
+            info = info or fb.post_info(pid)
+        except FBError as err:
+            if err.gone:  # already removed on the page
+                self.log(st, "scheduled post was already gone")
+                st.update(object_id="", post_id="", publish_ts=None)
+                return "removed"
+            self.log(st, f"could not check the post before taking it back: {err}")
+            return "later"
+        if info["published"] is not False:
+            if info["published"]:
+                st.update(state="live", link=info.get("link", ""), live_at=util.iso(self.now))
+                self.log(st, "already live, not taken back")
+                return "live"
+            return "later"
+        last = None
+        for oid in [x for x in (pid, st.get("object_id")) if x]:
+            try:
+                fb.delete(oid)
+                self.log(st, "scheduled post taken back")
+                st["removed_ids"] = (st.get("removed_ids", []) + [x for x in (pid, st.get("object_id")) if x])[-10:]
+                st.update(object_id="", post_id="", publish_ts=None)
+                return "removed"
+            except FBError as err:
+                if err.gone:
+                    continue
+                last = err
+        if last is None:  # both ids were already gone
+            st.update(object_id="", post_id="", publish_ts=None)
+            return "removed"
+        self.log(st, f"could not delete scheduled post: {last}")
+        return "later"
+
+    def user_stop(self, st: dict, act: str, reply_to=None) -> None:
+        """Cancel/skip pressed on Telegram. Always answers. Retries every run until Facebook confirms."""
         word = "ยกเลิก" if act == "cancel" else "ข้าม"
         state = st["state"]
         if state in ("live", "done"):
-            self.say(f"{self.title(job)} ขึ้นเพจไปแล้ว {word}ไม่ได้ ถ้าจะลบ ลบเองที่เพจ", reply_to=msg_id)
+            self.say(f"{self.title(st)} ขึ้นเพจไปแล้ว {word}ไม่ได้ ถ้าจะลบ ลบเองที่เพจ", reply_to=reply_to)
+            st.pop("cancel_requested", None)
             return
         if state in FINAL_STATES:
-            self.say(f"{self.title(job)} {STATE_TH[state]}ไปแล้ว", reply_to=msg_id)
+            self.say(f"{self.title(st)} {STATE_TH[state]}ไปแล้ว", reply_to=reply_to)
+            st.pop("cancel_requested", None)
             return
-        if state == "scheduled" and not self.remove_scheduled(job, st):
-            return
+        if state == "scheduled":
+            if st["id"] in self.stop_tried:
+                return
+            self.stop_tried.add(st["id"])
+            outcome = self.take_back(st)
+            if outcome == "live":
+                self.say(f"⚠️ {word} {self.title(st)} ไม่ทัน โพสต์ขึ้นเพจไปแล้ว ถ้าจะลบ ลบเองที่เพจ", reply_to=reply_to)
+                st.pop("cancel_requested", None)
+                return
+            if outcome == "too_late":
+                self.say(f"⚠️ {word} {self.title(st)} ไม่ทัน เหลือไม่ถึง {config.TAKE_BACK_BEFORE_MIN} นาทีก่อนโพสต์\n"
+                         "ถ้าจะลบ ลบเองที่เพจหลังโพสต์ขึ้น", reply_to=reply_to)
+                st.pop("cancel_requested", None)
+                return
+            if outcome == "later":
+                first = not st.get("cancel_requested")
+                st["cancel_requested"] = {"act": act, "reply_to": reply_to}
+                if first:
+                    self.say(f"⏳ กำลัง{word} {self.title(st)} แต่ Facebook ยังไม่ตอบ จะลองใหม่ทุกรอบจนสำเร็จ\n"
+                             "ถ้ารีบ ลบเองได้ที่ Meta Business Suite → โพสต์ที่ตั้งเวลาไว้", reply_to=reply_to)
+                return
+        st.pop("cancel_requested", None)
         st.update(state="cancelled" if act == "cancel" else "skipped", by_user=True)
-        self.log(job, st, f"{act} by user")
-        self.say(f"🗑 {word} {self.title(job)} แล้ว", [[self.btn("↩️ เอากลับมา", "undo", job.id)]],
-                 reply_to=msg_id, job=job)
+        self.log(st, f"{act} by user")
+        self.say(f"🗑 {word} {self.title(st)} แล้ว", [[self.btn("↩️ เอากลับมา", "undo", st["id"])]],
+                 reply_to=reply_to, job_id=st["id"])
+
+    # ------------------------------------------------------------------ files that went missing or broke
+    def bad_files(self, bad: list[tuple[str, str]]) -> None:
+        by_file = {}
+        for st in self.others.values():
+            if st.get("file"):
+                by_file[st["file"]] = st
+        for file, problem in bad:
+            print("file problem:", file, problem, flush=True)
+            self.alert_once("file:" + short_hash(file, problem), f"⚠️ ไฟล์งานมีปัญหา ข้ามไฟล์นี้ก่อน\n{e(file)}: {e(problem)}")
+            st = by_file.get(file)
+            if st and st["state"] == "scheduled":
+                # the file was fine when scheduled and is broken now: hold the post until it is fixed
+                outcome = self.take_back(st)
+                if outcome == "removed":
+                    st["state"] = "new"
+                    self.log(st, "file broke, scheduled post held back")
+                    self.say(f"⏸ ไฟล์ของ {self.title(st)} เสีย เลยถอนโพสต์ตั้งเวลาไว้ก่อน แก้ไฟล์แล้วระบบจะตั้งใหม่ให้",
+                             job_id=st["id"])
+                elif outcome == "too_late" and self.once(st, "brokenlate"):
+                    self.say(f"⚠️ ไฟล์ของ {self.title(st)} เสีย แต่ใกล้เวลาโพสต์เกินไป โพสต์เดิมจะขึ้นตามเวลา",
+                             job_id=st["id"])
+
+    def orphans(self) -> None:
+        """A scheduled post whose job file disappeared: ask the owner, never delete on our own."""
+        queue_files = {util.rel(p) for p in config.QUEUE_DIR.rglob("*.json")} if config.QUEUE_DIR.exists() else set()
+        for st in self.others.values():
+            if st["state"] != "scheduled" or st.get("file") in queue_files:
+                continue
+            if st.get("dry"):
+                st["state"] = "cancelled"
+                continue
+            if self.once(st, "orphan"):
+                when = util.th_time(dt.datetime.fromtimestamp(st["publish_ts"], config.TZ)) if st.get("publish_ts") else "-"
+                self.say(f"⚠️ ไม่เจอไฟล์งาน {self.title(st)} ในคิวแล้ว แต่ยังมีโพสต์ตั้งเวลาไว้ {when}\n"
+                         "ถ้ายังต้องการ ไม่ต้องทำอะไร ถ้าไม่ต้องการ กด 🗑",
+                         [[self.btn("🗑 ถอนโพสต์นี้", "cancel", st["id"])]], job_id=st["id"])
 
     # ------------------------------------------------------------------ one job, one step
-    def step(self, job) -> None:
-        st = self.st[job.id]
+    def step(self, job, st: dict) -> None:
+        if st.get("cancel_requested"):
+            req = st["cancel_requested"]
+            self.user_stop(st, req.get("act", "cancel"), req.get("reply_to"))
+            if st["state"] in FINAL_STATES or st.get("cancel_requested"):
+                return
         if not job.post:
             self.step_comment_job(job, st)
             return
@@ -317,14 +512,14 @@ class Runner:
         state = st["state"]
         if state == "cancelled" and not st.get("by_user"):
             st["state"] = state = "new"  # the file was switched back from cancel
-            self.log(job, st, "file no longer says cancel")
-        if state in ("cancelled", "skipped"):
+            self.log(st, "file no longer says cancel")
+        if state in ("cancelled", "skipped", "moved"):
             return
         if state in ("missed", "failed"):
             if st.get("last_hash") and st["last_hash"] != job.hash:
                 st.update(state="new", attempts=0)
                 state = "new"
-                self.log(job, st, "file changed, trying again")
+                self.log(st, "file changed, trying again")
             else:
                 return
         st["last_hash"] = job.hash
@@ -332,49 +527,79 @@ class Runner:
             if st.get("hash") and st["hash"] != job.hash and self.once(st, "edited:" + job.hash):
                 self.say(f"✏️ ไฟล์ของ {self.title(job)} ถูกแก้หลังโพสต์ขึ้นแล้ว\n"
                          "ระบบไม่แก้โพสต์ที่ขึ้นไปแล้ว ถ้าต้องแก้ ให้แก้เองที่เพจ", job=job)
-            if state == "live":
-                self.after_live(job, st)
+            self.after_live(job, st)
             return
         if state == "scheduled":
-            changed = st.get("hash") != job.hash
-            if changed or st.get("replace") or job.flag == "hold":
-                why = "hold" if job.flag == "hold" else ("new image" if st.get("replace") else "file changed")
-                if not self.remove_scheduled(job, st):
-                    if st["state"] == "live":
-                        self.after_live(job, st)
-                    return
-                st["state"] = "new"
-                st.pop("replace", None)
-                self.log(job, st, f"took the scheduled post back ({why})")
-                if why == "file changed" and self.once(st, "resched:" + job.hash):
-                    self.say(f"✏️ ไฟล์ของ {self.title(job)} ถูกแก้ ตั้งเวลาใหม่ให้", job=job)
-            else:
-                self.check_live(job, st)
-                if st["state"] == "live":
-                    self.after_live(job, st)
-                return
+            self.step_scheduled(job, st)
+            return
         if job.flag == "hold":
             if self.once(st, "hold:" + job.hash):
-                self.log(job, st, "on hold")
+                self.log(st, "on hold")
             return
         if job.mode == "upload" and not st.get("image"):
             self.wait_for_image(job, st)
             return
         self.go(job, st)
 
+    def step_scheduled(self, job, st: dict) -> None:
+        changed = st.get("hash") != job.hash or st.get("replace")
+        if job.flag == "hold":
+            outcome = self.take_back(st)
+            if outcome == "removed":
+                st["state"] = "new"
+                self.log(st, "on hold, scheduled post taken back")
+                self.say(f"⏸ พัก {self.title(job)} ไว้ก่อน (ถอนโพสต์ตั้งเวลาออกแล้ว)", job=job)
+            elif outcome == "live":
+                self.after_live(job, st)
+            else:
+                if outcome == "too_late" and self.once(st, "holdlate:" + job.hash):
+                    self.say(f"⚠️ สั่งพัก {self.title(job)} ไม่ทัน ใกล้เวลาโพสต์เกินไป โพสต์จะขึ้นตามเวลา", job=job)
+                self.check_live(job, st)
+                if st["state"] == "live":
+                    self.after_live(job, st)
+            return
+        if not changed:
+            self.check_live(job, st)
+            if st["state"] == "live":
+                self.after_live(job, st)
+            return
+        ts = st.get("publish_ts")
+        if ts and util.now().timestamp() >= ts - config.TAKE_BACK_BEFORE_MIN * 60:
+            if self.once(st, "edited:" + job.hash):
+                self.say(f"⚠️ {self.title(job)} ถูกแก้ตอนใกล้เวลาโพสต์เกินไป โพสต์เดิมจะขึ้นตามเวลา\n"
+                         "ถ้าต้องแก้ ให้แก้เองที่เพจหลังโพสต์ขึ้น", job=job)
+            st.pop("replace", None)
+            self.check_live(job, st)
+            if st["state"] == "live":
+                self.after_live(job, st)
+            return
+        self.go(job, st, replacing=True)
+
     def cancel_from_file(self, job, st: dict) -> None:
         state = st["state"]
-        if state == "cancelled":
+        if state in ("cancelled", "moved"):
             return
         if state in ("live", "done"):
             if self.once(st, "cancel_live"):
                 self.say(f"⚠️ ไฟล์สั่งยกเลิก {self.title(job)} แต่โพสต์ขึ้นไปแล้ว ถ้าจะลบ ลบเองที่เพจ", job=job)
             return
-        if state == "scheduled" and not self.remove_scheduled(job, st):
-            return
+        if state == "scheduled":
+            outcome = self.take_back(st)
+            if outcome == "live":
+                self.cancel_from_file(job, st)
+                return
+            if outcome == "too_late":
+                if self.once(st, "cancellate"):
+                    self.say(f"⚠️ ไฟล์สั่งยกเลิก {self.title(job)} ตอนใกล้เวลาเกินไป โพสต์จะขึ้นตามเวลา", job=job)
+                self.check_live(job, st)
+                return
+            if outcome == "later":
+                if self.once(st, "cancelwait"):
+                    self.say(f"⏳ กำลังยกเลิก {self.title(job)} ตามไฟล์งาน Facebook ยังไม่ตอบ จะลองใหม่ทุกรอบ", job=job)
+                return
         told = bool(st.get("request_msg") or st.get("preview_msg"))
         st.update(state="cancelled", by_user=False)
-        self.log(job, st, "cancelled in file")
+        self.log(st, "cancelled in file")
         if told:
             self.say(f"🗑 ยกเลิก {self.title(job)} แล้ว (สั่งในไฟล์งาน)", job=job)
 
@@ -384,7 +609,7 @@ class Runner:
         req_hash = short_hash(job.prompt, job.tool, job.tool_note)
         if self.now > give_up_at and not st.get("request_msg"):
             st["state"] = "missed"
-            self.log(job, st, "came in too late, never asked for the image")
+            self.log(st, "came in too late, never asked for the image")
             self.say(f"❌ งาน {self.title(job)} เข้าคิวช้าเกินไป (เลยเวลาโพสต์นานแล้ว) ข้ามไป", job=job)
             return
         st["state"] = "wait_image"
@@ -408,7 +633,7 @@ class Runner:
                      [[self.btn("⏭ ข้ามโพสต์นี้", "skip", job.id)]], reply_to=reply_to, job=job, kind="late")
         if self.now > give_up_at:
             st["state"] = "missed"
-            self.log(job, st, "no image in time")
+            self.log(st, "no image in time")
             self.say(f"❌ ไม่ได้ภาพของ {self.title(job)} ทันเวลา ข้ามโพสต์นี้ไปแล้ว\n"
                      "ถ้ายังอยากโพสต์ ตอบกลับข้อความนี้ด้วยภาพ ระบบจะถามก่อนโพสต์", job=job, kind="missed")
 
@@ -425,36 +650,39 @@ class Runner:
         prompt_block = f"<b>Prompt</b> (แตะกล่องเพื่อคัดลอก)\n<pre>{e(job.prompt)}</pre>" if job.prompt else ""
         buttons = [[self.btn("⏭ ข้ามโพสต์นี้", "skip", job.id)]]
         text = "\n".join(head) + ("\n\n" + prompt_block if prompt_block else "") + "\n\n" + tail
-        if len(text) <= 3900:
+        if util.len16(text) <= 3900:
             mid = self.say(text, buttons, job=job, kind="request")
         else:  # very long prompt: header first, then the prompt in pieces
             mid = self.say("\n".join(head) + "\n\n" + tail, buttons, job=job, kind="request")
-            chunk = 3500
+            chunk = 3000
             for i in range(0, len(job.prompt), chunk):
                 self.say(f"<pre>{e(job.prompt[i:i + chunk])}</pre>", reply_to=mid, job=job, kind="request")
         if mid:
             st["request_msg"] = mid
             st["request_at"] = util.iso(self.now)
             st["request_hash"] = short_hash(job.prompt, job.tool, job.tool_note)
-            self.log(job, st, "asked for the image")
+            self.log(st, "asked for the image")
 
     # ---------------- going to Facebook
-    def go(self, job, st: dict) -> None:
+    def go(self, job, st: dict, replacing=False) -> None:
         fresh = st.pop("fresh_image", False)
-        lead = job.publish_at - self.now
+        lead = job.publish_at - util.now()
         if lead > dt.timedelta(days=29):
-            st["state"] = "ready"
+            if not replacing:
+                st["state"] = "ready"
             return
         if lead >= MIN * config.SCHEDULE_MIN_LEAD_MIN:
             when = job.publish_at
         elif lead >= -MIN * config.LATE_GRACE_MIN or st.get("allow_late"):
             when = None  # post right now
+        elif replacing:
+            when = None  # an edit of a post that should already be out: put the new version out now
         else:
             late_by = self.now - job.publish_at
             if st["state"] == "ask_late" and not fresh:
                 if late_by > dt.timedelta(hours=24):
                     st["state"] = "missed"
-                    self.log(job, st, "no answer to the late question")
+                    self.log(st, "no answer to the late question")
                 return
             if fresh or late_by <= dt.timedelta(hours=config.WAIT_IMAGE_UNTIL_HOURS):
                 st["state"] = "ask_late"
@@ -464,18 +692,36 @@ class Runner:
                          f"มา {late_txt} แล้ว\nจะโพสต์ตอนนี้เลยไหม",
                          [[self.btn("✅ โพสต์เลย", "now", job.id), self.btn("⏭ ข้าม", "skip", job.id)]],
                          job=job, kind="ask")
-                self.log(job, st, "asked whether to post late")
+                self.log(st, "asked whether to post late")
                 return
             st["state"] = "missed"
-            self.log(job, st, "too late")
+            self.log(st, "too late")
             self.say(f"❌ {self.title(job)} เลยเวลาโพสต์นานเกินไป ข้ามไปแล้ว", job=job)
             return
-        jpeg = self.build(job, st)
+        jpeg = self.build(job, st, keep_state=replacing)  # the new image first: a bad one never loses the post
         if jpeg is False:
             return
+        if replacing:
+            outcome = self.take_back(st)
+            if outcome == "live":
+                self.after_live(job, st)
+                return
+            if outcome == "too_late":
+                if self.once(st, "edited:" + job.hash):
+                    self.say(f"⚠️ {self.title(job)} ถูกแก้ตอนใกล้เวลาโพสต์เกินไป โพสต์เดิมจะขึ้นตามเวลา", job=job)
+                return
+            if outcome == "later":
+                if self.once(st, "replacewait:" + job.hash):
+                    self.say(f"⏳ {self.title(job)} ถูกแก้ แต่ถอนโพสต์เดิมยังไม่ได้ จะลองใหม่รอบถัดไป", job=job)
+                return
+            why = "new image" if st.pop("replace", None) else "file changed"
+            self.log(st, f"old scheduled post taken back ({why})")
+            if why == "file changed" and self.once(st, "resched:" + job.hash):
+                self.say(f"✏️ ไฟล์ของ {self.title(job)} ถูกแก้ ตั้งเวลาใหม่ให้", job=job)
+            st["state"] = "new"
         self.publish(job, st, jpeg, when)
 
-    def build(self, job, st: dict):
+    def build(self, job, st: dict, keep_state=False):
         """Final image bytes, None for a text-only post, or False when it failed (already reported)."""
         if job.mode == "none" and not st.get("image"):
             return None
@@ -486,12 +732,14 @@ class Runner:
                 data = media.download(job.url)
             jpeg = media.prepare(data, job.template, job.card, job.fit)
         except (MediaError, TGError) as err:
-            st["state"] = "ready"
-            self.log(job, st, f"image problem: {err}")
+            if not keep_state:
+                st["state"] = "ready"
+            self.log(st, f"image problem: {err}")
             src = (st.get("image") or {}).get("file_id") or job.url
             if self.once(st, "media:" + short_hash(job.hash, src)):
                 extra = "\nหรือส่งภาพมาแทน: กด <b>ตอบกลับ</b> ข้อความนี้แล้วแนบภาพ" if not st.get("image") else ""
-                self.say(f"⚠️ ทำภาพของ {self.title(job)} ไม่ได้: {e(err)}\nจะลองใหม่รอบถัดไป{extra}",
+                keep = "\nโพสต์เดิมที่ตั้งเวลาไว้ยังอยู่" if keep_state else ""
+                self.say(f"⚠️ ทำภาพของ {self.title(job)} ไม่ได้: {e(err)}\nจะลองใหม่รอบถัดไป{keep}{extra}",
                          job=job, kind="media_error")
             return False
         path = config.RENDERED_DIR / f"{job.id}.jpg"
@@ -499,12 +747,35 @@ class Runner:
         path.write_bytes(jpeg)
         return jpeg
 
+    def adopt(self, job, st: dict, found: dict, when) -> None:
+        """Our post is already on the page (lost status, unclear error, renamed job): use it, do not post again."""
+        ts = found.get("scheduled_ts")
+        st.update(object_id=found["post_id"], post_id=found["post_id"], dry=False, fb_page=job.page,
+                  msg_norm=util.norm_text(job.message), publish_ts=ts, link=found.get("link", ""), attempts=0)
+        st.pop("unsure", None)
+        st.pop("allow_late", None)
+        if ts:
+            same_time = when is not None and abs(ts - when.timestamp()) < 90
+            st["state"] = "scheduled"
+            st["hash"] = job.hash if same_time else "other-time"  # a different time: the next run replaces it
+        else:
+            st.update(state="live", hash=job.hash, live_at=util.iso(self.now))
+        self.log(st, f"found our post already on the page ({found['post_id']}), not posting again")
+        for other in self.others.values():
+            if other.get("post_id") == found["post_id"] and other["state"] == "scheduled":
+                other["state"] = "moved"
+                other["moved_to"] = job.id
+        if self.once(st, "adopted:" + found["post_id"]):
+            self.say(f"ℹ️ เจอโพสต์ {self.title(job)} บนเพจอยู่แล้ว ระบบใช้อันเดิม ไม่โพสต์ซ้ำ", job=job)
+
     def publish(self, job, st: dict, jpeg, when) -> None:
-        fb = self.fb(job.page)
+        if when is not None and when - util.now() < MIN * 11:
+            when = None  # Facebook needs 10 minutes' notice; a slow run must not fail on that
         ts = int(when.timestamp()) if when else None
         if config.DRY_RUN:
             res = {"object_id": f"dry-{job.id}", "post_id": f"dry-{job.id}"}
         else:
+            fb = self.fb(job.page)
             if not fb.ready:
                 st["state"] = "ready"
                 self.alert_once("secrets:" + job.page,
@@ -512,21 +783,30 @@ class Runner:
                                 f"ของ {e(job.page_name)} ใน GitHub Secrets โพสต์ของเพจนี้เลยยังไม่ออก", hours=12)
                 return
             try:
-                if jpeg:
-                    res = fb.create_photo(jpeg, job.message, ts)
-                else:
-                    res = fb.create_text(job.message, ts)
+                found = fb.find_post(job.message, self.known_posts(job.id))
+            except FBError as err:
+                found = None
+                if st.get("unsure"):  # an earlier try may have worked: do not post again blind
+                    st["state"] = "ready"
+                    self.log(st, f"cannot check the page after an unclear error, waiting: {err}")
+                    return
+            if found and found["post_id"] not in st.get("removed_ids", []):
+                self.adopt(job, st, found, when)
+                return
+            try:
+                res = fb.create_photo(jpeg, job.message, ts) if jpeg else fb.create_text(job.message, ts)
             except FBError as err:
                 self.fb_failed(job, st, err)
                 return
         st.update(state="scheduled" if ts else "live", object_id=res["object_id"], post_id=res["post_id"],
                   hash=job.hash, publish_ts=ts, posted_at=util.iso(self.now), dry=config.DRY_RUN, attempts=0,
-                  link="")
+                  link="", fb_page=job.page, msg_norm=util.norm_text(job.message))
         st.pop("allow_late", None)
+        st.pop("unsure", None)
         if not ts:
             st["live_at"] = util.iso(self.now)
-        self.log(job, st, ("scheduled for " + util.iso(when)) if ts else "posted now")
-        self.flush(job, force=True)  # write it down at once so a crash later cannot post it twice
+        self.log(st, ("scheduled for " + util.iso(when)) if ts else "posted now")
+        self.flush(st, force=True)  # write it down at once
         self.preview(job, st, jpeg, when)
         if not ts:
             self.after_live(job, st)  # posted right now: its comments can go too
@@ -534,60 +814,42 @@ class Runner:
     def fb_failed(self, job, st: dict, err: FBError) -> None:
         st["attempts"] = int(st.get("attempts") or 0) + 1
         st["state"] = "ready"
+        if err.ambiguous:
+            st["unsure"] = True  # next time look on the page first
         st["errors"].append(f"{util.iso(self.now)} {err}")
-        self.log(job, st, f"facebook error: {err}")
-        if err.code == 190:
+        self.log(st, f"facebook error: {err}")
+        if err.auth:
             self.alert_once("token:" + job.page,
                             f"🔑 token ของ {e(job.page_name)} ใช้ไม่ได้แล้ว (หมดอายุหรือถูกยกเลิก)\n"
                             "ทำขั้น 3.4–3.6 ในคู่มือใหม่ แล้วใส่ token ใหม่ใน GitHub Secrets", hours=12)
+        unsure = "\nFacebook ตอบไม่ชัด เช็กที่เพจด้วยว่ามีโพสต์นี้ขึ้นหรือยัง" if err.ambiguous else ""
         if st["attempts"] >= config.MAX_FB_ATTEMPTS:
             st["state"] = "failed"
-            self.say(f"❌ โพสต์ {self.title(job)} ไม่สำเร็จ {st['attempts']} ครั้ง หยุดลองแล้ว\n{e(err)}", job=job)
+            self.say(f"❌ โพสต์ {self.title(job)} ไม่สำเร็จ {st['attempts']} ครั้ง หยุดลองแล้ว\n{e(err)}{unsure}", job=job)
         elif self.once(st, "fberr:" + short_hash(job.hash, err.code)):
             self.say(f"⚠️ ส่ง {self.title(job)} ขึ้น Facebook ไม่สำเร็จ จะลองใหม่รอบถัดไป\n{e(err)}", job=job)
 
     def preview(self, job, st: dict, jpeg, when) -> None:
         head = (f"📅 <b>ตั้งเวลาแล้ว</b> · {e(job.page_name)} · {util.th_time(when)}" if when
                 else f"✅ <b>โพสต์แล้ว</b> · {e(job.page_name)}")
-        body = e(util.short(job.message, 480))
-        tips = "\n\n↩️ อยากเปลี่ยนภาพ: ตอบกลับข้อความนี้ด้วยภาพใหม่" if (when and jpeg) else ""
-        text = f"{head}\n{self.title(job)}\n\n{body}{tips}"
+        tips = ""
+        if when:
+            tips = "\n\n🗑 ยกเลิกได้ถึงราว 30 นาทีก่อนเวลาโพสต์ (ระบบเช็กทุก ~30 นาที)"
+            if jpeg:
+                tips += "\n↩️ อยากเปลี่ยนภาพ: ตอบกลับข้อความนี้ด้วยภาพใหม่"
+        limit = 1000 if jpeg else 3800
+        body_len = 480
+        while True:
+            body = e(util.short(job.message, body_len))
+            text = f"{head}\n{self.title(job)}\n\n{body}{tips}"
+            if util.len16(text) + 60 <= limit or body_len <= 60:
+                break
+            body_len -= 60
         buttons = [[self.btn("🗑 ยกเลิกโพสต์นี้", "cancel", job.id)]] if when else None
         photo = config.RENDERED_DIR / f"{job.id}.jpg" if jpeg else None
         mid = self.say(text, buttons, job=job, kind="preview", photo=photo)
         if mid:
             st["preview_msg"] = mid
-
-    def remove_scheduled(self, job, st: dict) -> bool:
-        """Take a scheduled post off Facebook. False if it could not (or it is already live)."""
-        if not st.get("dry"):
-            fb = self.fb(job.page)
-            try:
-                info = fb.post_info(st.get("post_id") or st.get("object_id"))
-            except FBError:
-                info = {}
-            if info.get("published"):
-                st.update(state="live", link=info.get("link", ""), live_at=util.iso(self.now))
-                self.log(job, st, "too late to take back, already live")
-                self.say(f"⚠️ ถอน {self.title(job)} ไม่ทัน โพสต์ขึ้นเพจไปแล้ว ถ้าจะลบ ลบเองที่เพจ", job=job)
-                return False
-            gone, last = False, None
-            for oid in [x for x in (st.get("post_id"), st.get("object_id")) if x]:
-                try:
-                    fb.delete(oid)
-                    gone = True
-                    break
-                except FBError as err:
-                    last = err
-            if not gone:
-                self.log(job, st, f"could not delete scheduled post: {last}")
-                if self.once(st, "delfail:" + short_hash(st.get("post_id"))):
-                    self.say(f"⚠️ ถอนโพสต์ตั้งเวลาของ {self.title(job)} ไม่ได้: {e(last)}\n"
-                             "ลบเองได้ที่ Meta Business Suite → โพสต์ที่ตั้งเวลาไว้", job=job)
-                return False
-        self.log(job, st, "scheduled post removed")
-        st.update(object_id="", post_id="", publish_ts=None)
-        return True
 
     def check_live(self, job, st: dict) -> None:
         at = dt.datetime.fromtimestamp(st["publish_ts"], config.TZ) if st.get("publish_ts") else job.publish_at
@@ -596,28 +858,51 @@ class Runner:
         if st.get("dry"):
             st.update(state="live", live_at=util.iso(at))
             return
-        try:
-            info = self.fb(job.page).post_info(st.get("post_id") or st.get("object_id"))
-        except FBError as err:
-            self.log(job, st, f"could not check if live: {err}")
-            return
-        if info["published"] is not False:  # True, or Facebook did not say
-            st.update(state="live", link=info["link"], live_at=util.iso(self.now))
-            self.log(job, st, "live")
-            return
         late = self.now - at
+        pid = self.resolve_post_id(st)
+        try:
+            if not pid:
+                if st.get("object_id") and not self.fb(self.fb_page(st, job)).exists(st["object_id"]):
+                    raise FBError("Object does not exist", 100, 33)
+                raise FBError("ยังหา id ของโพสต์ไม่เจอ")
+            info = self.fb(self.fb_page(st, job)).post_info(pid)
+        except FBError as err:
+            if err.gone:
+                st.update(state="cancelled", by_user=True, object_id="", post_id="", publish_ts=None)
+                self.log(st, "the scheduled post was deleted on Facebook")
+                self.say(f"🗑 โพสต์ตั้งเวลาของ {self.title(job)} ถูกลบออกจาก Facebook แล้ว ระบบจะไม่โพสต์ซ้ำ",
+                         [[self.btn("↩️ โพสต์ใหม่", "undo", job.id)]], job=job)
+                return
+            self.log(st, f"could not check if live: {err}")
+            if late > MIN * config.PUBLISH_CHECK_ALERT_MIN and self.once(st, "readfail"):
+                self.say(f"⚠️ เช็กไม่ได้ว่า {self.title(job)} ขึ้นเพจหรือยัง ({e(err)})\nระบบจะเช็กต่อ ดูเองที่เพจได้",
+                         job=job)
+            if late > dt.timedelta(hours=24):
+                st["state"] = "failed"
+            return
+        if info["published"] or (info["published"] is None and late > MIN * 5):
+            st.update(state="live", link=info["link"], live_at=util.iso(self.now))
+            self.log(st, "live")
+            return
         if late > MIN * config.PUBLISH_CHECK_ALERT_MIN and self.once(st, "notlive:" + str(st.get("publish_ts"))):
             self.say(f"⚠️ ถึงเวลาแล้วแต่ {self.title(job)} ยังไม่ขึ้นเพจ\n"
                      "เช็กได้ที่ Meta Business Suite → โพสต์ที่ตั้งเวลาไว้", job=job)
         if late > dt.timedelta(hours=24):
             st["state"] = "failed"
-            self.log(job, st, "never went live")
+            self.log(st, "never went live")
 
     # ---------------- comments
+    def pending_comments(self, job, st: dict) -> list:
+        return [c for c in job.comments if st["comments"].get(c["key"], {}).get("state") not in ("done", "gave_up")]
+
     def after_live(self, job, st: dict) -> None:
+        if not self.pending_comments(job, st):
+            st["state"] = "done"
+            return
+        st["state"] = "live"  # also reopens a done job when a comment was added later
         if not st.get("link") and not st.get("dry") and st.get("post_id"):
             try:
-                st["link"] = self.fb(job.page).post_info(st["post_id"]).get("link", "")
+                st["link"] = self.fb(self.fb_page(st, job)).post_info(st["post_id"]).get("link", "")
             except FBError:
                 pass
         if self.comments(job, st):
@@ -627,11 +912,14 @@ class Runner:
         if job.flag == "cancel":
             if st["state"] != "cancelled":
                 st["state"] = "cancelled"
-                self.log(job, st, "cancelled in file")
+                self.log(st, "cancelled in file")
             return
-        if st["state"] in ("cancelled",) and job.flag != "cancel":
+        if st["state"] == "cancelled":
             st["state"] = "new"
-        if st["state"] in ("done",) or job.flag == "hold":
+        if job.flag == "hold" or st["state"] in ("cancelled", "skipped"):
+            return
+        if not self.pending_comments(job, st):
+            st["state"] = "done"
             return
         st["state"] = "comments"
         if self.comments(job, st):
@@ -639,21 +927,16 @@ class Runner:
 
     def comments(self, job, st: dict) -> bool:
         """Try every pending comment. True when all of them are finished."""
-        finished = True
-        for c, cs in zip(job.comments, st["comments"]):
-            if cs.get("state") in ("done", "gave_up"):
-                continue
+        for c in self.pending_comments(job, st):
+            cs = st["comments"].setdefault(c["key"], {"state": "pending"})
             self.try_comment(job, st, c, cs)
-            if cs.get("state") not in ("done", "gave_up"):
-                finished = False
-        return finished
+        return not self.pending_comments(job, st)
 
     def video_since(self, job) -> str:
-        try:
+        if job.date_key:
             day = dt.datetime.strptime(job.date_key, "%Y-%m-%d").replace(tzinfo=config.TZ)
             return fb_time(day - dt.timedelta(days=2))
-        except ValueError:
-            return fb_time(self.now - dt.timedelta(days=7))
+        return fb_time(self.now - dt.timedelta(days=7))
 
     def find_video(self, job, words: list[str]):
         if config.EXAMPLES:  # pretend the clip is already on the page
@@ -673,16 +956,18 @@ class Runner:
             return f"https://www.facebook.com/{ost.get('post_id')}"
         if not ost.get("link") and ost.get("post_id"):
             try:
-                ost["link"] = self.fb(other.page).post_info(ost["post_id"]).get("link", "")
+                ost["link"] = self.fb(self.fb_page(ost, other)).post_info(ost["post_id"]).get("link", "")
             except FBError:
                 return None
         return ost.get("link") or None
 
-    def resolve(self, job, refs: list[str]):
+    def resolve(self, job, st: dict, refs: list[str]):
         """(link, missing-text). refs = ['job:<id>'] or words a clip caption must contain."""
         jobs = [r[4:] for r in refs if r.startswith("job:")]
         words = [r for r in refs if not r.startswith("job:")]
         if jobs:
+            if jobs[0] not in self.by_id and self.once(st, "noref:" + jobs[0]):
+                self.say(f"⚠️ คอมเมนต์ของ {self.title(job)} อ้างถึงงาน {e(jobs[0])} ที่ไม่มีในคิว", job=job)
             link = self.job_link(jobs[0])
             return (link, None) if link else (None, f"โพสต์ {jobs[0]} ขึ้นเพจ")
         v = self.find_video(job, words)
@@ -702,22 +987,24 @@ class Runner:
                 target = None
                 need.append("คลิปที่มีคำว่า " + " + ".join(c["on"]))
         else:
-            target = st.get("post_id") or st.get("object_id")
+            target = self.resolve_post_id(st) or st.get("object_id")
+            if not target:
+                need.append("id ของโพสต์นี้")
         link = c["link"]
         if c["link_to"]:
-            found, missing = self.resolve(job, c["link_to"])
+            found, missing = self.resolve(job, st, c["link_to"])
             link = found or link
             if missing:
                 need.append(missing)
         if c["wait_for"]:
-            _, missing = self.resolve(job, c["wait_for"])
+            _, missing = self.resolve(job, st, c["wait_for"])
             if missing:
                 need.append(missing)
         if need:
             cs["waiting"] = need
             if self.now - util.parse_time(cs["since"]) > dt.timedelta(hours=config.COMMENT_GIVE_UP_HOURS):
                 cs["state"] = "gave_up"
-                self.log(job, st, "comment gave up: " + "; ".join(need))
+                self.log(st, "comment gave up: " + "; ".join(need))
                 self.say(f"💬 เลิกรอคอมเมนต์ของ {self.title(job)} แล้ว (รอครบ {config.COMMENT_GIVE_UP_HOURS} ชม.)\n"
                          f"ยังไม่เจอ: {e('; '.join(need))}", job=job)
             return
@@ -727,21 +1014,33 @@ class Runner:
         if config.DRY_RUN or st.get("dry") or str(target).startswith("dry-"):
             cid = "dry-comment"
         else:
+            fb = self.fb(job.page if c["on"] else self.fb_page(st, job))
+            cid = None
             try:
-                cid = self.fb(job.page).comment(target, text)
+                cid = fb.find_comment(target, text)  # already there (lost status, unclear error)?
             except FBError as err:
-                cs["attempts"] = int(cs.get("attempts") or 0) + 1
-                self.log(job, st, f"comment error: {err}")
-                if err.code == 190:
-                    self.alert_once("token:" + job.page,
-                                    f"🔑 token ของ {e(job.page_name)} ใช้ไม่ได้แล้ว ทำขั้น 3.4–3.6 ในคู่มือใหม่", hours=12)
-                if cs["attempts"] >= config.MAX_FB_ATTEMPTS:
-                    cs["state"] = "gave_up"
-                    self.say(f"❌ คอมเมนต์ใต้ {self.title(job)} ไม่สำเร็จ\n{e(err)}", job=job)
-                return
+                if cs.get("unsure"):
+                    self.log(st, f"cannot check comments after an unclear error, waiting: {err}")
+                    return
+            if not cid:
+                try:
+                    cid = fb.comment(target, text)
+                except FBError as err:
+                    cs["attempts"] = int(cs.get("attempts") or 0) + 1
+                    if err.ambiguous:
+                        cs["unsure"] = True
+                    self.log(st, f"comment error: {err}")
+                    if err.auth:
+                        self.alert_once("token:" + job.page,
+                                        f"🔑 token ของ {e(job.page_name)} ใช้ไม่ได้แล้ว ทำขั้น 3.4–3.6 ในคู่มือใหม่", hours=12)
+                    if cs["attempts"] >= config.MAX_FB_ATTEMPTS:
+                        cs["state"] = "gave_up"
+                        self.say(f"❌ คอมเมนต์ใต้ {self.title(job)} ไม่สำเร็จ\n{e(err)}", job=job)
+                    return
         cs.update(state="done", id=cid, at=util.iso(self.now), target=str(target))
         cs.pop("waiting", None)
-        self.log(job, st, f"commented on {target}")
+        cs.pop("unsure", None)
+        self.log(st, f"commented on {target}")
         if c["on"] or config.DRY_RUN:  # clips posted by hand get a message; the rest shows in the summary
             where = f"\nใต้คลิป: {e(target_link)}" if target_link else ""
             self.say(f"💬 คอมเมนต์แล้ว · {e(job.page_name)} · {self.title(job)}{where}\n\n{e(util.short(text, 300))}",
@@ -753,28 +1052,31 @@ class Runner:
         state = st["state"]
         when = f"{job.publish_at:%H:%M}" if job.post and job.publish_at else "--:--"
         link = f" · <a href=\"{e(st['link'])}\">ดู</a>" if st.get("link") else ""
-        extra = ""
-        pending = [cs for cs in st["comments"][:len(job.comments)] if cs.get("state") not in ("done", "gave_up")]
-        if job.comments and state in ("live", "comments") and pending:
-            extra = f" · 💬 รอ {len(pending)}"
+        pending = self.pending_comments(job, st)
+        extra = f" · 💬 รอ {len(pending)}" if pending and state in ("live", "comments") else ""
         label = STATE_TH.get(state, state)
         if not job.post and state == "done":
             label = "คอมเมนต์แล้ว"
         return f"{ICON.get(state, '•')} {when} {e(util.short(job.title, 45))} — {label}{extra}{link}"
 
+    def day_rows(self, day) -> list[str]:
+        rows = [j for j in self.jobs if (j.publish_at or self.now).date() == day]
+        out = []
+        for page, name in config.PAGES.items():
+            mine = sorted([j for j in rows if j.page == page], key=lambda j: j.publish_at or self.now)
+            if mine:
+                out.append(f"<i>{e(name)}</i>")
+                out.extend(self.line(j) for j in mine)
+        return out
+
     def overview(self) -> str:
         today = self.now.date()
         out = [f"📋 <b>งานในคิว</b> ({util.th_time(self.now)})"]
         for day, label in ((today, "วันนี้"), (today + dt.timedelta(days=1), "พรุ่งนี้")):
-            rows = [j for j in self.jobs if (j.publish_at or self.now).date() == day]
-            if not rows:
-                continue
-            out.append(f"\n<b>{label}</b>")
-            for page, name in config.PAGES.items():
-                mine = sorted([j for j in rows if j.page == page], key=lambda j: j.publish_at or self.now)
-                if mine:
-                    out.append(f"<i>{e(name)}</i>")
-                    out.extend(self.line(j) for j in mine)
+            rows = self.day_rows(day)
+            if rows:
+                out.append(f"\n<b>{label}</b>")
+                out.extend(rows)
         if len(out) == 1:
             out.append("ยังไม่มีงาน")
         return "\n".join(out)
@@ -785,17 +1087,12 @@ class Runner:
         today = self.now.strftime("%Y-%m-%d")
         if self.now.hour < config.SUMMARY_HOUR or self.rt.data.get("summary_date") == today:
             return
-        rows = [j for j in self.jobs if (j.publish_at or self.now).date() == self.now.date()]
+        rows = self.day_rows(self.now.date())
         tomorrow = [j for j in self.jobs if j.publish_at and j.publish_at.date() == self.now.date() + dt.timedelta(days=1)]
         if not rows and not tomorrow:
             self.rt.data["summary_date"] = today
             return
-        out = [f"🌙 <b>สรุปวันที่ {util.th_date(self.now)}</b>"]
-        for page, name in config.PAGES.items():
-            mine = sorted([j for j in rows if j.page == page], key=lambda j: j.publish_at or self.now)
-            if mine:
-                out.append(f"\n<i>{e(name)}</i>")
-                out.extend(self.line(j) for j in mine)
+        out = [f"🌙 <b>สรุปวันที่ {util.th_date(self.now)}</b>"] + rows
         if tomorrow:
             sched = sum(1 for j in tomorrow if self.st[j.id]["state"] == "scheduled")
             wait = sum(1 for j in tomorrow if self.st[j.id]["state"] == "wait_image")

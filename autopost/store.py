@@ -1,73 +1,136 @@
-"""Job files (queue/), per-job status files (status/) and shared runtime state (state/)."""
+"""Job files (queue/), per-job status files (status/<id>.json) and shared runtime state (state/)."""
 import datetime as dt
+import hashlib
+import json
 import re
+import secrets
 from pathlib import Path
 
 from . import config, util
 
-FINAL_STATES = {"done", "skipped", "missed", "cancelled", "failed"}
+FINAL_STATES = {"done", "skipped", "missed", "cancelled", "failed", "moved"}
 DATE_DIR = re.compile(r"\d{4}-\d{2}-\d{2}")
+ID_RE = re.compile(r"[A-Za-z0-9_.\-]+")
+FLAGS = {
+    "ready": "ready", "ok": "ready", "go": "ready", "": "ready",
+    "hold": "hold", "pause": "hold", "paused": "hold", "wait": "hold", "พัก": "hold",
+    "cancel": "cancel", "canceled": "cancel", "cancelled": "cancel", "stop": "cancel", "ยกเลิก": "cancel",
+}
+
+
+def _strs(value) -> list[str]:
+    if value is None:
+        return []
+    if isinstance(value, str):
+        value = [value]
+    if not isinstance(value, list):
+        raise ValueError("ต้องเป็นรายการข้อความ")
+    return [str(x).strip() for x in value if str(x).strip()]
+
+
+def comment_key(c: dict) -> str:
+    if c.get("key"):
+        return "k:" + str(c["key"])
+    raw = json.dumps([c.get("text"), c.get("link"), c.get("link_to"), c.get("on"), c.get("wait_for")],
+                     ensure_ascii=False, sort_keys=True)
+    return hashlib.sha1(raw.encode()).hexdigest()[:12]
 
 
 class Job:
-    """One queue file. Missing optional fields get safe defaults."""
+    """One queue file. Missing optional fields get safe defaults; broken fields become problems."""
 
     def __init__(self, data: dict, path: Path):
         self.data = data
         self.path = path
+        self.file = util.rel(path)
+        self._bad = []
         self.id = str(data.get("id", "")).strip()
         self.page = str(data.get("page", "")).strip().lower()
-        self.post = bool(data.get("post", True))
-        self.flag = str(data.get("status", "ready")).strip().lower()
+        self.post = data.get("post", True) is not False
+        raw_flag = str(data.get("status") or "ready").strip().lower()
+        self.flag = FLAGS.get(raw_flag, raw_flag)
         self.title = str(data.get("title") or self.id)
         self.message = str(data.get("message") or "")
-        base = util.parse_time(data.get("_base_time")) if data.get("_base_time") else None
-        self.publish_at = util.parse_time(data.get("publish_at"), base)
-        img = dict(data.get("image") or {})
+        base = self._time(data.get("_base_time"), None, "_base_time") if data.get("_base_time") else None
+        self.publish_at = self._time(data.get("publish_at"), base, "publish_at")
+        img = data.get("image") or {}
+        if not isinstance(img, dict):
+            self._bad.append("image ต้องเป็น { ... }")
+            img = {}
         self.mode = str(img.get("mode") or "none").strip().lower()
-        if self.mode == "ai_prompt":  # images are made by hand, so treat it like upload
+        if self.mode == "ai_prompt":  # images are made by hand, so it works like upload
             self.mode = "upload"
         self.url = str(img.get("url") or "").strip()
         self.prompt = str(img.get("prompt") or "").strip()
         self.tool = str(img.get("tool") or "").strip()
         self.tool_note = str(img.get("tool_note") or "").strip()
         self.fit = str(img.get("fit") or "pad").strip().lower()
-        card = dict(img.get("card") or {})
+        card = img.get("card") or {}
+        if not isinstance(card, dict):
+            self._bad.append("image.card ต้องเป็น { ... }")
+            card = {}
         self.template = str(card.get("template") or "none").strip().lower()
-        self.card = {
-            "label": str(card.get("label") or ""),
-            "lines": [str(x) for x in (card.get("lines") or []) if str(x).strip()],
-            "highlight": [str(x) for x in (card.get("highlight") or []) if str(x).strip()],
-            "corner": str(card.get("corner") or ""),
-            "footer": str(card.get("footer") or ""),
-        }
+        try:
+            self.card = {
+                "label": str(card.get("label") or ""),
+                "lines": _strs(card.get("lines")),
+                "highlight": _strs(card.get("highlight")),
+                "corner": str(card.get("corner") or ""),
+                "footer": str(card.get("footer") or ""),
+            }
+        except ValueError as err:
+            self._bad.append(f"image.card: {err}")
+            self.card = {"label": "", "lines": [], "highlight": [], "corner": "", "footer": ""}
         self.comments = []
-        for c in data.get("comments") or []:
-            c = dict(c or {})
-            self.comments.append({
-                "text": str(c.get("text") or ""),
-                "link": str(c.get("link") or "").strip(),
-                "link_to": [str(x) for x in (c.get("link_to") or []) if str(x).strip()],
-                "on": [str(x) for x in (c.get("on") or []) if str(x).strip()],
-                "wait_for": [str(x) for x in (c.get("wait_for") or []) if str(x).strip()],
-                "after": util.parse_time(c.get("after"), base) if c.get("after") else None,
-            })
-        # status files live in a folder named like the queue folder (a date, or "examples")
-        self.date_key = path.parent.name or "undated"
+        raw_comments = data.get("comments") or []
+        if not isinstance(raw_comments, list):
+            self._bad.append("comments ต้องเป็นรายการ [ ... ]")
+            raw_comments = []
+        for i, c in enumerate(raw_comments, 1):
+            if not isinstance(c, dict):
+                self._bad.append(f"comments ข้อ {i} ต้องเป็น {{ \"text\": ... }}")
+                continue
+            try:
+                self.comments.append({
+                    "key": comment_key(c),
+                    "text": str(c.get("text") or ""),
+                    "link": str(c.get("link") or "").strip(),
+                    "link_to": _strs(c.get("link_to")),
+                    "on": _strs(c.get("on")),
+                    "wait_for": _strs(c.get("wait_for")),
+                    "after": self._time(c.get("after"), base, f"comments ข้อ {i}.after") if c.get("after") else None,
+                })
+            except ValueError as err:
+                self._bad.append(f"comments ข้อ {i}: {err}")
+        self.date_key = path.parent.name if DATE_DIR.fullmatch(path.parent.name) else ""
         self.hash = util.content_hash(data)
+
+    def _time(self, value, base, name):
+        if value in (None, ""):
+            return None
+        if str(value).strip().upper().startswith("AUTO") and not config.EXAMPLES:
+            self._bad.append(f"{name}: ใช้ AUTO ได้แค่ในงานตัวอย่าง")
+            return None
+        try:
+            return util.parse_time(value, base)
+        except (ValueError, TypeError):
+            self._bad.append(f"{name} อ่านเวลาไม่ออก: {value!r} (ใช้แบบ 2026-11-29T12:00:00+07:00)")
+            return None
 
     @property
     def page_name(self) -> str:
         return config.PAGES.get(self.page, self.page)
 
     def problems(self) -> list[str]:
-        p = []
-        if not self.id or not re.fullmatch(r"[A-Za-z0-9_.\-]+", self.id):
+        p = list(self._bad)
+        if not self.id or not ID_RE.fullmatch(self.id):
             p.append("id ว่างหรือมีตัวอักษรที่ใช้ไม่ได้ (ใช้ได้แค่ a-z 0-9 _ - .)")
         if self.page not in config.PAGES:
             p.append(f"page ต้องเป็น sleeper, lore หรือ ghost (ได้ {self.page!r})")
+        if self.flag not in ("ready", "hold", "cancel"):
+            p.append(f"status ต้องเป็น ready, hold หรือ cancel (ได้ {self.flag!r})")
         if self.post:
-            if not self.publish_at:
+            if not self.publish_at and not any("publish_at" in b for b in self._bad):
                 p.append("ไม่มี publish_at")
             if not self.message.strip():
                 p.append("ไม่มี message")
@@ -83,104 +146,165 @@ class Job:
                 p.append("การ์ดต้องมีภาพ (image.mode เป็น none ไม่ได้)")
             if self.fit not in ("pad", "crop", "original"):
                 p.append(f"image.fit ต้องเป็น pad, crop หรือ original (ได้ {self.fit!r})")
-            if self.flag not in ("ready", "hold", "cancel"):
-                p.append(f"status ต้องเป็น ready, hold หรือ cancel (ได้ {self.flag!r})")
         elif not self.comments:
             p.append("post เป็น false แต่ไม่มี comments")
+        keys = set()
         for i, c in enumerate(self.comments, 1):
             if not c["text"].strip() and not c["link"]:
                 p.append(f"comments ข้อ {i} ว่าง")
             if not self.post and not c["on"]:
                 p.append(f"comments ข้อ {i}: งานที่ไม่โพสต์เอง (post: false) ต้องบอก on ว่าจะคอมเมนต์ใต้คลิปไหน")
+            if "{link}" in c["text"] and not (c["link"] or c["link_to"]):
+                p.append(f"comments ข้อ {i} มี {{link}} แต่ไม่มี link หรือ link_to")
+            if c["key"] in keys:
+                p.append(f"comments ข้อ {i} ซ้ำกับข้อก่อนหน้า")
+            keys.add(c["key"])
         return p
 
+    def newest_date(self) -> str:
+        dates = [self.date_key] if self.date_key else []
+        if self.publish_at:
+            dates.append(self.publish_at.strftime("%Y-%m-%d"))
+        dates += [c["after"].strftime("%Y-%m-%d") for c in self.comments if c["after"]]
+        return max(dates) if dates else ""
+
     def status_path(self) -> Path:
-        return config.STATUS_DIR / self.date_key / f"{self.id}.json"
+        return status_path(self.id)
 
 
-def load_jobs(current: dt.datetime) -> tuple[list[Job], list[str]]:
-    jobs, errors, seen = [], [], set()
+def status_path(job_id: str) -> Path:
+    return config.STATUS_DIR / f"{job_id}.json"
+
+
+def load_jobs(current: dt.datetime) -> tuple[list[Job], list[tuple[str, str]]]:
+    """(good jobs, [(file, problem text)]). One bad file never stops the others."""
+    jobs, bad, seen = [], [], {}
     if not config.QUEUE_DIR.exists():
-        return jobs, errors
+        return jobs, bad
     oldest = (current - dt.timedelta(days=config.KEEP_DAYS)).strftime("%Y-%m-%d")
     for path in sorted(config.QUEUE_DIR.rglob("*.json")):
-        if DATE_DIR.fullmatch(path.parent.name) and path.parent.name < oldest:
-            continue
+        old_folder = DATE_DIR.fullmatch(path.parent.name) and path.parent.name < oldest
         data = util.read_json(path)
         if not isinstance(data, dict):
-            errors.append(f"อ่านไฟล์ {util.rel(path)} ไม่ได้ (JSON ผิดรูปแบบ)")
+            if not old_folder:
+                bad.append((util.rel(path), "อ่าน JSON ไม่ได้ (รูปแบบผิด)"))
             continue
         if config.EXAMPLES:
             # AUTO+N times count from the first run that saw the example, so they stay put
-            prev = util.read_json(config.STATUS_DIR / path.parent.name / f"{data.get('id')}.json") or {}
+            prev = util.read_json(status_path(str(data.get("id", "")).strip())) or {}
             data["_base_time"] = prev.get("base_time") or util.iso(current)
-        job = Job(data, path)
-        probs = job.problems()
+        try:
+            job = Job(data, path)
+            probs = job.problems()
+        except Exception as err:  # never let one file stop the run
+            bad.append((util.rel(path), f"อ่านไฟล์ไม่ได้ ({type(err).__name__})"))
+            continue
+        if job.newest_date() and job.newest_date() < oldest:
+            continue
         if probs:
-            errors.append(f"ไฟล์ {util.rel(path)}: " + "; ".join(probs))
+            bad.append((util.rel(path), "; ".join(probs)))
             continue
         if job.id in seen:
-            errors.append(f"id ซ้ำ: {job.id} ({util.rel(path)}) ข้ามไฟล์นี้")
+            bad.append((util.rel(path), f"id {job.id} ซ้ำกับ {seen[job.id]} ข้ามไฟล์นี้"))
             continue
-        seen.add(job.id)
+        seen[job.id] = util.rel(path)
         jobs.append(job)
-    return jobs, errors
+    return jobs, bad
+
+
+def new_status(job_id: str) -> dict:
+    return {"id": job_id, "state": "new", "created": util.iso(util.now())}
+
+
+def fill_status(st: dict) -> dict:
+    if not isinstance(st.get("comments"), dict):
+        st["comments"] = {}
+    for key in ("notified", "errors", "log"):
+        st.setdefault(key, [])
+    return st
 
 
 def load_status(job: Job) -> dict:
     st = util.read_json(job.status_path())
     if not isinstance(st, dict):
-        st = {"id": job.id, "state": "new", "created": util.iso(util.now())}
-    st.setdefault("comments", [])
-    while len(st["comments"]) < len(job.comments):
-        st["comments"].append({"state": "pending"})
-    st.setdefault("notified", [])
-    st.setdefault("errors", [])
-    st.setdefault("log", [])
+        st = new_status(job.id)
+    fill_status(st)
+    for c in job.comments:
+        st["comments"].setdefault(c["key"], {"state": "pending"})
     return st
 
 
-def save_status(job: Job, st: dict) -> None:
+def save_status_dict(st: dict) -> None:
     st["updated"] = util.iso(util.now())
-    st["log"] = st.get("log", [])[-40:]
-    st["errors"] = st.get("errors", [])[-20:]
-    util.write_json(job.status_path(), st)
+    st["log"] = [util.scrub(x) for x in st.get("log", [])][-40:]
+    st["errors"] = [util.scrub(x) for x in st.get("errors", [])][-20:]
+    util.write_json(status_path(st["id"]), st)
+
+
+def other_statuses(skip: set[str]) -> list[dict]:
+    """Recent status files whose job is not loaded this run (file removed, renamed or broken)."""
+    out = []
+    if not config.STATUS_DIR.exists():
+        return out
+    cutoff = util.now() - dt.timedelta(days=config.STATE_KEEP_DAYS)
+    for path in config.STATUS_DIR.glob("*.json"):
+        if path.stem in skip:
+            continue
+        st = util.read_json(path)
+        if not isinstance(st, dict) or not st.get("id"):
+            continue
+        updated = util.parse_time(st.get("updated")) if st.get("updated") else None
+        if updated and updated < cutoff:
+            continue
+        out.append(fill_status(st))
+    return out
 
 
 class Runtime:
-    """Shared state across runs and modes: Telegram offset, message map, waiting list."""
+    """Shared state across runs and modes: Telegram offset, buttons, message links, held-over updates."""
 
     def __init__(self):
         self.path = config.STATE_DIR / "runtime.json"
         self.data = util.read_json(self.path, {}) or {}
         self.data.setdefault("tg_offset", 0)
-        self.data.setdefault("msg_map", {})      # telegram message id -> {job, kind, at}
-        self.data.setdefault("keys", {})         # short callback keys -> payload
+        self.data.setdefault("msg_map", {})      # telegram message id -> {job, kind, mode, at}
+        self.data.setdefault("keys", {})         # random button keys -> payload
         self.data.setdefault("alerts", {})       # one-off warnings already sent -> {at}
+        self.data.setdefault("deferred", {})     # mode -> Telegram updates that belong to that mode
         self.data.setdefault("summary_date", "")
-        self.data.setdefault("key_seq", 0)
-        self.data.pop("waiting", None)
+        for old in ("waiting", "key_seq"):
+            self.data.pop(old, None)
 
-    def map_msg(self, msg_id, job_id: str, kind: str, status_path: str = "") -> None:
+    def map_msg(self, msg_id, job_id: str, kind: str) -> None:
         if msg_id:
-            self.data["msg_map"][str(msg_id)] = {"job": job_id, "kind": kind, "status": status_path,
+            self.data["msg_map"][str(msg_id)] = {"job": job_id, "kind": kind, "mode": config.MODE,
                                                  "at": util.iso(util.now())}
 
     def lookup(self, msg_id):
         return self.data["msg_map"].get(str(msg_id)) if msg_id else None
 
     def new_key(self, payload: dict) -> str:
-        self.data["key_seq"] += 1
-        key = format(self.data["key_seq"], "x")
-        payload = dict(payload, at=util.iso(util.now()))
-        self.data["keys"][key] = payload
+        while True:
+            key = secrets.token_hex(5)
+            if key not in self.data["keys"]:
+                break
+        self.data["keys"][key] = dict(payload, mode=config.MODE, at=util.iso(util.now()))
         return key
 
+    def defer(self, mode: str, update: dict) -> None:
+        self.data["deferred"].setdefault(mode, []).append({"at": util.iso(util.now()), "update": update})
+
+    def take_deferred(self) -> list[dict]:
+        return [d["update"] for d in self.data["deferred"].pop(config.MODE, [])]
+
     def save(self) -> None:
-        cutoff = util.now() - dt.timedelta(days=7)
+        cutoff = util.now() - dt.timedelta(days=config.STATE_KEEP_DAYS)
+
+        def fresh(v):
+            return (util.parse_time(v.get("at")) or util.now()) >= cutoff
+
         for name in ("msg_map", "keys", "alerts"):
-            self.data[name] = {
-                k: v for k, v in self.data[name].items()
-                if (util.parse_time(v.get("at")) or util.now()) >= cutoff
-            }
+            self.data[name] = {k: v for k, v in self.data[name].items() if fresh(v)}
+        self.data["deferred"] = {m: [d for d in v if fresh(d)] for m, v in self.data["deferred"].items()}
+        self.data["deferred"] = {m: v for m, v in self.data["deferred"].items() if v}
         util.write_json(self.path, self.data)

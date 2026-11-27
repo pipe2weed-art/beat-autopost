@@ -19,6 +19,11 @@ def check(paths: list[str]) -> int:
     files = [Path(p) for p in paths] or sorted(config.QUEUE_DIR.rglob("*.json"))
     bad = 0
     ids = {}
+    known_ids = set()
+    for p in list(files) + sorted(config.QUEUE_DIR.rglob("*.json")):
+        d = util.read_json(p)
+        if isinstance(d, dict) and d.get("id"):
+            known_ids.add(str(d["id"]).strip())
     for path in files:
         data = util.read_json(path)
         if not isinstance(data, dict):
@@ -38,14 +43,13 @@ def check(paths: list[str]) -> int:
                 warn.append('ข้อความโพสต์มีคำว่า YouTube ให้ใช้ "บ้านแดง" แทน')
             if job.publish_at and job.publish_at < util.now():
                 warn.append(f"publish_at ผ่านไปแล้ว ({util.th_time(job.publish_at)})")
-            if DATE_OK(path) and job.publish_at and path.parent.name != job.publish_at.strftime("%Y-%m-%d"):
-                warn.append(f"โฟลเดอร์ {path.parent.name} ไม่ตรงกับวันที่โพสต์ {job.publish_at:%Y-%m-%d}")
             for line in job.card["lines"]:
                 if len(line) > 26:
                     warn.append(f"บรรทัดการ์ดยาว {len(line)} ตัว ตัวหนังสือจะถูกย่อ: {line}")
-        for i, c in enumerate(job.comments, 1):
-            if "{link}" in c["text"] and not (c["link"] or c["link_to"]):
-                problems.append(f"comments ข้อ {i} มี {{link}} แต่ไม่มี link หรือ link_to")
+        for c in job.comments:
+            for ref in c["link_to"] + c["wait_for"]:
+                if ref.startswith("job:") and ref[4:] not in known_ids:
+                    warn.append(f"คอมเมนต์อ้างถึง {ref} ที่ไม่มีในคิว")
         mark = "✗" if problems else ("!" if warn else "✓")
         print(f"{mark} {path}  [{job.page or '?'}] {job.title}")
         for p in problems:
@@ -55,10 +59,6 @@ def check(paths: list[str]) -> int:
         bad += bool(problems)
     print(f"\n{len(files)} ไฟล์ · มีปัญหา {bad}")
     return 1 if bad else 0
-
-
-def DATE_OK(path: Path) -> bool:
-    return bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", path.parent.name))
 
 
 def render(args: list[str]) -> int:
