@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "ex-4-ghost-upload",
+  "page": "ghost",
+  "post": true,
+  "publish_at": "AUTO+300",
+  "status": "ready",
+  "title": "ตัวอย่าง 4: ขอภาพ infographic (ไม่ใส่การ์ด)",
+  "message": "🧪 ตัวอย่างโพสต์ของ Ghost Beat ที่ใช้ภาพทำเองทั้งภาพ\n\nระบบจะโพสต์ภาพตามที่ส่งมา ไม่ตัดขอบ",
+  "image": {
+    "mode": "upload",
+    "tool": "chatgpt",
+    "prompt": "ทดสอบ: ภาพ infographic แนวตั้ง หมู่บ้านใต้แสงจันทร์ ป้ายไม้เก่า เทียนไข",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "ตัวอย่างคอมเมนต์ใต้โพสต์ 👇 {link}",
+      "link": "https://www.facebook.com/"
+    }
+  ]
+}
