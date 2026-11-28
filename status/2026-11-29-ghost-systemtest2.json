@@ -1,27 +1,34 @@
 {
   "id": "2026-11-29-ghost-systemtest2",
-  "state": "scheduled",
+  "state": "cancelled",
   "created": "2026-11-28T13:33:25+07:00",
   "comments": {},
   "notified": [],
   "errors": [],
   "log": [
-    "2026-11-28T13:33:25+07:00 scheduled for 2026-11-29T23:45:00+07:00"
+    "2026-11-28T13:33:25+07:00 scheduled for 2026-11-29T23:45:00+07:00",
+    "2026-11-28T13:38:48+07:00 scheduled post taken back",
+    "2026-11-28T13:38:48+07:00 cancel by user"
   ],
   "page": "ghost",
   "title": "ทดสอบระบบ 2: ตั้งเวลาแบบใหม่ แล้วกดยกเลิก (ไม่ขึ้นเพจ)",
   "file": "queue/2026-11-29/2026-11-29-ghost-systemtest2.json",
   "last_hash": "969dde5a6dffec73",
-  "object_id": "958253017377035_122132015607270316",
-  "post_id": "958253017377035_122132015607270316",
+  "object_id": "",
+  "post_id": "",
   "hash": "969dde5a6dffec73",
-  "publish_ts": 1795970700,
+  "publish_ts": null,
   "posted_at": "2026-11-28T13:33:25+07:00",
   "dry": false,
   "attempts": 0,
   "link": "",
   "fb_page": "ghost",
   "msg_norm": "🧪 ทดสอบระบบตั้งเวลาโพสต์ของเพจ รอบที่ 2 โพสต์นี้ใช้ทดสอบการตั้งเวลาและการยกเลิก จะถูกยกเลิกก่อนถึงเวลาโพสต์",
-  "updated": "2026-11-28T13:33:33+07:00",
-  "preview_msg": 15
+  "updated": "2026-11-28T13:39:06+07:00",
+  "preview_msg": 15,
+  "removed_ids": [
+    "958253017377035_122132015607270316",
+    "958253017377035_122132015607270316"
+  ],
+  "by_user": true
 }
