@@ -1,0 +1,20 @@
+{
+  "id": "ex-3-lore-upload",
+  "state": "wait_image",
+  "created": "2026-11-28T12:45:08+07:00",
+  "comments": {},
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-11-28T12:45:08+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "ตัวอย่าง 3: ขอภาพปก วันนี้ในอดีต",
+  "file": "examples/ex-3-lore-upload.json",
+  "base_time": "2026-11-28T12:45:08+07:00",
+  "last_hash": "2b722d850b91346e",
+  "request_msg": 8,
+  "request_at": "2026-11-28T12:45:08+07:00",
+  "request_hash": "dcfac5fc91",
+  "updated": "2026-11-28T12:45:35+07:00"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ex-1-news-now",
+  "state": "done",
+  "created": "2026-11-28T12:45:08+07:00",
+  "comments": {
+    "bd89d6a6a1af": {
+      "state": "done",
+      "since": "2026-11-28T12:45:08+07:00",
+      "id": "dry-comment",
+      "at": "2026-11-28T12:45:08+07:00",
+      "target": "dry-ex-1-news-now"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-11-28T12:45:08+07:00 posted now",
+    "2026-11-28T12:45:08+07:00 commented on dry-ex-1-news-now"
+  ],
+  "page": "sleeper",
+  "title": "ตัวอย่าง 1: ข่าวพร้อมการ์ด (โพสต์ทันที)",
+  "file": "examples/ex-1-news-now.json",
+  "base_time": "2026-11-28T12:45:08+07:00",
+  "last_hash": "e018e311541304c4",
+  "object_id": "dry-ex-1-news-now",
+  "post_id": "dry-ex-1-news-now",
+  "hash": "e018e311541304c4",
+  "publish_ts": null,
+  "posted_at": "2026-11-28T12:45:08+07:00",
+  "dry": true,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "sleeper",
+  "msg_norm": "🧪 ตัวอย่างโพสต์ข่าวของ Sleeper Beat โพสต์นี้ตั้งเวลาไว้อีก 5 นาที ซึ่งน้อยกว่า 15 นาที ระบบจึงโพสต์ทันที แล้วคอมเมนต์แหล่งข้อมูลต่อให้เลย #SleeperBeat",
+  "live_at": "2026-11-28T12:45:08+07:00",
+  "updated": "2026-11-28T12:45:31+07:00",
+  "preview_msg": 5
+}

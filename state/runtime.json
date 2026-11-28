@@ -1,7 +1,66 @@
 {
-  "tg_offset": 0,
-  "msg_map": {},
-  "keys": {},
+  "tg_offset": 237908759,
+  "msg_map": {
+    "4": {
+      "job": "ex-5-clip-comment",
+      "kind": "info",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:10+07:00"
+    },
+    "5": {
+      "job": "ex-1-news-now",
+      "kind": "preview",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:30+07:00"
+    },
+    "6": {
+      "job": "ex-1-news-now",
+      "kind": "info",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:31+07:00"
+    },
+    "7": {
+      "job": "ex-2-space-scheduled",
+      "kind": "preview",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:34+07:00"
+    },
+    "8": {
+      "job": "ex-3-lore-upload",
+      "kind": "request",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:35+07:00"
+    },
+    "9": {
+      "job": "ex-4-ghost-upload",
+      "kind": "request",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:36+07:00"
+    }
+  },
+  "keys": {
+    "91bc1eea61": {
+      "act": "cancel",
+      "job": "ex-2-space-scheduled",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:32+07:00",
+      "msg": 7
+    },
+    "8fe36591d5": {
+      "act": "skip",
+      "job": "ex-3-lore-upload",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:34+07:00",
+      "msg": 8
+    },
+    "eed3da361f": {
+      "act": "skip",
+      "job": "ex-4-ghost-upload",
+      "mode": "examples",
+      "at": "2026-11-28T12:45:35+07:00",
+      "msg": 9
+    }
+  },
   "alerts": {},
   "deferred": {},
   "summary_date": ""

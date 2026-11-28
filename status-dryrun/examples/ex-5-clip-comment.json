@@ -1,0 +1,24 @@
+{
+  "id": "ex-5-clip-comment",
+  "state": "done",
+  "created": "2026-11-28T12:45:08+07:00",
+  "comments": {
+    "2d7f770e57f5": {
+      "state": "done",
+      "since": "2026-11-28T12:45:08+07:00",
+      "id": "dry-comment",
+      "at": "2026-11-28T12:45:08+07:00",
+      "target": "example-video"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-11-28T12:45:08+07:00 commented on example-video"
+  ],
+  "page": "sleeper",
+  "title": "ตัวอย่าง 5: คอมเมนต์ใต้คลิปที่โพสต์เอง",
+  "file": "examples/ex-5-clip-comment.json",
+  "base_time": "2026-11-28T12:45:08+07:00",
+  "updated": "2026-11-28T12:45:10+07:00"
+}

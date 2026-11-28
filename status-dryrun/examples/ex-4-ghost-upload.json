@@ -1,0 +1,24 @@
+{
+  "id": "ex-4-ghost-upload",
+  "state": "wait_image",
+  "created": "2026-11-28T12:45:08+07:00",
+  "comments": {
+    "1c6abd9add39": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-11-28T12:45:08+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ตัวอย่าง 4: ขอภาพ infographic (ไม่ใส่การ์ด)",
+  "file": "examples/ex-4-ghost-upload.json",
+  "base_time": "2026-11-28T12:45:08+07:00",
+  "last_hash": "8e51194fe0860693",
+  "request_msg": 9,
+  "request_at": "2026-11-28T12:45:08+07:00",
+  "request_hash": "dae94051c5",
+  "updated": "2026-11-28T12:45:36+07:00"
+}
