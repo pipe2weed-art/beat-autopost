@@ -679,7 +679,7 @@ class Runner:
 
     def request_image(self, job, st: dict, again=False) -> None:
         tool = TOOLS.get(job.tool.lower(), job.tool or "ChatGPT")
-        deadline = job.publish_at - MIN * config.SCHEDULE_MIN_LEAD_MIN
+        deadline = job.publish_at - MIN * config.REPLY_BY_MIN
         head = [f"🎨 <b>ขอภาพ</b>{' (แก้ prompt แล้ว)' if again else ''} · {e(job.page_name)}",
                 self.title(job),
                 f"โพสต์ {util.th_time(job.publish_at)} · ส่งภาพก่อน {deadline:%H:%M} น.",
