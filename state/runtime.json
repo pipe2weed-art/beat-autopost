@@ -48,6 +48,12 @@
       "kind": "preview",
       "mode": "examples",
       "at": "2026-11-28T13:01:13+07:00"
+    },
+    "13": {
+      "job": "2026-11-29-ghost-systemtest",
+      "kind": "preview",
+      "mode": "dry",
+      "at": "2026-11-28T13:04:00+07:00"
     }
   },
   "keys": {
@@ -78,6 +84,13 @@
       "mode": "examples",
       "at": "2026-11-28T13:01:11+07:00",
       "msg": 12
+    },
+    "b4fa3292b9": {
+      "act": "cancel",
+      "job": "2026-11-29-ghost-systemtest",
+      "mode": "dry",
+      "at": "2026-11-28T13:03:59+07:00",
+      "msg": 13
     }
   },
   "alerts": {},
