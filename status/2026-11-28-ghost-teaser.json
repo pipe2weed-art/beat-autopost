@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-28-ghost-teaser",
+  "state": "wait_image",
+  "created": "2026-11-28T17:47:25+07:00",
+  "comments": {
+    "17f2e1e2e453": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-11-28T17:47:25+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทีเซอร์ ปอบ: ความหิวที่ส่งต่อทางสายเลือด",
+  "file": "queue/2026-11-28/2026-11-28-ghost-teaser.json",
+  "last_hash": "cd57eb57b84a177a",
+  "request_msg": 18,
+  "request_at": "2026-11-28T17:47:25+07:00",
+  "request_hash": "3402569543",
+  "updated": "2026-11-28T17:47:26+07:00"
+}
