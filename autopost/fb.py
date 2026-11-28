@@ -1,4 +1,5 @@
 """Facebook Graph API calls for one Page. Callers never write in DRY_RUN; reads still work."""
+import json
 import time
 
 import requests
@@ -78,13 +79,25 @@ class FB:
 
     # --- writes (callers skip these in DRY_RUN) ---
     def create_photo(self, jpeg: bytes, caption: str, publish_ts: int | None) -> dict:
-        params = {"caption": caption}
-        if publish_ts:
-            params.update(published="false", scheduled_publish_time=str(publish_ts),
-                          unpublished_content_type="SCHEDULED")
+        """Post now: one photo upload. Scheduled (the way Meta documents it, so it shows in Business Suite):
+        upload the photo as temporary + unpublished, then make a scheduled /feed post with it attached."""
         files = {"source": ("image.jpg", jpeg, "image/jpeg")}
-        data = self._call("POST", f"{self.page_id}/photos", params, files)
-        return {"object_id": str(data.get("id", "")), "post_id": str(data.get("post_id", "") or "")}
+        if not publish_ts:
+            data = self._call("POST", f"{self.page_id}/photos", {"caption": caption}, files)
+            return {"object_id": str(data.get("id", "")), "post_id": str(data.get("post_id", "") or "")}
+        up = self._call("POST", f"{self.page_id}/photos", {"published": "false", "temporary": "true"}, files)
+        photo_id = str(up.get("id", ""))
+        if not photo_id:
+            raise FBError("Facebook ไม่ส่ง id ของภาพกลับมา")
+        data = self._call("POST", f"{self.page_id}/feed", {
+            "message": caption,
+            "attached_media[0]": json.dumps({"media_fbid": photo_id}),
+            "published": "false",
+            "scheduled_publish_time": str(publish_ts),
+            "unpublished_content_type": "SCHEDULED",
+        })
+        pid = str(data.get("id", ""))
+        return {"object_id": pid, "post_id": pid}
 
     def create_text(self, message: str, publish_ts: int | None) -> dict:
         params = {"message": message}

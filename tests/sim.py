@@ -60,6 +60,13 @@ def make_fakes(fb, tg):
             if method == "GET" and W["read_fail"]:
                 W["read_fail"] -= 1
                 raise FBError("Facebook ตอบว่า: rate limit (code 4)", 4)
+            if method == "POST" and len(parts) == 2 and parts[1] == "photos" and params.get("temporary") == "true":
+                assert params.get("published") == "false" and "scheduled_publish_time" not in params
+                W["seq"] += 1
+                W.setdefault("temp_photos", set()).add(f"photo{W['seq']}")
+                return {"id": f"photo{W['seq']}"}
+            if method == "POST" and len(parts) == 2 and parts[1] == "photos":
+                assert "scheduled_publish_time" not in params, "schedule photos through /feed, not /photos"
             if method == "POST" and len(parts) == 2 and parts[1] in ("photos", "feed"):
                 if W["fail_next"]:
                     code = W["fail_next"].pop(0)
@@ -70,9 +77,14 @@ def make_fakes(fb, tg):
                 if ts is not None:
                     assert params.get("published") == "false"
                     assert ts - now_ts >= 600, "Facebook needs at least 10 minutes"
+                attached = json.loads(params["attached_media[0]"])["media_fbid"] if params.get("attached_media[0]") else None
+                if attached:
+                    assert attached in W.get("temp_photos", set()), "attached photo was not uploaded"
+                    assert ts, "a post with an attached temporary photo must be scheduled here"
                 W["posts"][post_id] = {"page": parts[0], "ts": ts, "created": now_ts,
                                        "text": params.get("caption") or params.get("message"),
-                                       "photo": f"photo{W['seq']}" if parts[1] == "photos" else None, "alive": True}
+                                       "photo": f"photo{W['seq']}" if parts[1] == "photos" else attached,
+                                       "alive": True}
                 W["creates"].append(post_id)
                 if W["timeout_after_create"]:
                     W["timeout_after_create"] = False
@@ -949,7 +961,7 @@ def scenario_r3_hidden_scheduled_photos():
     W["hide_scheduled_photos"] = True
     s.job(news_job())
     assert s.run("2026-11-29T08:40:00") == 0
-    assert not s.status("d1-news")["post_id"]
+    assert s.status("d1-news")["post_id"]  # scheduled through /feed: the post id is known at once
     # edit: the old photo must really be deleted before the new one goes up
     s.job(news_job(message="แก้แล้ว"))
     assert s.run("2026-11-29T09:10:00") == 0
