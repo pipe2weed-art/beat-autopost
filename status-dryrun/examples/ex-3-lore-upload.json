@@ -1,12 +1,14 @@
 {
   "id": "ex-3-lore-upload",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-11-28T12:45:08+07:00",
   "comments": {},
   "notified": [],
   "errors": [],
   "log": [
-    "2026-11-28T12:45:08+07:00 asked for the image"
+    "2026-11-28T12:45:08+07:00 asked for the image",
+    "2026-11-28T13:00:54+07:00 image from telegram msg 10",
+    "2026-11-28T13:00:54+07:00 scheduled for 2026-11-28T16:45:00+07:00"
   ],
   "page": "lore",
   "title": "ตัวอย่าง 3: ขอภาพปก วันนี้ในอดีต",
@@ -16,5 +18,21 @@
   "request_msg": 8,
   "request_at": "2026-11-28T12:45:08+07:00",
   "request_hash": "dcfac5fc91",
-  "updated": "2026-11-28T12:45:35+07:00"
+  "updated": "2026-11-28T13:01:13+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAMKawptwaedfwGr7KZwt_sxYVDMsgAD4xNrG_GlUVStw5dFcF_eAAEBAAMCAAN5AAM9BA",
+    "msg": 10,
+    "at": "2026-11-28T13:00:54+07:00"
+  },
+  "object_id": "dry-ex-3-lore-upload",
+  "post_id": "dry-ex-3-lore-upload",
+  "hash": "2b722d850b91346e",
+  "publish_ts": 1795859100,
+  "posted_at": "2026-11-28T13:00:54+07:00",
+  "dry": true,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "lore",
+  "msg_norm": "🧪 ตัวอย่างโพสต์ วันนี้ในอดีต ของ Lore Beat ระบบจะส่งข้อความขอภาพพร้อม prompt มาก่อน พอตอบกลับด้วยภาพ ระบบจะวางชื่อเรื่องบนภาพให้แล้วตั้งเวลาโพสต์",
+  "preview_msg": 12
 }

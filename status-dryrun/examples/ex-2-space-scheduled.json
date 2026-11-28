@@ -1,28 +1,30 @@
 {
   "id": "ex-2-space-scheduled",
-  "state": "scheduled",
+  "state": "cancelled",
   "created": "2026-11-28T12:45:08+07:00",
   "comments": {},
   "notified": [],
   "errors": [],
   "log": [
-    "2026-11-28T12:45:08+07:00 scheduled for 2026-11-28T15:45:00+07:00"
+    "2026-11-28T12:45:08+07:00 scheduled for 2026-11-28T15:45:00+07:00",
+    "2026-11-28T13:00:54+07:00 cancel by user"
   ],
   "page": "sleeper",
   "title": "ตัวอย่าง 2: การ์ดอวกาศ (ตั้งเวลา)",
   "file": "examples/ex-2-space-scheduled.json",
   "base_time": "2026-11-28T12:45:08+07:00",
   "last_hash": "46676b60dabd9a92",
-  "object_id": "dry-ex-2-space-scheduled",
-  "post_id": "dry-ex-2-space-scheduled",
+  "object_id": "",
+  "post_id": "",
   "hash": "46676b60dabd9a92",
-  "publish_ts": 1795855500,
+  "publish_ts": null,
   "posted_at": "2026-11-28T12:45:08+07:00",
   "dry": true,
   "attempts": 0,
   "link": "",
   "fb_page": "sleeper",
   "msg_norm": "🧪 ตัวอย่างการ์ดเรื่องอวกาศ ดาว HD 189733b อยู่ห่างโลกราว 64 ปีแสง นักวิทยาศาสตร์เชื่อว่าบนดาวดวงนี้อาจมีฝนเป็นแก้ว ที่ถูกลมแรงหลายพันกิโลเมตรต่อชั่วโมงพัดไปด้านข้าง โพสต์นี้ตั้งเวลาไว้อีก 3 ชั่วโมง ลองกด 🗑 ยกเลิกในข้อความตัวอย่างดูได้",
-  "updated": "2026-11-28T12:45:34+07:00",
-  "preview_msg": 7
+  "updated": "2026-11-28T13:00:58+07:00",
+  "preview_msg": 7,
+  "by_user": true
 }
