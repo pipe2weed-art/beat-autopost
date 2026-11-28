@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "2026-11-29-ghost-systemtest2",
+  "page": "ghost",
+  "post": true,
+  "publish_at": "2026-11-29T23:45:00+07:00",
+  "status": "ready",
+  "title": "ทดสอบระบบ 2: ตั้งเวลาแบบใหม่ แล้วกดยกเลิก (ไม่ขึ้นเพจ)",
+  "message": "🧪 ทดสอบระบบตั้งเวลาโพสต์ของเพจ รอบที่ 2\n\nโพสต์นี้ใช้ทดสอบการตั้งเวลาและการยกเลิก จะถูกยกเลิกก่อนถึงเวลาโพสต์",
+  "image": {"mode": "photo_url", "url": "repo:examples/img/lore.jpg", "fit": "crop", "card": {"template": "none"}},
+  "comments": []
+}
