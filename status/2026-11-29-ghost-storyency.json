@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-29-ghost-storyency",
+  "state": "wait_image",
+  "created": "2026-11-28T18:04:12+07:00",
+  "comments": {
+    "c738e292debb": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-11-28T18:04:12+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "สารานุกรมเรื่อง ผีปอบ",
+  "file": "queue/2026-11-29/2026-11-29-ghost-storyency.json",
+  "last_hash": "c166afc03b884598",
+  "request_msg": 21,
+  "request_at": "2026-11-28T18:04:12+07:00",
+  "request_hash": "0ec628b984",
+  "updated": "2026-11-28T18:04:23+07:00"
+}

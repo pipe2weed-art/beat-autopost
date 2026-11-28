@@ -90,6 +90,12 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-11-28T18:03:24+07:00"
+    },
+    "21": {
+      "job": "2026-11-29-ghost-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-11-28T18:04:23+07:00"
     }
   },
   "keys": {
@@ -155,6 +161,13 @@
       "mode": "live",
       "at": "2026-11-28T18:03:22+07:00",
       "msg": 20
+    },
+    "b0c35e8aba": {
+      "act": "skip",
+      "job": "2026-11-29-ghost-storyency",
+      "mode": "live",
+      "at": "2026-11-28T18:04:22+07:00",
+      "msg": 21
     }
   },
   "alerts": {},
