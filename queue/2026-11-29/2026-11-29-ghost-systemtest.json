@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "2026-11-29-ghost-systemtest",
+  "page": "ghost",
+  "post": true,
+  "publish_at": "2026-11-29T23:30:00+07:00",
+  "status": "ready",
+  "title": "ทดสอบระบบ: ตั้งเวลาแล้วกดยกเลิก (ไม่ขึ้นเพจ)",
+  "message": "🧪 ทดสอบระบบตั้งเวลาโพสต์ของเพจ\n\nโพสต์นี้ใช้ทดสอบการตั้งเวลาและการยกเลิก จะถูกยกเลิกก่อนถึงเวลาโพสต์",
+  "image": {"mode": "photo_url", "url": "repo:examples/img/space.jpg", "fit": "crop", "card": {"template": "none"}},
+  "comments": []
+}
