@@ -982,6 +982,32 @@ def scenario_r3_hidden_scheduled_photos():
 
 SCENARIOS += [scenario_r3_hidden_scheduled_photos]
 
+
+def scenario_r4_story_links():
+    s = Sim("comment links to an older story clip, with fallback")
+    # an old EP.1 clip from weeks ago (outside the 'recent' window)
+    W["videos"].append({"id": "v-old", "page": "222", "description": "ยามาโตะ เรือรบยักษ์ EP.1/2 #LoreBeat",
+                        "permalink_url": "/reel/old1", "created_time": "2026-10-01T12:00:00+0000"})
+    s.job({"version": 1, "id": "2026-11-29-lore-onthisday", "page": "lore", "post": True,
+           "publish_at": "2026-11-29T15:00:00+07:00", "title": "วันนี้ในอดีต", "message": "โพสต์วันนี้ในอดีต",
+           "image": {"mode": "none"},
+           "comments": [{"text": "⚓ ดูเรื่องเต็มของยามาโตะได้ที่นี่ 👇", "link_to": ["ยามาโตะ", "EP.1"],
+                         "fallback_text": "⚓ เรื่องยามาโตะมีคลิปเต็มบนเพจ Lore Beat ครับ"},
+                        {"text": "🎧 ฟัง PODCAST ต่อได้ที่นี่ 👇", "link_to": ["ไม่มีคลิปนี้", "EP.1"],
+                         "fallback_text": "🎧 ไปฟัง PODCAST ล่าสุดของ Lore Beat ต่อได้ที่หน้าเพจครับ"}]})
+    assert s.run("2026-11-29T10:00:00") == 0
+    assert s.run("2026-11-29T15:05:00") == 0
+    texts = [c["text"] for c in W["comments"]]
+    assert any("https://www.facebook.com/reel/old1" in t for t in texts), texts
+    assert not any("PODCAST" in t for t in texts)       # still waiting for its link
+    assert s.run("2026-11-29T16:40:00") == 0             # 95 minutes later: fallback goes out
+    texts = [c["text"] for c in W["comments"]]
+    assert any("ไปฟัง PODCAST ล่าสุด" in t for t in texts), texts
+    assert s.status("2026-11-29-lore-onthisday")["state"] == "done"
+
+
+SCENARIOS += [scenario_r4_story_links]
+
 if __name__ == "__main__":
     only = sys.argv[1:]
     failed = 0

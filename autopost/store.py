@@ -98,6 +98,7 @@ class Job:
                     "link_to": _strs(c.get("link_to")),
                     "on": _strs(c.get("on")),
                     "wait_for": _strs(c.get("wait_for")),
+                    "fallback_text": str(c.get("fallback_text") or "").strip(),
                     "after": self._time(c.get("after"), base, f"comments ข้อ {i}.after") if c.get("after") else None,
                 })
             except ValueError as err:
@@ -156,6 +157,8 @@ class Job:
                 p.append(f"comments ข้อ {i}: งานที่ไม่โพสต์เอง (post: false) ต้องบอก on ว่าจะคอมเมนต์ใต้คลิปไหน")
             if "{link}" in c["text"] and not (c["link"] or c["link_to"]):
                 p.append(f"comments ข้อ {i} มี {{link}} แต่ไม่มี link หรือ link_to")
+            if "{link}" in c["fallback_text"]:
+                p.append(f"comments ข้อ {i}: fallback_text ใส่ {{link}} ไม่ได้ (ใช้ตอนหาลิงก์ไม่เจอ)")
             if c["key"] in keys:
                 p.append(f"comments ข้อ {i} ซ้ำกับข้อก่อนหน้า")
             keys.add(c["key"])

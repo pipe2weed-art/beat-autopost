@@ -1,0 +1,123 @@
+# Instructions for Claude: putting the day's posts into the autopost queue
+
+The scheduled tasks for Sleeper Beat, Lore Beat and Ghost Beat (and Claude when building a story) do not ask the owner to
+paste posts any more. They write one job file per post into this repo; GitHub Actions posts them on time, asks the owner
+for hand-made images on Telegram, shows a preview and posts the comments. Follow this file exactly.
+
+## 1. Get the repo
+
+1. With the Claude_Code_Remote connector call `add_repo` with owner `pipe2weed-art`, repo `beat-autopost`, access `push`,
+   and run the clone command it returns. Work inside that folder.
+2. `git pull --rebase` before writing anything.
+3. If you cannot clone or push, do not stop the task: finish the doc and the message as before, and put this line at the
+   very top of the message: `⚠️ วันนี้ส่งเข้าคิวโพสต์อัตโนมัติไม่สำเร็จ ลงโพสต์เองตามข้อความด้านล่างนะครับ` (then the usual
+   schedule reminder line stays).
+
+## 2. One file per post
+
+Path: `queue/<publish date YYYY-MM-DD>/<id>.json`. The id is `<publish date>-<page>-<kind>`, e.g.
+`2026-11-29-lore-onthisday`. If a file with that id already exists, leave it alone (someone already queued it) and say so.
+Never rename an id or move a job after it was pushed; to change a queued post, edit its file in place.
+
+```json
+{
+  "version": 1,
+  "id": "2026-11-29-lore-onthisday",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-11-29T15:00:00+07:00",
+  "status": "ready",
+  "title": "วันนี้ในอดีต: ยามาโตะออกรบครั้งสุดท้าย",
+  "message": "<the post exactly as in its code block>",
+  "image": {
+    "mode": "photo_url | upload | none",
+    "url": "<direct image file URL, photo_url only>",
+    "prompt": "<English image prompt, upload only>",
+    "tool": "chatgpt | gemini",
+    "tool_note": "<short Thai note for the owner, optional>",
+    "fit": "original | crop | pad",
+    "card": {"template": "none | news | space | lore_cover", "label": "", "lines": [], "highlight": [], "corner": "", "footer": ""}
+  },
+  "comments": [
+    {"text": "<comment>", "link": "<fixed URL>", "link_to": ["<caption word>", "EP.1"], "fallback_text": "<comment without a link>"}
+  ]
+}
+```
+
+- `page`: `sleeper`, `lore` or `ghost`. `title`: short Thai title for the owner (Telegram), not posted.
+- `message`: copy the post text exactly as written in its code block (emoji, blank lines, hashtags, the 📚 list, the
+  📷 credit line when a real photo is used). JSON-escape it (`\n` for new lines, `\"` never needed because posts use “ ”).
+- `publish_at`: always with `+07:00`. Leave `status` as `ready`.
+- Card fields (`label`, `lines`, `corner`, `footer`) are drawn by the system with a Thai font: plain Thai/English text only,
+  **no emoji**, lines of at most ~20 Thai characters each (longer lines get smaller), `highlight` = 1-2 words from the lines
+  to colour gold.
+- `tool`: `chatgpt` normally; `gemini` when the picture shows a child (then `tool_note`: `มีเด็กในภาพ ใช้ Gemini`).
+- `fit` for images the owner makes: `original` (never crop an infographic or a cover that has text in it).
+
+### What each post type uses
+
+| Page / post | time | image | card |
+|---|---|---|---|
+| Sleeper news (with a ✅ real image) | 12:00 | `photo_url` = the best ✅ image's direct file URL, `fit` `crop` | `news`: `label` = line 1 of the on-image headline (e.g. `ข่าวต่างประเทศ`), `lines` = lines 2-3, `highlight` = the key words, `corner` = `ภาพประกอบ` when the photo does not show the event itself, `footer` = `ภาพ: <credit>` |
+| Sleeper news (no ✅ image) | 12:00 | `upload`, `prompt` = the AI image prompt with every instruction about rendering text removed and `no text, no letters, no labels anywhere in the image` added | `news`, as above, `corner` = `ภาพจำลอง` |
+| Sleeper space card (real agency image) | 12:00 | `photo_url`, `fit` `crop` | `space`: `label` = `ปริศนาอวกาศ`, `lines` = the on-image headline lines, `highlight` = key phrases, `footer` = `ภาพ: <credit>` |
+| Sleeper space card (no real image) | 12:00 | `upload`, AI card prompt with the text part removed and `no text…` added | `space`, as above, `corner` = `ภาพจำลอง` |
+| Sleeper alien/UAP encyclopedia | 15:00 | `upload`, `prompt` = the infographic prompt as written | `none`, `fit` `original` |
+| Lore วันนี้ในอดีต (usable real photo with a direct file URL) | 15:00 | `photo_url`, `fit` `crop` | `lore_cover`: `label` = `วันนี้ในอดีต`, `lines` = [short Thai title ≤ 20 chars, date line e.g. `7 เม.ย. 1945`], `highlight` = 1 key word of the title, `footer` = `ภาพ: <credit>` |
+| Lore วันนี้ในอดีต (no real photo) | 15:00 | `upload`, `prompt` = the AI cover prompt with the Thai-text part removed and `no text…` added (keep a darker top and bottom for the text) | `lore_cover`, as above, no footer |
+| Lore news | 12:00 | real photo → `photo_url`; otherwise `upload` as above | `lore_cover`: `label` = `ข่าวประวัติศาสตร์`, `lines` = [headline ≤ 20 chars] |
+| Lore แฟ้มอาวุธ / บุคคลสำคัญ | 18:00 | `upload`, infographic prompt as written | `none`, `fit` `original` |
+| Ghost ข้อห้ามยามค่ำ | T (20:30 until 30 Nov 2026, then 15:00) | `upload`, cover prompt as written (its Thai text stays) | `none`, `fit` `original` |
+| Ghost ทำเนียบผี | 18:00 | `upload`, infographic prompt as written | `none`, `fit` `original` |
+| Teaser / story encyclopedia / PODCAST post (story files) | as in the story's schedule | `upload` with the cover or infographic prompt from the story file | `none`, `fit` `original` |
+
+Kinds for the id: `news`, `spacecard`, `ency` (Sleeper alien/UAP), `onthisday`, `weapon`, `person`, `taboo`, `ghostfile`,
+`teaser`, `storyency`, `podcastpost`.
+
+### Comments
+
+Each comment from the message becomes one entry in `comments` (it is posted under the post once it is live):
+
+- Plain comment, no link: `{"text": "<comment>"}`.
+- Comment that ends with 👇 and invites readers to a story's clip: `{"text": "<comment>", "link_to": [<1-2 distinctive words
+  that are surely in that story clip's Facebook caption, e.g. a key Thai word of the story title>, "EP.1"],
+  "fallback_text": "<the same invitation without 👇 and without 'ที่นี่', e.g. ดูเรื่องเต็มได้ในคลิป EP.1 บนเพจ Lore Beat ครับ>"}`.
+  The system finds that clip on the page and puts its link on a new line after the text; if it cannot find the clip
+  within 90 minutes it posts `fallback_text` instead.
+- A story made as PODCAST only, or "the latest PODCAST": `link_to` = [<a word of its title>, "PODCAST"] or just ["PODCAST"],
+  with a `fallback_text`.
+- Official footage comment (Sleeper): `{"text": "<comment ending with 👇>", "link": "<the official page URL>"}`.
+- Comments under a clip the owner posts by hand (story EP.1, EP.2, PODCAST): use a separate job with `"post": false` and
+  `"on": [<words that will be in that clip's caption, e.g. the story title and "EP.2/2">]` on each comment; `publish_at` is
+  not needed. The system waits until the clip is on the page (up to 48 hours).
+
+Never put a link or a domain inside `message`. Links only go in comments.
+
+## 3. Check, then push
+
+```
+python3 -m autopost --check queue/<date>/
+```
+
+Every file must show ✓ or ! (warnings are fine only when you understand them). Fix every ✗ and check again. Then:
+
+```
+git add queue
+git commit -m "งาน <page> <date>"
+git pull --rebase && git push
+```
+
+If the push is rejected, `git pull --rebase` and push again (up to 3 times).
+
+## 4. The message to the owner
+
+Keep sending the task's usual message (it is the record and the manual fallback), with these changes:
+
+- At the very top, before everything else:
+  ```
+  🤖 เข้าคิวโพสต์อัตโนมัติแล้ว ไม่ต้องลงเองครับ
+  • <time> <short title> — <what the owner does: "รอบอทขอภาพใน Telegram (ChatGPT)" / "ใช้ภาพจริง ไม่ต้องทำภาพ" / "ไม่มีภาพ">
+  ```
+  one bullet per queued post, then a blank line.
+- Replace the final "post X at HH:MM" schedule reminder line with: `📲 ระบบจะส่งข้อความขอภาพใน Telegram ทำภาพแล้วกดตอบกลับ (Reply) ข้อความนั้น ระบบจะตั้งเวลาโพสต์และคอมเมนต์ให้เอง`.
+- Everything else (summaries, the code blocks, backups, the doc line) stays as the task prompt says.

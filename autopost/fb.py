@@ -188,12 +188,15 @@ class FB:
             return self._videos
         found = {}
         for edge in ("video_reels", "videos"):
-            try:
-                data = self._call("GET", f"{self.page_id}/{edge}",
-                                  {"fields": "id,description,title,permalink_url,created_time", "limit": "50"})
+            items = []
+            try:  # up to 4 pages of 50 per edge, so older story clips can still be linked
+                for v in self._pages(f"{self.page_id}/{edge}",
+                                     {"fields": "id,description,title,permalink_url,created_time", "limit": "50"},
+                                     max_pages=4):
+                    items.append(v)
             except FBError:
-                continue
-            for v in data.get("data", []) or []:
+                pass
+            for v in items:
                 vid = str(v.get("id", ""))
                 if not vid or vid in found:
                     continue

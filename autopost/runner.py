@@ -1007,12 +1007,14 @@ class Runner:
             return fb_time(day - dt.timedelta(days=2))
         return fb_time(self.now - dt.timedelta(days=7))
 
-    def find_video(self, job, words: list[str]):
+    def find_video(self, job, words: list[str], recent=True):
+        """recent=True: only clips posted around this job's date (the clip the owner just posted).
+        recent=False: any clip on the page (a link to an older story)."""
         if config.EXAMPLES:  # pretend the clip is already on the page
             return {"id": "example-video", "link": "https://www.facebook.com/reel/EXAMPLE"}
         if not self.fb(job.page).ready:
             return None
-        return self.fb(job.page).find_video(words, self.video_since(job))
+        return self.fb(job.page).find_video(words, self.video_since(job) if recent else "")
 
     def job_link(self, job_id: str):
         other = self.by_id.get(job_id)
@@ -1030,7 +1032,7 @@ class Runner:
                 return None
         return ost.get("link") or None
 
-    def resolve(self, job, st: dict, refs: list[str]):
+    def resolve(self, job, st: dict, refs: list[str], recent=True):
         """(link, missing-text). refs = ['job:<id>'] or words a clip caption must contain."""
         jobs = [r[4:] for r in refs if r.startswith("job:")]
         words = [r for r in refs if not r.startswith("job:")]
@@ -1039,7 +1041,7 @@ class Runner:
                 self.say(f"⚠️ คอมเมนต์ของ {self.title(job)} อ้างถึงงาน {e(jobs[0])} ที่ไม่มีในคิว", job=job)
             link = self.job_link(jobs[0])
             return (link, None) if link else (None, f"โพสต์ {jobs[0]} ขึ้นเพจ")
-        v = self.find_video(job, words)
+        v = self.find_video(job, words, recent)
         return (v["link"], None) if v else (None, "คลิปที่มีคำว่า " + " + ".join(words))
 
     def comment_wait(self, job, st: dict, cs: dict, need: list[str]) -> None:
@@ -1067,9 +1069,10 @@ class Runner:
             target = self.resolve_post_id(st) or st.get("comment_on") or st.get("object_id")
             if not target:
                 need.append("id ของโพสต์นี้")
+        target_missing = bool(need)
         link = c["link"]
         if c["link_to"]:
-            found, missing = self.resolve(job, st, c["link_to"])
+            found, missing = self.resolve(job, st, c["link_to"], recent=False)
             link = found or link
             if missing:
                 need.append(missing)
@@ -1077,10 +1080,14 @@ class Runner:
             _, missing = self.resolve(job, st, c["wait_for"])
             if missing:
                 need.append(missing)
+        text = c["text"]
+        waited = self.now - util.parse_time(cs["since"])
+        if need and not target_missing and c["fallback_text"] and waited >= MIN * config.COMMENT_FALLBACK_MIN:
+            self.log(st, "link not found in time, posting the fallback comment: " + "; ".join(need))
+            need, text, link = [], c["fallback_text"], c["link"]
         if need:
             self.comment_wait(job, st, cs, need)
             return
-        text = c["text"]
         if link:
             text = text.replace("{link}", link) if "{link}" in text else (text.rstrip() + "\n" + link).strip()
         if config.DRY_RUN or st.get("dry") or str(target).startswith("dry-"):

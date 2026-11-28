@@ -46,6 +46,7 @@ LATE_GRACE_MIN = 60             # photo_url/none jobs up to this late still post
 REMIND_BEFORE_MIN = 60          # remind about a missing image this long before publish_at
 WAIT_IMAGE_UNTIL_HOURS = 6      # after publish_at, stop waiting for an image after this long
 COMMENT_GIVE_UP_HOURS = 48
+COMMENT_FALLBACK_MIN = 90       # a comment waiting for a link posts its fallback_text after this long
 PUBLISH_CHECK_ALERT_MIN = 20    # alert if a scheduled post is still not live this long after
 KEEP_DAYS = 3                   # jobs whose folder date and publish date are both older are ignored
 STATE_KEEP_DAYS = 35            # Telegram buttons / message links live this long (posts can be 29 days ahead)
