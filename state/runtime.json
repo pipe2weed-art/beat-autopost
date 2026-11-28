@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908766,
+  "tg_offset": 237908767,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -96,6 +96,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-11-28T18:04:23+07:00"
+    },
+    "23": {
+      "job": "2026-11-29-ghost-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-11-28T19:28:49+07:00"
     }
   },
   "keys": {
@@ -168,6 +174,13 @@
       "mode": "live",
       "at": "2026-11-28T18:04:22+07:00",
       "msg": 21
+    },
+    "6cbaa73d1a": {
+      "act": "cancel",
+      "job": "2026-11-29-ghost-storyency",
+      "mode": "live",
+      "at": "2026-11-28T19:28:47+07:00",
+      "msg": 23
     }
   },
   "alerts": {},
