@@ -4,7 +4,11 @@
   "created": "2026-11-28T17:47:25+07:00",
   "comments": {
     "17f2e1e2e453": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-11-29T19:29:42+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ส่งต่อทางสายเลือด + PODCAST"
+      ]
     }
   },
   "notified": [],
@@ -22,7 +26,7 @@
   "request_msg": 18,
   "request_at": "2026-11-28T17:47:25+07:00",
   "request_hash": "3402569543",
-  "updated": "2026-11-28T22:51:23+07:00",
+  "updated": "2026-11-29T19:29:53+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMTawqzjGlsywqHgMpnLkPYiWq7N0AAAssUaxvxpVFUkfp8NJ0nyioBAAMCAAN5AAM9BA",
     "msg": 19,
