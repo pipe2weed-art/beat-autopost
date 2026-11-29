@@ -1,14 +1,14 @@
 {
   "id": "2026-11-28-ghost-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-11-28T17:47:25+07:00",
   "comments": {
     "17f2e1e2e453": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-11-29T19:29:42+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ส่งต่อทางสายเลือด + PODCAST"
-      ]
+      "id": "122132029857270316_1712130300563860",
+      "at": "2026-11-29T21:53:33+07:00",
+      "target": "958253017377035_122132029857270316"
     }
   },
   "notified": [],
@@ -17,7 +17,8 @@
     "2026-11-28T17:47:25+07:00 asked for the image",
     "2026-11-28T18:03:14+07:00 image from telegram msg 19",
     "2026-11-28T18:03:14+07:00 scheduled for 2026-11-28T22:00:00+07:00",
-    "2026-11-28T22:51:23+07:00 live"
+    "2026-11-28T22:51:23+07:00 live",
+    "2026-11-29T21:53:33+07:00 commented on 958253017377035_122132029857270316"
   ],
   "page": "ghost",
   "title": "ทีเซอร์ ปอบ: ความหิวที่ส่งต่อทางสายเลือด",
@@ -26,7 +27,7 @@
   "request_msg": 18,
   "request_at": "2026-11-28T17:47:25+07:00",
   "request_hash": "3402569543",
-  "updated": "2026-11-29T19:29:53+07:00",
+  "updated": "2026-11-29T21:53:47+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMTawqzjGlsywqHgMpnLkPYiWq7N0AAAssUaxvxpVFUkfp8NJ0nyioBAAMCAAN5AAM9BA",
     "msg": 19,

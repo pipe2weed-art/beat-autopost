@@ -1,21 +1,23 @@
 {
   "id": "2026-11-29-ghost-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-11-28T18:04:12+07:00",
   "comments": {
     "383b51283ccf": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-11-28T18:04:12+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ส่งต่อทางสายเลือด + PODCAST"
-      ]
+      "id": "122132125185270316_1122336143897154",
+      "at": "2026-11-29T21:53:33+07:00",
+      "target": "1848730499482400"
     }
   },
   "notified": [],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-11-29T21:53:33+07:00 commented on 1848730499482400"
+  ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST ปอบ (ลงคลิปเอง)",
   "file": "queue/2026-11-29/2026-11-29-ghost-podcastclip.json",
-  "updated": "2026-11-28T18:04:22+07:00"
+  "updated": "2026-11-29T21:53:52+07:00"
 }
