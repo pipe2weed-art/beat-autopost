@@ -964,7 +964,37 @@ class Runner:
     def pending_comments(self, job, st: dict) -> list:
         return [c for c in job.comments if st["comments"].get(c["key"], {}).get("state") not in ("done", "gave_up")]
 
+    def story(self, job, st: dict) -> None:
+        """Once, right after the post went live: the same image as a Page story. Never retried
+        (a story that may have gone up is not posted twice)."""
+        if not job.post or not job.story or st.get("story") or (job.mode == "none" and not st.get("image")):
+            return
+        live_at = util.parse_time(st["live_at"]) if st.get("live_at") else None
+        if not live_at or self.now - live_at > dt.timedelta(hours=config.STORY_WITHIN_HOURS):
+            return
+        if st.get("dry") or config.DRY_RUN:
+            st["story"] = {"dry": True, "at": util.iso(self.now)}
+            self.log(st, "story skipped (dry run)")
+            return
+        jpeg = self.build(job, st, keep_state=True)
+        if not jpeg:
+            st["story_tries"] = st.get("story_tries", 0) + 1
+            if st["story_tries"] >= 3:
+                st["story"] = {"error": "image", "at": util.iso(self.now)}
+            return
+        try:
+            sid = self.fb(self.fb_page(st, job)).create_photo_story(jpeg)
+            st["story"] = {"id": sid, "at": util.iso(self.now)}
+            self.log(st, f"story posted {sid}")
+        except FBError as err:
+            st["story"] = {"error": util.scrub(str(err))[:200], "at": util.iso(self.now)}
+            self.log(st, f"story failed: {err}")
+            if self.once(st, "story_fail"):
+                self.say(f"⚠️ ลงสตอรี่ของ {self.title(job)} ไม่ได้: {e(err)}\nโพสต์ขึ้นแล้วตามปกติ ถ้าอยากได้สตอรี่ กดแชร์เองในแอป",
+                         job=job)
+
     def after_live(self, job, st: dict) -> None:
+        self.story(job, st)
         if not self.pending_comments(job, st):
             st["state"] = "done"
             return

@@ -99,6 +99,17 @@ class FB:
         pid = str(data.get("id", ""))
         return {"object_id": pid, "post_id": pid}
 
+    def create_photo_story(self, jpeg: bytes) -> str:
+        """Post the image as a Page story right now (stories cannot be scheduled). Returns the story's post id.
+        The photo is uploaded fresh: Meta does not accept a photo already used in a published post."""
+        files = {"source": ("story.jpg", jpeg, "image/jpeg")}
+        up = self._call("POST", f"{self.page_id}/photos", {"published": "false"}, files)
+        photo_id = str(up.get("id", ""))
+        if not photo_id:
+            raise FBError("Facebook ไม่ส่ง id ของภาพสตอรี่กลับมา")
+        data = self._call("POST", f"{self.page_id}/photo_stories", {"photo_id": photo_id})
+        return str(data.get("post_id") or data.get("id") or "")
+
     def create_text(self, message: str, publish_ts: int | None) -> dict:
         params = {"message": message}
         if publish_ts:

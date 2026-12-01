@@ -60,6 +60,16 @@ def make_fakes(fb, tg):
             if method == "GET" and W["read_fail"]:
                 W["read_fail"] -= 1
                 raise FBError("Facebook ตอบว่า: rate limit (code 4)", 4)
+            if method == "POST" and len(parts) == 2 and parts[1] == "photos" and params.get("published") == "false" and "temporary" not in params:
+                assert params.get("published") == "false"
+                W["seq"] += 1
+                W.setdefault("story_photos", set()).add(f"sphoto{W['seq']}")
+                return {"id": f"sphoto{W['seq']}"}
+            if method == "POST" and len(parts) == 2 and parts[1] == "photo_stories":
+                assert params["photo_id"] in W.get("story_photos", set())
+                W["seq"] += 1
+                W.setdefault("stories", []).append({"page": parts[0], "photo": params["photo_id"], "at": now_ts})
+                return {"success": True, "post_id": f"{parts[0]}_s{W['seq']}"}
             if method == "POST" and len(parts) == 2 and parts[1] == "photos" and params.get("temporary") == "true":
                 assert params.get("published") == "false" and "scheduled_publish_time" not in params
                 W["seq"] += 1
@@ -1033,6 +1043,21 @@ def scenario_r5_clip_reminder():
 
 
 SCENARIOS += [scenario_r5_clip_reminder]
+
+
+def scenario_r6_story():
+    s = Sim("teaser also goes up as a story once it is live, only once")
+    s.job(news_job(id="2026-11-29-sleeper-news"))
+    assert s.run("2026-11-29T10:00:00") == 0
+    assert not W.get("stories")                      # not before it is live
+    assert s.run("2026-11-29T12:07:00") == 0
+    assert len(W.get("stories", [])) == 1, W.get("stories")
+    assert s.run("2026-11-29T12:37:00") == 0
+    assert len(W["stories"]) == 1                     # never twice
+    assert s.status("2026-11-29-sleeper-news")["story"]["id"]
+
+
+SCENARIOS += [scenario_r6_story]
 
 if __name__ == "__main__":
     only = sys.argv[1:]

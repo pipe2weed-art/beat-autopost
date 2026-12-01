@@ -85,6 +85,12 @@ class Job:
         self.clip_at = self._time(data.get("clip_at"), base, "clip_at") if data.get("clip_at") else None
         self.caption = str(data.get("caption") or "")
         self.clip_label = str(data.get("clip_label") or "คลิป").strip()
+        # also post the image as a Page story once the post is live: on by default for the post kinds that
+        # pull people to the clips or did best on the pages; "story": true/false in the file overrides it
+        kind = self.id.rsplit("-", 1)[-1] if self.id else ""
+        story = data.get("story")
+        self.story = (story is True or str(story).lower() == "true") if story is not None \
+            else kind in config.STORY_KINDS
         self.comments = []
         raw_comments = data.get("comments") or []
         if not isinstance(raw_comments, list):
