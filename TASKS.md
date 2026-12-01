@@ -90,6 +90,10 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
 - Comments under a clip the owner posts by hand (story EP.1, EP.2, PODCAST): use a separate job with `"post": false` and
   `"on": [<words that will be in that clip's caption, e.g. the story title and "EP.2/2">]` on each comment; `publish_at` is
   not needed. The system waits until the clip is on the page (up to 48 hours).
+  Give each of these clip jobs a reminder too: `"clip_at": "<when the owner should post the clip, +07:00>"`,
+  `"clip_label": "คลิป EP.1"` (or `"คลิป EP.2"`, `"คลิป PODCAST"`) and `"caption": "<the clip's caption exactly as in
+  the story file>"`. 30 minutes before clip_at the bot sends the owner the caption to copy, and reminds once more an
+  hour after clip_at if the clip is still not on the page. The caption must contain the words in `on`.
 
 Never put a link or a domain inside `message`. Links only go in comments.
 

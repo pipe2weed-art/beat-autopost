@@ -81,6 +81,10 @@ class Job:
         except ValueError as err:
             self._bad.append(f"image.card: {err}")
             self.card = {"label": "", "lines": [], "highlight": [], "corner": "", "footer": ""}
+        # a clip the owner posts by hand (post: false): remind them at clip_at with the caption to copy
+        self.clip_at = self._time(data.get("clip_at"), base, "clip_at") if data.get("clip_at") else None
+        self.caption = str(data.get("caption") or "")
+        self.clip_label = str(data.get("clip_label") or "คลิป").strip()
         self.comments = []
         raw_comments = data.get("comments") or []
         if not isinstance(raw_comments, list):
@@ -149,6 +153,10 @@ class Job:
                 p.append(f"image.fit ต้องเป็น pad, crop หรือ original (ได้ {self.fit!r})")
         elif not self.comments:
             p.append("post เป็น false แต่ไม่มี comments")
+        if self.post and (self.clip_at or self.caption):
+            p.append("clip_at / caption ใช้ได้เฉพาะงานคลิปที่ลงเอง (post: false)")
+        if self.caption and not self.clip_at:
+            p.append("มี caption แต่ไม่มี clip_at (เวลาที่จะลงคลิป)")
         keys = set()
         for i, c in enumerate(self.comments, 1):
             if not c["text"].strip() and not c["link"]:
@@ -169,6 +177,8 @@ class Job:
         if self.publish_at:
             dates.append(self.publish_at.strftime("%Y-%m-%d"))
         dates += [c["after"].strftime("%Y-%m-%d") for c in self.comments if c["after"]]
+        if self.clip_at:
+            dates.append(self.clip_at.strftime("%Y-%m-%d"))
         return max(dates) if dates else ""
 
     def status_path(self) -> Path:

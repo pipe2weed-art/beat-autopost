@@ -1008,6 +1008,32 @@ def scenario_r4_story_links():
 
 SCENARIOS += [scenario_r4_story_links]
 
+
+def scenario_r5_clip_reminder():
+    s = Sim("reminder with the caption for a clip the owner posts by hand")
+    s.job({"version": 1, "id": "2026-11-29-sleeper-ep1clip", "page": "sleeper", "post": False,
+           "title": "คลิป EP.1 เดรินคูยู", "clip_at": "2026-11-29T19:00:00+07:00", "clip_label": "คลิป EP.1",
+           "caption": "เดรินคูยู: เมืองใต้ดิน EP.1/2\nบรรทัดฮุก\n#SleeperBeat",
+           "comments": [{"text": "EP.2 มาแล้วครับ", "on": ["เดรินคูยู", "EP.1/2"]}]})
+    assert s.run("2026-11-29T18:00:00") == 0
+    none(s.new_msgs(), "ถึงเวลาลง")                     # too early
+    assert s.run("2026-11-29T18:37:00") == 0
+    m = s.new_msgs()
+    assert find(m, "ถึงเวลาลงคลิป EP.1", "<pre>เดรินคูยู: เมืองใต้ดิน EP.1/2"), m
+    assert s.run("2026-11-29T19:07:00") == 0
+    none(s.new_msgs(), "⏰")                            # no repeat
+    assert s.run("2026-11-29T20:07:00") == 0
+    assert find(s.new_msgs(), "ยังไม่เห็นคลิป EP.1")     # late reminder once
+    W["videos"].append({"id": "v77", "page": "111", "description": "เดรินคูยู: เมืองใต้ดิน EP.1/2",
+                        "permalink_url": "/reel/77", "created_time": "2026-11-29T13:10:00+0000"})
+    assert s.run("2026-11-29T20:37:00") == 0
+    none(s.new_msgs(), "⏰")
+    assert s.status("2026-11-29-sleeper-ep1clip")["state"] == "done"
+    assert any(c["on"] == "v77" for c in W["comments"])
+
+
+SCENARIOS += [scenario_r5_clip_reminder]
+
 if __name__ == "__main__":
     only = sys.argv[1:]
     failed = 0

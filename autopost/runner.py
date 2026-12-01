@@ -987,12 +987,46 @@ class Runner:
             st["state"] = "new"
         if job.flag == "hold" or st["state"] in ("cancelled", "skipped"):
             return
+        self.clip_reminder(job, st)
         if not self.pending_comments(job, st):
             st["state"] = "done"
             return
         st["state"] = "comments"
         if self.comments(job, st):
             st["state"] = "done"
+
+    def clip_reminder(self, job, st: dict) -> None:
+        """For a clip the owner posts by hand: 30 min before clip_at send the caption to copy; if the clip
+        is still not on the page an hour after clip_at, remind once more. Nothing once the clip is seen."""
+        if not job.clip_at or st.get("clip_seen"):
+            return
+        words = next((c["on"] for c in job.comments if c["on"]), [])
+        now = self.now
+        if not words or now < job.clip_at - MIN * 30 or now > job.clip_at + dt.timedelta(hours=6):
+            return
+        try:
+            seen = self.find_video(job, words)
+        except FBError:
+            seen = None
+        if seen:
+            st["clip_seen"] = True
+            self.log(st, "clip is on the page")
+            return
+        late = now >= job.clip_at + MIN * 60
+        if not self.once(st, "clip_late" if late else "clip_soon"):
+            return
+        page = config.PAGES.get(job.page, job.page)
+        head = (f"⏰ ยังไม่เห็น{e(job.clip_label)}บนเพจ · {e(page)} · ควรลง {job.clip_at:%H:%M}" if late
+                else f"⏰ ถึงเวลาลง{e(job.clip_label)} · {e(page)} · {job.clip_at:%H:%M}")
+        text = f"{head}\n<b>{e(job.title)}</b>"
+        if job.caption.strip():
+            text += f"\n\nแคปชัน (แตะที่กล่องเพื่อคัดลอก):\n<pre>{e(job.caption.strip())}</pre>"
+        text += ("\n\nแคปชันต้องมีคำว่า " + " + ".join(f"“{e(w)}”" for w in words)
+                 + " ระบบถึงจะเจอคลิปและลงคอมเมนต์ให้")
+        if late:
+            text += "\nถ้าลงไปแล้ว ไม่ต้องทำอะไร ระบบจะคอมเมนต์ให้เองเมื่อเจอคลิป"
+        self.say(text, job=job)
+        self.log(st, "clip reminder sent" + (" (late)" if late else ""))
 
     def comments(self, job, st: dict) -> bool:
         """Try every pending comment. True when all of them are finished."""
