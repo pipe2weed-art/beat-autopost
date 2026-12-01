@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-02-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-01T12:40:44+07:00",
+  "comments": {
+    "e4b837232c22": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-01T12:40:44+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง เมืองใต้ดินเดรินคูยู",
+  "file": "queue/2026-12-02/2026-12-02-sleeper-storyency.json",
+  "last_hash": "41cda48c758a8867",
+  "request_msg": 29,
+  "request_at": "2026-12-01T12:40:44+07:00",
+  "request_hash": "f332ab21f8",
+  "updated": "2026-12-01T12:40:55+07:00"
+}

@@ -114,6 +114,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-01T12:39:22+07:00"
+    },
+    "29": {
+      "job": "2026-12-02-sleeper-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-01T12:40:55+07:00"
     }
   },
   "keys": {
@@ -200,6 +206,13 @@
       "mode": "live",
       "at": "2026-12-01T12:39:21+07:00",
       "msg": 28
+    },
+    "fe762dd5f1": {
+      "act": "skip",
+      "job": "2026-12-02-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-01T12:40:55+07:00",
+      "msg": 29
     }
   },
   "alerts": {},

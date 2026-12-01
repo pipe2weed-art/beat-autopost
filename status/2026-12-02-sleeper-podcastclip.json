@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-02-sleeper-podcastclip",
+  "state": "comments",
+  "created": "2026-12-01T12:40:44+07:00",
+  "comments": {
+    "98e72634589e": {
+      "state": "pending",
+      "since": "2026-12-01T12:40:44+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า เดรินคูยู + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คอมเมนต์ใต้คลิป PODCAST เดรินคูยู (ลงคลิปเอง)",
+  "file": "queue/2026-12-02/2026-12-02-sleeper-podcastclip.json",
+  "updated": "2026-12-01T12:40:55+07:00"
+}
