@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ["queue/**"]          # Claude added or changed a job -> run right away
   schedule:
-    - cron: "7,37 1-16 * * *"    # every 30 minutes, 08:07–23:37 Bangkok time
+    - cron: "22 1-16 * * *"       # backup only, hourly at :22 (cron-job.org calls workflow_dispatch at :07 and :37)
   workflow_dispatch:
     inputs:
       test_examples:
