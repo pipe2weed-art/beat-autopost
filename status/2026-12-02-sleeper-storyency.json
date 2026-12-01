@@ -10,14 +10,15 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-01T12:40:44+07:00 asked for the image"
+    "2026-12-01T12:40:44+07:00 asked for the image",
+    "2026-12-01T13:17:15+07:00 asked for the image"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง เมืองใต้ดินเดรินคูยู",
   "file": "queue/2026-12-02/2026-12-02-sleeper-storyency.json",
-  "last_hash": "ed9ce84a9697044f",
-  "request_msg": 29,
-  "request_at": "2026-12-01T12:40:44+07:00",
-  "request_hash": "f332ab21f8",
-  "updated": "2026-12-01T13:11:27+07:00"
+  "last_hash": "7ce08fceb8d89b1c",
+  "request_msg": 30,
+  "request_at": "2026-12-01T13:17:15+07:00",
+  "request_hash": "5f07e49ffa",
+  "updated": "2026-12-01T13:17:33+07:00"
 }
