@@ -44,8 +44,8 @@ CARD_W, CARD_H = 1080, 1350
 SCHEDULE_MIN_LEAD_MIN = 15      # less than this before publish_at -> post right away
 LATE_GRACE_MIN = 60             # photo_url/none jobs up to this late still post right away
 REMIND_BEFORE_MIN = 60          # remind about a missing image this long before publish_at
-REPLY_BY_MIN = 90               # "send the image before" time shown to the owner: GitHub runs the bot only about every
-                                # 60-90 min in practice (its cron is throttled), so a reply this early is seen in time
+REPLY_BY_MIN = 45               # "send the image before" time shown to the owner: cron-job.org runs the bot at :07 and :37,
+                                # so a reply this early is always seen in time to schedule
 WAIT_IMAGE_UNTIL_HOURS = 6      # after publish_at, stop waiting for an image after this long
 COMMENT_GIVE_UP_HOURS = 48
 COMMENT_FALLBACK_MIN = 90       # a comment waiting for a link posts its fallback_text after this long
