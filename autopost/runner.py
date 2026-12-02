@@ -1122,16 +1122,22 @@ class Runner:
         real comment with the clip link once the clip shows up, for up to COMMENT_GIVE_UP_HOURS."""
         for c in job.comments:
             cs = st["comments"].get(c["key"]) or {}
-            if not (cs.get("fallback") and cs.get("state") == "done" and cs.get("id") and c["link_to"]):
+            if not (cs.get("fallback") and cs.get("state") == "done" and cs.get("id")
+                    and (c["link_to"] or c["link_to_2"])):
                 continue
             if self.now - util.parse_time(cs["at"]) > dt.timedelta(hours=config.COMMENT_GIVE_UP_HOURS):
                 cs["fallback"] = False
                 continue
-            link, missing = self.resolve(job, st, c["link_to"], recent=False)
-            if missing or not link:
+            link, link2, missing = c["link"], "", None
+            if c["link_to"]:
+                link, missing = self.resolve(job, st, c["link_to"], recent=False)
+            if c["link_to_2"] and not missing:
+                link2, missing = self.resolve(job, st, c["link_to_2"], recent=False)
+            if missing:
                 continue
-            text = c["text"]
-            text = text.replace("{link}", link) if "{link}" in text else (text.rstrip() + "\n" + link).strip()
+            text = c["text"].replace("{link2}", link2 or "")
+            if link:
+                text = text.replace("{link}", link) if "{link}" in text else (text.rstrip() + "\n" + link).strip()
             if not (config.DRY_RUN or st.get("dry") or str(cs["id"]).startswith("dry-")):
                 try:
                     self.fb(self.fb_page(st, job)).edit_comment(cs["id"], text)
@@ -1170,6 +1176,11 @@ class Runner:
             link = found or link
             if missing:
                 need.append(missing)
+        link2 = ""
+        if c["link_to_2"]:
+            link2, missing = self.resolve(job, st, c["link_to_2"], recent=False)
+            if missing:
+                need.append(missing)
         if c["wait_for"]:
             _, missing = self.resolve(job, st, c["wait_for"])
             if missing:
@@ -1183,6 +1194,8 @@ class Runner:
         if need:
             self.comment_wait(job, st, cs, need)
             return
+        if link2 and text == c["text"]:
+            text = text.replace("{link2}", link2)
         if link:
             text = text.replace("{link}", link) if "{link}" in text else (text.rstrip() + "\n" + link).strip()
         if config.DRY_RUN or st.get("dry") or str(target).startswith("dry-"):

@@ -31,8 +31,10 @@ def _strs(value) -> list[str]:
 def comment_key(c: dict) -> str:
     if c.get("key"):
         return "k:" + str(c["key"])
-    raw = json.dumps([c.get("text"), c.get("link"), c.get("link_to"), c.get("on"), c.get("wait_for")],
-                     ensure_ascii=False, sort_keys=True)
+    parts = [c.get("text"), c.get("link"), c.get("link_to"), c.get("on"), c.get("wait_for")]
+    if c.get("link_to_2"):  # only when used, so keys of older comments stay the same
+        parts.append(c.get("link_to_2"))
+    raw = json.dumps(parts, ensure_ascii=False, sort_keys=True)
     return hashlib.sha1(raw.encode()).hexdigest()[:12]
 
 
@@ -106,6 +108,7 @@ class Job:
                     "text": str(c.get("text") or ""),
                     "link": str(c.get("link") or "").strip(),
                     "link_to": _strs(c.get("link_to")),
+                    "link_to_2": _strs(c.get("link_to_2")),
                     "on": _strs(c.get("on")),
                     "wait_for": _strs(c.get("wait_for")),
                     "fallback_text": str(c.get("fallback_text") or "").strip(),
@@ -171,6 +174,12 @@ class Job:
                 p.append(f"comments ข้อ {i}: งานที่ไม่โพสต์เอง (post: false) ต้องบอก on ว่าจะคอมเมนต์ใต้คลิปไหน")
             if "{link}" in c["text"] and not (c["link"] or c["link_to"]):
                 p.append(f"comments ข้อ {i} มี {{link}} แต่ไม่มี link หรือ link_to")
+            if c["link_to_2"] and "{link2}" not in c["text"]:
+                p.append(f"comments ข้อ {i} มี link_to_2 แต่ข้อความไม่มี {{link2}} บอกตำแหน่งลิงก์ที่สอง")
+            if "{link2}" in c["text"] and not c["link_to_2"]:
+                p.append(f"comments ข้อ {i} มี {{link2}} แต่ไม่มี link_to_2")
+            if "{link2}" in c["fallback_text"]:
+                p.append(f"comments ข้อ {i}: fallback_text ใส่ {{link2}} ไม่ได้")
             if "{link}" in c["fallback_text"]:
                 p.append(f"comments ข้อ {i}: fallback_text ใส่ {{link}} ไม่ได้ (ใช้ตอนหาลิงก์ไม่เจอ)")
             if c["key"] in keys:

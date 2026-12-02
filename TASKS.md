@@ -83,7 +83,11 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
   that are surely in that story clip's Facebook caption, e.g. a key Thai word of the story title>, "EP.1"],
   "fallback_text": "<the same invitation without 👇 and without 'ที่นี่', e.g. ดูเรื่องเต็มได้ในคลิป EP.1 บนเพจ Lore Beat ครับ>"}`.
   The system finds that clip on the page and puts its link on a new line after the text; if it cannot find the clip
-  within 90 minutes it posts `fallback_text` instead.
+  within 90 minutes it posts `fallback_text` instead, and later edits that comment into the real one with the link once
+  the clip shows up (within 48 hours).
+- Two links in one comment (e.g. the comment under EP.2: back to EP.1, then on to the PODCAST): put `{link2}` where the
+  first link goes and `{link}` (or nothing, = at the end) for the second, with `"link_to_2": [<story word>, "EP.1"]`
+  next to `"link_to": [<story word>, "PODCAST"]`. Both links must be found, otherwise `fallback_text` is used.
 - A story made as PODCAST only, or "the latest PODCAST": `link_to` = [<a word of its title>, "PODCAST"] or just ["PODCAST"],
   with a `fallback_text`.
 - Official footage comment (Sleeper): `{"text": "<comment ending with 👇>", "link": "<the official page URL>"}`.
