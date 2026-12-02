@@ -300,6 +300,30 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-02T22:33:20+07:00"
+    },
+    "69": {
+      "job": "2026-12-01-sleeper-teaser",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T22:52:55+07:00"
+    },
+    "70": {
+      "job": "2026-12-02-sleeper-storyency",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T22:53:00+07:00"
+    },
+    "71": {
+      "job": "2026-12-02-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T22:53:05+07:00"
+    },
+    "72": {
+      "job": "2026-12-02-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T22:53:06+07:00"
     }
   },
   "keys": {
