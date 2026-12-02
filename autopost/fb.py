@@ -216,7 +216,9 @@ class FB:
                     continue
                 found[vid] = {"id": vid,
                               "description": " ".join(str(v.get(k) or "") for k in ("title", "description")).strip(),
-                              "link": self._link(v.get("permalink_url")) or f"https://www.facebook.com/{vid}",
+                              # /reel/<id> links open the Reels feed (other people's reels) when the clip is a
+                              # normal video, so always link the watch page, which opens both kinds
+                              "link": f"https://www.facebook.com/watch/?v={vid}",
                               "created": str(v.get("created_time") or "")}
         self._videos = sorted(found.values(), key=lambda v: v["created"], reverse=True)
         return self._videos

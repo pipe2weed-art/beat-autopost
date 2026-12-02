@@ -392,7 +392,7 @@ def scenario_normal_day():
     W["videos"].append({"id": "v900", "page": "111", "description": "Voynich EP.1 ต้นฉบับลึกลับ",
                         "permalink_url": "/reel/900", "created_time": "2026-11-29T12:30:00+0000"})
     assert s.run("2026-11-29T19:40:00") == 0
-    m = find(s.new_msgs(), "คอมเมนต์แล้ว", "https://www.facebook.com/reel/900")
+    m = find(s.new_msgs(), "คอมเมนต์แล้ว", "watch/?v=v900")
     assert W["comments"][-1]["on"] == "v900" and "https://example.org/dod" in W["comments"][-1]["text"]
     assert s.status("d1-clipc")["state"] == "done"
 
@@ -567,7 +567,7 @@ def scenario_dry_run():
     W["videos"].append({"id": "v1", "page": "111", "description": "VOYNICH ep.1", "permalink_url": "https://www.facebook.com/reel/1",
                         "created_time": "2026-11-29T10:00:00+0000"})
     assert s.run("2026-11-29T12:35:00") == 0
-    find(s.new_msgs(), "ทดลอง", "คอมเมนต์แล้ว", "reel/1")
+    find(s.new_msgs(), "ทดลอง", "คอมเมนต์แล้ว", "watch/?v=v1")
     assert not W["comments"] and not W["creates"]
     assert (s.dir / "status-dryrun").exists() and not (s.dir / "status").exists()
 
@@ -1008,7 +1008,7 @@ def scenario_r4_story_links():
     assert s.run("2026-11-29T10:00:00") == 0
     assert s.run("2026-11-29T15:05:00") == 0
     texts = [c["text"] for c in W["comments"]]
-    assert any("https://www.facebook.com/reel/old1" in t for t in texts), texts
+    assert any("watch/?v=v-old" in t for t in texts), texts
     assert not any("PODCAST" in t for t in texts)       # still waiting for its link
     assert s.run("2026-11-29T16:40:00") == 0             # 95 minutes later: fallback goes out
     texts = [c["text"] for c in W["comments"]]
