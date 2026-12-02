@@ -203,22 +203,22 @@ class FB:
         found = {}
         for edge in ("video_reels", "videos"):
             items = []
-            try:  # up to 4 pages of 50 per edge, so older story clips can still be linked
-                for v in self._pages(f"{self.page_id}/{edge}",
-                                     {"fields": "id,description,title,permalink_url,created_time", "limit": "50"},
-                                     max_pages=4):
-                    items.append(v)
-            except FBError:
-                pass
+            # "published" lets drafts and failed/duplicate uploads be skipped (a draft with the same caption
+            # sent people to a link that opened someone else's reel); if the edge refuses the field, read without it
+            for fields in ("id,description,title,permalink_url,created_time,published",
+                           "id,description,title,permalink_url,created_time"):
+                try:  # up to 4 pages of 50 per edge, so older story clips can still be linked
+                    items = list(self._pages(f"{self.page_id}/{edge}", {"fields": fields, "limit": "50"}, max_pages=4))
+                    break
+                except FBError:
+                    items = []
             for v in items:
                 vid = str(v.get("id", ""))
-                if not vid or vid in found:
+                if not vid or vid in found or v.get("published") is False:
                     continue
                 found[vid] = {"id": vid,
                               "description": " ".join(str(v.get(k) or "") for k in ("title", "description")).strip(),
-                              # /reel/<id> links open the Reels feed (other people's reels) when the clip is a
-                              # normal video, so always link the watch page, which opens both kinds
-                              "link": f"https://www.facebook.com/watch/?v={vid}",
+                              "link": self._link(v.get("permalink_url")) or f"https://www.facebook.com/watch/?v={vid}",
                               "created": str(v.get("created_time") or "")}
         self._videos = sorted(found.values(), key=lambda v: v["created"], reverse=True)
         return self._videos
