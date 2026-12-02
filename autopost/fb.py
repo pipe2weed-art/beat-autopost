@@ -126,6 +126,10 @@ class FB:
         data = self._call("POST", f"{object_id}/comments", {"message": message})
         return str(data.get("id", ""))
 
+    def set_thumbnail(self, video_id: str, jpeg: bytes) -> None:
+        self._call("POST", f"{video_id}/thumbnails", {"is_preferred": "true"},
+                   files={"source": ("cover.jpg", jpeg, "image/jpeg")})
+
     def edit_comment(self, comment_id: str, message: str) -> None:
         self._call("POST", comment_id, {"message": message})
 

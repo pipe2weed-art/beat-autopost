@@ -65,6 +65,9 @@ def make_fakes(fb, tg):
                 W["seq"] += 1
                 W.setdefault("story_photos", set()).add(f"sphoto{W['seq']}")
                 return {"id": f"sphoto{W['seq']}"}
+            if method == "POST" and len(parts) == 2 and parts[1] == "thumbnails":
+                W.setdefault("thumbs", []).append(parts[0])
+                return {"success": True}
             if method == "POST" and len(parts) == 2 and parts[1] == "photo_stories":
                 assert params["photo_id"] in W.get("story_photos", set())
                 W["seq"] += 1
@@ -1060,6 +1063,28 @@ def scenario_r6_story():
 
 
 SCENARIOS += [scenario_r6_story]
+
+
+def scenario_r7_clip_cover():
+    s = Sim("cover made from the teaser image is set on the owner's clip once")
+    s.job(news_job(id="2026-11-29-sleeper-teaser", title="ทีเซอร์ เดรินคูยู"))
+    s.job({"version": 1, "id": "2026-11-30-sleeper-ep1clip", "page": "sleeper", "post": False,
+           "title": "คลิป EP.1", "clip_at": "2026-11-30T19:00:00+07:00", "clip_label": "คลิป EP.1",
+           "thumb_from": "2026-11-29-sleeper-teaser",
+           "comments": [{"text": "EP.2 มาแล้วครับ", "on": ["เดรินคูยู", "EP.1/2"]}]})
+    assert s.run("2026-11-29T10:00:00") == 0
+    assert s.run("2026-11-30T18:37:00") == 0
+    assert not W.get("thumbs")                          # clip not posted yet
+    W["videos"].append({"id": "v88", "page": "111", "description": "เดรินคูยู: เมืองใต้ดิน EP.1/2",
+                        "permalink_url": "/reel/88", "created_time": "2026-11-30T12:10:00+0000"})
+    assert s.run("2026-11-30T19:07:00") == 0
+    assert W.get("thumbs") == ["v88"], W.get("thumbs")
+    assert find(s.new_msgs(), "ตั้งหน้าปกคลิป EP.1")
+    assert s.run("2026-11-30T19:37:00") == 0
+    assert W["thumbs"] == ["v88"]                        # only once
+
+
+SCENARIOS += [scenario_r7_clip_cover]
 
 if __name__ == "__main__":
     only = sys.argv[1:]

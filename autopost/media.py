@@ -201,7 +201,24 @@ def _lore_html(img: str, c: dict) -> str:
 <div class="top"></div><div class="bot"></div>{corner}{label}<div class="text">{body}</div>{foot}"""
 
 
-BUILDERS = {"news": _news_html, "space": _space_html, "lore_cover": _lore_html}
+def _thumb_html(img: str, c: dict) -> str:
+    """9:16 clip cover: the story poster on a blurred copy of itself, a big label (EP.1 / EP.2 / PODCAST) on top."""
+    label = f'<div class="tl fit">{c["label"]}</div>' if c["label"] else ""
+    title = f'<div class="tt fit">{c["lines"][0]}</div>' if c["lines"] else ""
+    return f"""<style>
+html,body{{width:1080px!important;height:1920px!important}}
+.blur{{position:absolute;left:-60px;top:-60px;width:1200px;height:2040px;object-fit:cover;filter:blur(38px) brightness(.45)}}
+.poster{{position:absolute;left:0;top:285px;width:1080px;height:1350px;object-fit:cover;
+ box-shadow:0 0 60px rgba(0,0,0,.8)}}
+.tl{{position:absolute;left:60px;right:60px;top:70px;text-align:center;color:#fff;font-weight:700;font-size:150px;
+ line-height:1.1;letter-spacing:4px;text-shadow:0 4px 24px rgba(0,0,0,.85)}}
+.tt{{position:absolute;left:50px;right:50px;top:1700px;text-align:center;color:#fff;font-weight:600;font-size:64px;
+ line-height:1.25;text-shadow:0 3px 18px rgba(0,0,0,.85)}}
+</style><img class="blur" src="{img}"><img class="poster" src="{img}">{label}{title}"""
+
+
+BUILDERS = {"news": _news_html, "space": _space_html, "lore_cover": _lore_html, "thumb": _thumb_html}
+SIZES = {"thumb": (1080, 1920)}
 
 # shrink any one-line text that is wider than its box (Thai lines are written by hand, never wrapped)
 FIT_JS = """() => document.fonts.ready.then(() => {
@@ -257,7 +274,8 @@ def render_card(template: str, data: bytes, card: dict) -> bytes:
         with sync_playwright() as p:
             browser = _launch(p)
             try:
-                page = browser.new_page(viewport={"width": config.CARD_W, "height": config.CARD_H})
+                w, h = SIZES.get(template, (config.CARD_W, config.CARD_H))
+                page = browser.new_page(viewport={"width": w, "height": h})
                 page.goto(html_path.as_uri())
                 page.wait_for_load_state("load")
                 if not page.evaluate(FIT_JS):

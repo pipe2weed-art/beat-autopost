@@ -1019,12 +1019,61 @@ class Runner:
         if job.flag == "hold" or st["state"] in ("cancelled", "skipped"):
             return
         self.clip_reminder(job, st)
+        self.clip_thumb(job, st)
         if not self.pending_comments(job, st):
             st["state"] = "done"
             return
         st["state"] = "comments"
         if self.comments(job, st):
             st["state"] = "done"
+
+    def clip_thumb(self, job, st: dict) -> None:
+        """Once the owner's clip is on the page, give it a cover made from the story image (thumb_from) with a
+        big label. If Facebook refuses (e.g. some reels), send the cover on Telegram to set by hand."""
+        if not job.thumb_from or (st.get("thumb") or {}).get("done") or self.now > (job.clip_at or self.now) + dt.timedelta(hours=48):
+            return
+        th = st.setdefault("thumb", {})
+        if int(th.get("tries") or 0) >= config.MAX_FB_ATTEMPTS:
+            return
+        words = next((c["on"] for c in job.comments if c["on"]), [])
+        src_job = self.by_id.get(job.thumb_from)
+        if not words or not src_job:
+            return
+        try:
+            video = self.find_video(job, words)
+        except FBError:
+            return
+        if not video:
+            return
+        sst = self.st.get(src_job.id) or {}
+        try:
+            data = self.tg.download(sst["image"]["file_id"]) if sst.get("image") else media.download(src_job.url) if src_job.url else None
+            if not data:
+                return  # the story image is not in yet
+            title = (src_job.title or "").replace("ทีเซอร์", "").strip()
+            jpeg = media.render_card("thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
+        except (MediaError, TGError, KeyError) as err:
+            th["tries"] = int(th.get("tries") or 0) + 1
+            self.log(st, f"cover problem: {err}")
+            return
+        path = config.RENDERED_DIR / f"{job.id}-cover.jpg"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(jpeg)
+        if config.DRY_RUN or config.EXAMPLES:
+            th.update(done=True, dry=True, at=util.iso(self.now))
+            return
+        try:
+            self.fb(job.page).set_thumbnail(video["id"], jpeg)
+            th.update(done=True, video=video["id"], at=util.iso(self.now))
+            self.log(st, f"cover set on {video['id']}")
+            self.say(f"🖼️ ตั้งหน้าปก{e(job.clip_label)}ให้แล้ว · {e(config.PAGES.get(job.page, job.page))}", job=job)
+        except FBError as err:
+            th["tries"] = int(th.get("tries") or 0) + 1
+            self.log(st, f"could not set the cover: {err}")
+            if th["tries"] >= config.MAX_FB_ATTEMPTS or "permission" in str(err).lower() or "support" in str(err).lower():
+                th.update(done=True, manual=True, at=util.iso(self.now))
+                self.say(f"🖼️ Facebook ไม่ให้บอทเปลี่ยนหน้าปก{e(job.clip_label)}เอง นี่คือภาพหน้าปกที่ทำไว้ "
+                         f"แก้คลิปแล้วเลือกภาพนี้เป็นปกได้เลยครับ", job=job, photo=path)
 
     def clip_reminder(self, job, st: dict) -> None:
         """For a clip the owner posts by hand: 30 min before clip_at send the caption to copy; if the clip

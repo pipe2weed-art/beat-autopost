@@ -87,6 +87,9 @@ class Job:
         self.clip_at = self._time(data.get("clip_at"), base, "clip_at") if data.get("clip_at") else None
         self.caption = str(data.get("caption") or "")
         self.clip_label = str(data.get("clip_label") or "คลิป").strip()
+        # cover for that clip: made from the image of another job (usually the story teaser) plus a label
+        self.thumb_from = str(data.get("thumb_from") or "").strip()
+        self.thumb_label = str(data.get("thumb_label") or "").strip() or self.clip_label.replace("คลิป", "").strip()
         # also post the image as a Page story once the post is live: on by default for the post kinds that
         # pull people to the clips or did best on the pages; "story": true/false in the file overrides it
         kind = self.id.rsplit("-", 1)[-1] if self.id else ""
@@ -164,6 +167,8 @@ class Job:
             p.append("post เป็น false แต่ไม่มี comments")
         if self.post and (self.clip_at or self.caption):
             p.append("clip_at / caption ใช้ได้เฉพาะงานคลิปที่ลงเอง (post: false)")
+        if self.thumb_from and self.post:
+            p.append("thumb_from ใช้ได้เฉพาะงานคลิปที่ลงเอง (post: false)")
         if self.caption and not self.clip_at:
             p.append("มี caption แต่ไม่มี clip_at (เวลาที่จะลงคลิป)")
         keys = set()

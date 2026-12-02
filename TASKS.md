@@ -91,6 +91,10 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
 - A story made as PODCAST only, or "the latest PODCAST": `link_to` = [<a word of its title>, "PODCAST"] or just ["PODCAST"],
   with a `fallback_text`.
 - Official footage comment (Sleeper): `{"text": "<comment ending with 👇>", "link": "<the official page URL>"}`.
+- Clip cover: in each of those clip jobs (EP.1, EP.2, PODCAST) add `"thumb_from": "<the story's teaser job id>"`.
+  Once the clip is on the page the bot makes a 9:16 cover from the teaser image with a big label (EP.1 / EP.2 /
+  PODCAST, taken from `clip_label`; override with `"thumb_label"`) and sets it on the clip, or sends it on
+  Telegram when Facebook refuses.
 - Comments under a clip the owner posts by hand (story EP.1, EP.2, PODCAST): use a separate job with `"post": false` and
   `"on": [<words that will be in that clip's caption, e.g. the story title and "EP.2/2">]` on each comment; `publish_at` is
   not needed. The system waits until the clip is on the page (up to 48 hours).
