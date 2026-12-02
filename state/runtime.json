@@ -168,6 +168,18 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-02T12:52:36+07:00"
+    },
+    "41": {
+      "job": "2026-12-02-ghost-taboo",
+      "kind": "remind",
+      "mode": "live",
+      "at": "2026-12-02T14:07:31+07:00"
+    },
+    "42": {
+      "job": "2026-12-02-lore-onthisday",
+      "kind": "remind",
+      "mode": "live",
+      "at": "2026-12-02T14:07:32+07:00"
     }
   },
   "keys": {
@@ -310,6 +322,20 @@
       "mode": "live",
       "at": "2026-12-02T12:52:36+07:00",
       "msg": 40
+    },
+    "96851d5d41": {
+      "act": "skip",
+      "job": "2026-12-02-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-02T14:07:30+07:00",
+      "msg": 41
+    },
+    "20f382ffb8": {
+      "act": "skip",
+      "job": "2026-12-02-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-02T14:07:31+07:00",
+      "msg": 42
     }
   },
   "alerts": {},
