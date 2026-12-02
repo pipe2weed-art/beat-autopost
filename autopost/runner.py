@@ -169,6 +169,7 @@ class Runner:
                 st = self.st[job.id]
                 try:
                     self.step(job, st)
+                    self.upgrade_fallbacks(job, st)
                 except Exception as err:  # one broken job must not stop the others
                     traceback.print_exc()
                     self.crashed = True
@@ -1116,6 +1117,35 @@ class Runner:
             self.say(f"💬 เลิกรอคอมเมนต์ของ {self.title(job)} แล้ว (รอครบ {config.COMMENT_GIVE_UP_HOURS} ชม.)\n"
                      f"ยังไม่เจอ: {e('; '.join(need))}", job=job)
 
+    def upgrade_fallbacks(self, job, st: dict) -> None:
+        """A comment that went up with its fallback text (the clip was posted late) is edited into the
+        real comment with the clip link once the clip shows up, for up to COMMENT_GIVE_UP_HOURS."""
+        for c in job.comments:
+            cs = st["comments"].get(c["key"]) or {}
+            if not (cs.get("fallback") and cs.get("state") == "done" and cs.get("id") and c["link_to"]):
+                continue
+            if self.now - util.parse_time(cs["at"]) > dt.timedelta(hours=config.COMMENT_GIVE_UP_HOURS):
+                cs["fallback"] = False
+                continue
+            link, missing = self.resolve(job, st, c["link_to"], recent=False)
+            if missing or not link:
+                continue
+            text = c["text"]
+            text = text.replace("{link}", link) if "{link}" in text else (text.rstrip() + "\n" + link).strip()
+            if not (config.DRY_RUN or st.get("dry") or str(cs["id"]).startswith("dry-")):
+                try:
+                    self.fb(self.fb_page(st, job)).edit_comment(cs["id"], text)
+                except FBError as err:
+                    cs["upgrade_tries"] = int(cs.get("upgrade_tries") or 0) + 1
+                    self.log(st, f"could not edit the fallback comment: {err}")
+                    if cs["upgrade_tries"] >= config.MAX_FB_ATTEMPTS:
+                        cs["fallback"] = False
+                    continue
+            cs["fallback"] = False
+            cs["upgraded_at"] = util.iso(self.now)
+            self.log(st, "fallback comment edited to add the clip link")
+            self.say(f"🔗 ใส่ลิงก์คลิปในคอมเมนต์ใต้ {self.title(job)} แล้ว\n{e(link)}", job=job)
+
     def try_comment(self, job, st: dict, c: dict, cs: dict) -> None:
         if c["after"] and self.now < c["after"]:
             return
@@ -1149,6 +1179,7 @@ class Runner:
         if need and not target_missing and c["fallback_text"] and waited >= MIN * config.COMMENT_FALLBACK_MIN:
             self.log(st, "link not found in time, posting the fallback comment: " + "; ".join(need))
             need, text, link = [], c["fallback_text"], c["link"]
+            cs["fallback"] = True
         if need:
             self.comment_wait(job, st, cs, need)
             return

@@ -126,6 +126,9 @@ class FB:
         data = self._call("POST", f"{object_id}/comments", {"message": message})
         return str(data.get("id", ""))
 
+    def edit_comment(self, comment_id: str, message: str) -> None:
+        self._call("POST", comment_id, {"message": message})
+
     # --- reads ---
     def post_info(self, post_id: str) -> dict:
         """{'published': True/False/None, 'link': permalink or ''}. Raises FBError (see .gone)."""
