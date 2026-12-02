@@ -1,14 +1,14 @@
 {
   "id": "2026-12-01-sleeper-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-01T12:39:21+07:00",
   "comments": {
     "b4cb3ea45a51": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-02T19:07:20+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เดรินคูยู + EP.1"
-      ]
+      "id": "1630028402472813_2370829183716139",
+      "at": "2026-12-02T21:07:18+07:00",
+      "target": "1104027839728906_1630028402472813"
     }
   },
   "notified": [],
@@ -18,7 +18,9 @@
     "2026-12-01T14:37:14+07:00 image from telegram msg 32",
     "2026-12-01T14:37:14+07:00 scheduled for 2026-12-01T18:00:00+07:00",
     "2026-12-01T18:07:19+07:00 live",
-    "2026-12-01T18:07:19+07:00 story posted 2674209296341218"
+    "2026-12-01T18:07:19+07:00 story posted 2674209296341218",
+    "2026-12-02T21:07:18+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า เดรินคูยู + EP.1",
+    "2026-12-02T21:07:18+07:00 commented on 1104027839728906_1630028402472813"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ ปริศนาเดรินคูยู: เมืองใต้ดินหลังกำแพงบ้าน",
@@ -27,7 +29,7 @@
   "request_msg": 28,
   "request_at": "2026-12-01T12:39:21+07:00",
   "request_hash": "f40cf0ecfc",
-  "updated": "2026-12-02T19:07:32+07:00",
+  "updated": "2026-12-02T21:07:34+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMgaw5ncbMaNCatuA8FdlogYuxJxngAAjQTaxvceHlU1y4hT3cBvZIBAAMCAAN5AAM9BA",
     "msg": 32,

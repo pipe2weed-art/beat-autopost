@@ -1,14 +1,14 @@
 {
   "id": "2026-12-02-sleeper-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-01T12:40:44+07:00",
   "comments": {
     "e4b837232c22": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-02T19:07:20+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เดรินคูยู + EP.1"
-      ]
+      "id": "1630202942455359_1139868345506385",
+      "at": "2026-12-02T21:07:18+07:00",
+      "target": "1104027839728906_1630202942455359"
     }
   },
   "notified": [
@@ -24,7 +24,9 @@
     "2026-12-01T18:14:40+07:00 old scheduled post taken back (file changed)",
     "2026-12-01T18:14:40+07:00 scheduled for 2026-12-02T15:00:00+07:00",
     "2026-12-02T15:07:17+07:00 live",
-    "2026-12-02T15:07:17+07:00 story posted 1762070471557034"
+    "2026-12-02T15:07:17+07:00 story posted 1762070471557034",
+    "2026-12-02T21:07:18+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า เดรินคูยู + EP.1",
+    "2026-12-02T21:07:18+07:00 commented on 1104027839728906_1630202942455359"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง เมืองใต้ดินเดรินคูยู",
@@ -33,7 +35,7 @@
   "request_msg": 30,
   "request_at": "2026-12-01T13:17:15+07:00",
   "request_hash": "5f07e49ffa",
-  "updated": "2026-12-02T19:07:32+07:00",
+  "updated": "2026-12-02T21:07:37+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMfaw5m9cDF5-MpsXMKwX2JGhwQsLgAAjITaxvceHlUPj_2E6NCh9oBAAMCAAN5AAM9BA",
     "msg": 31,
