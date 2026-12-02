@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908771,
+  "tg_offset": 237908774,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -210,6 +210,24 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-02T14:35:46+07:00"
+    },
+    "53": {
+      "job": "2026-12-02-ghost-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-02T15:08:07+07:00"
+    },
+    "54": {
+      "job": "2026-12-02-lore-weapon",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-02T15:08:17+07:00"
+    },
+    "55": {
+      "job": "2026-12-03-ghost-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-02T15:08:25+07:00"
     }
   },
   "keys": {
@@ -401,6 +419,27 @@
       "mode": "live",
       "at": "2026-12-02T14:35:45+07:00",
       "msg": 49
+    },
+    "15700583a2": {
+      "act": "cancel",
+      "job": "2026-12-02-ghost-teaser",
+      "mode": "live",
+      "at": "2026-12-02T15:08:05+07:00",
+      "msg": 53
+    },
+    "197c708cf2": {
+      "act": "cancel",
+      "job": "2026-12-02-lore-weapon",
+      "mode": "live",
+      "at": "2026-12-02T15:08:14+07:00",
+      "msg": 54
+    },
+    "5de9938318": {
+      "act": "cancel",
+      "job": "2026-12-03-ghost-storyency",
+      "mode": "live",
+      "at": "2026-12-02T15:08:22+07:00",
+      "msg": 55
     }
   },
   "alerts": {},
