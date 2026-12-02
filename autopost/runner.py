@@ -1233,7 +1233,8 @@ class Runner:
             return
         rows = self.day_rows(self.now.date())
         tomorrow = [j for j in self.jobs if j.publish_at and j.publish_at.date() == self.now.date() + dt.timedelta(days=1)]
-        if not rows and not tomorrow:
+        missing = self.missing_stories()
+        if not rows and not tomorrow and not missing:
             self.rt.data["summary_date"] = today
             return
         out = [f"🌙 <b>สรุปวันที่ {util.th_date(self.now)}</b>"] + rows
@@ -1241,8 +1242,27 @@ class Runner:
             sched = sum(1 for j in tomorrow if self.st[j.id]["state"] == "scheduled")
             wait = sum(1 for j in tomorrow if self.st[j.id]["state"] == "wait_image")
             out.append(f"\n<b>พรุ่งนี้</b> {len(tomorrow)} งาน · ตั้งเวลาแล้ว {sched}" + (f" · 🎨 รอภาพ {wait}" if wait else ""))
+        if missing:
+            out.append("")
+            out.extend(missing)
         if self.say("\n".join(out)):
             self.rt.data["summary_date"] = today
+
+    def missing_stories(self) -> list[str]:
+        """Teaser days in the next few days that have no story teaser queued yet."""
+        have = {(j.page, j.publish_at.date()) for j in self.jobs
+                if j.publish_at and j.id.endswith("-teaser")}
+        out = []
+        for page, (start, every) in config.STORY_CYCLES.items():
+            first = dt.date.fromisoformat(start)
+            for ahead in range(1, config.STORY_WARN_DAYS + 1):
+                day = self.now.date() + dt.timedelta(days=ahead)
+                if (day - first).days % every == 0 and (page, day) not in have:
+                    when = "พรุ่งนี้" if ahead == 1 else "อีก 2 วัน"
+                    out.append(f"⚠️ <b>{config.PAGES[page]}</b> ยังไม่มีเรื่องใหม่สำหรับทีเซอร์{when} "
+                               f"({util.th_date(dt.datetime.combine(day, dt.time(18), config.TZ))} 18:00) "
+                               f"สั่งทำเรื่องใหม่ในแชท Claude ได้เลย")
+        return out
 
 
 HELP = """🤖 <b>Beat Autopost</b>

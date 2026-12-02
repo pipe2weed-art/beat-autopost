@@ -56,6 +56,10 @@ TAKE_BACK_BEFORE_MIN = 3        # never pull a scheduled post back this close to
 STORY_KINDS = {"teaser", "storyency", "news", "spacecard"}   # posts that also go up as a Page story
 STORY_WITHIN_HOURS = 6          # only post the story while the post is this fresh
 SUMMARY_HOUR = 22
+# story cycles: (first teaser day, days per cycle). The nightly summary warns when a teaser day in the next
+# STORY_WARN_DAYS days has no "<date>-<page>-teaser" job yet, so the owner orders the next story in time.
+STORY_CYCLES = {"sleeper": ("2026-11-13", 2), "lore": ("2026-11-14", 4), "ghost": ("2026-11-16", 4)}
+STORY_WARN_DAYS = 2
 MAX_FB_ATTEMPTS = 3
 
 TEMPLATES = ("news", "space", "lore_cover", "none")
