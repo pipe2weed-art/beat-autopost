@@ -240,6 +240,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-02T18:37:28+07:00"
+    },
+    "58": {
+      "job": "2026-12-02-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T19:07:32+07:00"
+    },
+    "59": {
+      "job": "2026-12-02-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T19:07:33+07:00"
     }
   },
   "keys": {

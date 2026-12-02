@@ -4,7 +4,11 @@
   "created": "2026-12-01T12:39:21+07:00",
   "comments": {
     "b4cb3ea45a51": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-02T19:07:20+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า เดรินคูยู + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -23,7 +27,7 @@
   "request_msg": 28,
   "request_at": "2026-12-01T12:39:21+07:00",
   "request_hash": "f40cf0ecfc",
-  "updated": "2026-12-01T18:07:25+07:00",
+  "updated": "2026-12-02T19:07:32+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMgaw5ncbMaNCatuA8FdlogYuxJxngAAjQTaxvceHlU1y4hT3cBvZIBAAMCAAN5AAM9BA",
     "msg": 32,

@@ -12,11 +12,15 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-02T19:07:20+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 เดรินคูยู (ลงคลิปเอง)",
   "file": "queue/2026-12-02/2026-12-02-sleeper-ep2clip.json",
-  "updated": "2026-12-01T12:40:55+07:00"
+  "updated": "2026-12-02T19:07:32+07:00"
 }

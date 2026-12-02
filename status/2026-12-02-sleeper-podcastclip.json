@@ -20,14 +20,16 @@
     }
   },
   "notified": [
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
-    "2026-12-02T17:37:16+07:00 clip reminder sent"
+    "2026-12-02T17:37:16+07:00 clip reminder sent",
+    "2026-12-02T19:07:20+07:00 clip reminder sent (late)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST เดรินคูยู (ลงคลิปเอง)",
   "file": "queue/2026-12-02/2026-12-02-sleeper-podcastclip.json",
-  "updated": "2026-12-02T17:37:37+07:00"
+  "updated": "2026-12-02T19:07:33+07:00"
 }
