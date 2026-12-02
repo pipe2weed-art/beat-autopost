@@ -1,15 +1,14 @@
 {
   "id": "2026-12-02-sleeper-ep2clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-01T12:40:44+07:00",
   "comments": {
     "f76270c54e65": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-01T12:40:44+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เดรินคูยู + EP.2/2",
-        "คลิปที่มีคำว่า เดรินคูยู + PODCAST"
-      ]
+      "id": "1014680751104513_2244780032737782",
+      "at": "2026-12-02T22:07:16+07:00",
+      "target": "1014680751104513"
     }
   },
   "notified": [
@@ -19,10 +18,13 @@
   "errors": [],
   "log": [
     "2026-12-02T19:07:20+07:00 clip reminder sent",
-    "2026-12-02T20:37:18+07:00 clip reminder sent (late)"
+    "2026-12-02T20:37:18+07:00 clip reminder sent (late)",
+    "2026-12-02T22:07:16+07:00 clip is on the page",
+    "2026-12-02T22:07:16+07:00 commented on 1014680751104513"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 เดรินคูยู (ลงคลิปเอง)",
   "file": "queue/2026-12-02/2026-12-02-sleeper-ep2clip.json",
-  "updated": "2026-12-02T20:37:32+07:00"
+  "updated": "2026-12-02T22:07:37+07:00",
+  "clip_seen": true
 }
