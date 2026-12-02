@@ -10,14 +10,15 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-02T14:33:08+07:00 asked for the image"
+    "2026-12-02T14:33:08+07:00 asked for the image",
+    "2026-12-02T14:35:13+07:00 asked for the image"
   ],
   "page": "ghost",
   "title": "สารานุกรมเรื่อง โอคิคุ",
   "file": "queue/2026-12-03/2026-12-03-ghost-storyency.json",
-  "last_hash": "25c5759a6ec82ecf",
-  "request_msg": 48,
-  "request_at": "2026-12-02T14:33:08+07:00",
-  "request_hash": "3c2bc4d3cf",
-  "updated": "2026-12-02T14:34:10+07:00"
+  "last_hash": "a6961c97b8b5d41d",
+  "request_msg": 49,
+  "request_at": "2026-12-02T14:35:13+07:00",
+  "request_hash": "134954eacb",
+  "updated": "2026-12-02T14:35:46+07:00"
 }

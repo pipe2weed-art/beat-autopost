@@ -204,6 +204,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-02T14:34:10+07:00"
+    },
+    "49": {
+      "job": "2026-12-03-ghost-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-02T14:35:46+07:00"
     }
   },
   "keys": {
@@ -388,6 +394,13 @@
       "mode": "live",
       "at": "2026-12-02T14:34:10+07:00",
       "msg": 48
+    },
+    "e0b76cc875": {
+      "act": "skip",
+      "job": "2026-12-03-ghost-storyency",
+      "mode": "live",
+      "at": "2026-12-02T14:35:45+07:00",
+      "msg": 49
     }
   },
   "alerts": {},
