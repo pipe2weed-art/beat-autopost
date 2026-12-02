@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "2026-12-02-ghost-teaser",
+  "page": "ghost",
+  "post": true,
+  "publish_at": "2026-12-02T18:00:00+07:00",
+  "status": "ready",
+  "title": "ทีเซอร์ โอคิคุ: เสียงนับจานจากก้นบ่อ",
+  "message": "🏯 โอคิคุ: เสียงนับจานจากก้นบ่อ 🏯\nถ้าคืนนี้มีเสียงผู้หญิงนับจานลอยขึ้นมาจากก้นบ่อ… คุณจะกล้ารอฟังจนถึงใบที่เก้าไหม\n\n🌙 กลางปราสาทสีขาวแห่งเมืองฮิเมจิ ประเทศญี่ปุ่น มีบ่อน้ำหินเก่าบ่อหนึ่ง\nคนที่นั่นเรียกมันว่า “บ่อโอคิคุ”\n\n🍶 ตำนานเล่าว่า โอคิคุเป็นหญิงรับใช้สาวในปราสาท\nนางได้รับหน้าที่ดูแลจานลายแดงล้ำค่า 10 ใบ ที่เป็นสมบัติตกทอดของตระกูลเจ้านาย\nจานที่หายไปแม้แต่ใบเดียว… อาจต้องชดใช้ด้วยชีวิต\n\n🕯️ คืนหนึ่ง ขุนนางใหญ่ผู้หนึ่งแอบหยิบจานไปซ่อนไว้หนึ่งใบ\nแล้วลากโอคิคุมานับจานต่อหน้าทุกคน\nหนึ่งใบ… สองใบ… สามใบ…\nจนถึงใบที่เก้า… ไม่มีใบที่สิบ\n\n💧 คืนนั้น โอคิคุไม่ได้กลับออกมาจากลานบ่อน้ำเก่าอีกเลย\n\n👂 แต่หลังจากคืนนั้น คนในปราสาทเริ่มได้ยินเสียงผู้หญิงดังขึ้นมาจากก้นบ่อทุกคืน\nเสียงนับช้าๆ ทีละใบ… หนึ่งใบ… สองใบ…\nและเมื่อนับถึงใบที่เก้า เสียงนั้นก็…\n\n❓ คุณคิดว่าเกิดอะไรขึ้น เมื่อเสียงในบ่อนับมาถึงใบที่เก้าครับ\n\nรอติดตามชมคลิปเต็มได้ที่เพจ Ghost Beat เร็วๆ นี้ครับ 🕯️\n\n(เรื่องเล่าจากตำนานพื้นบ้าน)\n\n#GhostBeat #โอคิคุ #ผีญี่ปุ่น #ตำนานญี่ปุ่น #ปราสาทฮิเมจิ #เรื่องผี",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 4:5 Japanese horror movie poster, photorealistic, cinematic. Night inside the stone-walled grounds of a great white Japanese castle in the Edo period: in the foreground an old round stone well with a weathered wooden frame and a rope pulley, lit only by a single paper lantern standing on the ground beside it. Kneeling at the rim of the well is a young Japanese woman in her early 20s, slender build, very long loose straight black hair hanging forward so her face is completely hidden, wearing a plain white kimono; with pale hands she lays antique porcelain plates with red painted patterns in a neat row on the stones beside the well, nine plates, with one empty space at the end of the row. Thin cold mist drifts out of the black mouth of the well. Behind her, high above the dark stone walls, the white multi-tiered keep of the castle glows faintly in the moonlight through the mist. Cold blue-green moonlit color grade with a warm orange glow from the lantern, deep shadows, 8K, high detail. Large Thai title text at the top: 'โอคิคุ' in a weathered, cracked white brush-style font. Thai tagline at the bottom: 'เสียงนับจานจากก้นบ่อ' in a smaller clean white font. Thai text spelled exactly, with no extra vowel or tone marks. No gore, no blood, no visible face, no religious symbols, no watermarks, no credits, no logos, no other text. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกโปสเตอร์ มีชื่อเรื่องภาษาไทยบนภาพ เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "ฟัง PODCAST เรื่องเต็มได้ที่นี่ครับ 👇",
+      "link_to": [
+        "เสียงนับจาน",
+        "PODCAST"
+      ],
+      "after": "2026-12-03T19:00:00+07:00",
+      "fallback_text": "ฟัง PODCAST เรื่องเต็มได้บนเพจ Ghost Beat แล้วครับ"
+    }
+  ]
+}
