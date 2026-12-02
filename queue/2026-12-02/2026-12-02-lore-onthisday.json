@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2026-12-02-lore-onthisday",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-02T15:00:00+07:00",
+  "status": "ready",
+  "title": "วันนี้ในอดีต: ศึกเอาสเทอร์ลิทซ์ 1805",
+  "message": "⚔️ วันนี้ในอดีต 2 ธันวาคม 1805 ศึกเอาสเทอร์ลิทซ์\nแกล้งทำเป็นอ่อนแอ…จนศัตรูเดินเข้ากับดักเอง จะเป็นไปได้จริงหรือ?\n\n❄️ เมื่อ 221 ปีก่อน บนเนินเขาหนาวเหน็บแห่งโมราเวีย (สาธารณรัฐเช็กในปัจจุบัน) นโปเลียนนำทัพฝรั่งเศสราว 70,000 นาย เผชิญกองทัพผสมรัสเซีย–ออสเตรียเกือบ 90,000 นาย ศึกนี้ได้ฉายาว่า “ยุทธการสามจักรพรรดิ” เพราะซาร์อเล็กซานเดอร์ที่ 1 และจักรพรรดิฟรันซ์ที่ 1 ก็อยู่ในสมรภูมิด้วย\n\n🎯 นโปเลียนจงใจถอนทหารออกจากเนินปราทเซิน จุดสูงกลางสนามรบ ทำทีเหมือนกำลังจะถอย ฝ่ายพันธมิตรหลงกล ทุ่มกำลังเข้าตีปีกขวาของฝรั่งเศส จนแนวกลางของตัวเองบางลง\n\n🌫️ เช้าวันนั้นหมอกหนาปกคลุมหุบเขา ทหารของจอมพลซูลต์เคลื่อนพลอยู่ใต้ม่านหมอก ก่อนดวงอาทิตย์จะส่องทะลุลงมา ดาบปลายปืนนับพันวาวแสงขณะไต่เนินขึ้นไปยึดปราทเซิน กองทัพพันธมิตรถูกผ่าออกเป็นสองท่อน\n\n💥 เมื่อการรบจบลง ฝ่ายพันธมิตรสูญเสียกว่า 26,000 นาย ในจำนวนนี้ถูกจับเป็นเชลยราว 11,000–12,000 นาย ส่วนฝรั่งเศสสูญเสียราว 9,000 นาย ปลายเดือนเดียวกัน ออสเตรียต้องลงนามสนธิสัญญาเพรสบูร์ก และพันธมิตรครั้งที่สามก็พังทลาย\n\n🤔 ถ้าคุณเป็นแม่ทัพฝ่ายพันธมิตรในเช้าวันนั้น คุณจะเริ่มสงสัยอะไรในการถอยของนโปเลียนครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #วันนี้ในอดีต #นโปเลียน #ยุทธการเอาสเทอร์ลิทซ์ #สงครามนโปเลียน\n\n📚 แหล่งอ้างอิง:\n• Britannica — Battle of Austerlitz\n• World History Encyclopedia — Battle of Austerlitz\n• Wikipedia — Battle of Austerlitz",
+  "image": {
+    "mode": "upload",
+    "prompt": "8K photorealistic, gritty realism, cinematic low-key lighting, muted brown and desaturated steel-gray color grade with warm amber accents, thin atmospheric haze. A winter dawn on 2 December 1805 over the rolling snow-dusted hills of Moravia: thick white fog fills the valley, and long columns of early-19th-century line infantry in dark greatcoats and tall shakos climb a gentle slope in tight ranks, seen only as anonymous silhouettes from behind and from a distance. The first low sun breaks through the mist, catching thousands of fixed bayonets in thin golden glints; drifting cannon smoke on the ridge, frozen ponds glimmering pale in the valley below, bare winter trees. No identifiable real people, no portraits, no flags, no banners, no military insignia or emblems, no gore. Keep the top and bottom of the frame darker for text added later. No text, no letters, no labels anywhere in the image. No logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพไม่มีตัวหนังสือ บอทใส่ข้อความให้เอง",
+    "fit": "crop",
+    "card": {
+      "template": "lore_cover",
+      "label": "วันนี้ในอดีต",
+      "lines": [
+        "ศึกเอาสเทอร์ลิทซ์",
+        "2 ธ.ค. 1805"
+      ],
+      "highlight": [
+        "เอาสเทอร์ลิทซ์"
+      ]
+    }
+  },
+  "comments": [
+    {
+      "text": "📌 เกร็ดเพิ่ม: วันที่ 2 ธันวาคม 1805 ตรงกับวันครบรอบ 1 ปีพอดีที่นโปเลียนสวมมงกุฎเป็นจักรพรรดิ ทหารฝรั่งเศสจึงมองว่าเป็นลางดีของการรบครั้งนี้ ถ้าเป็นคุณ จะเชื่อเรื่องลางแบบนี้ไหมครับ?"
+    }
+  ]
+}
