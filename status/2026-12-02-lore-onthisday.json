@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-02-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-02T12:52:19+07:00",
+  "comments": {
+    "696e004c9401": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-02T12:52:19+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: ศึกเอาสเทอร์ลิทซ์ 1805",
+  "file": "queue/2026-12-02/2026-12-02-lore-onthisday.json",
+  "last_hash": "8cc262bac8bb976d",
+  "request_msg": 39,
+  "request_at": "2026-12-02T12:52:19+07:00",
+  "request_hash": "92422b3603",
+  "updated": "2026-12-02T12:52:36+07:00"
+}

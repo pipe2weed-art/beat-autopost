@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-02-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-02T12:52:19+07:00",
+  "comments": {
+    "976f53acbb9e": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-02T12:52:19+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามฉี่ใต้ต้นไม้ใหญ่",
+  "file": "queue/2026-12-02/2026-12-02-ghost-taboo.json",
+  "last_hash": "9edbe89d75175e80",
+  "request_msg": 38,
+  "request_at": "2026-12-02T12:52:19+07:00",
+  "request_hash": "aaf7f1939e",
+  "updated": "2026-12-02T12:52:35+07:00"
+}
