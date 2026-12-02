@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-03-ghost-podcastclip",
+  "state": "comments",
+  "created": "2026-12-02T14:33:08+07:00",
+  "comments": {
+    "28471122782f": {
+      "state": "pending",
+      "since": "2026-12-02T14:33:08+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า เสียงนับจาน + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คอมเมนต์ใต้คลิป PODCAST โอคิคุ (ลงคลิปเอง)",
+  "file": "queue/2026-12-03/2026-12-03-ghost-podcastclip.json",
+  "updated": "2026-12-02T14:33:44+07:00"
+}

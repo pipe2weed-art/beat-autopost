@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-02-ghost-teaser",
+  "state": "wait_image",
+  "created": "2026-12-02T14:33:08+07:00",
+  "comments": {
+    "7d745b2cbc32": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-02T14:33:08+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทีเซอร์ โอคิคุ: เสียงนับจานจากก้นบ่อ",
+  "file": "queue/2026-12-02/2026-12-02-ghost-teaser.json",
+  "last_hash": "2ef6a9f81e732175",
+  "request_msg": 47,
+  "request_at": "2026-12-02T14:33:08+07:00",
+  "request_hash": "db0d2b9896",
+  "updated": "2026-12-02T14:34:10+07:00"
+}
