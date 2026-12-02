@@ -282,6 +282,24 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-02T22:07:40+07:00"
+    },
+    "66": {
+      "job": "2026-12-01-sleeper-teaser",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T22:33:04+07:00"
+    },
+    "67": {
+      "job": "2026-12-02-sleeper-storyency",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T22:33:14+07:00"
+    },
+    "68": {
+      "job": "2026-12-02-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-02T22:33:20+07:00"
     }
   },
   "keys": {
