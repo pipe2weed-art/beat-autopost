@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2026-12-03-lore-onthisday",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-03T15:00:00+07:00",
+  "status": "ready",
+  "title": "วันนี้ในอดีต: ประชุมสุดยอดมอลตา 1989",
+  "message": "🕊️ วันนี้ในอดีต 3 ธันวาคม 1989 ประชุมสุดยอดมอลตา\nพายุกลางทะเล… คือฉากที่สองมหาอำนาจประกาศว่ายุคสงครามเย็นกำลังจบลง?\n\n🌊 เมื่อ 37 ปีก่อน ประธานาธิบดีจอร์จ บุช แห่งสหรัฐฯ และมิคาอิล กอร์บาชอฟ ผู้นำสหภาพโซเวียต นัดพบกันนอกชายฝั่งมอลตา กลางทะเลเมดิเตอร์เรเนียน ระหว่างวันที่ 2–3 ธันวาคม\n\n🧱 ตอนนั้นกำแพงเบอร์ลินเพิ่งเปิดเมื่อ 9 พฤศจิกายน ไม่ถึงหนึ่งเดือนก่อนหน้า ยุโรปตะวันออกกำลังเปลี่ยนแปลงแทบทุกวัน\n\n⛈️ แผนเดิมคือใช้เรือรบของทั้งสองฝ่ายที่ทอดสมออยู่ แต่พายุและคลื่นสูงทำให้ต้องยกเลิกบางรอบ แล้วย้ายการเจรจาไปบนเรือสำราญ “มักซิม กอร์กี” ของโซเวียต ที่จอดในอ่าวมาร์ซัชล็อก สื่อทั่วโลกตั้งฉายาว่า “ประชุมสุดยอดเมาคลื่น”\n\n🎙️ วันที่ 3 ธันวาคม ทั้งคู่แถลงข่าวร่วมกันบนเรือลำนั้น กอร์บาชอฟบอกว่าโลกกำลังก้าวออกจากยุคสงครามเย็นสู่ยุคใหม่ และยืนยันว่าโซเวียตจะไม่เป็นฝ่ายเริ่มสงครามกับสหรัฐฯ ส่วนบุชพูดถึงสันติภาพที่ยั่งยืนและความร่วมมือระหว่างตะวันออกกับตะวันตก\n\n📜 ที่มอลตาไม่มีการลงนามสนธิสัญญาใดเลย และนักประวัติศาสตร์ยังถกเถียงกันว่านี่คือวันจบสงครามเย็นจริงหรือไม่ แต่หลายคนมองว่ามันคือจุดเปลี่ยนที่ทำให้สองขั้วอำนาจหันหน้าเข้าหากัน\n\nถ้าคุณต้องเลือกวันเดียวให้เป็น “วันจบสงครามเย็น” คุณจะเลือกวันไหน เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #วันนี้ในอดีต #สงครามเย็น #ประชุมสุดยอดมอลตา #กำแพงเบอร์ลิน\n\n📚 แหล่งอ้างอิง:\n• Wikipedia — Malta Summit\n• History — Bush and Gorbachev suggest that the Cold War is coming to an end\n• The American Presidency Project — Remarks of the President and Soviet Chairman Gorbachev and a Question-and-Answer Session With Reporters in Malta\n• The Harvard Crimson — Bush, Gorbachev See Gains at Summit\n• Wilson Center — The Malta Summit and US-Soviet Relations",
+  "image": {
+    "mode": "upload",
+    "prompt": "8K photorealistic, gritty realism, cinematic low-key lighting, muted brown and desaturated steel-gray color grade with warm amber accents, thin atmospheric haze. A large white 1980s Soviet passenger cruise liner anchored in a rough Mediterranean harbour off Malta in December 1989, heavy storm clouds, wind-whipped waves crashing against its hull, warm amber light glowing from its portholes, the dark silhouettes of two distant warships at anchor on the horizon, a small motor launch struggling through the swell toward the liner, old limestone harbour walls and a stone watchtower on the shore, a few anonymous figures in dark overcoats as tiny silhouettes on the wet deck. No identifiable real people, no portraits, no flags, no military insignia or emblems, no extremist symbols, no gore. Keep the top and bottom of the frame darker for text added later. No text, no letters, no labels anywhere in the image. No logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพไม่มีตัวหนังสือ บอทใส่ข้อความให้เอง",
+    "fit": "crop",
+    "card": {
+      "template": "lore_cover",
+      "label": "วันนี้ในอดีต",
+      "lines": [
+        "ประชุมสุดยอดมอลตา",
+        "3 ธ.ค. 1989"
+      ],
+      "highlight": [
+        "มอลตา"
+      ]
+    }
+  },
+  "comments": [
+    {
+      "text": "📌 เกร็ดเพิ่ม: ก่อนแยกย้ายจากมอลตา ทั้งสองฝ่ายนัดประชุมสุดยอดครั้งต่อไปที่วอชิงตันในเดือนมิถุนายน 1990 และตั้งเป้าเจรจาลดอาวุธนิวเคลียร์พิสัยไกลกับลดกำลังทหารในยุโรป ใครว่าการประชุมครั้งไหนสำคัญที่สุดในช่วงท้ายสงครามเย็น เล่าให้ฟังหน่อยครับ"
+    }
+  ]
+}

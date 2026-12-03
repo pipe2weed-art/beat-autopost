@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "2026-12-03-lore-person",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-03T18:00:00+07:00",
+  "status": "ready",
+  "title": "บุคคลสำคัญ: กวนอู",
+  "message": "🎖️⚔️ กวนอู ขุนพลแห่งสามก๊ก ผู้กลายเป็นเทพเจ้าแห่งสงคราม\nขุนพลที่ตายเพราะแพ้ศึก… กลายเป็นเทพที่คนกราบไหว้มากว่า 1,800 ปีได้อย่างไร?\n\nลองจินตนาการดูสิครับ… ชายคนหนึ่งเสียทั้งเมืองและชีวิตในศึกสุดท้าย แต่ชื่อของเขากลับอยู่ในศาลเจ้านับพันแห่ง\n\n🧭 เกิด–เสียชีวิต\nไม่ทราบปีเกิดแน่ชัด บ้านเกิดอยู่ในมณฑลซานซีของจีนปัจจุบัน เสียชีวิตราวต้นปี ค.ศ. 220\n\n🎖️ บทบาท\nขุนพลคู่ใจของเล่าปี่ ในยุคปลายราชวงศ์ฮั่นที่แผ่นดินจีนแตกเป็นสามก๊ก\n\n⚔️ ผลงานที่ทำให้มีชื่อ\nปี ค.ศ. 200 ช่วงที่อยู่กับโจโฉ เขาสังหารงันเหลียง แม่ทัพของอ้วนเสี้ยว จนได้รับบรรดาศักดิ์ตอบแทน ปี ค.ศ. 219 เขาบุกเมืองฝานเฉิง น้ำหลากฤดูใบไม้ร่วงทำลายกองทัพฝ่ายโจโฉ และจับแม่ทัพฝ่ายตรงข้ามได้ แต่ระหว่างนั้นลิบองของซุนกวนยึดเกงจิ๋วจากด้านหลัง กวนอูถูกจับและถูกประหารพร้อมกวนเป๋งบุตรชาย\n\n💬 เรื่องเล่าที่คนจำ\nมีบันทึกเล่าว่าเขาเคยถูกลูกธนูอาบพิษที่แขน ต้องผ่าขูดถึงกระดูก แต่ยังนั่งกินดื่มพูดคุยตามปกติ ส่วนง้าวมังกรเขียวที่คนจดจำ มาจากวรรณกรรมสามก๊ก ไม่ใช่บันทึกประวัติศาสตร์\n\n🏛️ สิ่งที่ยังเหลือถึงวันนี้\nสมัยจักรพรรดิว่านลี่แห่งราชวงศ์หมิง เขาถูกยกเป็นเทพเจ้าแห่งสงคราม ทหารและพ่อค้านับถือเป็นเทพผู้คุ้มครอง และที่ลั่วหยางยังมีศาลเจ้ากวนหลิน ที่เชื่อกันว่าเป็นที่ฝังศีรษะของเขา\n\nถ้าคุณคือกวนอูในวันที่เกงจิ๋วแตก คุณจะยอมจำนนเพื่อรักษาชีวิต หรือยอมตายเพื่อความภักดี เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #บุคคลสำคัญ #กวนอู #สามก๊ก #ประวัติศาสตร์จีน\n\n📚 แหล่งอ้างอิง:\n• Wikipedia — Guan Yu\n• Britannica — Guandi\n• Live Science — Guan Yu: Biography of Revered Chinese Warrior\n• China Five Thousand Years — Guan Yu\n• ทรูปลูกปัญญา — ประวัติกวนอู",
+  "image": {
+    "mode": "upload",
+    "prompt": "[USER INPUT]\nSUBJECT: กวนอู (Guan Yu, died c. 220 CE)\nSUBJECT TYPE: PERSON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat hall of history — a dark brown museum-gallery wall under a soft spotlight, the figure shown only as a faceless silhouette seen from behind in accurate late Eastern Han dynasty general's attire (lamellar armour, long robe, cloak, topknot), with 3 iconic objects displayed like museum pieces: a long Chinese polearm with a curved blade on a wooden stand, an ancient Chinese bronze-and-iron helmet, and a rolled bamboo-slip scroll, brass museum-plaque style panels, muted brown and sepia grade with warm amber light\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'บุคคลสำคัญ'; the faceless hero silhouette large in the upper middle; panels stacked top to bottom around it, each with a small line icon and its Thai heading: เกิด–เสียชีวิต / บทบาท / ผลงานที่ทำให้มีชื่อ / ไทม์ไลน์ (a thin horizontal strip with 4 points) / สิ่งที่ยังเหลือถึงวันนี้; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: กวนอู\nEnglish name: G U A N   Y U\nSeries label: บุคคลสำคัญ\nPanel เกิด–เสียชีวิต:\n- ไม่ทราบปีเกิดแน่ชัด\n- เสียชีวิตราวต้นปี ค.ศ. 220\nPanel บทบาท:\n- ขุนพลคู่ใจของเล่าปี่\n- ยุคปลายราชวงศ์ฮั่น\nPanel ผลงานที่ทำให้มีชื่อ:\n- สังหารงันเหลียง ปี 200\n- บุกเมืองฝานเฉิง ปี 219\n- ภักดีจนวาระสุดท้าย\nPanel ไทม์ไลน์:\n- 200 สังหารงันเหลียง\n- 219 ศึกฝานเฉิง\n- 220 ถูกประหาร\n- ราชวงศ์หมิง ยกเป็นเทพ\nPanel สิ่งที่ยังเหลือถึงวันนี้:\n- เทพเจ้าแห่งสงคราม\n- ศาลเจ้านับพันแห่ง\n- ศาลเจ้ากวนหลิน ลั่วหยาง\nClosing line: แพ้ศึก แต่ชนะกาลเวลา\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits (the figure only as a faceless silhouette from behind); no flags, no roundels, no military insignia or emblems, no extremist symbols, no logos, no watermarks, no credits; no blood or gore; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout; no aged paper folder, no file stamps. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🎧 ใครชอบเรื่องขุนพลที่ภักดีจนวินาทีสุดท้ายแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่เลยครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 ใครชอบเรื่องขุนพลที่ภักดีจนวินาทีสุดท้ายแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดได้บนเพจ Lore Beat ครับ"
+    }
+  ]
+}
