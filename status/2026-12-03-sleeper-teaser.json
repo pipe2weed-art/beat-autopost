@@ -1,6 +1,6 @@
 {
   "id": "2026-12-03-sleeper-teaser",
-  "state": "scheduled",
+  "state": "live",
   "created": "2026-12-03T13:03:40+07:00",
   "comments": {
     "ef787f5501e7": {
@@ -12,7 +12,9 @@
   "log": [
     "2026-12-03T13:03:40+07:00 asked for the image",
     "2026-12-03T13:37:19+07:00 image from telegram msg 85",
-    "2026-12-03T13:37:19+07:00 scheduled for 2026-12-03T18:00:00+07:00"
+    "2026-12-03T13:37:19+07:00 scheduled for 2026-12-03T18:00:00+07:00",
+    "2026-12-03T18:07:19+07:00 live",
+    "2026-12-03T18:07:19+07:00 story posted 1688250309319998"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ ปริศนาเที่ยวบินที่ 19: ห้าลำที่ไม่เคยกลับฐาน",
@@ -21,7 +23,7 @@
   "request_msg": 83,
   "request_at": "2026-12-03T13:03:40+07:00",
   "request_hash": "8ea46612eb",
-  "updated": "2026-12-03T13:37:52+07:00",
+  "updated": "2026-12-03T18:07:41+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANVaxEHs8Eckw8cMz_9eMFL4Zv4YOwAAtkTaxvkNIlUYOMl9UzTjhkBAAMCAAN5AAM9BA",
     "msg": 85,
@@ -34,8 +36,13 @@
   "posted_at": "2026-12-03T13:37:19+07:00",
   "dry": false,
   "attempts": 0,
-  "link": "",
+  "link": "https://www.facebook.com/1629946329147687/posts/1632257398916580",
   "fb_page": "sleeper",
   "msg_norm": "🧭 ปริศนาเที่ยวบินที่ 19: ห้าลำที่ไม่เคยกลับฐาน 🧭 ถ้าเข็มทิศดับกลางทะเล… คุณจะเชื่อเครื่องมือ หรือเชื่อตาตัวเอง? ✈️ บ่ายวันที่ 5 ธันวาคม 1945 เครื่องบินทิ้งตอร์ปิโดอเวนเจอร์ 5 ลำ พร้อมคน 14 คน ขึ้นบินจากฐานบินนาวีฟอร์ตลอเดอร์เดล รัฐฟลอริดา… ภารกิจคือการฝึกบินธรรมดา บินเป็นรูปสามเหลี่ยมแล้ววนกลับฐาน 👨‍✈️ ผู้นำฝูงคือชาร์ลส์ เทย์เลอร์ ครูการบินที่ผ่านสมรภูมิแปซิฟิกมาแล้ว มีชั่วโมงบินราว 2,500 ชั่วโมง… แต่มีบันทึกว่า ก่อนขึ้นบินเขาขอไม่บินเที่ยวนี้ 📻 บ่ายสามโมงสี่สิบ วิทยุดังขึ้น “เข็มทิศผมเสียทั้งสองตัว” เขามั่นใจว่ากำลังบินอยู่เหนือหมู่เกาะฟลอริดาคีย์ส… ทั้งที่การสอบสวนพบว่าพวกเขาอยู่คนละทิศ 🌅 ครูการบินอีกคนเสนอจะบินไปช่วย คำตอบที่ได้ตามคำให้การคือ “ไม่ต้องตามผมมา”… แล้วพระอาทิตย์ก็เริ่มตกลงเหนือมหาสมุทร 💬 ถ้าคุณอยู่ในฝูงนั้นแล้วเข็มทิศดับกลางทะเล คุณจะใช้อะไรหาทางกลับบ้านครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #สามเหลี่ยมเบอร์มิวดา #Flight19 #ฝูงบินที่หายไป #หายสาบสูญ 📚 แหล่งอ้างอิง 1. Naval History and Heritage Command — H-057-4: The Disappearance of “Flight 19” and “Training 49” 2. National Archives (Prologue) — The Official Record and the Loss of Flight 19 3. Smithsonian Magazine — How the Disappearance of Flight 19 Fueled the Legend of the Bermuda Triangle 4. HISTORY — The Mysterious Disappearance of Flight 19 5. UPI — Lost Squadron remains lost 6. National Geographic — The mystery behind the Bermuda Triangle",
-  "preview_msg": 87
+  "preview_msg": 87,
+  "live_at": "2026-12-03T18:07:19+07:00",
+  "story": {
+    "id": "1688250309319998",
+    "at": "2026-12-03T18:07:19+07:00"
+  }
 }
