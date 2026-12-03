@@ -24,11 +24,12 @@
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST โอคิคุ (ลงคลิปเอง)",
   "file": "queue/2026-12-03/2026-12-03-ghost-podcastclip.json",
-  "updated": "2026-12-03T19:08:08+07:00",
+  "updated": "2026-12-03T23:09:53+07:00",
   "thumb": {
     "done": true,
     "video": "1007278168594211",
     "at": "2026-12-03T19:07:19+07:00"
   },
-  "clip_seen": true
+  "clip_seen": true,
+  "liked": []
 }

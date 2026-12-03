@@ -28,7 +28,7 @@
   "request_msg": 47,
   "request_at": "2026-12-02T14:33:08+07:00",
   "request_hash": "db0d2b9896",
-  "updated": "2026-12-03T19:07:38+07:00",
+  "updated": "2026-12-03T23:07:15+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMzaw_OEfDKkRe-i2XjKWp3pfYzWvwAAo0UaxvceIFUP3vgXLYvxqIBAAMCAAN5AAM9BA",
     "msg": 51,
@@ -49,5 +49,6 @@
   "story": {
     "id": "2400457850697095",
     "at": "2026-12-02T18:07:16+07:00"
-  }
+  },
+  "liked": []
 }
