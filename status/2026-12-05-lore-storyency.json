@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-05-lore-storyency",
+  "state": "wait_image",
+  "created": "2026-12-03T13:41:47+07:00",
+  "comments": {
+    "82c0f42d3b1d": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-03T13:41:47+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "สารานุกรมเรื่อง ยูเอสเอส แอริโซนา",
+  "file": "queue/2026-12-05/2026-12-05-lore-storyency.json",
+  "last_hash": "8541c6489c41492a",
+  "request_msg": 90,
+  "request_at": "2026-12-03T13:41:47+07:00",
+  "request_hash": "4597ecddb0",
+  "updated": "2026-12-03T13:42:25+07:00"
+}

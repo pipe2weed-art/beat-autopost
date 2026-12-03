@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-05-lore-podcastclip",
+  "state": "comments",
+  "created": "2026-12-03T13:41:47+07:00",
+  "comments": {
+    "b34a3e3d2d41": {
+      "state": "pending",
+      "since": "2026-12-03T13:41:47+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แอริโซนา + PODCAST",
+        "คลิปที่มีคำว่า แอริโซนา + EP.1/2"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "lore",
+  "title": "คอมเมนต์ใต้คลิป PODCAST แอริโซนา (ลงคลิปเอง)",
+  "file": "queue/2026-12-05/2026-12-05-lore-podcastclip.json",
+  "thumb": {},
+  "updated": "2026-12-03T13:42:24+07:00"
+}

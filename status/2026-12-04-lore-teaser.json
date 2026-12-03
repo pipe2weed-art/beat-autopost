@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-04-lore-teaser",
+  "state": "wait_image",
+  "created": "2026-12-03T13:41:47+07:00",
+  "comments": {
+    "12e3a141499a": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-03T13:41:47+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "ทีเซอร์ เพิร์ลฮาร์เบอร์ 1941: 9 นาทีสุดท้ายของแอริโซนา",
+  "file": "queue/2026-12-04/2026-12-04-lore-teaser.json",
+  "last_hash": "b41835b84899646c",
+  "request_msg": 89,
+  "request_at": "2026-12-03T13:41:47+07:00",
+  "request_hash": "7c980b86dc",
+  "updated": "2026-12-03T13:42:24+07:00"
+}

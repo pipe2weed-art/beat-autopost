@@ -390,6 +390,18 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-03T13:38:00+07:00"
+    },
+    "89": {
+      "job": "2026-12-04-lore-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-03T13:42:24+07:00"
+    },
+    "90": {
+      "job": "2026-12-05-lore-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-03T13:42:25+07:00"
     }
   },
   "keys": {
@@ -679,6 +691,20 @@
       "mode": "live",
       "at": "2026-12-03T13:37:58+07:00",
       "msg": 88
+    },
+    "e7210f5d37": {
+      "act": "skip",
+      "job": "2026-12-04-lore-teaser",
+      "mode": "live",
+      "at": "2026-12-03T13:42:24+07:00",
+      "msg": 89
+    },
+    "610bb3097d": {
+      "act": "skip",
+      "job": "2026-12-05-lore-storyency",
+      "mode": "live",
+      "at": "2026-12-03T13:42:24+07:00",
+      "msg": 90
     }
   },
   "alerts": {},
