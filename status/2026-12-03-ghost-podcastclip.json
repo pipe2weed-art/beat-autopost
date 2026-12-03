@@ -11,12 +11,16 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-03T17:37:16+07:00 clip reminder sent"
+  ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST โอคิคุ (ลงคลิปเอง)",
   "file": "queue/2026-12-03/2026-12-03-ghost-podcastclip.json",
-  "updated": "2026-12-03T02:23:37+07:00",
+  "updated": "2026-12-03T17:37:27+07:00",
   "thumb": {}
 }
