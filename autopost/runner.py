@@ -170,6 +170,7 @@ class Runner:
                 try:
                     self.step(job, st)
                     self.upgrade_fallbacks(job, st)
+                    self.like_comments(job, st)
                 except Exception as err:  # one broken job must not stop the others
                     traceback.print_exc()
                     self.crashed = True
@@ -1166,6 +1167,59 @@ class Runner:
             self.say(f"💬 เลิกรอคอมเมนต์ของ {self.title(job)} แล้ว (รอครบ {config.COMMENT_GIVE_UP_HOURS} ชม.)\n"
                      f"ยังไม่เจอ: {e('; '.join(need))}", job=job)
 
+    LINKISH = ("http", "www.", ".com", ".net", ".ly", "line.me", "@line", "t.me/")
+
+    def like_comments(self, job, st: dict) -> None:
+        """Like (👍) viewers' comments on our live posts and the owner's clips for the first couple of days, so
+        commenters feel seen. Skips our own comments and anything with a link (spam)."""
+        if config.DRY_RUN or config.EXAMPLES or st.get("dry") or st.get("likes_off"):
+            return
+        objs = []
+        if job.post and st.get("post_id") and st["state"] in ("live", "done") and job.publish_at:
+            if self.now - job.publish_at <= dt.timedelta(hours=config.LIKE_COMMENTS_HOURS):
+                objs.append(st["post_id"])
+        if not job.post and job.clip_at and self.now - job.clip_at <= dt.timedelta(hours=config.LIKE_COMMENTS_HOURS):
+            objs += sorted({cs.get("target") for cs in st["comments"].values() if cs.get("target")})
+        if not objs:
+            return
+        fb = self.fb(self.fb_page(st, job) if job.post else job.page)
+        liked = st.setdefault("liked", [])
+        for obj in objs:
+            try:
+                comments = fb.list_comments(obj)
+            except FBError:
+                continue
+            done = 0
+            for c in comments:
+                cid = str(c.get("id", ""))
+                msg = (c.get("message") or "").lower()
+                if (not cid or cid in liked or str((c.get("from") or {}).get("id", "")) == fb.page_id
+                        or any(x in msg for x in self.LINKISH)):
+                    continue
+                try:
+                    fb.like_comment(cid)
+                except FBError as err:
+                    if err.auth or "permission" in str(err).lower():
+                        st["likes_off"] = True
+                        self.alert_once("likes:" + job.page, f"👍 บอทกดถูกใจคอมเมนต์ใน {e(job.page_name)} ไม่ได้ "
+                                        f"(token ไม่มีสิทธิ์) ตอนนี้ปิดไว้ก่อน\n{e(err)}", hours=48)
+                        return
+                    continue
+                liked.append(cid)
+                done += 1
+                if done >= config.LIKE_PER_RUN:
+                    break
+        st["liked"] = liked[-500:]
+
+    def pin_hint(self, job, st: dict, text: str, target: str) -> None:
+        """Facebook has no API to pin a comment, so tell the owner, with a button straight to the post."""
+        if "facebook.com" not in text or not self.once(st, "pin:" + target):
+            return
+        url = st.get("link") if job.post else ""
+        url = url or f"https://www.facebook.com/{target}"
+        self.say(f"📌 ปักหมุดคอมเมนต์ที่มีลิงก์ใต้ {self.title(job)} ได้เลยครับ "
+                 f"(กดเปิดโพสต์ → แตะค้างที่คอมเมนต์ของเพจ → ปักหมุด)", buttons=[[("เปิดโพสต์", "url:" + url)]], job=job)
+
     def upgrade_fallbacks(self, job, st: dict) -> None:
         """A comment that went up with its fallback text (the clip was posted late) is edited into the
         real comment with the clip link once the clip shows up, for up to COMMENT_GIVE_UP_HOURS."""
@@ -1200,6 +1254,7 @@ class Runner:
             cs["upgraded_at"] = util.iso(self.now)
             self.log(st, "fallback comment edited to add the clip link")
             self.say(f"🔗 ใส่ลิงก์คลิปในคอมเมนต์ใต้ {self.title(job)} แล้ว\n{e(link)}", job=job)
+            self.pin_hint(job, st, text, cs.get("target") or "")
 
     def try_comment(self, job, st: dict, c: dict, cs: dict) -> None:
         if c["after"] and self.now < c["after"]:
@@ -1278,6 +1333,7 @@ class Runner:
         cs.pop("waiting", None)
         cs.pop("unsure", None)
         self.log(st, f"commented on {target}")
+        self.pin_hint(job, st, text, str(target))
         if c["on"] or config.DRY_RUN:  # clips posted by hand get a message; the rest shows in the summary
             where = f"\nใต้คลิป: {e(target_link)}" if target_link else ""
             self.say(f"💬 คอมเมนต์แล้ว · {e(job.page_name)} · {self.title(job)}{where}\n\n{e(util.short(text, 300))}",

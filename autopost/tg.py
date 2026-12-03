@@ -52,7 +52,9 @@ class TG:
     def _markup(buttons):
         if not buttons:
             return None
-        return json.dumps({"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in row] for row in buttons]})
+        def one(t, d):  # "url:https://..." makes a link button, anything else a callback button
+            return {"text": t, "url": d[4:]} if str(d).startswith("url:") else {"text": t, "callback_data": d}
+        return json.dumps({"inline_keyboard": [[one(t, d) for t, d in row] for row in buttons]})
 
     def send(self, text: str, buttons=None, reply_to=None) -> int | None:
         params = {"chat_id": self.chat, "text": util.cut16(text, MAX_TEXT), "parse_mode": "HTML",

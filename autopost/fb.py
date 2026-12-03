@@ -190,6 +190,14 @@ class FB:
             return {"post_id": str(p.get("id", "")), "scheduled_ts": None, "link": self._link(p.get("permalink_url"))}
         return None
 
+    def list_comments(self, object_id: str) -> list[dict]:
+        data = self._call("GET", f"{object_id}/comments",
+                          {"fields": "id,message,from", "limit": "100", "filter": "stream", "order": "reverse_chronological"})
+        return data.get("data", []) or []
+
+    def like_comment(self, comment_id: str) -> None:
+        self._call("POST", f"{comment_id}/likes", {})
+
     def find_comment(self, object_id: str, message: str) -> str | None:
         """The id of our own comment with this text under the object, if it is already there."""
         want = util.norm_text(message)

@@ -126,8 +126,11 @@ def make_fakes(fb, tg):
                 W["seq"] += 1
                 W["comments"].append({"on": obj, "text": params["message"], "id": f"c{W['seq']}"})
                 return {"id": f"c{W['seq']}"}
+            if method == "POST" and len(parts) == 2 and parts[1] == "likes":
+                W.setdefault("likes", []).append(parts[0])
+                return {"success": True}
             if method == "GET" and len(parts) == 2 and parts[1] == "comments":
-                return {"data": [{"id": c["id"], "message": c["text"], "from": {"id": self.page_id}}
+                return {"data": [{"id": c["id"], "message": c["text"], "from": {"id": c.get("from", self.page_id)}}
                                  for c in W["comments"] if c["on"] == parts[0]]}
             if method == "GET" and len(parts) == 2 and parts[1] == W["fail_edge"]:
                 raise FBError("Facebook ตอบว่า: permission (code 10)", 10)
@@ -189,7 +192,7 @@ def make_fakes(fb, tg):
                     assert len(params["caption"].encode("utf-16-le")) // 2 <= 1024
                 for row in (json.loads(params["reply_markup"])["inline_keyboard"] if params.get("reply_markup") else []):
                     for b in row:
-                        assert len(b["callback_data"].encode()) <= 64
+                        assert "url" in b or len(b["callback_data"].encode()) <= 64
                 return {"message_id": W["seq"]}
             if method == "getUpdates":
                 off = int(params.get("offset", 0))
@@ -1085,6 +1088,25 @@ def scenario_r7_clip_cover():
 
 
 SCENARIOS += [scenario_r7_clip_cover]
+
+
+def scenario_r8_like_comments():
+    s = Sim("viewers' comments get a like once; our own and link spam do not")
+    s.job(news_job(id="2026-11-29-sleeper-news"))
+    assert s.run("2026-11-29T10:00:00") == 0
+    assert s.run("2026-11-29T12:07:00") == 0
+    pid = s.status("2026-11-29-sleeper-news")["post_id"]
+    W["comments"] += [{"on": pid, "text": "น่ากลัวมากครับ", "id": "v1", "from": "999"},
+                      {"on": pid, "text": "ดูฟรี www.spam.example", "id": "v2", "from": "998"}]
+    assert s.run("2026-11-29T12:37:00") == 0
+    assert W.get("likes") == ["v1"], W.get("likes")
+    assert s.run("2026-11-29T13:07:00") == 0
+    assert W["likes"] == ["v1"]                          # never twice
+    assert s.run("2026-12-02T13:07:00") == 0
+    assert W["likes"] == ["v1"]                          # not after 48 hours
+
+
+SCENARIOS += [scenario_r8_like_comments]
 
 if __name__ == "__main__":
     only = sys.argv[1:]
