@@ -1,14 +1,14 @@
 {
   "id": "2026-12-03-ghost-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-02T14:33:08+07:00",
   "comments": {
     "28471122782f": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-02T14:33:08+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เสียงนับจาน + PODCAST"
-      ]
+      "id": "1007278168594211_1467926884771434",
+      "at": "2026-12-03T19:07:19+07:00",
+      "target": "1007278168594211"
     }
   },
   "notified": [
@@ -16,11 +16,19 @@
   ],
   "errors": [],
   "log": [
-    "2026-12-03T17:37:16+07:00 clip reminder sent"
+    "2026-12-03T17:37:16+07:00 clip reminder sent",
+    "2026-12-03T19:07:19+07:00 clip is on the page",
+    "2026-12-03T19:07:19+07:00 cover set on 1007278168594211",
+    "2026-12-03T19:07:19+07:00 commented on 1007278168594211"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST โอคิคุ (ลงคลิปเอง)",
   "file": "queue/2026-12-03/2026-12-03-ghost-podcastclip.json",
-  "updated": "2026-12-03T17:37:27+07:00",
-  "thumb": {}
+  "updated": "2026-12-03T19:08:08+07:00",
+  "thumb": {
+    "done": true,
+    "video": "1007278168594211",
+    "at": "2026-12-03T19:07:19+07:00"
+  },
+  "clip_seen": true
 }

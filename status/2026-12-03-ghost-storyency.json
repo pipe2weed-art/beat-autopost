@@ -1,10 +1,14 @@
 {
   "id": "2026-12-03-ghost-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-02T14:33:08+07:00",
   "comments": {
     "bfd18c5d25f5": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-03T19:07:19+07:00",
+      "id": "122132343333270316_1629439458359737",
+      "at": "2026-12-03T19:07:19+07:00",
+      "target": "958253017377035_122132343333270316"
     }
   },
   "notified": [],
@@ -15,7 +19,8 @@
     "2026-12-02T15:07:17+07:00 image from telegram msg 52",
     "2026-12-02T15:07:17+07:00 scheduled for 2026-12-03T15:00:00+07:00",
     "2026-12-03T15:07:16+07:00 live",
-    "2026-12-03T15:07:16+07:00 story posted 3253913088147382"
+    "2026-12-03T15:07:16+07:00 story posted 3253913088147382",
+    "2026-12-03T19:07:19+07:00 commented on 958253017377035_122132343333270316"
   ],
   "page": "ghost",
   "title": "สารานุกรมเรื่อง โอคิคุ",
@@ -24,7 +29,7 @@
   "request_msg": 49,
   "request_at": "2026-12-02T14:35:13+07:00",
   "request_hash": "134954eacb",
-  "updated": "2026-12-03T15:07:25+07:00",
+  "updated": "2026-12-03T19:07:43+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAM0aw_OgDvo0fIismkMDuoqjmMQYzsAAo8UaxvceIFUeJmoAAEuH8x8AQADAgADeQADPQQ",
     "msg": 52,

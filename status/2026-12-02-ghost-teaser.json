@@ -1,10 +1,14 @@
 {
   "id": "2026-12-02-ghost-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-02T14:33:08+07:00",
   "comments": {
     "7d745b2cbc32": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-03T19:07:19+07:00",
+      "id": "122132343045270316_2365358560972979",
+      "at": "2026-12-03T19:07:19+07:00",
+      "target": "958253017377035_122132343045270316"
     }
   },
   "notified": [],
@@ -14,7 +18,8 @@
     "2026-12-02T15:07:17+07:00 image from telegram msg 51",
     "2026-12-02T15:07:17+07:00 scheduled for 2026-12-02T18:00:00+07:00",
     "2026-12-02T18:07:16+07:00 live",
-    "2026-12-02T18:07:16+07:00 story posted 2400457850697095"
+    "2026-12-02T18:07:16+07:00 story posted 2400457850697095",
+    "2026-12-03T19:07:19+07:00 commented on 958253017377035_122132343045270316"
   ],
   "page": "ghost",
   "title": "ทีเซอร์ โอคิคุ: เสียงนับจานจากก้นบ่อ",
@@ -23,7 +28,7 @@
   "request_msg": 47,
   "request_at": "2026-12-02T14:33:08+07:00",
   "request_hash": "db0d2b9896",
-  "updated": "2026-12-02T18:07:23+07:00",
+  "updated": "2026-12-03T19:07:38+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMzaw_OEfDKkRe-i2XjKWp3pfYzWvwAAo0UaxvceIFUP3vgXLYvxqIBAAMCAAN5AAM9BA",
     "msg": 51,
