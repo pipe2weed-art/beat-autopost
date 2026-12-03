@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "2026-12-05-lore-storyency",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-05T15:00:00+07:00",
+  "status": "ready",
+  "title": "สารานุกรมเรื่อง ยูเอสเอส แอริโซนา",
+  "message": "⚓ ยูเอสเอส แอริโซนา: เรือรบที่คร่าชีวิตทหาร 1,177 นายใน 9 นาที ⚓\n85 ปีผ่านไป ทำไมเรือลำนี้ยังมีน้ำมันลอยขึ้นมาทุกวัน?\n\n🚢 ยูเอสเอส แอริโซนา คือเรือประจัญบานของกองทัพเรือสหรัฐฯ เข้าประจำการปี 1916 ยาว 185 เมตร ระวางขับน้ำ 31,400 ตัน ติดปืนใหญ่ 14 นิ้วถึง 12 กระบอก\n\n💥 เช้า 7 ธันวาคม 1941 เวลาแปดโมงหกนาที ระเบิดเจาะเกราะหนักราว 800 กิโลกรัมพุ่งลงข้างป้อมปืนหน้าเรือ คลังกระสุนส่วนหน้าปะทุจนหัวเรือแทบขาด\n\n⏱️ เรือจมลงสู่ก้นอ่าว จากคนบนเรือ 1,512 คน เสียชีวิต 1,177 คน ราวครึ่งหนึ่งของชาวอเมริกันที่เสียชีวิตในวันนั้น\n\n❓ ปริศนาที่ยังไม่มีคำตอบ: กองทัพเรือสหรัฐฯ ระบุว่าระเบิดดูเหมือนไม่ได้เจาะทะลุดาดฟ้าเกราะเหนือคลังกระสุน หลายคนชี้ไปที่ดินขับที่เก็บไว้นอกคลัง แต่นั่นยังเป็นเพียงข้อสันนิษฐาน\n\n🕯️ วันนี้ร่างทหารราว 900 นายยังอยู่ในเรือ ใต้อนุสรณ์สีขาวที่คร่อมตัวเรือ ส่วนน้ำมันราว 1.9 ล้านลิตรที่ค้างในเรือยังซึมขึ้นมาทุกวัน หลายคนเรียกมันว่า \"น้ำตาสีดำ\"\n\n💬 ถ้าได้ไปยืนบนอนุสรณ์แอริโซนาสักครั้ง คุณอยากบอกอะไรกับทหารที่ยังอยู่ข้างใต้?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #สงครามโลกครั้งที่2 #เพิร์ลฮาร์เบอร์ #สงครามแปซิฟิก #สารคดีสงคราม\n\n📚 แหล่งอ้างอิง\n1. Naval History and Heritage Command — USS Arizona (BB-39)\n2. Britannica — USS Arizona\n3. National Park Service — Remembering Pearl Harbor: Minute by Minute\n4. NIST — Preserving the Spirit of a Mighty Ship and the Environment Around It",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 4:5 military archive infographic, 1941 US Navy dossier style: aged manila folder on a dark wooden desk, a large photorealistic hero image of a 1916-built American battleship with caged tripod masts in the center, a faded harbor map with a red circle, brass compass and pinned black-and-white photo corners, warm desk-lamp light and thin haze. Big Thai title at the top on a weathered navy-blue banner: \"ยูเอสเอส แอริโซนา\". Five small panels around the ship, each with a short Thai heading and one Thai line exactly as written: panel 1 \"ประจำการ 1916\" / \"ยาว 185 เมตร หนัก 31,400 ตัน\"; panel 2 \"8:06 น.\" / \"ระเบิด 800 กก. ลงหัวเรือ\"; panel 3 \"9 นาที\" / \"คร่าชีวิตทหาร 1,177 นาย\"; panel 4 \"วันนี้\" / \"ร่างราว 900 นายยังอยู่ในเรือ\"; panel 5 \"น้ำตาสีดำ\" / \"น้ำมันยังซึมขึ้นมาทุกวัน\". A boxed note at the bottom with the heading \"❓ ปริศนาที่ยังไม่มีคำตอบ\" and one line: \"ทำไมระเบิดลูกเดียวจุดคลังกระสุนได้\". One red rubber stamp with the single word \"1941\". Thai text spelled exactly as given, clean and legible, no paragraphs, no other text, no watermarks, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิก มีตัวหนังสือไทยบนภาพ เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "อยากเห็นนาทีที่เรือแอริโซนาจมลงใน 9 นาที 🎬\n\nดูสารคดีเรื่องนี้ได้ในหน้าเพจ Lore Beat ครับ แล้วมาเล่าให้ฟังหน่อยว่าช็อตไหนทำให้คุณขนลุกที่สุด",
+      "after": "2026-12-05T19:00:00+07:00"
+    }
+  ]
+}
