@@ -324,6 +324,30 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-02T22:53:06+07:00"
+    },
+    "73": {
+      "job": "2026-12-03-sleeper-spacecard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-03T10:59:04+07:00"
+    },
+    "74": {
+      "job": "2026-12-03-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-03T10:59:05+07:00"
+    },
+    "75": {
+      "job": "2026-12-03-sleeper-ency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-03T10:59:05+07:00"
+    },
+    "76": {
+      "job": "2026-12-03-lore-person",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-03T10:59:06+07:00"
     }
   },
   "keys": {
@@ -536,6 +560,34 @@
       "mode": "live",
       "at": "2026-12-02T15:08:22+07:00",
       "msg": 55
+    },
+    "fb6fe3354b": {
+      "act": "cancel",
+      "job": "2026-12-03-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-03T10:59:02+07:00",
+      "msg": 73
+    },
+    "d779689e20": {
+      "act": "skip",
+      "job": "2026-12-03-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-03T10:59:04+07:00",
+      "msg": 74
+    },
+    "7f6fe0c118": {
+      "act": "skip",
+      "job": "2026-12-03-sleeper-ency",
+      "mode": "live",
+      "at": "2026-12-03T10:59:05+07:00",
+      "msg": 75
+    },
+    "2f1deca023": {
+      "act": "skip",
+      "job": "2026-12-03-lore-person",
+      "mode": "live",
+      "at": "2026-12-03T10:59:05+07:00",
+      "msg": 76
     }
   },
   "alerts": {},

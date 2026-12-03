@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-03-sleeper-ency",
+  "state": "wait_image",
+  "created": "2026-12-03T10:58:28+07:00",
+  "comments": {
+    "bf3df954d7f7": {
+      "state": "pending"
+    },
+    "66a426fc71c7": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-03T10:58:28+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรม: เหตุการณ์รอสเวลล์ 1947",
+  "file": "queue/2026-12-03/2026-12-03-sleeper-ency.json",
+  "last_hash": "6cfb317f80902ce7",
+  "request_msg": 75,
+  "request_at": "2026-12-03T10:58:28+07:00",
+  "request_hash": "da799b8ce3",
+  "updated": "2026-12-03T10:59:05+07:00"
+}

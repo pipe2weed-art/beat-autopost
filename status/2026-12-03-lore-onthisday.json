@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-03-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-03T10:58:28+07:00",
+  "comments": {
+    "914f5a6ceb9b": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-03T10:58:28+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: ประชุมสุดยอดมอลตา 1989",
+  "file": "queue/2026-12-03/2026-12-03-lore-onthisday.json",
+  "last_hash": "d7244671a30cf95b",
+  "request_msg": 74,
+  "request_at": "2026-12-03T10:58:28+07:00",
+  "request_hash": "0298b82f00",
+  "updated": "2026-12-03T10:59:05+07:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-03-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-03T10:58:28+07:00",
+  "comments": {
+    "9c4adf989369": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-03T10:58:28+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: กวนอู",
+  "file": "queue/2026-12-03/2026-12-03-lore-person.json",
+  "last_hash": "ea882299b7b07cd6",
+  "request_msg": 76,
+  "request_at": "2026-12-03T10:58:28+07:00",
+  "request_hash": "30d0c81722",
+  "updated": "2026-12-03T10:59:06+07:00"
+}
