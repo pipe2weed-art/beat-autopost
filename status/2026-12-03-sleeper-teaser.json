@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-03-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-03T13:03:40+07:00",
+  "comments": {
+    "ef787f5501e7": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-03T13:03:40+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ ปริศนาเที่ยวบินที่ 19: ห้าลำที่ไม่เคยกลับฐาน",
+  "file": "queue/2026-12-03/2026-12-03-sleeper-teaser.json",
+  "last_hash": "569a85c43b0ba15b",
+  "request_msg": 83,
+  "request_at": "2026-12-03T13:03:40+07:00",
+  "request_hash": "8ea46612eb",
+  "updated": "2026-12-03T13:04:03+07:00"
+}
