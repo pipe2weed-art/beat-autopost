@@ -498,6 +498,12 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-04T12:08:30+07:00"
+    },
+    "113": {
+      "job": "2026-12-04-lore-onthisday-repost",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T15:14:55+07:00"
     }
   },
   "keys": {
@@ -892,6 +898,13 @@
       "mode": "live",
       "at": "2026-12-04T12:08:28+07:00",
       "msg": 112
+    },
+    "296e432ae0": {
+      "act": "skip",
+      "job": "2026-12-04-lore-onthisday-repost",
+      "mode": "live",
+      "at": "2026-12-04T15:14:54+07:00",
+      "msg": 113
     }
   },
   "alerts": {},
