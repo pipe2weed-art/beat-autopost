@@ -19,7 +19,8 @@
     "2026-12-02T15:07:17+07:00 scheduled for 2026-12-02T18:00:00+07:00",
     "2026-12-02T18:07:16+07:00 live",
     "2026-12-02T18:07:16+07:00 story posted 2400457850697095",
-    "2026-12-03T19:07:19+07:00 commented on 958253017377035_122132343045270316"
+    "2026-12-03T19:07:19+07:00 commented on 958253017377035_122132343045270316",
+    "2026-12-04T15:37:14+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "ghost",
   "title": "ทีเซอร์ โอคิคุ: เสียงนับจานจากก้นบ่อ",
@@ -28,7 +29,7 @@
   "request_msg": 47,
   "request_at": "2026-12-02T14:33:08+07:00",
   "request_hash": "db0d2b9896",
-  "updated": "2026-12-03T23:07:15+07:00",
+  "updated": "2026-12-04T15:37:16+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMzaw_OEfDKkRe-i2XjKWp3pfYzWvwAAo0UaxvceIFUP3vgXLYvxqIBAAMCAAN5AAM9BA",
     "msg": 51,
@@ -50,5 +51,6 @@
     "id": "2400457850697095",
     "at": "2026-12-02T18:07:16+07:00"
   },
-  "liked": []
+  "liked": [],
+  "request_open": false
 }

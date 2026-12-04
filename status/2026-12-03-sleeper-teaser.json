@@ -14,7 +14,8 @@
     "2026-12-03T13:37:19+07:00 image from telegram msg 85",
     "2026-12-03T13:37:19+07:00 scheduled for 2026-12-03T18:00:00+07:00",
     "2026-12-03T18:07:19+07:00 live",
-    "2026-12-03T18:07:19+07:00 story posted 1688250309319998"
+    "2026-12-03T18:07:19+07:00 story posted 1688250309319998",
+    "2026-12-04T15:37:14+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ ปริศนาเที่ยวบินที่ 19: ห้าลำที่ไม่เคยกลับฐาน",
@@ -23,7 +24,7 @@
   "request_msg": 83,
   "request_at": "2026-12-03T13:03:40+07:00",
   "request_hash": "8ea46612eb",
-  "updated": "2026-12-03T23:09:49+07:00",
+  "updated": "2026-12-04T15:37:26+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANVaxEHs8Eckw8cMz_9eMFL4Zv4YOwAAtkTaxvkNIlUYOMl9UzTjhkBAAMCAAN5AAM9BA",
     "msg": 85,
@@ -45,5 +46,6 @@
     "id": "1688250309319998",
     "at": "2026-12-03T18:07:19+07:00"
   },
-  "liked": []
+  "liked": [],
+  "request_open": false
 }
