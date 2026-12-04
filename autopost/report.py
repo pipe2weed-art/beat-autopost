@@ -1,6 +1,8 @@
 """Weekly numbers per page: views, reactions, comments and shares of every post and clip of the last 7 days.
 Read-only. Whatever Facebook refuses to give (e.g. insights without the read_insights permission) shows as "-"."""
 import datetime as dt
+import json
+from pathlib import Path
 
 from . import util
 from .fb import FB, FBError
@@ -102,6 +104,51 @@ class Collector:
         return items
 
 
+KIND_TH = {"teaser": "ทีเซอร์", "storyency": "สารานุกรมเรื่อง", "podcastclip": "คลิป PODCAST", "ep1clip": "คลิป EP.1",
+           "ep2clip": "คลิป EP.2", "news": "ข่าว", "spacecard": "การ์ดอวกาศ", "ency": "สารานุกรม",
+           "onthisday": "วันนี้ในอดีต", "weapon": "แฟ้มอาวุธ", "person": "บุคคลสำคัญ", "taboo": "ข้อห้ามยามค่ำ",
+           "ghostfile": "ทำเนียบผี", "podcastpost": "โพสต์ PODCAST"}
+
+
+def tags_from_status(status_dir: Path) -> dict:
+    """Facebook object id -> {kind, angle} from the bot's own status files (posts and the clips it commented on)."""
+    out = {}
+    for f in Path(status_dir).rglob("*.json"):
+        try:
+            st = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        if not isinstance(st, dict):
+            continue
+        tag = {"kind": st.get("kind") or str(st.get("id", "")).rsplit("-", 1)[-1], "angle": st.get("angle") or ""}
+        ids = [st.get("post_id"), st.get("object_id")]
+        ids += [cs.get("target") for cs in (st.get("comments") or {}).values() if isinstance(cs, dict)]
+        for i in ids:
+            if i:
+                out[str(i)] = tag
+                out[str(i).split("_")[-1]] = tag
+    return out
+
+
+def label(items: list[dict], tags: dict) -> None:
+    for it in items:
+        tag = tags.get(it["id"]) or tags.get(it["id"].split("_")[-1]) or {}
+        it["kind_tag"] = tag.get("kind", "")
+        it["angle"] = tag.get("angle", "")
+
+
+def groups(items: list[dict], key: str) -> list[str]:
+    """Average views (or engagement when views are missing) per kind or per story style."""
+    by = {}
+    for it in items:
+        k = it.get(key)
+        if k:
+            by.setdefault(k, []).append(score(it))
+    rows = sorted(((sum(v) / len(v), k, len(v)) for k, v in by.items()), reverse=True)
+    names = KIND_TH if key == "kind_tag" else {}
+    return [f"• {names.get(k, k)} — เฉลี่ย {num(int(avg))} ({n} ชิ้น)" for avg, k, n in rows]
+
+
 def score(it: dict) -> float:
     if it.get("views") is not None:
         return it["views"]
@@ -127,6 +174,14 @@ def page_text(name: str, items: list[dict], since: dt.datetime, until: dt.dateti
     rows = []
     for n, it in enumerate(sorted(items, key=score, reverse=True)[:30], 1):
         icon = "🎬" if it["kind"] == "clip" else "📝"
-        rows.append(f"{n}. {icon} {e(it['title'])}\n    👁 {num(it['views'])} · ❤️ {num(it['reactions'])}"
+        what = " · ".join(x for x in (KIND_TH.get(it.get("kind_tag"), ""), it.get("angle", "")) if x)
+        rows.append(f"{n}. {icon} {e(it['title'])}" + (f" <i>[{e(what)}]</i>" if what else "") + f"\n    👁 {num(it['views'])} · ❤️ {num(it['reactions'])}"
                     f" · 💬 {num(it['comments'])}" + (f" · 🔁 {num(it['shares'])}" if it["shares"] is not None else ""))
-    return "\n".join(head + [""] + rows)
+    out = head + [""] + rows
+    unit = "ยอดคนเห็น/ดู" if views else "คะแนนรีแอค+คอมเมนต์+แชร์"
+    by_kind, by_angle = groups(items, "kind_tag"), groups(items, "angle")
+    if by_kind:
+        out += ["", f"📈 <b>แยกตามประเภทโพสต์</b> ({unit})"] + [e(r) for r in by_kind]
+    if by_angle:
+        out += ["", f"🧪 <b>แยกตามแนวเรื่อง</b> ({unit})"] + [e(r) for r in by_angle]
+    return "\n".join(out)

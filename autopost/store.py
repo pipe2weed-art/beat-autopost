@@ -52,6 +52,7 @@ class Job:
         raw_flag = str(data.get("status") or "ready").strip().lower()
         self.flag = FLAGS.get(raw_flag, raw_flag)
         self.title = str(data.get("title") or self.id)
+        self.angle = str(data.get("angle") or "").strip()   # the story's style, e.g. "ไทย · สมคบคิด" (weekly report groups by it)
         self.message = str(data.get("message") or "")
         base = self._time(data.get("_base_time"), None, "_base_time") if data.get("_base_time") else None
         self.publish_at = self._time(data.get("publish_at"), base, "publish_at")
@@ -120,7 +121,8 @@ class Job:
             except ValueError as err:
                 self._bad.append(f"comments ข้อ {i}: {err}")
         self.date_key = path.parent.name if DATE_DIR.fullmatch(path.parent.name) else ""
-        self.hash = util.content_hash(data)
+        # the style tag is only for the weekly report: changing it must never re-post or re-schedule anything
+        self.hash = util.content_hash({k: v for k, v in data.items() if k != "angle"})
 
     def _time(self, value, base, name):
         if value in (None, ""):

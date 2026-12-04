@@ -156,7 +156,9 @@ class Runner:
                 self.by_id[job.id] = job
                 st = load_status(job)
                 self.saved[job.id] = util.content_hash({"post": st})  # before the updates below, so they get saved
-                st.update(page=job.page, title=job.title, file=job.file)
+                st.update(page=job.page, title=job.title, file=job.file, kind=job.id.rsplit("-", 1)[-1])
+                if job.angle:
+                    st["angle"] = job.angle
                 if config.EXAMPLES:
                     st.setdefault("base_time", job.data.get("_base_time"))
                 self.st[job.id] = st
@@ -1464,6 +1466,7 @@ class Runner:
         until = self.now
         since = until - dt.timedelta(days=7)
         saved = {"made": util.iso(self.now), "since": util.iso(since), "pages": {}}
+        tags = report.tags_from_status(config.STATUS_DIR)
         reply_to = self.want_report if self.want_report is not True else None
         for page, name in config.PAGES.items():
             fb = self.fb(page)
@@ -1474,6 +1477,7 @@ class Runner:
             except FBError as err:
                 self.say(f"⚠️ ดึงยอดของ {e(name)} ไม่ได้: {e(err)}", reply_to=reply_to)
                 continue
+            report.label(items, tags)
             saved["pages"][page] = items
             self.say(report.page_text(name, items, since, until, e), reply_to=reply_to)
         out = config.STATE_DIR / "reports" / f"{self.now:%Y-%m-%d}.json"
