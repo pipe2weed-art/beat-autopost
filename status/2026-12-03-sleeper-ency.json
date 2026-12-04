@@ -36,7 +36,7 @@
   "request_msg": 75,
   "request_at": "2026-12-03T10:58:28+07:00",
   "request_hash": "da799b8ce3",
-  "updated": "2026-12-04T15:37:23+07:00",
+  "updated": "2026-12-05T04:53:59+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANOaxD9c0AZK8HIXead8p3aMn1Y50cAAq0TaxvkNIlUlBXS1UwBjjwBAAMCAAN5AAM9BA",
     "msg": 78,
@@ -55,5 +55,6 @@
   "preview_msg": 81,
   "live_at": "2026-12-03T15:07:16+07:00",
   "liked": [],
-  "request_open": false
+  "request_open": false,
+  "kind": "ency"
 }

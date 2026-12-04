@@ -28,7 +28,7 @@
   "request_msg": 40,
   "request_at": "2026-12-02T12:52:19+07:00",
   "request_hash": "163b224d38",
-  "updated": "2026-12-04T15:37:17+07:00",
+  "updated": "2026-12-05T04:53:53+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMyaw_NvgABKdI0nsCkn44nE1SADOEnAAKMFGsb3HiBVDvlgNZWrDPRAQADAgADeQADPQQ",
     "msg": 50,
@@ -47,5 +47,6 @@
   "preview_msg": 54,
   "live_at": "2026-12-02T18:07:16+07:00",
   "liked": [],
-  "request_open": false
+  "request_open": false,
+  "kind": "weapon"
 }

@@ -29,7 +29,7 @@
   "request_msg": 47,
   "request_at": "2026-12-02T14:33:08+07:00",
   "request_hash": "db0d2b9896",
-  "updated": "2026-12-04T15:37:16+07:00",
+  "updated": "2026-12-05T04:53:53+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMzaw_OEfDKkRe-i2XjKWp3pfYzWvwAAo0UaxvceIFUP3vgXLYvxqIBAAMCAAN5AAM9BA",
     "msg": 51,
@@ -52,5 +52,7 @@
     "at": "2026-12-02T18:07:16+07:00"
   },
   "liked": [],
-  "request_open": false
+  "request_open": false,
+  "kind": "teaser",
+  "angle": "ต่างประเทศ · ผีเอเชีย"
 }

@@ -24,7 +24,7 @@
   "request_msg": 89,
   "request_at": "2026-12-03T13:41:47+07:00",
   "request_hash": "7c980b86dc",
-  "updated": "2026-12-04T18:07:44+07:00",
+  "updated": "2026-12-05T04:54:00+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANcaxFVbr6G8NdLDW-XqKnNi4PimAoAAmYVaxvkNIlUQOZNH-BTQWUBAAMCAAN5AAM9BA",
     "msg": 92,
@@ -47,5 +47,7 @@
     "id": "977860875151527",
     "at": "2026-12-04T18:07:18+07:00"
   },
-  "liked": []
+  "liked": [],
+  "kind": "teaser",
+  "angle": "ต่างประเทศ · สงครามโลกเรื่องดัง"
 }

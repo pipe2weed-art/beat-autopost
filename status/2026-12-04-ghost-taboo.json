@@ -28,7 +28,7 @@
   "request_msg": 99,
   "request_at": "2026-12-04T10:57:36+07:00",
   "request_hash": "d60e81ecc3",
-  "updated": "2026-12-04T15:37:27+07:00",
+  "updated": "2026-12-05T04:54:00+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANraxJEsf02NBs6dMPgWbLEec1FRzcAArQRaxuj7pBUx_xIUaalMvABAAMCAAN5AAM9BA",
     "msg": 107,
@@ -47,5 +47,6 @@
   "preview_msg": 110,
   "live_at": "2026-12-04T15:07:16+07:00",
   "liked": [],
-  "request_open": false
+  "request_open": false,
+  "kind": "taboo"
 }

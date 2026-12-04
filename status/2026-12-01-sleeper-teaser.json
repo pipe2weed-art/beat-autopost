@@ -33,7 +33,7 @@
   "request_msg": 28,
   "request_at": "2026-12-01T12:39:21+07:00",
   "request_hash": "f40cf0ecfc",
-  "updated": "2026-12-04T15:37:14+07:00",
+  "updated": "2026-12-05T04:53:53+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAMgaw5ncbMaNCatuA8FdlogYuxJxngAAjQTaxvceHlU1y4hT3cBvZIBAAMCAAN5AAM9BA",
     "msg": 32,
@@ -55,5 +55,7 @@
     "id": "2674209296341218",
     "at": "2026-12-01T18:07:19+07:00"
   },
-  "request_open": false
+  "request_open": false,
+  "kind": "teaser",
+  "angle": "ต่างประเทศ · สถานที่ลึกลับ"
 }

@@ -28,7 +28,7 @@
   "request_msg": 74,
   "request_at": "2026-12-03T10:58:28+07:00",
   "request_hash": "0298b82f00",
-  "updated": "2026-12-04T15:37:21+07:00",
+  "updated": "2026-12-05T04:53:59+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANNaxD9InbVAAFWkKXSF1oSAhFUDKYYAAKsE2sb5DSJVALo_agKFOW9AQADAgADeQADPQQ",
     "msg": 77,
@@ -47,5 +47,6 @@
   "preview_msg": 80,
   "live_at": "2026-12-03T15:07:16+07:00",
   "liked": [],
-  "request_open": false
+  "request_open": false,
+  "kind": "onthisday"
 }
