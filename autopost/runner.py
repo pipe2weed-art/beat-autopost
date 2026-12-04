@@ -20,7 +20,8 @@ import hashlib
 import shutil
 import traceback
 
-from . import config, media, util
+from . import config, media, report, util
+import json
 from .fb import FB, FBError
 from .media import MediaError
 from .store import (FINAL_STATES, Runtime, fill_status, load_jobs, load_status, new_status, other_statuses,
@@ -62,6 +63,7 @@ class Runner:
         self.tg_broken = False
         self.crashed = False
         self.stop_tried = set()  # cancel already tried this run (do not hit Facebook twice in one run)
+        self.want_report = None  # reply-to message id when the owner asked for the report now
 
     # ------------------------------------------------------------------ helpers
     def fb(self, page: str) -> FB:
@@ -186,6 +188,7 @@ class Runner:
                     self.user_stop(st, req.get("act", "cancel"), req.get("reply_to"))
             self.orphans()
             self.daily_summary()
+            self.weekly_report()
         except Exception:
             traceback.print_exc()
             self.crashed = True
@@ -292,6 +295,8 @@ class Runner:
         low = text.lower()
         if low.startswith("/status") or text in ("สถานะ", "งาน"):
             self.say(self.overview(), reply_to=mid)
+        elif low.startswith("/report") or text.replace(" ", "") in ("รายงาน", "รายงานยอด", "ยอด"):
+            self.want_report = mid or True
         elif low.startswith("/pending") or text.replace(" ", "") in ("ค้างภาพ", "ค้าง", "ภาพค้าง", "ค้างส่งภาพ"):
             self.list_pending(mid)
         elif low.startswith("/start") or low.startswith("/help") or text == "วิธีใช้":
@@ -1447,6 +1452,36 @@ class Runner:
         if self.say("\n".join(out)):
             self.rt.data["summary_date"] = today
 
+    def weekly_report(self) -> None:
+        """Sunday night (or on request): views, reactions, comments, shares of last week's posts and clips."""
+        if config.EXAMPLES:
+            return
+        week = self.now.strftime("%G-W%V")
+        due = (self.now.weekday() == config.REPORT_WEEKDAY and self.now.hour >= config.REPORT_HOUR
+               and self.rt.data.get("report_week") != week)
+        if not due and not self.want_report:
+            return
+        until = self.now
+        since = until - dt.timedelta(days=7)
+        saved = {"made": util.iso(self.now), "since": util.iso(since), "pages": {}}
+        reply_to = self.want_report if self.want_report is not True else None
+        for page, name in config.PAGES.items():
+            fb = self.fb(page)
+            if not fb.ready:
+                continue
+            try:
+                items = report.Collector(fb).collect(since)
+            except FBError as err:
+                self.say(f"⚠️ ดึงยอดของ {e(name)} ไม่ได้: {e(err)}", reply_to=reply_to)
+                continue
+            saved["pages"][page] = items
+            self.say(report.page_text(name, items, since, until, e), reply_to=reply_to)
+        out = config.STATE_DIR / "reports" / f"{self.now:%Y-%m-%d}.json"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(saved, ensure_ascii=False, indent=1))
+        if due:
+            self.rt.data["report_week"] = week
+
     def missing_stories(self) -> list[str]:
         """Teaser days in the next few days that have no story teaser queued yet."""
         have = {(j.page, j.publish_at.date()) for j in self.jobs
@@ -1469,5 +1504,6 @@ HELP = """🤖 <b>Beat Autopost</b>
 • ภาพตัวอย่าง 📅 → กด 🗑 เพื่อยกเลิก หรือตอบกลับด้วยภาพใหม่เพื่อเปลี่ยนภาพ
 • ข้อความขอภาพที่ยังไม่ได้ส่งจะถูกปักหมุดไว้ด้านบน ส่งภาพแล้วจะย่อเหลือบรรทัดเดียว ✅
 • พิมพ์ ค้างภาพ (หรือ /pending) ดูโพสต์ที่ยังรอภาพ
+• พิมพ์ รายงาน (หรือ /report) ดูยอด 7 วันล่าสุดของทุกเพจ (ส่งให้เองทุกคืนวันอาทิตย์)
 • พิมพ์ /status ดูงานวันนี้และพรุ่งนี้
 ระบบเช็กทุก ~30 นาที ข้อความที่ส่งมาจะได้คำตอบในรอบถัดไป"""

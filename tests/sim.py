@@ -39,8 +39,8 @@ def modules(env: dict):
         if k.startswith(("FB_", "TELEGRAM_", "DRY_RUN", "TEST_EXAMPLES", "RESET_EXAMPLES", "AUTOPOST_")):
             del os.environ[k]
     os.environ.update(env)
-    from autopost import config, util, store, fb, tg, media, runner
-    for m in (config, util, store, fb, tg, media, runner):
+    from autopost import config, util, store, fb, tg, media, report, runner
+    for m in (config, util, store, fb, tg, media, report, runner):
         importlib.reload(m)
     return config, util, store, fb, tg, media, runner
 
@@ -139,9 +139,21 @@ def make_fakes(fb, tg):
                                  for k, v in W["posts"].items()
                                  if v["alive"] and v["page"] == parts[0] and v["ts"] and v["ts"] > now_ts
                                  and not (W["hide_scheduled_photos"] and v["photo"])]}
+            if method == "GET" and len(parts) == 2 and parts[1] == "insights":
+                if W.get("no_insights"):
+                    raise FBError("Facebook ตอบว่า: permission (code 10)", 10)
+                if params.get("metric") != "post_impressions_unique":
+                    raise FBError("Facebook ตอบว่า: invalid metric (code 100)", 100)
+                return {"data": [{"name": "post_impressions_unique", "values": [{"value": 100 + len(parts[0])}]}]}
+            if method == "GET" and len(parts) == 2 and parts[1] == "video_insights":
+                return {"data": [{"name": "blue_reels_play_count", "values": [{"value": 5000}]}]}
+            if method == "GET" and len(parts) == 1 and any(v["id"] == parts[0] for v in W["videos"]):
+                return {"id": parts[0], "reactions": {"summary": {"total_count": 7}}, "comments": {"summary": {"total_count": 2}}}
             if method == "GET" and len(parts) == 2 and parts[1] == "posts":
                 since = int(params.get("since") or 0)
-                return {"data": [{"id": k, "message": v["text"], "permalink_url": f"https://www.facebook.com/{k}"}
+                return {"data": [{"id": k, "message": v["text"], "permalink_url": f"https://www.facebook.com/{k}",
+                                  "reactions": {"summary": {"total_count": 3}}, "comments": {"summary": {"total_count": 1}},
+                                  "shares": {"count": 1}}
                                  for k, v in W["posts"].items()
                                  if v["alive"] and v["page"] == parts[0] and (not v["ts"] or v["ts"] <= now_ts)
                                  and (v["ts"] or v["created"]) >= since]}
@@ -1140,6 +1152,30 @@ def scenario_r9_pending_requests():
 
 
 SCENARIOS += [scenario_r9_pending_requests]
+
+
+def scenario_r10_weekly_report():
+    s = Sim("weekly report: Sunday 21:00 once, and on request; views fall back when insights are refused")
+    s.job(news_job(id="2026-11-29-sleeper-news"))
+    W["videos"].append({"id": "v77", "page": "111", "description": "Voynich EP.1/2 ต้นฉบับลึกลับ",
+                        "permalink_url": "/reel/77", "created_time": "2026-11-28T12:30:00+0000"})
+    assert s.run("2026-11-29T12:07:00") == 0          # 29 Nov 2026 is a Sunday, before 21:00
+    none(s.new_msgs(), "รายงานสัปดาห์")
+    assert s.run("2026-11-29T21:07:00") == 0
+    rep = find(s.new_msgs(), "รายงานสัปดาห์", "Sleeper Beat", "คลิป 1", "5,000")
+    lines = rep["text"].splitlines()
+    assert "Voynich" in lines[3] and "📝" in lines[5] and "👁 1" in lines[6], rep["text"]   # clip (5,000) above the post
+    assert list((s.dir / "state" / "reports").glob("*.json"))
+    assert s.run("2026-11-29T21:37:00") == 0
+    none(s.new_msgs(), "รายงานสัปดาห์")             # once a week
+    W["no_insights"] = True
+    s.text("รายงาน")
+    assert s.run("2026-11-30T09:07:00") == 0
+    rep = find(s.new_msgs(), "รายงานสัปดาห์", "Sleeper Beat")
+    assert "ยังดึงยอดคนเห็นไม่ได้" not in rep["text"] or "5,000" not in rep["text"]
+
+
+SCENARIOS += [scenario_r10_weekly_report]
 
 if __name__ == "__main__":
     only = sys.argv[1:]
