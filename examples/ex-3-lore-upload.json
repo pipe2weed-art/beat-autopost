@@ -11,7 +11,7 @@
     "mode": "upload",
     "tool": "chatgpt",
     "tool_note": "ขนาดแนวตั้ง 4:5",
-    "prompt": "ทดสอบ: ภาพถ่ายขาวดำเก่า ทหารราบสงครามโลกครั้งที่ 1 ในสนามเพลาะ หมอกควัน แสงยามเช้า แนวตั้ง 4:5 ไม่มีตัวหนังสือในภาพ",
+    "prompt": "Test: old black-and-white photo of World War I infantry in a trench, smoke and morning haze, vertical 4:5, no text anywhere in the image",
     "fit": "crop",
     "card": {
       "template": "lore_cover",

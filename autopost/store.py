@@ -159,6 +159,10 @@ class Job:
                 p.append(f"card.template ไม่รู้จัก: {self.template}")
             if self.template != "none" and not self.card["lines"]:
                 p.append("card.template มีการ์ด แต่ card.lines ว่าง")
+            if (self.template != "none" and self.mode == "upload"
+                    and (re.search(r"[\u0e00-\u0e7f]", self.prompt) or "thai text" in self.prompt.lower())):
+                p.append("มีการ์ดที่บอทใส่ตัวหนังสือเอง แต่ image.prompt ยังสั่งให้ AI ใส่ตัวหนังสือไทย "
+                         "(ภาพจะมีตัวหนังสือซ้อนกัน) ตัดส่วนข้อความออกจาก prompt")
             if self.template != "none" and self.mode == "none":
                 p.append("การ์ดต้องมีภาพ (image.mode เป็น none ไม่ได้)")
             if self.fit not in ("pad", "crop", "original"):
