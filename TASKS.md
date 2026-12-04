@@ -59,13 +59,13 @@ Never rename an id or move a job after it was pushed; to change a queued post, e
 | Page / post | time | image | card |
 |---|---|---|---|
 | Sleeper news (with a ✅ real image) | 12:00 | `photo_url` = the best ✅ image's direct file URL, `fit` `crop` | `news`: `label` = line 1 of the on-image headline (e.g. `ข่าวต่างประเทศ`), `lines` = lines 2-3, `highlight` = the key words, `corner` = `ภาพประกอบ` when the photo does not show the event itself, `footer` = `ภาพ: <credit>` |
-| Sleeper news (no ✅ image) | 12:00 | `upload`, `prompt` = the AI image prompt with every instruction about rendering text removed and `no text, no letters, no labels anywhere in the image` added | `news`, as above, `corner` = `ภาพจำลอง` |
+| Sleeper news (no ✅ image) | 12:00 | `upload`, `prompt` = the AI image prompt **as written, Thai headline included** (the owner prefers ChatGPT's big on-image text to the bot's card), `fit` `original` | `none` |
 | Sleeper space card (real agency image) | 12:00 | `photo_url`, `fit` `crop` | `space`: `label` = `ปริศนาอวกาศ`, `lines` = the on-image headline lines, `highlight` = key phrases, `footer` = `ภาพ: <credit>` |
-| Sleeper space card (no real image) | 12:00 | `upload`, AI card prompt with the text part removed and `no text…` added | `space`, as above, `corner` = `ภาพจำลอง` |
+| Sleeper space card (no real image) | 12:00 | `upload`, the AI card prompt **as written, Thai headline included**, `fit` `original` | `none` |
 | Sleeper alien/UAP encyclopedia | 15:00 | `upload`, `prompt` = the infographic prompt as written | `none`, `fit` `original` |
 | Lore วันนี้ในอดีต (usable real photo with a direct file URL) | 15:00 | `photo_url`, `fit` `crop` | `lore_cover`: `label` = `วันนี้ในอดีต`, `lines` = [short Thai title ≤ 20 chars, date line e.g. `7 เม.ย. 1945`], `highlight` = 1 key word of the title, `footer` = `ภาพ: <credit>` |
-| Lore วันนี้ในอดีต (no real photo) | 15:00 | `upload`, `prompt` = the AI cover prompt with the Thai-text part removed and `no text…` added (keep a darker top and bottom for the text) | `lore_cover`, as above, no footer |
-| Lore news | 12:00 | real photo → `photo_url`; otherwise `upload` as above | `lore_cover`: `label` = `ข่าวประวัติศาสตร์`, `lines` = [headline ≤ 20 chars] |
+| Lore วันนี้ในอดีต (no real photo) | 15:00 | `upload`, `prompt` = the AI cover prompt **as written, Thai text included** (owner's choice, 4 Dec 2026: ChatGPT's big textured title looks better than the bot's card), `fit` `original` | `none` |
+| Lore news | 12:00 | real photo → `photo_url` with the card; otherwise `upload` with the AI prompt as written and card `none` | `lore_cover`: `label` = `ข่าวประวัติศาสตร์`, `lines` = [headline ≤ 20 chars] |
 | Lore แฟ้มอาวุธ / บุคคลสำคัญ | 18:00 | `upload`, infographic prompt as written | `none`, `fit` `original` |
 | Ghost ข้อห้ามยามค่ำ | T (20:30 until 30 Nov 2026, then 15:00) | `upload`, cover prompt as written (its Thai text stays) | `none`, `fit` `original` |
 | Ghost ทำเนียบผี | 18:00 | `upload`, infographic prompt as written | `none`, `fit` `original` |
