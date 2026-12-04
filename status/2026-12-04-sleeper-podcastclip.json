@@ -7,7 +7,6 @@
       "state": "pending",
       "since": "2026-12-03T13:03:40+07:00",
       "waiting": [
-        "คลิปที่มีคำว่า เที่ยวบินที่ 19 + PODCAST",
         "คลิปที่มีคำว่า เที่ยวบินที่ 19 + EP.1/2"
       ]
     }
@@ -19,11 +18,18 @@
   "errors": [],
   "log": [
     "2026-12-04T17:37:20+07:00 clip reminder sent",
-    "2026-12-04T19:07:14+07:00 clip reminder sent (late)"
+    "2026-12-04T19:07:14+07:00 clip reminder sent (late)",
+    "2026-12-04T20:07:17+07:00 clip is on the page",
+    "2026-12-04T20:07:17+07:00 cover set on 2156471491908707"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST เที่ยวบินที่ 19 (ลงคลิปเอง)",
   "file": "queue/2026-12-04/2026-12-04-sleeper-podcastclip.json",
-  "thumb": {},
-  "updated": "2026-12-04T19:07:38+07:00"
+  "thumb": {
+    "done": true,
+    "video": "2156471491908707",
+    "at": "2026-12-04T20:07:17+07:00"
+  },
+  "updated": "2026-12-04T20:07:53+07:00",
+  "clip_seen": true
 }
