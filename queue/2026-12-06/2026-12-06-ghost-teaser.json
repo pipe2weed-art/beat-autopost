@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "2026-12-06-ghost-teaser",
+  "page": "ghost",
+  "post": true,
+  "publish_at": "2026-12-06T18:00:00+07:00",
+  "status": "ready",
+  "title": "ทีเซอร์ ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า",
+  "message": "🌲 ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า 🌲\nถ้าคืนนี้คุณต้องนอนกลางป่าลึก… คุณจะกล้าเหยียดเท้าออกนอกผ้าห่มไหม\n\n🔥 หน้าแล้งต้นปีหนึ่ง หนุ่มอีสานวัยสิบเก้าตามพรานเฒ่าเข้าป่าลึกเป็นครั้งแรก\nพวกเขาตั้งใจค้างกลางป่าสามคืน เพื่อตีผึ้งหลวงบนต้นไม้สูง\n\n🦶 คืนแรกข้างกองไฟ พรานเฒ่าเตือนเพียงข้อเดียว\n“นอนไขว้เท้าไว้… ห้ามเหยียดเท้าออกนอกผ้าห่ม”\nเพราะในป่านี้ มีผีขาเดียวที่ออกหากินตอนดึก… และมันชอบนิ้วโป้งเท้าของคนที่นอนหลับ\n\n😏 หนุ่มคนนั้นหัวเราะ ผีขาเดียวจะกระโดดตามคนทันได้อย่างไร\n\n🌑 แต่ดึกคืนนั้น มีเสียงของหนักตกลงบนใบไม้แห้ง… ทีละครั้ง… เว้นจังหวะเท่ากันทุกครั้ง\nเช้าวันรุ่งขึ้น ที่ขอบลานดินมีรอยเท้าเรียงเป็นแถวเดียว\nทุกรอย… เป็นเท้าข้างเดียวกัน\n\n🌲 และคืนที่สอง เขาตัดสินใจเหยียดเท้าออกไปเพื่อพิสูจน์…\n\n❓ ถ้าคุณต้องนอนกลางป่าลึกคืนนั้น คุณจะทำอะไรเป็นอย่างแรกเพื่อให้รอดถึงเช้าครับ\n\nรอติดตามชมคลิปเต็มได้ที่เพจ Ghost Beat เร็วๆ นี้ครับ\n\n(เรื่องเล่าจากตำนานพื้นบ้าน)\n\n#GhostBeat #ผีกองกอย #ผีไทย #ตำนานอีสาน #เรื่องผี #เรื่องเล่าป่าลึก",
+  "image": {
+    "mode": "upload",
+    "prompt": "Cinematic horror movie poster, vertical 4:5 composition. Deep dry-season forest in northeastern Thailand at night, giant dipterocarp tree trunks fading into thin fog. In the foreground, low camera angle at ground level: a dying campfire of glowing embers beside a woven reed sleeping mat, a young rural Thai man asleep under a thin cotton blanket, only his bare feet stretched out beyond the blanket toward the dark, toes catching the last ember light. At the edge of the firelight, half hidden in fog between the trees, a small hunched child-sized silhouette stands balanced on a single leg, its face lost in shadow except two faint ember-red reflections where the eyes should be. A trail of single one-footed prints pressed into the damp earth leads from the fog to the sleeper's feet. 8K photorealistic, gritty realism, cinematic low-key lighting, cold desaturated moonlit blue-green shadows with a single dim ember glow, anamorphic lens, thin haze, rim light on the fog, unsettling stillness. No blood, no gore, no corpses. Bold Thai title at the top: \"ผีกองกอย\". Smaller Thai tagline at the bottom: \"คืนที่ห้ามนอนเหยียดเท้า\". Clean, sharp Thai typography spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกโปสเตอร์ มีชื่อเรื่องภาษาไทยบนภาพ เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🕯️ เรื่องเต็ม “ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า” มาแล้วครับ คืนที่สองกลางป่าลึกเกิดอะไรขึ้นที่ปลายเท้าของหนุ่มคนนั้น ฟังได้ที่นี่ 👇",
+      "link_to": [
+        "กองกอย",
+        "PODCAST"
+      ],
+      "after": "2026-12-07T18:30:00+07:00",
+      "fallback_text": "PODCAST เรื่องเต็มลงแล้วครับ ฟังได้บนเพจ Ghost Beat ครับ"
+    }
+  ]
+}

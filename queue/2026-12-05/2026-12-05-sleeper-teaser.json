@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "2026-12-05-sleeper-teaser",
+  "page": "sleeper",
+  "post": true,
+  "publish_at": "2026-12-05T18:00:00+07:00",
+  "status": "ready",
+  "title": "ทีเซอร์ ปริศนาแมรี เซเลสต์: สิบชีวิตที่หายไปกลางทะเล",
+  "message": "🚢 ปริศนาแมรี เซเลสต์: สิบชีวิตที่หายไปกลางทะเล 🌊\nอาหารพอกินอีก 6 เดือน เรือยังลอยได้… แล้วทำไมคนทั้ง 10 ถึงหายไปจากเรือ?\n\n⚓ ธันวาคม 1872 กลางมหาสมุทรแอตแลนติก ระหว่างหมู่เกาะอาซอเรสกับโปรตุเกส ลูกเรือของเรือเดอี กราเทีย เห็นเรือใบลำหนึ่งแล่นส่ายไปมา ใบขาดวิ่น… ไม่มีใครยืนอยู่บนดาดฟ้า\n\n🔦 เมื่อปีนขึ้นไปดู ข้าวของทุกอย่างยังอยู่ครบ เสื้อผ้า หีบส่วนตัว และสินค้าแอลกอฮอล์ 1,701 ถังแทบไม่ถูกแตะต้อง… สิ่งที่หายไปคือเรือเล็กประจำลำ เอกสารเกือบทั้งหมดของเรือ และเครื่องมือเดินเรือของกัปตัน\n\n📝 ข้อความสุดท้ายบนกระดานชนวนบันทึกเดินเรือ เขียนไว้ 9 วันก่อนหน้า ตอนเรือผ่านเกาะซานตามาเรีย… หลังจากนั้น ไม่มีใครเขียนอะไรต่ออีกเลย\n\n🕳️ แล้วบนดาดฟ้า ฝาช่องเก็บของสองบานถูกเปิดอ้าทิ้งไว้…\n\n💬 ถ้าคุณเป็นคนที่ก้าวขึ้นเรือลำนี้ คุณคิดว่าอะไรทำให้คนทั้ง 10 ยอมทิ้งเรือที่ยังลอยได้ครับ?\n\n🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ\n\n#SleeperBeat #เรื่องลึกลับ #แมรีเซเลสต์ #เรือผี #ปริศนาทะเล #หายสาบสูญ\n\n📚 แหล่งอ้างอิง\n1. Royal Museums Greenwich — The mystery of the Mary Celeste\n2. Smithsonian Magazine — Abandoned Ship: The Mary Celeste\n3. Encyclopaedia Britannica — Mary Celeste\n4. HISTORY — What Happened to the Mary Celeste?",
+  "image": {
+    "mode": "upload",
+    "prompt": "Cinematic movie poster, vertical 4:5 composition. A lone two-masted 1870s wooden merchant brigantine drifts on heaving grey Atlantic swells, its square sails torn into strips and loose ropes trailing, not a single person on deck; one oil lantern swings from the rigging, and a break in the storm clouds drops a single shaft of cold light onto an open cargo hatch on the deck, a faint ember-orange glow rising from inside it. Low camera angle from the water so the empty ship towers over the frame, spray in the foreground. 8K photorealistic, gritty realism, low-key lighting, anamorphic lens flare, thin haze, rim light on the wet hull, deep navy and ember-orange palette, epic scale. Bold Thai title at the top: \"ปริศนาแมรี เซเลสต์\". Smaller Thai tagline at the bottom: \"สิบชีวิตที่หายไปกลางทะเล\". Clean, sharp Thai typography spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกโปสเตอร์ มีชื่อเรื่องภาษาไทยบนภาพ เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🎬 คลิปเต็ม ปริศนาแมรี เซเลสต์ มาแล้วครับ ฝาช่องเก็บของที่เปิดอ้าบนเรือลำนั้นบอกอะไรเรา ตามไปดูกันได้ที่นี่ 👇",
+      "link_to": [
+        "แมรี เซเลสต์",
+        "EP.1"
+      ],
+      "after": "2026-12-06T19:00:00+07:00",
+      "fallback_text": "คลิปเต็มลงแล้วครับ ดูได้บนเพจ Sleeper Beat ครับ"
+    }
+  ]
+}

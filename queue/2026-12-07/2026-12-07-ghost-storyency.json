@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "2026-12-07-ghost-storyency",
+  "page": "ghost",
+  "post": true,
+  "publish_at": "2026-12-07T15:00:00+07:00",
+  "status": "ready",
+  "title": "สารานุกรมเรื่อง ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า",
+  "message": "👻🦶 ผีกองกอย ผีป่าขาเดียวที่กระโดดเข้าหาคนที่นอนค้างในป่าตอนดึก… แล้วดูดเลือดจากนิ้วโป้งเท้า\nทำไมคนเฒ่าคนแก่ถึงสั่งให้นอนไขว้เท้าทุกครั้งที่ค้างในป่า?\n\n📜 ผีที่มีอยู่ในพจนานุกรม\nพจนานุกรมฉบับราชบัณฑิตยสถานอธิบายว่า กองกอยเป็นผีชนิดหนึ่ง เชื่อว่ามีตีนเดียว ไม่มีสะบ้าหัวเข่า จึงต้องเดินเขย่ง\n\n🌙 ออกหากินตอนดึก\nตามความเชื่อ มันจะออกมาดูดเลือดจากหัวแม่เท้าของคนที่นอนค้างคืนอยู่ในป่า\n\n🗣️ ชื่อมาจากเสียงร้อง\nเล่ากันว่ามันร้องเรียกชื่อตัวเองขณะกระโดดไปมา คนจึงเรียกมันตามเสียงนั้นว่า “กองกอย”\nบางถิ่นเรียกมันว่า “ผีโป่งค่าง”\n\n🐒 หน้าตาที่เล่าไม่ตรงกัน\nบางความเชื่อว่ามีปากเป็นท่อคล้ายแมลงวัน บางความเชื่อว่าหน้าคล้ายลิงหรือค่าง\nเรื่องเล่าส่วนใหญ่ตรงกันว่ามันหน้าตาน่าเกลียด และปีนต้นไม้ไม่ได้\n\n🦶 วิธีป้องกันของคนโบราณ\nคนเฒ่าคนแก่เชื่อว่า ถ้านอนไขว้เท้าหรือนอนให้เท้าชิดกัน จะช่วยป้องกันผีกองกอยได้\n\n👣 รอยเท้าปริศนาที่สุรินทร์\nปี 2567 มีข่าวพบรอยเท้าขวาข้างเดียว นิ้วเท้า 6 นิ้ว นิ้วโป้งแหลม ที่บันไดบ้านหลังหนึ่งในจังหวัดสุรินทร์\nผู้ติดตามบางส่วนเชื่อว่าเป็นรอยของผีกองกอย แต่เจ้าของบ้านเองก็ยังสรุปไม่ได้ว่าเกิดจากอะไร\n\n❓ ปริศนาที่ยังไม่มีคำตอบ\nผีที่มีขาเพียงข้างเดียว… รู้ได้อย่างไรว่าคืนนี้ใครนอนเหยียดเท้า\n\n📜 เรื่องเล่าจากความเชื่อพื้นบ้าน ที่คนรุ่นก่อนเล่าต่อกันมา\n\n💬 ถ้าคุณต้องนอนค้างกลางป่าลึกหนึ่งคืน คุณจะทำอะไรเพื่อให้ตัวเองหลับได้ครับ\n\n#GhostBeat #ผีกองกอย #ผีไทย #ตำนานอีสาน #สารานุกรมผี #เรื่องผี",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 4:5 infographic in an old Isan palm-leaf manuscript style: a bundle of long, narrow, aged palm-leaf pages tied with faded red cord, spread open on the dark teak floorboards of a rural northeastern Thai stilt house, lit by a single small oil lamp; faded ink drawings on the leaves of tall forest trees and a trail of single one-footed prints pressed into earth, a coil of rope and a wooden-sheathed machete at the edge, thin haze, cold desaturated moonlit blue-green shadows with a warm ember lamp glow, cinematic low-key light, 8K detail. No blood, no gore.\nBig Thai title at the top: \"ผีกองกอย\"\nSix palm-leaf panels, each with a bold Thai heading and one short Thai line under it, exactly:\n1. \"ขาเดียว\" — \"ไม่มีสะบ้าหัวเข่า เดินเขย่ง\"\n2. \"ออกตอนดึก\" — \"หาคนที่นอนค้างในป่า\"\n3. \"ชื่อจากเสียงร้อง\" — \"ร้องเรียกชื่อตัวเอง\"\n4. \"อีกชื่อหนึ่ง\" — \"ผีโป่งค่าง\"\n5. \"หน้าตา\" — \"บ้างว่าคล้ายลิงหรือค่าง\"\n6. \"วิธีป้องกัน\" — \"นอนไขว้เท้าไว้\"\nA highlighted box at the bottom: \"❓ ปริศนาที่ยังไม่มีคำตอบ\" with one line: \"รู้ได้ไงว่าใครไม่ไขว้เท้า?\"\nOne small round red seal mark on the corner of a leaf with no text on it.\nNo paragraphs, no other text, no English text, no watermarks, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🎧 อยากรู้ว่าหนุ่มที่ไม่ยอมไขว้เท้าเจออะไรกลางป่าลึก ฟัง PODCAST เรื่องเต็ม “ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า” ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "กองกอย",
+        "PODCAST"
+      ],
+      "after": "2026-12-07T18:30:00+07:00",
+      "fallback_text": "PODCAST เรื่องเต็มลงแล้วครับ ฟังได้บนเพจ Ghost Beat ครับ"
+    }
+  ]
+}
