@@ -199,6 +199,13 @@ def make_fakes(fb, tg):
                 return [u for u in W["updates"] if u["update_id"] >= off]
             if method in ("answerCallbackQuery", "editMessageReplyMarkup"):
                 return True
+            if method == "editMessageText":
+                W.setdefault("tg_edits", []).append((int(params["message_id"]), params["text"]))
+                return True
+            if method in ("pinChatMessage", "unpinChatMessage"):
+                pins = W.setdefault("pins", set())
+                (pins.add if method == "pinChatMessage" else pins.discard)(int(params["message_id"]))
+                return True
             raise AssertionError(f"unexpected telegram call {method}")
 
         def download(self, file_id):
@@ -1107,6 +1114,32 @@ def scenario_r8_like_comments():
 
 
 SCENARIOS += [scenario_r8_like_comments]
+
+
+def scenario_r9_pending_requests():
+    s = Sim("open image requests are pinned, answered ones shrink, ค้างภาพ lists the rest")
+    s.job(upload_job())
+    s.job(upload_job(id="d9-two", title="ทีเซอร์สอง", publish_at="2026-11-29T18:00:00+07:00"))
+    assert s.run("2026-11-29T08:40:00") == 0
+    r1 = find(s.new_msgs(), "ขอภาพ", "สารานุกรม Grey")
+    r2 = find(s.new_msgs(), "ขอภาพ", "ทีเซอร์สอง")
+    assert W["pins"] == {r1["id"], r2["id"]}, W["pins"]
+    s.reply_photo(r1["id"])
+    s.text("ค้างภาพ")
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert W["pins"] == {r2["id"]}
+    assert any(mid == r1["id"] and "ได้ภาพแล้ว" in t for mid, t in W["tg_edits"]), W["tg_edits"]
+    lst = [m for m in s.new_msgs() if "ทีเซอร์สอง" in m["text"] and str(m["reply_to"]) == str(r2["id"])]
+    assert lst and not [m for m in s.new_msgs() if m["text"].startswith("🎨") and "Grey" in m["text"]]
+    s.reply_photo(lst[0]["id"])                       # replying to the list line works too
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert not W["pins"] and s.status("d9-two")["image"]
+    s.text("/pending")
+    assert s.run("2026-11-29T10:10:00") == 0
+    find(s.new_msgs(), "ไม่มีโพสต์ที่ค้างส่งภาพ")
+
+
+SCENARIOS += [scenario_r9_pending_requests]
 
 if __name__ == "__main__":
     only = sys.argv[1:]

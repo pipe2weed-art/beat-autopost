@@ -169,6 +169,7 @@ class Runner:
                 st = self.st[job.id]
                 try:
                     self.step(job, st)
+                    self.tidy_request(job, st)
                     self.upgrade_fallbacks(job, st)
                     self.like_comments(job, st)
                 except Exception as err:  # one broken job must not stop the others
@@ -291,6 +292,8 @@ class Runner:
         low = text.lower()
         if low.startswith("/status") or text in ("สถานะ", "งาน"):
             self.say(self.overview(), reply_to=mid)
+        elif low.startswith("/pending") or text.replace(" ", "") in ("ค้างภาพ", "ค้าง", "ภาพค้าง", "ค้างส่งภาพ"):
+            self.list_pending(mid)
         elif low.startswith("/start") or low.startswith("/help") or text == "วิธีใช้":
             self.say(HELP, reply_to=mid)
 
@@ -700,10 +703,57 @@ class Runner:
             for i in range(0, len(job.prompt), chunk):
                 self.say(f"<pre>{e(job.prompt[i:i + chunk])}</pre>", reply_to=mid, job=job, kind="request")
         if mid:
+            old = st.get("request_msg")
+            if old and str(old) != str(mid) and st.get("request_open"):
+                self.close_request(job, st, "✏️ แก้ prompt แล้ว ใช้ข้อความขอภาพอันใหม่ด้านล่าง")
             st["request_msg"] = mid
+            st["request_open"] = True
+            self.tg.pin(mid)
             st["request_at"] = util.iso(self.now)
             st["request_hash"] = short_hash(job.prompt, job.tool, job.tool_note)
             self.log(st, "asked for the image")
+
+    def close_request(self, job, st: dict, note: str) -> None:
+        """Shrink an answered request to one line and unpin it, so only open requests stand out."""
+        mid = st.get("request_msg")
+        st["request_open"] = False
+        if not mid:
+            return
+        self.tg.edit(mid, f"{note} · {e(job.page_name)}\n{self.title(job)} ({util.th_time(job.publish_at)})")
+        self.tg.unpin(mid)
+        self.log(st, f"request closed: {note}")
+
+    def tidy_request(self, job, st: dict) -> None:
+        if "request_open" not in st and st.get("request_msg"):  # asked before this feature existed
+            recent = job.publish_at and self.now - job.publish_at < dt.timedelta(days=2)
+            st["request_open"] = bool(recent)
+            if recent and not st.get("image") and st["state"] in ("wait_image", "new"):
+                self.tg.pin(st["request_msg"])
+        if not st.get("request_open"):
+            return
+        state = st["state"]
+        if st.get("image"):
+            note = "✅ ได้ภาพแล้ว"
+        elif state in ("cancelled", "skipped", "moved", "missed", "live", "done"):
+            note = {"cancelled": "🗑 ยกเลิกแล้ว", "skipped": "⏭ ข้ามแล้ว", "moved": "↪️ ย้ายแล้ว",
+                    "missed": "❌ ไม่ได้ภาพทันเวลา"}.get(state, "✅ เรียบร้อย")
+        else:
+            return
+        self.close_request(job, st, note)
+
+    def list_pending(self, reply_to) -> None:
+        waiting = sorted((j for j in self.jobs if j.post and j.mode == "upload" and not self.st[j.id].get("image")
+                          and self.st[j.id]["state"] in ("wait_image", "ask_late") and self.st[j.id].get("request_msg")),
+                         key=lambda j: j.publish_at)
+        if not waiting:
+            self.say("✅ ไม่มีโพสต์ที่ค้างส่งภาพครับ", reply_to=reply_to)
+            return
+        self.say(f"📋 ค้างส่งภาพ {len(waiting)} โพสต์ ข้อความด้านล่างแต่ละอันอ้างถึงข้อความขอภาพของโพสต์นั้น\n"
+                 "แตะที่ข้อความที่อ้างถึงเพื่อดู prompt หรือกด <b>ตอบกลับ</b> ข้อความด้านล่างแล้วแนบภาพได้เลย",
+                 reply_to=reply_to)
+        for j in waiting:
+            self.say(f"🎨 {e(j.page_name)} · {util.th_time(j.publish_at)}\n{self.title(j)}",
+                     reply_to=self.st[j.id]["request_msg"], job=j, kind="request")
 
     # ---------------- going to Facebook
     def go(self, job, st: dict, replacing=False) -> None:
@@ -1417,5 +1467,7 @@ class Runner:
 HELP = """🤖 <b>Beat Autopost</b>
 • ข้อความ 🎨 ขอภาพ → ทำภาพ แล้วกด <b>ตอบกลับ (Reply)</b> ข้อความนั้นพร้อมแนบภาพ
 • ภาพตัวอย่าง 📅 → กด 🗑 เพื่อยกเลิก หรือตอบกลับด้วยภาพใหม่เพื่อเปลี่ยนภาพ
+• ข้อความขอภาพที่ยังไม่ได้ส่งจะถูกปักหมุดไว้ด้านบน ส่งภาพแล้วจะย่อเหลือบรรทัดเดียว ✅
+• พิมพ์ ค้างภาพ (หรือ /pending) ดูโพสต์ที่ยังรอภาพ
 • พิมพ์ /status ดูงานวันนี้และพรุ่งนี้
 ระบบเช็กทุก ~30 นาที ข้อความที่ส่งมาจะได้คำตอบในรอบถัดไป"""

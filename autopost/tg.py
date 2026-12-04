@@ -115,6 +115,30 @@ class TG:
         except TGError:
             pass
 
+    def edit(self, msg_id, text: str) -> bool:
+        """Rewrite one of our messages (its buttons go away). False when Telegram refuses."""
+        params = {"chat_id": self.chat, "message_id": str(msg_id), "text": util.cut16(text, MAX_TEXT),
+                  "parse_mode": "HTML", "disable_web_page_preview": "true"}
+        try:
+            self._call("editMessageText", params)
+            return True
+        except TGError:
+            return False
+
+    def pin(self, msg_id) -> bool:
+        try:
+            self._call("pinChatMessage", {"chat_id": self.chat, "message_id": str(msg_id),
+                                          "disable_notification": "true"})
+            return True
+        except TGError:
+            return False
+
+    def unpin(self, msg_id) -> None:
+        try:
+            self._call("unpinChatMessage", {"chat_id": self.chat, "message_id": str(msg_id)})
+        except TGError:
+            pass
+
     def clear_buttons(self, msg_id) -> None:
         try:
             self._call("editMessageReplyMarkup", {"chat_id": self.chat, "message_id": str(msg_id),
