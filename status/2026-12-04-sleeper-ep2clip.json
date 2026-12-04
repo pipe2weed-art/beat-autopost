@@ -1,28 +1,38 @@
 {
   "id": "2026-12-04-sleeper-ep2clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-03T13:03:40+07:00",
   "comments": {
     "5de95c0563b7": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-03T13:03:40+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เที่ยวบินที่ 19 + EP.2/2"
-      ]
+      "id": "1685093440012976_2954733334877410",
+      "at": "2026-12-04T21:07:22+07:00",
+      "target": "1685093440012976"
     }
   },
   "notified": [
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1685093440012976"
   ],
   "errors": [],
   "log": [
     "2026-12-04T19:07:14+07:00 clip reminder sent",
-    "2026-12-04T20:37:25+07:00 clip reminder sent (late)"
+    "2026-12-04T20:37:25+07:00 clip reminder sent (late)",
+    "2026-12-04T21:07:22+07:00 clip is on the page",
+    "2026-12-04T21:07:22+07:00 cover set on 1685093440012976",
+    "2026-12-04T21:07:22+07:00 commented on 1685093440012976"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 เที่ยวบินที่ 19 (ลงคลิปเอง)",
   "file": "queue/2026-12-04/2026-12-04-sleeper-ep2clip.json",
-  "thumb": {},
-  "updated": "2026-12-04T20:38:22+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1685093440012976",
+    "at": "2026-12-04T21:07:22+07:00"
+  },
+  "updated": "2026-12-04T21:08:09+07:00",
+  "clip_seen": true,
+  "liked": []
 }
