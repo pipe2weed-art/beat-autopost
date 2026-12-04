@@ -88,6 +88,14 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
 - Two links in one comment (e.g. the comment under EP.2: back to EP.1, then on to the PODCAST): put `{link2}` where the
   first link goes and `{link}` (or nothing, = at the end) for the second, with `"link_to_2": [<story word>, "EP.1"]`
   next to `"link_to": [<story word>, "PODCAST"]`. Both links must be found, otherwise `fallback_text` is used.
+- Story clip links (owner's choice, 5 Dec 2026) — every story comment that points to another clip carries its link:
+  - under the story encyclopedia: two links, EP.1 (`{link2}`, `link_to_2` [word, "EP.1"]) then PODCAST (`{link}`),
+    `after` = the EP.1 clip_at; PODCAST-only stories: the PODCAST link only.
+  - under the PODCAST clip: link to EP.1 (`link_to` [word, "EP.1"], `after` = the EP.1 clip_at); PODCAST-only stories:
+    link to the story encyclopedia post (`link_to` ["job:<storyency id>"]).
+  - under EP.1: link to EP.2 (`link_to` [word, "EP.2/2"], `after` = the EP.2 clip_at; no `wait_for` needed).
+  - under EP.2: EP.1 then PODCAST, as below.
+  Each one's text ends with "… ได้ที่นี่ 👇" and has a `fallback_text` without 👇.
 - A story made as PODCAST only, or "the latest PODCAST": `link_to` = [<a word of its title>, "PODCAST"] or just ["PODCAST"],
   with a `fallback_text`.
 - Official footage comment (Sleeper): `{"text": "<comment ending with 👇>", "link": "<the official page URL>"}`.
