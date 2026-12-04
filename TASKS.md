@@ -44,6 +44,9 @@ Never rename an id or move a job after it was pushed; to change a queued post, e
 }
 ```
 
+- `angle` (story jobs only: teaser, storyency, podcastpost, podcastclip, ep1clip, ep2clip): the story's style exactly as
+  the "แนว:" line of its entry in คลังสารคดี, e.g. `"angle": "ไทย · สมคบคิด"`. The weekly report groups views by it, so
+  every job of one story carries the same text. Changing it never re-posts anything.
 - `page`: `sleeper`, `lore` or `ghost`. `title`: short Thai title for the owner (Telegram), not posted.
 - `message`: copy the post text exactly as written in its code block (emoji, blank lines, hashtags, the 📚 list, the
   📷 credit line when a real photo is used). JSON-escape it (`\n` for new lines, `\"` never needed because posts use “ ”).
