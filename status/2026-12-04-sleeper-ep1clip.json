@@ -12,12 +12,16 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-04T18:37:26+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 เที่ยวบินที่ 19 (ลงคลิปเอง)",
   "file": "queue/2026-12-04/2026-12-04-sleeper-ep1clip.json",
   "thumb": {},
-  "updated": "2026-12-03T13:04:03+07:00"
+  "updated": "2026-12-04T18:37:44+07:00"
 }
