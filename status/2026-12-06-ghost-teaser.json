@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-06-ghost-teaser",
+  "state": "wait_image",
+  "created": "2026-12-04T10:57:36+07:00",
+  "comments": {
+    "ed2b21af0cbc": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-04T10:57:36+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทีเซอร์ ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า",
+  "file": "queue/2026-12-06/2026-12-06-ghost-teaser.json",
+  "last_hash": "8ec95c9f155c0585",
+  "request_msg": 104,
+  "request_at": "2026-12-04T10:57:36+07:00",
+  "request_hash": "8145b7b725",
+  "updated": "2026-12-04T10:58:21+07:00"
+}

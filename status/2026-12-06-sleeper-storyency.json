@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-06-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-04T10:57:36+07:00",
+  "comments": {
+    "40919d62c48d": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-04T10:57:36+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง ปริศนาแมรี เซเลสต์: สิบชีวิตที่หายไปกลางทะเล",
+  "file": "queue/2026-12-06/2026-12-06-sleeper-storyency.json",
+  "last_hash": "ec179bdd0b4edd1b",
+  "request_msg": 103,
+  "request_at": "2026-12-04T10:57:36+07:00",
+  "request_hash": "c54e1a5ed2",
+  "updated": "2026-12-04T10:58:20+07:00"
+}

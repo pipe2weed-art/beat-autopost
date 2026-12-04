@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-ghost-storyency",
+  "state": "wait_image",
+  "created": "2026-12-04T10:57:36+07:00",
+  "comments": {
+    "83479c02ec43": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-04T10:57:36+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "สารานุกรมเรื่อง ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า",
+  "file": "queue/2026-12-07/2026-12-07-ghost-storyency.json",
+  "last_hash": "319db1c83e27a35d",
+  "request_msg": 105,
+  "request_at": "2026-12-04T10:57:36+07:00",
+  "request_hash": "0fc8d39bd7",
+  "updated": "2026-12-04T10:58:21+07:00"
+}

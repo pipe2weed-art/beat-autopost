@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-07-ghost-podcastclip",
+  "state": "comments",
+  "created": "2026-12-04T10:57:36+07:00",
+  "comments": {
+    "f7daf8cc034e": {
+      "state": "pending",
+      "since": "2026-12-04T10:57:36+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า กองกอย + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คอมเมนต์ใต้คลิป PODCAST กองกอย (ลงคลิปเอง)",
+  "file": "queue/2026-12-07/2026-12-07-ghost-podcastclip.json",
+  "thumb": {},
+  "updated": "2026-12-04T10:58:17+07:00"
+}

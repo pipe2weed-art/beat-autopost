@@ -432,6 +432,48 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-03T19:08:55+07:00"
+    },
+    "99": {
+      "job": "2026-12-04-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T10:58:18+07:00"
+    },
+    "100": {
+      "job": "2026-12-04-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T10:58:19+07:00"
+    },
+    "101": {
+      "job": "2026-12-04-ghost-ghostfile",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T10:58:19+07:00"
+    },
+    "102": {
+      "job": "2026-12-05-sleeper-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T10:58:20+07:00"
+    },
+    "103": {
+      "job": "2026-12-06-sleeper-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T10:58:20+07:00"
+    },
+    "104": {
+      "job": "2026-12-06-ghost-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T10:58:21+07:00"
+    },
+    "105": {
+      "job": "2026-12-07-ghost-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T10:58:21+07:00"
     }
   },
   "keys": {
@@ -749,6 +791,55 @@
       "mode": "live",
       "at": "2026-12-03T19:08:52+07:00",
       "msg": 97
+    },
+    "78ad9a0fa0": {
+      "act": "skip",
+      "job": "2026-12-04-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-04T10:58:17+07:00",
+      "msg": 99
+    },
+    "6869000b9a": {
+      "act": "skip",
+      "job": "2026-12-04-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-04T10:58:18+07:00",
+      "msg": 100
+    },
+    "40938e85f2": {
+      "act": "skip",
+      "job": "2026-12-04-ghost-ghostfile",
+      "mode": "live",
+      "at": "2026-12-04T10:58:19+07:00",
+      "msg": 101
+    },
+    "a1f840b3d1": {
+      "act": "skip",
+      "job": "2026-12-05-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-04T10:58:19+07:00",
+      "msg": 102
+    },
+    "fa9cfd03d7": {
+      "act": "skip",
+      "job": "2026-12-06-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-04T10:58:20+07:00",
+      "msg": 103
+    },
+    "a4a5172866": {
+      "act": "skip",
+      "job": "2026-12-06-ghost-teaser",
+      "mode": "live",
+      "at": "2026-12-04T10:58:20+07:00",
+      "msg": 104
+    },
+    "99ebe99ec7": {
+      "act": "skip",
+      "job": "2026-12-07-ghost-storyency",
+      "mode": "live",
+      "at": "2026-12-04T10:58:21+07:00",
+      "msg": 105
     }
   },
   "alerts": {},
