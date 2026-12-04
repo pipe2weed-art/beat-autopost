@@ -474,6 +474,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-04T10:58:21+07:00"
+    },
+    "106": {
+      "job": "2026-12-04-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-04T10:59:22+07:00"
     }
   },
   "keys": {
@@ -840,6 +846,13 @@
       "mode": "live",
       "at": "2026-12-04T10:58:21+07:00",
       "msg": 105
+    },
+    "ef7f87f0c3": {
+      "act": "skip",
+      "job": "2026-12-04-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-04T10:59:21+07:00",
+      "msg": 106
     }
   },
   "alerts": {},
