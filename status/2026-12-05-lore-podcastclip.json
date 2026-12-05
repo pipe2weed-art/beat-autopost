@@ -15,14 +15,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-05T17:37:15+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST แอริโซนา (ลงคลิปเอง)",
   "file": "queue/2026-12-05/2026-12-05-lore-podcastclip.json",
   "thumb": {},
-  "updated": "2026-12-05T04:54:10+07:00",
+  "updated": "2026-12-05T17:37:36+07:00",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · สงครามโลกเรื่องดัง"
 }
