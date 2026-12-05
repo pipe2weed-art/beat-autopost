@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-05-sleeper-ency",
+  "state": "wait_image",
+  "created": "2026-12-05T10:59:19+07:00",
+  "comments": {
+    "a0f8c3312842": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-05T10:59:19+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรม: เหตุการณ์ป่าเรนเดิลแชม 1980",
+  "file": "queue/2026-12-05/2026-12-05-sleeper-ency.json",
+  "kind": "ency",
+  "last_hash": "1421d9d6b54b83f9",
+  "request_msg": 149,
+  "request_open": true,
+  "request_at": "2026-12-05T10:59:19+07:00",
+  "request_hash": "2776a21cd4",
+  "updated": "2026-12-05T11:00:49+07:00"
+}

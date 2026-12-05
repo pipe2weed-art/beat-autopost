@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-07-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-05T10:59:19+07:00",
+  "comments": {
+    "9c0897505e8a": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-05T10:59:19+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ บั้งไฟพญานาค: ลูกไฟจากใต้น้ำ หรือจากอีกฝั่งโขง",
+  "file": "queue/2026-12-07/2026-12-07-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "ไทย · ปริศนาไทย",
+  "last_hash": "b1b07da383d3e315",
+  "request_msg": 153,
+  "request_open": true,
+  "request_at": "2026-12-05T10:59:19+07:00",
+  "request_hash": "45bae2c0f6",
+  "updated": "2026-12-05T11:00:52+07:00"
+}

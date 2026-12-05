@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-05-ghost-ghostfile",
+  "state": "wait_image",
+  "created": "2026-12-05T10:59:19+07:00",
+  "comments": {
+    "1b7bc5d5d18a": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-05T10:59:19+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทำเนียบผี: นางตานี",
+  "file": "queue/2026-12-05/2026-12-05-ghost-ghostfile.json",
+  "kind": "ghostfile",
+  "last_hash": "daa9886e1332694c",
+  "request_msg": 151,
+  "request_open": true,
+  "request_at": "2026-12-05T10:59:19+07:00",
+  "request_hash": "117a74fca1",
+  "updated": "2026-12-05T11:00:50+07:00"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-08-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-05T10:59:19+07:00",
+  "comments": {
+    "b2118e335dc7": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-05T10:59:19+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง บั้งไฟพญานาค: ลูกไฟจากใต้น้ำ หรือจากอีกฝั่งโขง",
+  "file": "queue/2026-12-08/2026-12-08-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "ไทย · ปริศนาไทย",
+  "last_hash": "da9ef0b2791e8419",
+  "request_msg": 155,
+  "request_open": true,
+  "request_at": "2026-12-05T10:59:19+07:00",
+  "request_hash": "74ffd4ea49",
+  "updated": "2026-12-05T11:00:54+07:00"
+}
