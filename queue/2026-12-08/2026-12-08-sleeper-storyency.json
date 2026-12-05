@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "2026-12-08-sleeper-storyency",
+  "page": "sleeper",
+  "post": true,
+  "publish_at": "2026-12-08T15:00:00+07:00",
+  "status": "ready",
+  "title": "สารานุกรมเรื่อง บั้งไฟพญานาค: ลูกไฟจากใต้น้ำ หรือจากอีกฝั่งโขง",
+  "message": "📂 แฟ้มลับ: บั้งไฟพญานาค — ลูกไฟสีแดงที่ผู้คนเห็นลอยขึ้นเหนือแม่น้ำโขงโดยไม่มีเสียง 📂\nไม่มีควัน ไม่มีกลิ่น ไม่ร่วงลงมาเหมือนพลุ… ถกเถียงกันมากว่า 20 ปี ยังไม่มีใครพิสูจน์ได้แน่ชัดว่ามันคืออะไร\n\n📍 สถานที่: ริมแม่น้ำโขง จังหวัดหนองคาย จุดชมหลักอยู่ที่อำเภอโพนพิสัย\n\n🌕 เวลา: คืนออกพรรษา ขึ้น 15 ค่ำ เดือน 11 ช่วงหลังพลบค่ำไปจนราว 5 ทุ่ม\n\n🔴 ลักษณะ (ตามคำบอกเล่าของผู้เห็น): ลูกกลมสีแดงอมชมพู ขนาดหัวแม่มือถึงผลส้ม ลอยขึ้นสูงได้ถึงราว 100 เมตร อยู่ให้เห็น 5 ถึง 10 วินาที แล้วหายไปทันที\n\n🐍 ตำนาน: พญานาคใต้ลำน้ำจุดบั้งไฟรับเสด็จพระพุทธเจ้า ที่เสด็จกลับจากสวรรค์ชั้นดาวดึงส์ในวันออกพรรษา\n\n👥 ผู้ชม: นักท่องเที่ยวนับแสนคนเดินทางมารอชมทุกปี\n\n📺 ปี 2545: รายการทางช่องไอทีวีออกอากาศภาพที่รายการระบุว่าเป็นการยิงกระสุนส่องวิถีจากฝั่งลาว สร้างความไม่พอใจให้คนในพื้นที่\n\n🧪 การตรวจสอบของรัฐ: ทีมนักวิจัยไทยและลาวเก็บตัวอย่างดินและน้ำ ผลเบื้องต้นชี้ว่าน่าจะเป็นกระบวนการธรรมชาติ แต่ยังต้องศึกษาต่อ\n\n❓ ปริศนาที่ยังไม่มีคำตอบ: ลูกไฟขึ้นมาจากใต้ท้องน้ำ หรือมาจากมือคน\n\n💬 ถ้าคุณเป็นคนสืบเรื่องนี้ คุณจะไปยืนดูที่ไหน และจะเอาอะไรไปพิสูจน์ครับ?\n\n🎬 ติดตามคลิปเต็ม “บั้งไฟพญานาค” ได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ\n\n#SleeperBeat #เรื่องลึกลับ #บั้งไฟพญานาค #ตำนานพญานาค #แม่น้ำโขง #ออกพรรษา #หนองคาย\n\n📚 แหล่งอ้างอิง\n1. Khaosod English — Naga Fireballs: Thailand’s unexplained lights draw crowds to the Mekong\n2. Al Jazeera (AFP) — Thailand’s natural fireball river\n3. Wikipedia — Naga fireball",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 4:5 infographic in a \"secret case file\" style: an aged manila folder opened on a dark wooden desk under a single lamp, paper-clipped sepia photographs of a wide night river with small glowing red orbs above the water, a faded hand-drawn map of a winding river with a dotted line along its bank, a small brass compass, a burnt-down candle stub, a marigold flower, coffee ring stains, red string linking the notes. Dark navy and ember-orange accents, cinematic low-key light, 8K detail.\nBig Thai title at the top: \"แฟ้มลับ: บั้งไฟพญานาค\"\nSix small note cards, each with a bold Thai heading and one short Thai line under it, exactly:\n1. \"สถานที่\" — \"ริมโขง อ.โพนพิสัย หนองคาย\"\n2. \"คืนที่เกิด\" — \"ออกพรรษา ขึ้น 15 ค่ำ เดือน 11\"\n3. \"ลักษณะ\" — \"ลูกไฟแดง ไม่มีเสียง ไม่มีควัน\"\n4. \"ความสูง\" — \"ลอยขึ้นได้ถึงราว 100 เมตร\"\n5. \"ปี 2545\" — \"ภาพทีวีชี้ไปที่อีกฝั่งโขง\"\n6. \"ผลตรวจของรัฐ\" — \"เบื้องต้น: น่าจะเป็นธรรมชาติ\"\nA highlighted box at the bottom: \"❓ ปริศนาที่ยังไม่มีคำตอบ\" with one line: \"มาจากใต้น้ำ หรือจากมือคน?\"\nOne red rubber stamp on the folder with exactly one word: \"ลับ\"\nNo paragraphs, no other text, no English text, no watermarks, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "📂 อยากเห็นลูกไฟเหนือโขงแบบเต็มตา ดู EP.1 ได้ที่นี่ 👇\n{link2}\n\n🎧 อยากฟังสองพิธีกรถกเรื่องนี้กันยาวๆ ฟัง PODCAST ได้ที่นี่ 👇\n{link}",
+      "link_to_2": [
+        "บั้งไฟพญานาค",
+        "EP.1"
+      ],
+      "link_to": [
+        "บั้งไฟพญานาค",
+        "PODCAST"
+      ],
+      "after": "2026-12-08T19:00:00+07:00",
+      "fallback_text": "📂 อยากเห็นลูกไฟเหนือโขงแบบเต็มตา ดู EP.1 และฟัง PODCAST เรื่องนี้ได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "ไทย · ปริศนาไทย"
+}

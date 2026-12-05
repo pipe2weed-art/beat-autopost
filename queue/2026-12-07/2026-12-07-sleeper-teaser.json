@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2026-12-07-sleeper-teaser",
+  "page": "sleeper",
+  "post": true,
+  "publish_at": "2026-12-07T18:00:00+07:00",
+  "status": "ready",
+  "title": "ทีเซอร์ บั้งไฟพญานาค: ลูกไฟจากใต้น้ำ หรือจากอีกฝั่งโขง",
+  "message": "🔥 บั้งไฟพญานาค: ลูกไฟจากใต้น้ำ หรือจากอีกฝั่งโขง 🌊\nผู้คนนับแสนเห็นลูกไฟสีแดงลอยขึ้นเหนือโขง… แล้วผลตรวจดินและน้ำของรัฐ ชี้ไปทางไหน?\n\n🌕 ทุกปีในคืนขึ้น 15 ค่ำ เดือน 11 วันออกพรรษา นักท่องเที่ยวนับแสนเดินทางไปรอริมแม่น้ำโขงที่หนองคาย… ตำนานเล่าว่าพญานาคใต้ลำน้ำ จุดบั้งไฟรับเสด็จพระพุทธเจ้าที่เสด็จกลับจากสวรรค์ชั้นดาวดึงส์\n\n🔴 ตามคำบอกเล่าของผู้เห็น ลูกไฟมีขนาดตั้งแต่หัวแม่มือไปจนถึงผลส้ม ลอยขึ้นสูงได้ถึงราว 100 เมตร อยู่ให้เห็นแค่ 5 ถึง 10 วินาที… แล้วหายไปกลางอากาศ ไม่ร่วงลงมาเหมือนพลุ\n\n📺 แต่ในปี 2545 รายการโทรทัศน์ทางช่องไอทีวีนำภาพชุดหนึ่งออกอากาศ… ภาพที่ทำให้คนหนองคายจำนวนมากไม่พอใจ และตั้งคำถามว่าลูกไฟมาจากฝั่งไหนกันแน่\n\n🧪 ไม่นานหลังจากนั้น ทีมนักวิจัยไทยและลาวลงพื้นที่เก็บตัวอย่างดินและน้ำจากลำโขง… แล้วผลเบื้องต้นที่ออกมา ก็ทำให้เรื่องนี้ยิ่งน่าสงสัย\n\n💬 ถ้าคุณได้ยืนอยู่ริมโขงในคืนออกพรรษา คุณอยากเห็นหลักฐานแบบไหน ถึงจะเชื่อว่าลูกไฟมาจากที่ใดครับ?\n\n🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ\n\n#SleeperBeat #เรื่องลึกลับ #บั้งไฟพญานาค #ตำนานพญานาค #แม่น้ำโขง #ออกพรรษา #หนองคาย\n\n📚 แหล่งอ้างอิง\n1. Khaosod English — Naga Fireballs: Thailand’s unexplained lights draw crowds to the Mekong\n2. Al Jazeera (AFP) — Thailand’s natural fireball river\n3. Wikipedia — Naga fireball",
+  "image": {
+    "mode": "upload",
+    "prompt": "Cinematic movie poster, vertical 4:5 composition. Night on the wide, glassy black Mekong River under a hazy moon: three glowing reddish-pink orbs rise silently out of the water in the center, reflections trembling on the surface; in the foreground, the dark silhouettes of a riverbank crowd seen from behind and the curved outline of a golden naga serpent statue at the edge of frame; on the far bank, a low black tree line with one faint thin red streak rising, ambiguous and barely visible. Low camera angle near the water so the orbs tower over the frame, thin mist drifting. 8K photorealistic, gritty realism, low-key lighting, anamorphic lens flare, thin haze, rim light on the water, deep navy and ember-orange palette, epic scale. No gore, no identifiable real people. Bold Thai title at the top: \"บั้งไฟพญานาค\". Smaller Thai tagline at the bottom: \"ลูกไฟจากใต้น้ำ หรือจากอีกฝั่งโขง\". Clean, sharp Thai typography spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกโปสเตอร์ มีชื่อเรื่องภาษาไทยบนภาพ เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔥 คลิปเต็ม “บั้งไฟพญานาค” มาแล้วครับ ตามไปดูว่าลูกไฟคืนออกพรรษามาจากไหน ได้ที่นี่ 👇",
+      "link_to": [
+        "บั้งไฟพญานาค",
+        "EP.1"
+      ],
+      "after": "2026-12-08T19:00:00+07:00",
+      "fallback_text": "🔥 คลิปเต็ม “บั้งไฟพญานาค” มาแล้วครับ ตามไปดูว่าลูกไฟคืนออกพรรษามาจากไหน ได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "ไทย · ปริศนาไทย"
+}
