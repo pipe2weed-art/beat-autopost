@@ -1218,7 +1218,9 @@ class Runner:
 
     def comment_wait(self, job, st: dict, cs: dict, need: list[str]) -> None:
         cs["waiting"] = need
-        if self.now - util.parse_time(cs["since"]) > dt.timedelta(hours=config.COMMENT_GIVE_UP_HOURS):
+        # count from when the clip/post is due, not from when the job was queued (stories are queued days ahead)
+        start = max([util.parse_time(cs["since"])] + [t for t in (job.clip_at, job.publish_at) if t])
+        if self.now - start > dt.timedelta(hours=config.COMMENT_GIVE_UP_HOURS):
             cs["state"] = "gave_up"
             self.log(st, "comment gave up: " + "; ".join(need))
             self.say(f"💬 เลิกรอคอมเมนต์ของ {self.title(job)} แล้ว (รอครบ {config.COMMENT_GIVE_UP_HOURS} ชม.)\n"
