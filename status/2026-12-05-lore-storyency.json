@@ -1,16 +1,22 @@
 {
   "id": "2026-12-05-lore-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-03T13:41:47+07:00",
   "comments": {
     "82c0f42d3b1d": {
       "state": "pending"
     },
     "ce0e32b33eac": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-05T19:07:16+07:00",
+      "id": "122144018823245138_1859332678445492",
+      "at": "2026-12-05T19:07:16+07:00",
+      "target": "909283928942786_122144018823245138"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:909283928942786_122144018823245138"
+  ],
   "errors": [],
   "log": [
     "2026-12-03T13:41:47+07:00 asked for the image",
@@ -18,7 +24,8 @@
     "2026-12-03T19:07:19+07:00 scheduled for 2026-12-05T15:00:00+07:00",
     "2026-12-04T15:37:14+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-05T15:07:16+07:00 live",
-    "2026-12-05T15:07:16+07:00 story posted 1146458344968692"
+    "2026-12-05T15:07:16+07:00 story posted 1146458344968692",
+    "2026-12-05T19:07:16+07:00 commented on 909283928942786_122144018823245138"
   ],
   "page": "lore",
   "title": "สารานุกรมเรื่อง ยูเอสเอส แอริโซนา",
@@ -27,7 +34,7 @@
   "request_msg": 90,
   "request_at": "2026-12-03T13:41:47+07:00",
   "request_hash": "4597ecddb0",
-  "updated": "2026-12-05T15:07:32+07:00",
+  "updated": "2026-12-05T19:07:40+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANdaxFVeTi_HCpjbSwYt6V0hDTBnboAAmcVaxvkNIlU2hL-Mgi05KQBAAMCAAN5AAM9BA",
     "msg": 93,
