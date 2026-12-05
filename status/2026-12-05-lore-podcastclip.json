@@ -20,13 +20,20 @@
   ],
   "errors": [],
   "log": [
-    "2026-12-05T17:37:15+07:00 clip reminder sent"
+    "2026-12-05T17:37:15+07:00 clip reminder sent",
+    "2026-12-05T18:37:16+07:00 clip is on the page",
+    "2026-12-05T18:37:16+07:00 cover set on 1705328067905685"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST แอริโซนา (ลงคลิปเอง)",
   "file": "queue/2026-12-05/2026-12-05-lore-podcastclip.json",
-  "thumb": {},
-  "updated": "2026-12-05T17:37:36+07:00",
+  "thumb": {
+    "done": true,
+    "video": "1705328067905685",
+    "at": "2026-12-05T18:37:16+07:00"
+  },
+  "updated": "2026-12-05T18:37:51+07:00",
   "kind": "podcastclip",
-  "angle": "ต่างประเทศ · สงครามโลกเรื่องดัง"
+  "angle": "ต่างประเทศ · สงครามโลกเรื่องดัง",
+  "clip_seen": true
 }

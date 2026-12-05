@@ -15,14 +15,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-05T18:37:16+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.1 แอริโซนา (ลงคลิปเอง)",
   "file": "queue/2026-12-05/2026-12-05-lore-ep1clip.json",
   "thumb": {},
-  "updated": "2026-12-05T04:54:10+07:00",
+  "updated": "2026-12-05T18:37:34+07:00",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · สงครามโลกเรื่องดัง"
 }
