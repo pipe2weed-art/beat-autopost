@@ -1,40 +1,43 @@
 {
- "id": "2026-12-04-sleeper-podcastclip",
- "state": "done",
- "created": "2026-12-03T13:03:40+07:00",
- "comments": {
-  "d4d3c9bc46f2": {
-   "state": "done",
-   "since": "2026-12-03T13:03:40+07:00",
-   "id": "2156471491908707_4631667757076149",
-   "at": "2026-12-04T20:37:25+07:00",
-   "target": "2156471491908707",
-   "fallback": true
-  }
- },
- "notified": [
-  "clip_soon",
-  "clip_late"
- ],
- "errors": [],
- "log": [
-  "2026-12-04T17:37:20+07:00 clip reminder sent",
-  "2026-12-04T19:07:14+07:00 clip reminder sent (late)",
-  "2026-12-04T20:07:17+07:00 clip is on the page",
-  "2026-12-04T20:07:17+07:00 cover set on 2156471491908707",
-  "2026-12-04T20:37:25+07:00 commented on 2156471491908707"
- ],
- "page": "sleeper",
- "title": "คอมเมนต์ใต้คลิป PODCAST เที่ยวบินที่ 19 (ลงคลิปเอง)",
- "file": "queue/2026-12-04/2026-12-04-sleeper-podcastclip.json",
- "thumb": {
-  "done": true,
-  "video": "2156471491908707",
-  "at": "2026-12-04T20:07:17+07:00"
- },
- "updated": "2026-12-05T04:54:01+07:00",
- "clip_seen": true,
- "liked": [],
- "kind": "podcastclip",
- "angle": "ต่างประเทศ · คดีหายสาบสูญ"
+  "id": "2026-12-04-sleeper-podcastclip",
+  "state": "done",
+  "created": "2026-12-03T13:03:40+07:00",
+  "comments": {
+    "d4d3c9bc46f2": {
+      "state": "done",
+      "since": "2026-12-03T13:03:40+07:00",
+      "id": "2156471491908707_4631667757076149",
+      "at": "2026-12-04T20:37:25+07:00",
+      "target": "2156471491908707",
+      "fallback": false,
+      "upgraded_at": "2026-12-05T15:55:49+07:00"
+    }
+  },
+  "notified": [
+    "clip_soon",
+    "clip_late",
+    "pin:2156471491908707"
+  ],
+  "errors": [],
+  "log": [
+    "2026-12-04T17:37:20+07:00 clip reminder sent",
+    "2026-12-04T19:07:14+07:00 clip reminder sent (late)",
+    "2026-12-04T20:07:17+07:00 clip is on the page",
+    "2026-12-04T20:07:17+07:00 cover set on 2156471491908707",
+    "2026-12-04T20:37:25+07:00 commented on 2156471491908707",
+    "2026-12-05T15:55:49+07:00 fallback comment edited to add the clip link"
+  ],
+  "page": "sleeper",
+  "title": "คอมเมนต์ใต้คลิป PODCAST เที่ยวบินที่ 19 (ลงคลิปเอง)",
+  "file": "queue/2026-12-04/2026-12-04-sleeper-podcastclip.json",
+  "thumb": {
+    "done": true,
+    "video": "2156471491908707",
+    "at": "2026-12-04T20:07:17+07:00"
+  },
+  "updated": "2026-12-05T15:56:21+07:00",
+  "clip_seen": true,
+  "liked": [],
+  "kind": "podcastclip",
+  "angle": "ต่างประเทศ · คดีหายสาบสูญ"
 }

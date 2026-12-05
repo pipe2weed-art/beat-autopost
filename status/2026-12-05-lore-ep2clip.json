@@ -1,24 +1,29 @@
 {
- "id": "2026-12-05-lore-ep2clip",
- "state": "comments",
- "created": "2026-12-03T13:41:47+07:00",
- "comments": {
-  "aea322422ceb": {
-   "state": "pending",
-   "since": "2026-12-03T13:41:47+07:00"
-  }
- },
- "notified": [],
- "errors": [],
- "log": [
-  "2026-12-05T14:07:25+07:00 comment gave up: คลิปที่มีคำว่า แอริโซนา + EP.2/2; คลิปที่มีคำว่า แอริโซนา + PODCAST; คลิปที่มีคำว่า แอริโซนา + EP.1",
-  "2026-12-05T15:55:00+07:00 reset: gave up too early (counted from queue time)"
- ],
- "page": "lore",
- "title": "คอมเมนต์ใต้คลิป EP.2 แอริโซนา (ลงคลิปเอง)",
- "file": "queue/2026-12-05/2026-12-05-lore-ep2clip.json",
- "thumb": {},
- "updated": "2026-12-05T14:07:40+07:00",
- "kind": "ep2clip",
- "angle": "ต่างประเทศ · สงครามโลกเรื่องดัง"
+  "id": "2026-12-05-lore-ep2clip",
+  "state": "comments",
+  "created": "2026-12-03T13:41:47+07:00",
+  "comments": {
+    "aea322422ceb": {
+      "state": "pending",
+      "since": "2026-12-03T13:41:47+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แอริโซนา + EP.2/2",
+        "คลิปที่มีคำว่า แอริโซนา + PODCAST",
+        "คลิปที่มีคำว่า แอริโซนา + EP.1"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-05T14:07:25+07:00 comment gave up: คลิปที่มีคำว่า แอริโซนา + EP.2/2; คลิปที่มีคำว่า แอริโซนา + PODCAST; คลิปที่มีคำว่า แอริโซนา + EP.1",
+    "2026-12-05T15:55:00+07:00 reset: gave up too early (counted from queue time)"
+  ],
+  "page": "lore",
+  "title": "คอมเมนต์ใต้คลิป EP.2 แอริโซนา (ลงคลิปเอง)",
+  "file": "queue/2026-12-05/2026-12-05-lore-ep2clip.json",
+  "thumb": {},
+  "updated": "2026-12-05T15:56:31+07:00",
+  "kind": "ep2clip",
+  "angle": "ต่างประเทศ · สงครามโลกเรื่องดัง"
 }
