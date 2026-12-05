@@ -31,7 +31,7 @@
   "request_msg": 83,
   "request_at": "2026-12-03T13:03:40+07:00",
   "request_hash": "8ea46612eb",
-  "updated": "2026-12-05T09:07:20+07:00",
+  "updated": "2026-12-05T10:07:26+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANVaxEHs8Eckw8cMz_9eMFL4Zv4YOwAAtkTaxvkNIlUYOMl9UzTjhkBAAMCAAN5AAM9BA",
     "msg": 85,
@@ -54,7 +54,8 @@
     "at": "2026-12-03T18:07:19+07:00"
   },
   "liked": [
-    "1632257398916580_1825375068792502"
+    "1632257398916580_1825375068792502",
+    "1632257398916580_1483810607234850"
   ],
   "request_open": false,
   "kind": "teaser",
