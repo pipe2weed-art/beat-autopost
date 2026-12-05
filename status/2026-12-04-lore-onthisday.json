@@ -44,7 +44,8 @@
     "2026-12-05T00:09:33+07:00 could not check if live: Facebook ตอบว่า: (#10) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.  (code 10)",
     "2026-12-05T00:24:50+07:00 could not check if live: Facebook ตอบว่า: (#10) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.  (code 10)",
     "2026-12-05T04:53:53+07:00 could not check if live: Facebook ตอบว่า: (#10) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.  (code 10)",
-    "2026-12-05T08:07:17+07:00 could not check if live: Facebook ตอบว่า: (#10) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.  (code 10)"
+    "2026-12-05T08:07:17+07:00 could not check if live: Facebook ตอบว่า: (#10) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.  (code 10)",
+    "2026-12-05T08:37:15+07:00 could not check if live: Facebook ตอบว่า: (#10) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.  (code 10)"
   ],
   "page": "lore",
   "title": "วันนี้ในอดีต: กองเรือญี่ปุ่นออกจากไหหลำ 1941",
@@ -53,7 +54,7 @@
   "request_msg": 106,
   "request_at": "2026-12-04T10:58:38+07:00",
   "request_hash": "1b4850245f",
-  "updated": "2026-12-05T08:07:20+07:00",
+  "updated": "2026-12-05T08:37:18+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAANsaxJFahnKEzIIkNvo5vsYw1iWorIAArgRaxuj7pBUDQIf_US__AQBAAMCAAN5AAM9BA",
     "msg": 108,
