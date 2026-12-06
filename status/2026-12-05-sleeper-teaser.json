@@ -1,17 +1,19 @@
 {
   "id": "2026-12-05-sleeper-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-04T10:57:36+07:00",
   "comments": {
     "325ffbc1fe02": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-06T19:03:39+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แมรี เซเลสต์ + EP.1"
-      ]
+      "id": "1633849312090722_1631129594991770",
+      "at": "2026-12-06T20:37:20+07:00",
+      "target": "1104027839728906_1633849312090722"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1633849312090722"
+  ],
   "errors": [],
   "log": [
     "2026-12-04T10:57:36+07:00 asked for the image",
@@ -19,7 +21,8 @@
     "2026-12-04T22:37:14+07:00 scheduled for 2026-12-05T18:00:00+07:00",
     "2026-12-04T22:37:14+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-05T18:07:17+07:00 live",
-    "2026-12-05T18:07:17+07:00 story posted 2629832157465240"
+    "2026-12-05T18:07:17+07:00 story posted 2629832157465240",
+    "2026-12-06T20:37:20+07:00 commented on 1104027839728906_1633849312090722"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ ปริศนาแมรี เซเลสต์: สิบชีวิตที่หายไปกลางทะเล",
@@ -28,7 +31,7 @@
   "request_msg": 102,
   "request_at": "2026-12-04T10:57:36+07:00",
   "request_hash": "0e5b640201",
-  "updated": "2026-12-06T19:03:55+07:00",
+  "updated": "2026-12-06T20:37:38+07:00",
   "request_open": false,
   "image": {
     "file_id": "AgACAgUAAxkBAAOKaxLbAWof6EBjxXbP29mL0rSi1iYAAucSaxuj7pBUQLyYYrWuqvEBAAMCAAN5AAM9BA",

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-06-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-04T10:57:36+07:00",
   "comments": {
     "df1375b4bfbc": {
@@ -11,23 +11,25 @@
       ]
     },
     "e464c54225c0": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-06T19:03:39+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แมรี เซเลสต์ + EP.1"
-      ]
+      "id": "1170534812095879_1670444387793293",
+      "at": "2026-12-06T20:37:20+07:00",
+      "target": "1170534812095879"
     }
   },
   "notified": [
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1170534812095879"
   ],
   "errors": [],
   "log": [
     "2026-12-06T17:37:13+07:00 clip reminder sent",
     "2026-12-06T19:03:39+07:00 clip reminder sent (late)",
     "2026-12-06T19:37:16+07:00 clip is on the page",
-    "2026-12-06T19:37:16+07:00 cover set on 1170534812095879"
+    "2026-12-06T19:37:16+07:00 cover set on 1170534812095879",
+    "2026-12-06T20:37:20+07:00 commented on 1170534812095879"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST แมรี เซเลสต์ (ลงคลิปเอง)",
@@ -37,8 +39,9 @@
     "video": "1170534812095879",
     "at": "2026-12-06T19:37:16+07:00"
   },
-  "updated": "2026-12-06T19:37:48+07:00",
+  "updated": "2026-12-06T20:38:11+07:00",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · คดีหายสาบสูญ",
-  "clip_seen": true
+  "clip_seen": true,
+  "liked": []
 }
