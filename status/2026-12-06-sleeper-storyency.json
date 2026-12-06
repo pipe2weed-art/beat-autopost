@@ -7,7 +7,12 @@
       "state": "pending"
     },
     "c759d2c15b74": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-06T19:03:39+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แมรี เซเลสต์ + PODCAST",
+        "คลิปที่มีคำว่า แมรี เซเลสต์ + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +32,7 @@
   "request_msg": 103,
   "request_at": "2026-12-04T10:57:36+07:00",
   "request_hash": "c54e1a5ed2",
-  "updated": "2026-12-06T15:07:41+07:00",
+  "updated": "2026-12-06T19:03:56+07:00",
   "request_open": false,
   "image": {
     "file_id": "AgACAgUAAxkBAAOLaxLbPRn34kQEdt2vhaPQSeRxm7EAAugSaxuj7pBUPeH7elxedVQBAAMCAAN5AAM9BA",
