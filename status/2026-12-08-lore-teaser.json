@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-08-lore-teaser",
+  "state": "wait_image",
+  "created": "2026-12-06T10:57:33+07:00",
+  "comments": {
+    "2685adf6018f": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-06T10:57:33+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "ทีเซอร์ ญี่ปุ่นบุกไทย 2484: อ่าวมะนาว รบต่อหลังคำสั่งหยุดยิง",
+  "file": "queue/2026-12-08/2026-12-08-lore-teaser.json",
+  "kind": "teaser",
+  "angle": "ไทย · สงครามในไทย",
+  "last_hash": "4ece7405267c81a2",
+  "request_msg": 197,
+  "request_open": true,
+  "request_at": "2026-12-06T10:57:33+07:00",
+  "request_hash": "b1e8a9fad0",
+  "updated": "2026-12-06T10:58:09+07:00"
+}

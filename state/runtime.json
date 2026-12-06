@@ -840,6 +840,36 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-05T19:38:07+07:00"
+    },
+    "191": {
+      "job": "2026-12-06-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-06T10:58:06+07:00"
+    },
+    "193": {
+      "job": "2026-12-06-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-06T10:58:07+07:00"
+    },
+    "195": {
+      "job": "2026-12-06-lore-weapon",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-06T10:58:08+07:00"
+    },
+    "197": {
+      "job": "2026-12-08-lore-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-06T10:58:09+07:00"
+    },
+    "199": {
+      "job": "2026-12-09-lore-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-06T10:58:10+07:00"
     }
   },
   "keys": {
@@ -1346,6 +1376,41 @@
       "mode": "live",
       "at": "2026-12-05T15:08:53+07:00",
       "msg": 168
+    },
+    "900cce45dd": {
+      "act": "skip",
+      "job": "2026-12-06-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-06T10:58:05+07:00",
+      "msg": 191
+    },
+    "f02085e24f": {
+      "act": "skip",
+      "job": "2026-12-06-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-06T10:58:06+07:00",
+      "msg": 193
+    },
+    "90d30dc473": {
+      "act": "skip",
+      "job": "2026-12-06-lore-weapon",
+      "mode": "live",
+      "at": "2026-12-06T10:58:07+07:00",
+      "msg": 195
+    },
+    "1632b6d514": {
+      "act": "skip",
+      "job": "2026-12-08-lore-teaser",
+      "mode": "live",
+      "at": "2026-12-06T10:58:08+07:00",
+      "msg": 197
+    },
+    "660f81fa56": {
+      "act": "skip",
+      "job": "2026-12-09-lore-storyency",
+      "mode": "live",
+      "at": "2026-12-06T10:58:09+07:00",
+      "msg": 199
     }
   },
   "alerts": {},

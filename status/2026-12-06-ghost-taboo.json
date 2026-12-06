@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-06-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-06T10:57:33+07:00",
+  "comments": {
+    "f47d6b7425b9": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-06T10:57:33+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: กลับจากงานศพ ห้ามแวะบ้านคนอื่นก่อนกลับบ้าน",
+  "file": "queue/2026-12-06/2026-12-06-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "af2c13c0a76fdc5b",
+  "request_msg": 191,
+  "request_open": true,
+  "request_at": "2026-12-06T10:57:33+07:00",
+  "request_hash": "a50cb5ecdb",
+  "updated": "2026-12-06T10:58:06+07:00"
+}

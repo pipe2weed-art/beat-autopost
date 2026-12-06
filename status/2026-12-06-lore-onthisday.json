@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-06-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-06T10:57:33+07:00",
+  "comments": {
+    "46e275486465": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-06T10:57:33+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: มอสโกโต้กลับ 1941",
+  "file": "queue/2026-12-06/2026-12-06-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "ad190ee6c13519d9",
+  "request_msg": 193,
+  "request_open": true,
+  "request_at": "2026-12-06T10:57:33+07:00",
+  "request_hash": "a417998200",
+  "updated": "2026-12-06T10:58:07+07:00"
+}

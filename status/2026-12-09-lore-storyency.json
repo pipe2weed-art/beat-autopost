@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-09-lore-storyency",
+  "state": "wait_image",
+  "created": "2026-12-06T10:57:33+07:00",
+  "comments": {
+    "06c58ee041e3": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-06T10:57:33+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "สารานุกรมเรื่อง ญี่ปุ่นบุกไทย 2484: อ่าวมะนาว รบต่อหลังคำสั่งหยุดยิง",
+  "file": "queue/2026-12-09/2026-12-09-lore-storyency.json",
+  "kind": "storyency",
+  "angle": "ไทย · สงครามในไทย",
+  "last_hash": "e764990dccfda785",
+  "request_msg": 199,
+  "request_open": true,
+  "request_at": "2026-12-06T10:57:33+07:00",
+  "request_hash": "43073050b9",
+  "updated": "2026-12-06T10:58:11+07:00"
+}
