@@ -21,17 +21,19 @@
     }
   },
   "notified": [
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
-    "2026-12-06T18:37:15+07:00 clip reminder sent"
+    "2026-12-06T18:37:15+07:00 clip reminder sent",
+    "2026-12-06T20:07:14+07:00 clip reminder sent (late)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 แมรี เซเลสต์ (ลงคลิปเอง)",
   "file": "queue/2026-12-06/2026-12-06-sleeper-ep1clip.json",
   "thumb": {},
-  "updated": "2026-12-06T19:37:32+07:00",
+  "updated": "2026-12-06T20:07:44+07:00",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · คดีหายสาบสูญ"
 }
