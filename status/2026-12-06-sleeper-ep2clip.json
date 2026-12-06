@@ -1,30 +1,40 @@
 {
   "id": "2026-12-06-sleeper-ep2clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-04T10:57:36+07:00",
   "comments": {
     "cb0c3c683dea": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-04T10:57:36+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แมรี เซเลสต์ + EP.2/2"
-      ]
+      "id": "3756521924523813_1136963362439462",
+      "at": "2026-12-06T21:07:13+07:00",
+      "target": "3756521924523813"
     }
   },
   "notified": [
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:3756521924523813"
   ],
   "errors": [],
   "log": [
     "2026-12-06T19:03:39+07:00 clip reminder sent",
-    "2026-12-06T20:37:20+07:00 clip reminder sent (late)"
+    "2026-12-06T20:37:20+07:00 clip reminder sent (late)",
+    "2026-12-06T21:07:13+07:00 clip is on the page",
+    "2026-12-06T21:07:13+07:00 cover set on 3756521924523813",
+    "2026-12-06T21:07:13+07:00 commented on 3756521924523813"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 แมรี เซเลสต์ (ลงคลิปเอง)",
   "file": "queue/2026-12-06/2026-12-06-sleeper-ep2clip.json",
-  "thumb": {},
-  "updated": "2026-12-06T20:38:06+07:00",
+  "thumb": {
+    "done": true,
+    "video": "3756521924523813",
+    "at": "2026-12-06T21:07:13+07:00"
+  },
+  "updated": "2026-12-06T21:08:02+07:00",
   "kind": "ep2clip",
-  "angle": "ต่างประเทศ · คดีหายสาบสูญ"
+  "angle": "ต่างประเทศ · คดีหายสาบสูญ",
+  "clip_seen": true,
+  "liked": []
 }
