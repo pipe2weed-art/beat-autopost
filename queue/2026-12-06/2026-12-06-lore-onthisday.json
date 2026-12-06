@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "2026-12-06-lore-onthisday",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-06T15:00:00+07:00",
+  "status": "ready",
+  "title": "วันนี้ในอดีต: มอสโกโต้กลับ 1941",
+  "message": "⚔️ ห่างเครมลินแค่ราว 30 กม.… แต่กองทัพเยอรมันไม่เคยได้เข้ามอสโก\nอะไรหยุดพวกเขาไว้ ทั้งที่เหลือระยะทางอีกไม่ถึงชั่วโมงขับรถ?\n\n❄️ วันนี้ในอดีต 6 ธันวาคม 1941 ครบ 85 ปี ยุทธการมอสโกพลิกหน้ากระดาน เมื่อนายพลเกออร์กี จูคอฟ สั่งแนวรบด้านตะวันตกของโซเวียตเปิดฉากโต้กลับครั้งใหญ่ ต่อจากแนวรบคาลินินที่เริ่มบุกไปก่อนหน้าหนึ่งวัน\n\n🪖 เพียง 4 วันก่อนหน้านั้น หน่วยลาดตระเวนเยอรมันเพิ่งไปถึงคิมกี ชานกรุงมอสโก ห่างเครมลินราว 30 กิโลเมตร… ใกล้ที่สุดเท่าที่พวกเขาเคยไปถึง\n\n🥶 ลองจินตนาการดูสิครับ… กองทัพที่บุกมาตั้งแต่ต้นเดือนตุลาคม ต้องเจอความหนาวจัดจนปืนบางกระบอกยิงไม่ออก อาการน้ำแข็งกัดลามไปทั่วแนวหน้า และการรุกครั้งสุดท้ายก็ติดหล่มอยู่ในป่ารอบเมืองหลวง\n\n🚂 ฝั่งโซเวียตส่งทหารจากไซบีเรียที่คุ้นกับความหนาวยะเยือกเข้าสมทบ แล้วโจมตีพร้อมกันหลายจุด ทั้งแถบคลิน คาลินิน และตูลา\n\n📍 พอถึงต้นเดือนมกราคม 1942 กองทัพเยอรมันถูกผลักถอยไปกว่า 100 กิโลเมตร ความหวังจะชนะโซเวียตแบบรวดเร็วจบลงตรงหน้าประตูเมือง และนี่คือชัยครั้งใหญ่ครั้งแรกของกองทัพแดง\n\nถ้าคุณเป็นแม่ทัพเยอรมันที่อยู่ห่างเครมลินแค่ 30 กม. ในวันที่หิมะเริ่มกลบทาง คุณจะสั่งบุกต่อ หรือสั่งตั้งรับรอฤดูใบไม้ผลิ เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #วันนี้ในอดีต #สงครามโลกครั้งที่2 #ยุทธการมอสโก #แนวรบด้านตะวันออก\n\n📚 แหล่งอ้างอิง:\n• Britannica — Operation Barbarossa: Later actions\n• World History Encyclopedia — Battle of Moscow in 1941-2\n• Wikipedia — Battle of Moscow",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 4:5 cover image for a Thai war-history Facebook page. 8K photorealistic, gritty realism, cinematic low-key lighting, muted brown and desaturated steel-gray color grade with warm amber accents, thin atmospheric haze. Scene: the edge of a frozen birch forest outside Moscow in early December 1941, heavy snow falling at dusk; a column of anonymous soldiers in long 1940s greatcoats and white snow capes trudging through knee-deep snow beside a stalled 1940s tank half-buried in drifts, breath steaming, rifles rimmed with frost; far in the distance a faint pale glow of a city on the horizon through the haze. Figures seen from behind or as dark silhouettes only, no identifiable faces, no real people. No flags, no military insignia or emblems, no extremist symbols, no gore. Short Thai text only, spelled exactly with no extra vowel or tone marks, in a bold clean Thai font with strong contrast, kept away from the edges: small top line 'วันนี้ในอดีต', large title 'ห่างมอสโกแค่ 30 กม.', date line '6 ธ.ค. 1941'. No other text, no logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกมีตัวหนังสือไทย ใช้ภาพที่ ChatGPT ใส่ตัวหนังสือมาเลย",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "❄️ ถ้าหิมะมาช้ากว่านั้นแค่ไม่กี่สัปดาห์… คุณคิดว่ากองทัพเยอรมันจะเข้ามอสโกได้ไหม แล้วสงครามจะเปลี่ยนไปแค่ไหนครับ?"
+    }
+  ]
+}

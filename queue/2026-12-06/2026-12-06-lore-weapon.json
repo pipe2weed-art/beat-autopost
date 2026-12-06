@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "2026-12-06-lore-weapon",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-06T18:00:00+07:00",
+  "status": "ready",
+  "title": "แฟ้มอาวุธ: เทรบูเชต์",
+  "message": "🪨🏰 เทรบูเชต์ เครื่องยิงหินที่ทำให้ปราสาทขอยอมแพ้… แต่กษัตริย์ไม่ยอมรับ\nทำไมพระเจ้าเอ็ดเวิร์ดที่ 1 ต้องรอให้มันยิงสักนัดก่อน?\n\n🕰️ ยุคและผู้ใช้\nเกิดในจีนราวศตวรรษที่ 5–3 ก่อนคริสตกาล แล้วแพร่ไปถึงเมดิเตอร์เรเนียนราวศตวรรษที่ 6 ทั้งโลกคริสต์ โลกมุสลิม และกองทัพมองโกลต่างใช้มันทุบกำแพงเมือง\n\n⚙️ จุดเด่น\nไม่ใช้ดินปืน ไม่ใช้เชือกบิด รุ่นแรกใช้คนดึงเชือก ส่วนรุ่นถ่วงน้ำหนักอาศัยกล่องถ่วงหนักหลายหมื่นกิโลกรัมที่ตกลงมา เหวี่ยงแขนยาวให้สลิงสะบัดหินออกไป\n\n📏 ขนาดและสเปก\nขว้างหินหนักราว 200–300 กิโลกรัมได้ หรือส่งหิน 60 กิโลกรัมไปไกลราว 350 เมตร ไกลกว่าสนามฟุตบอล 3 สนามต่อกัน\n\n⚔️ เกร็ดที่คนส่วนใหญ่ไม่รู้\nปี 1304 ที่ปราสาทสเตอร์ลิง สกอตแลนด์ พระเจ้าเอ็ดเวิร์ดที่ 1 แห่งอังกฤษสั่งสร้างเทรบูเชต์ยักษ์ชื่อ “วอร์วูล์ฟ” ใช้แรงงานราว 50 คน นานราว 3 เดือน เมื่อฝ่ายสกอตขอยอมแพ้ พระองค์กลับไม่ยอมรับ จนกว่าวอร์วูล์ฟจะได้ยิงทดสอบเสียก่อน\n\n🏛️ วันนี้เหลืออะไร\nเมื่อปืนใหญ่ดินปืนครองสนามรบในศตวรรษที่ 15 เทรบูเชต์ก็หมดยุค วันนี้มันกลายเป็นเครื่องสาธิตวิชาฟิสิกส์ และเครื่องแข่งขันยิงไกล\n\nถ้าคุณคือผู้บัญชาการในปราสาท แล้วเห็นเครื่องยักษ์นี้ถูกประกอบอยู่หน้ากำแพงนานหลายสัปดาห์ คุณจะยอมแพ้ทันทีหรือสู้ต่อ เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #แฟ้มอาวุธ #เทรบูเชต์ #อาวุธยุคกลาง #การล้อมเมือง\n\n📚 แหล่งอ้างอิง:\n• Britannica — Trebuchet\n• Scientific American — The Trebuchet\n• Wikipedia — Warwolf\n• The Scotsman — War Wolf: the world’s biggest catapult built to take a Scottish castle",
+  "image": {
+    "mode": "upload",
+    "prompt": "[USER INPUT]\nSUBJECT: เทรบูเชต์ (Trebuchet, 5th–3rd century BCE to 1521)\nSUBJECT TYPE: WEAPON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat weapon file — a dark charcoal-brown drafting-board background with faint engineering grid lines, the weapon as one large photorealistic hero render of a medieval wooden counterweight trebuchet with its long throwing arm, sling and heavy counterweight box, thin warm-amber technical callout lines and dimension arrows pointing at its parts, one small circular detail inset of the counterweight box and pivot axle, muted brown and desaturated steel-gray grade with warm amber accents\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'แฟ้มอาวุธ'; the hero trebuchet large in the center or upper middle; panels stacked top to bottom around it, each with a small line icon and its Thai heading: ยุคและผู้ใช้ / ขนาดและสเปก (with the callout lines on the hero) / จุดเด่น / สนามรบที่ทำให้มีชื่อ / วันนี้เหลืออะไร; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: เทรบูเชต์\nEnglish name: T R E B U C H E T\nSeries label: แฟ้มอาวุธ\nPanel ยุคและผู้ใช้:\n- เกิดในจีน ศตวรรษที่ 5–3 ก่อน ค.ศ.\n- ถึงเมดิเตอร์เรเนียนราวศตวรรษที่ 6\n- ใช้ทั้งโลกคริสต์ มุสลิม และมองโกล\nPanel ขนาดและสเปก:\n- หินหนักราว 200–300 กก.\n- หิน 60 กก. ไกลราว 350 เมตร\n- กล่องถ่วงหนักหลายหมื่น กก.\nPanel จุดเด่น:\n- ไม่ใช้ดินปืน ไม่ใช้เชือกบิด\n- ใช้แรงโน้มถ่วงจากน้ำหนักที่ตกลง\nPanel สนามรบที่ทำให้มีชื่อ:\n- ปราสาทสเตอร์ลิง ปี 1304\n- “วอร์วูล์ฟ” ของพระเจ้าเอ็ดเวิร์ดที่ 1\n- แรงงานราว 50 คน นาน 3 เดือน\nPanel วันนี้เหลืออะไร:\n- หมดยุคเมื่อปืนใหญ่มาในศตวรรษที่ 15\n- วันนี้เป็นเครื่องสาธิตฟิสิกส์\nClosing line: ทุบกำแพงได้ โดยไม่ใช้ดินปืนสักเม็ด\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits; no flags, no roundels, no military insignia or emblems, no extremist symbols, no logos, no watermarks, no credits; no blood or gore; no aged paper folder, no file stamps, no 'แฟ้มประวัติศาสตร์' wording; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… หินนัดแรกของเทรบูเชต์ตัวสุดท้ายที่มีบันทึก กลับตกลงมาทุบตัวมันเอง! ปี 1521 ที่เตนอชทิตลัน กองทัพของเอร์นัน กอร์เตสกระสุนดินปืนใกล้หมด จึงสร้างเทรบูเชต์ขึ้นแทน แต่หินลูกแรกพุ่งขึ้นตรงๆ แล้วหล่นกลับมาพังเครื่องทั้งเครื่อง\n\n🎧 ใครชอบเรื่องอาวุธโบราณแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… หินนัดแรกของเทรบูเชต์ตัวสุดท้ายที่มีบันทึก กลับตกลงมาทุบตัวมันเอง! ปี 1521 ที่เตนอชทิตลัน กองทัพของเอร์นัน กอร์เตสกระสุนดินปืนใกล้หมด จึงสร้างเทรบูเชต์ขึ้นแทน แต่หินลูกแรกพุ่งขึ้นตรงๆ แล้วหล่นกลับมาพังเครื่องทั้งเครื่อง\n\n🎧 ใครชอบเรื่องอาวุธโบราณแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat บนเพจ Lore Beat ต่อได้เลยครับ"
+    }
+  ]
+}
