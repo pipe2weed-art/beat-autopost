@@ -1026,6 +1026,12 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-07T18:37:50+07:00"
+    },
+    "236": {
+      "job": "2026-12-07-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-07T19:07:31+07:00"
     }
   },
   "keys": {

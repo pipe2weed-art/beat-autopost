@@ -19,17 +19,19 @@
     }
   },
   "notified": [
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
-    "2026-12-07T17:37:15+07:00 clip reminder sent"
+    "2026-12-07T17:37:15+07:00 clip reminder sent",
+    "2026-12-07T19:07:16+07:00 clip reminder sent (late)"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST กองกอย (ลงคลิปเอง)",
   "file": "queue/2026-12-07/2026-12-07-ghost-podcastclip.json",
   "thumb": {},
-  "updated": "2026-12-07T17:37:31+07:00",
+  "updated": "2026-12-07T19:07:31+07:00",
   "kind": "podcastclip",
   "angle": "ไทย · ผีพื้นบ้าน"
 }
