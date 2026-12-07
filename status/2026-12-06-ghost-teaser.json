@@ -1,13 +1,19 @@
 {
   "id": "2026-12-06-ghost-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-04T10:57:36+07:00",
   "comments": {
     "ed2b21af0cbc": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-07T18:37:18+07:00",
+      "id": "122132514147270316_1862010195113016",
+      "at": "2026-12-07T18:37:18+07:00",
+      "target": "958253017377035_122132514147270316"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:958253017377035_122132514147270316"
+  ],
   "errors": [],
   "log": [
     "2026-12-04T10:57:36+07:00 asked for the image",
@@ -15,7 +21,8 @@
     "2026-12-04T22:37:14+07:00 scheduled for 2026-12-06T18:00:00+07:00",
     "2026-12-04T22:37:14+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-06T18:07:16+07:00 live",
-    "2026-12-06T18:07:16+07:00 story posted 3441418072697455"
+    "2026-12-06T18:07:16+07:00 story posted 3441418072697455",
+    "2026-12-07T18:37:18+07:00 commented on 958253017377035_122132514147270316"
   ],
   "page": "ghost",
   "title": "ทีเซอร์ ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า",
@@ -24,7 +31,7 @@
   "request_msg": 104,
   "request_at": "2026-12-04T10:57:36+07:00",
   "request_hash": "8145b7b725",
-  "updated": "2026-12-06T18:07:30+07:00",
+  "updated": "2026-12-07T18:37:43+07:00",
   "request_open": false,
   "image": {
     "file_id": "AgACAgUAAxkBAAOMaxLcP4K4rPTs9X4Hz3ZknvPAMg8AAu0Saxuj7pBUT8JeTdSjNPcBAAMCAAN5AAM9BA",

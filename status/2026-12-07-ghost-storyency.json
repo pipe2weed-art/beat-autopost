@@ -1,13 +1,19 @@
 {
   "id": "2026-12-07-ghost-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-04T10:57:36+07:00",
   "comments": {
     "83479c02ec43": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-07T18:37:18+07:00",
+      "id": "122132514213270316_3105059786512597",
+      "at": "2026-12-07T18:37:18+07:00",
+      "target": "958253017377035_122132514213270316"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:958253017377035_122132514213270316"
+  ],
   "errors": [],
   "log": [
     "2026-12-04T10:57:36+07:00 asked for the image",
@@ -15,7 +21,8 @@
     "2026-12-04T22:37:14+07:00 scheduled for 2026-12-07T15:00:00+07:00",
     "2026-12-04T22:37:14+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-07T15:07:28+07:00 live",
-    "2026-12-07T15:07:28+07:00 story posted 1859651151891840"
+    "2026-12-07T15:07:28+07:00 story posted 1859651151891840",
+    "2026-12-07T18:37:18+07:00 commented on 958253017377035_122132514213270316"
   ],
   "page": "ghost",
   "title": "สารานุกรมเรื่อง ผีกองกอย: คืนที่ห้ามนอนเหยียดเท้า",
@@ -24,7 +31,7 @@
   "request_msg": 105,
   "request_at": "2026-12-04T10:57:36+07:00",
   "request_hash": "0fc8d39bd7",
-  "updated": "2026-12-07T15:07:38+07:00",
+  "updated": "2026-12-07T18:37:50+07:00",
   "request_open": false,
   "image": {
     "file_id": "AgACAgUAAxkBAAONaxLcnfZZAAFllGYWUnVAPo1hc3qmAALvEmsbo-6QVMfIn8fJekZmAQADAgADeQADPQQ",
