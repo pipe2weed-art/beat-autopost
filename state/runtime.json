@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908821,
+  "tg_offset": 237908829,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -1092,6 +1092,54 @@
       "kind": "late",
       "mode": "live",
       "at": "2026-12-08T13:07:22+07:00"
+    },
+    "264": {
+      "job": "2026-12-08-sleeper-spacecard",
+      "kind": "ask",
+      "mode": "live",
+      "at": "2026-12-08T14:07:22+07:00"
+    },
+    "265": {
+      "job": "2026-12-08-ghost-taboo",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-08T14:08:26+07:00"
+    },
+    "266": {
+      "job": "2026-12-08-lore-onthisday",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-08T14:08:38+07:00"
+    },
+    "267": {
+      "job": "2026-12-08-ghost-ghostfile",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-08T14:08:48+07:00"
+    },
+    "268": {
+      "job": "2026-12-08-lore-person",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-08T14:08:58+07:00"
+    },
+    "269": {
+      "job": "2026-12-08-sleeper-ency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-08T14:09:09+07:00"
+    },
+    "270": {
+      "job": "2026-12-09-sleeper-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-08T14:09:19+07:00"
+    },
+    "271": {
+      "job": "2026-12-10-sleeper-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-08T14:09:30+07:00"
     }
   },
   "keys": {
@@ -1738,6 +1786,69 @@
       "mode": "live",
       "at": "2026-12-08T13:07:22+07:00",
       "msg": 255
+    },
+    "bfbbe9dd64": {
+      "act": "now",
+      "job": "2026-12-08-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-08T14:07:21+07:00",
+      "msg": 264
+    },
+    "671c518c40": {
+      "act": "skip",
+      "job": "2026-12-08-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-08T14:07:21+07:00",
+      "msg": 264
+    },
+    "f72fd76abe": {
+      "act": "cancel",
+      "job": "2026-12-08-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-08T14:08:24+07:00",
+      "msg": 265
+    },
+    "b94910133b": {
+      "act": "cancel",
+      "job": "2026-12-08-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-08T14:08:35+07:00",
+      "msg": 266
+    },
+    "3607dac0e2": {
+      "act": "cancel",
+      "job": "2026-12-08-ghost-ghostfile",
+      "mode": "live",
+      "at": "2026-12-08T14:08:46+07:00",
+      "msg": 267
+    },
+    "d1a7243cb4": {
+      "act": "cancel",
+      "job": "2026-12-08-lore-person",
+      "mode": "live",
+      "at": "2026-12-08T14:08:56+07:00",
+      "msg": 268
+    },
+    "0d1856b33b": {
+      "act": "cancel",
+      "job": "2026-12-08-sleeper-ency",
+      "mode": "live",
+      "at": "2026-12-08T14:09:07+07:00",
+      "msg": 269
+    },
+    "c39e8939cd": {
+      "act": "cancel",
+      "job": "2026-12-09-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-08T14:09:18+07:00",
+      "msg": 270
+    },
+    "dcddd222d4": {
+      "act": "cancel",
+      "job": "2026-12-10-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-08T14:09:28+07:00",
+      "msg": 271
     }
   },
   "alerts": {},

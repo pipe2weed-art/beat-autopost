@@ -1,6 +1,6 @@
 {
   "id": "2026-12-08-sleeper-spacecard",
-  "state": "wait_image",
+  "state": "ask_late",
   "created": "2026-12-08T12:15:38+07:00",
   "comments": {
     "1f1ecda51890": {
@@ -13,7 +13,10 @@
   ],
   "errors": [],
   "log": [
-    "2026-12-08T12:15:38+07:00 asked for the image"
+    "2026-12-08T12:15:38+07:00 asked for the image",
+    "2026-12-08T14:07:17+07:00 image from telegram msg 258",
+    "2026-12-08T14:07:17+07:00 asked whether to post late",
+    "2026-12-08T14:07:17+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "การ์ดปริศนาอวกาศ: ช่องว่างบูทีส (ของ 7 ธ.ค.)",
@@ -21,8 +24,13 @@
   "kind": "spacecard",
   "last_hash": "f6aebacf5e2cdf9f",
   "request_msg": 242,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-08T12:15:38+07:00",
   "request_hash": "846356f81c",
-  "updated": "2026-12-08T13:07:22+07:00"
+  "updated": "2026-12-08T14:07:23+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIBAmsXpvWN_a-RYn69AVGB7_AknqhpAAIaGWsb8oLAVFuEtZcS_6RtAQADAgADeQADPQQ",
+    "msg": 258,
+    "at": "2026-12-08T14:07:17+07:00"
+  }
 }
