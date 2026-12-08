@@ -4,7 +4,11 @@
   "created": "2026-12-05T10:59:19+07:00",
   "comments": {
     "5635f7d61f7b": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-08T19:07:15+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า บั้งไฟพญานาค + EP.1"
+      ]
     }
   },
   "notified": [
@@ -12,13 +16,20 @@
   ],
   "errors": [],
   "log": [
-    "2026-12-08T17:37:16+07:00 clip reminder sent"
+    "2026-12-08T17:37:16+07:00 clip reminder sent",
+    "2026-12-08T19:07:15+07:00 clip is on the page",
+    "2026-12-08T19:07:15+07:00 cover set on 2648990432180851"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST บั้งไฟพญานาค (ลงคลิปเอง)",
   "file": "queue/2026-12-08/2026-12-08-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ไทย · ปริศนาไทย",
-  "thumb": {},
-  "updated": "2026-12-08T17:38:03+07:00"
+  "thumb": {
+    "done": true,
+    "video": "2648990432180851",
+    "at": "2026-12-08T19:07:15+07:00"
+  },
+  "updated": "2026-12-08T19:08:04+07:00",
+  "clip_seen": true
 }
