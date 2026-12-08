@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-08-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-08T12:15:38+07:00",
+  "comments": {
+    "7feb7fd39a7b": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-08T12:15:38+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: ขงเบ้ง (ของ 7 ธ.ค.)",
+  "file": "queue/2026-12-08/2026-12-08-lore-person.json",
+  "kind": "person",
+  "last_hash": "8816fb9530587518",
+  "request_msg": 244,
+  "request_open": true,
+  "request_at": "2026-12-08T12:15:38+07:00",
+  "request_hash": "082a23d173",
+  "updated": "2026-12-08T12:16:31+07:00"
+}
