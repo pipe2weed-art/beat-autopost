@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-11-lore-fullclip",
+  "state": "comments",
+  "created": "2026-12-08T12:44:50+07:00",
+  "comments": {
+    "53a70ab16b87": {
+      "state": "pending",
+      "since": "2026-12-08T12:44:50+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า อ่าวมะนาว + ฉบับเต็ม",
+        "คลิปที่มีคำว่า อ่าวมะนาว + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "lore",
+  "title": "คลิปฉบับเต็ม อ่าวมะนาว (ลงคลิปเอง)",
+  "file": "queue/2026-12-11/2026-12-11-lore-fullclip.json",
+  "kind": "fullclip",
+  "angle": "ไทย · สงครามในไทย",
+  "thumb": {},
+  "updated": "2026-12-08T12:45:55+07:00"
+}
