@@ -113,7 +113,7 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
   clip is on the page. Stories without these prompts keep `thumb_from`.
 - Full version ("ฉบับเต็ม", Sleeper and Lore mini docs, from 8 Dec 2026): one more clip job
   `<EP.2 date + 2 days>-<page>-fullclip`, `post: false`, `clip_at` 20:30 that day, `clip_label` "คลิปฉบับเต็ม",
-  `caption` = the entry's "แคปชันฉบับเต็ม" (or, for older entries: the title + " | ฉบับเต็ม EP.1–2", the EP.1 caption's
+  `caption` = the entry's "แคปชันฉบับเต็ม" (or, for older entries: the title + " | ฉบับเต็ม รวม 2 ตอน" — never write "EP.1"/"EP.2" in it, or the EP.1 link search could find it, the EP.1 caption's
   hook line, the hashtags), `thumb_from` the teaser with `"thumb_label": "ฉบับเต็ม"`, and one comment
   `on` [<clip word>, "ฉบับเต็ม"] = the entry's "คอมเมนต์ใต้ฉบับเต็ม" (or a short invitation to the PODCAST ending 👇)
   with `link_to` [<clip word>, "PODCAST"] and a `fallback_text`. The owner joins EP.1 and EP.2 in CapCut and posts it.
