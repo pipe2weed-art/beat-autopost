@@ -6,14 +6,16 @@
     "5635f7d61f7b": {
       "state": "done",
       "since": "2026-12-08T19:07:15+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "2648990432180851_4650623448519309",
       "at": "2026-12-08T20:37:15+07:00",
-      "target": "2648990432180851"
+      "target": "2648990432180851",
+      "upgraded_at": "2026-12-08T20:43:23+07:00"
     }
   },
   "notified": [
-    "clip_soon"
+    "clip_soon",
+    "pin:2648990432180851"
   ],
   "errors": [],
   "log": [
@@ -21,7 +23,8 @@
     "2026-12-08T19:07:15+07:00 clip is on the page",
     "2026-12-08T19:07:15+07:00 cover set on 2648990432180851",
     "2026-12-08T20:37:15+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า บั้งไฟพญานาค + EP.1",
-    "2026-12-08T20:37:15+07:00 commented on 2648990432180851"
+    "2026-12-08T20:37:15+07:00 commented on 2648990432180851",
+    "2026-12-08T20:43:23+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST บั้งไฟพญานาค (ลงคลิปเอง)",
@@ -33,7 +36,7 @@
     "video": "2648990432180851",
     "at": "2026-12-08T19:07:15+07:00"
   },
-  "updated": "2026-12-08T20:38:43+07:00",
+  "updated": "2026-12-08T20:44:32+07:00",
   "clip_seen": true,
   "liked": []
 }

@@ -6,13 +6,16 @@
     "9c0897505e8a": {
       "state": "done",
       "since": "2026-12-08T19:07:15+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1634614315347555_30201126282805748",
       "at": "2026-12-08T20:37:15+07:00",
-      "target": "1104027839728906_1634614315347555"
+      "target": "1104027839728906_1634614315347555",
+      "upgraded_at": "2026-12-08T20:43:23+07:00"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1634614315347555"
+  ],
   "errors": [],
   "log": [
     "2026-12-05T10:59:19+07:00 asked for the image",
@@ -22,7 +25,8 @@
     "2026-12-07T18:07:18+07:00 live",
     "2026-12-07T18:07:18+07:00 story posted 1138809508758269",
     "2026-12-08T20:37:15+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า บั้งไฟพญานาค + EP.1",
-    "2026-12-08T20:37:15+07:00 commented on 1104027839728906_1634614315347555"
+    "2026-12-08T20:37:15+07:00 commented on 1104027839728906_1634614315347555",
+    "2026-12-08T20:43:23+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ บั้งไฟพญานาค: ลูกไฟจากใต้น้ำ หรือจากอีกฝั่งโขง",
@@ -34,7 +38,7 @@
   "request_open": false,
   "request_at": "2026-12-05T10:59:19+07:00",
   "request_hash": "45bae2c0f6",
-  "updated": "2026-12-08T20:37:45+07:00",
+  "updated": "2026-12-08T20:43:54+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAOjaxPCpP4qQw4XW_E-LOede_2E21QAAosUaxuj7phUShJavvV8cbMBAAMCAAN5AAM9BA",
     "msg": 163,
