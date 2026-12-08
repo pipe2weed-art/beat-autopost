@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "2026-12-08-lore-person",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-08T20:00:00+07:00",
+  "status": "ready",
+  "title": "บุคคลสำคัญ: ขงเบ้ง (ของ 7 ธ.ค.)",
+  "message": "🎖️🪶 ขงเบ้ง กุนซือเอกแห่งจ๊กก๊ก ส่งชุดสตรีไปให้แม่ทัพศัตรู\nทำไมกุนซือที่เก่งที่สุดในยุคสามก๊ก ต้องใช้วิธีดูถูกกันซึ่งๆ หน้า?\n\n🧭 เกิด–เสียชีวิต\nชื่อจริง จูกัดเหลียง ชื่อรอง ขงเบ้ง เกิดปี ค.ศ. 181 และสิ้นใจด้วยอาการป่วยในปี ค.ศ. 234 ระหว่างยกทัพตีวุยก๊ก\n\n🎖️ บทบาท\nเขาเป็นที่ปรึกษาคนสำคัญของเล่าปี่ ผู้ก่อตั้งจ๊กก๊ก หลังเล่าปี่สิ้นใจในปี 223 ขงเบ้งรับภาระบริหารแผ่นดินในฐานะอัครมหาเสนาบดี และประคองราชสำนักของเล่าเสี้ยน บุตรของเล่าปี่\n\n⚔️ ผลงานที่ทำให้มีชื่อ\nตั้งแต่ปี 228 เขานำทัพบุกขึ้นเหนือข้ามเทือกเขาฉินหลิงหลายครั้ง แต่ไม่เคยได้ชัยชนะเด็ดขาด\n\n🔍 เกร็ดที่คนส่วนใหญ่ไม่รู้\nในศึกสุดท้าย สุมาอี้ แม่ทัพวุยก๊ก ปักหลักตั้งรับไม่ยอมออกรบ ขงเบ้งจึงส่งผ้าโพกศีรษะและเครื่องแต่งกายสตรีไปเยาะเย้ยว่าขี้ขลาด… แต่สุมาอี้ก็ยังไม่ยอมออกมา\n\n💬 เรื่องเล่าที่คนจำ\nนิยายสามก๊กที่แต่งขึ้นในศตวรรษที่ 14 วาดภาพให้เขาเรียกลมได้และหยั่งรู้อนาคต แต่นั่นคือวรรณกรรม ไม่ใช่บันทึกประวัติศาสตร์\n\n🏛️ สิ่งที่ยังเหลือถึงวันนี้\nศาลเจ้าอู่โหวในนครเฉิงตู ยังเป็นที่รำลึกถึงเขาในฐานะสัญลักษณ์ของความภักดีและสติปัญญา\n\nถ้าคุณเป็นสุมาอี้ ได้รับชุดสตรีจากศัตรูแบบนั้น คุณจะออกไปรบ หรือนิ่งรอต่อไปแบบเขา เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #บุคคลสำคัญ #ขงเบ้ง #สามก๊ก #จ๊กก๊ก #ประวัติศาสตร์จีน\n\n📚 แหล่งอ้างอิง:\n• Britannica — Zhuge Liang\n• Wikipedia — Zhuge Liang\n• EBSCO Research Starters — Zhuge Liang\n• ศิลปวัฒนธรรม — ศึกสุดท้ายของขงเบ้ง “ขงเบ้งคนตาย หลอกสุมาอี้คนเป็น”\n• China Daily — Sichuan temple honors legendary Chinese patriot",
+  "image": {
+    "mode": "upload",
+    "prompt": "[USER INPUT]\nSUBJECT: ขงเบ้ง (Zhuge Liang, 181–234)\nSUBJECT TYPE: PERSON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat hall of history — a dark brown museum-gallery wall under a soft spotlight, the figure shown only as a faceless silhouette seen from behind in accurate 3rd-century Chinese scholar-official robes and a simple cloth headwrap, with 3 iconic objects displayed like museum pieces: an unrolled bamboo-slip memorial scroll, an ink-drawn map of steep mountain passes, and an ancient bronze-and-wood repeating crossbow, brass museum-plaque style panels, muted brown and sepia grade with warm amber light\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'บุคคลสำคัญ'; the hero subject large in the upper middle; panels stacked top to bottom around it, each with a small line icon and its Thai heading: เกิด–เสียชีวิต / บทบาท / ผลงานที่ทำให้มีชื่อ / ไทม์ไลน์ (a thin horizontal strip with 4 points) / สิ่งที่ยังเหลือถึงวันนี้; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: ขงเบ้ง\nEnglish name: Z H U G E   L I A N G\nSeries label: บุคคลสำคัญ\nPanel เกิด–เสียชีวิต:\n- ค.ศ. 181–234\n- ชื่อจริง จูกัดเหลียง\n- สิ้นใจระหว่างยกทัพตีวุยก๊ก\nPanel บทบาท:\n- ที่ปรึกษาคนสำคัญของเล่าปี่\n- อัครมหาเสนาบดีแห่งจ๊กก๊ก\nPanel ผลงานที่ทำให้มีชื่อ:\n- นำทัพบุกขึ้นเหนือหลายครั้ง\n- ส่งชุดสตรีเยาะเย้ยสุมาอี้\nPanel ไทม์ไลน์:\n- 181 เกิด\n- 223 เล่าปี่สิ้นใจ\n- 228 เริ่มบุกขึ้นเหนือ\n- 234 สิ้นใจกลางศึก\nPanel สิ่งที่ยังเหลือถึงวันนี้:\n- ศาลเจ้าอู่โหว นครเฉิงตู\n- สัญลักษณ์ของความภักดี\nClosing line: กุนซือผู้ภักดีจนลมหายใจสุดท้าย\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits (the person only as a faceless silhouette or from behind); no flags, no roundels, no military insignia or emblems, no extremist symbols, no logos, no watermarks, no credits; no blood or gore; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout; no aged paper folder, no file stamps. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… หน้าไม้ยิงรัวที่คนจีนเรียกว่า “หน้าไม้จูกัด” ถูกยกเครดิตให้ขงเบ้ง ทั้งที่หน้าไม้แบบนี้มีต้นแบบเก่ากว่าเขา ขงเบ้งถูกเล่าว่าเป็นผู้ปรับให้ยิงได้ไกลและเร็วขึ้น\n🎧 ชอบประวัติศาสตร์แบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… หน้าไม้ยิงรัวที่คนจีนเรียกว่า “หน้าไม้จูกัด” ถูกยกเครดิตให้ขงเบ้ง ทั้งที่หน้าไม้แบบนี้มีต้นแบบเก่ากว่าเขา ขงเบ้งถูกเล่าว่าเป็นผู้ปรับให้ยิงได้ไกลและเร็วขึ้น\n🎧 ชอบประวัติศาสตร์แบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat บนเพจ Lore Beat ต่อได้เลยครับ"
+    }
+  ]
+}
