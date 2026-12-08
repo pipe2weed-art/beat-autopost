@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-09-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-08T12:11:30+07:00",
+  "comments": {
+    "70f37b932532": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-08T12:11:30+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ แอเรีย 51: แสงบนฟ้าที่ CIA รู้คำตอบมาตลอด… แต่ไม่ยอมบอกคนที่เห็น",
+  "file": "queue/2026-12-09/2026-12-09-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "ต่างประเทศ · สมคบคิด",
+  "last_hash": "e6ce87eb73c67d26",
+  "request_msg": 238,
+  "request_open": true,
+  "request_at": "2026-12-08T12:11:30+07:00",
+  "request_hash": "041a4a02e4",
+  "updated": "2026-12-08T12:12:21+07:00"
+}

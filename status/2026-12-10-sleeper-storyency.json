@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-10-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-08T12:11:30+07:00",
+  "comments": {
+    "bb14eb0c1266": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-08T12:11:30+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง แอเรีย 51: แสงบนฟ้าที่ CIA รู้คำตอบมาตลอด… แต่ไม่ยอมบอกคนที่เห็น",
+  "file": "queue/2026-12-10/2026-12-10-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "ต่างประเทศ · สมคบคิด",
+  "last_hash": "99d8333c5b545a4d",
+  "request_msg": 240,
+  "request_open": true,
+  "request_at": "2026-12-08T12:11:30+07:00",
+  "request_hash": "4436d995a9",
+  "updated": "2026-12-08T12:12:22+07:00"
+}
