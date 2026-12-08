@@ -7,14 +7,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-08T18:37:18+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 บั้งไฟพญานาค (ลงคลิปเอง)",
   "file": "queue/2026-12-08/2026-12-08-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ไทย · ปริศนาไทย",
   "thumb": {},
-  "updated": "2026-12-05T10:59:59+07:00"
+  "updated": "2026-12-08T18:38:03+07:00"
 }
