@@ -51,6 +51,13 @@ def fb_time(t: dt.datetime) -> str:
     return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")
 
 
+class _Ready(Exception):
+    """Carries a finished cover out of the try block in clip_thumb."""
+    def __init__(self, jpeg: bytes):
+        super().__init__("ready")
+        self.jpeg = jpeg
+
+
 class Runner:
     def __init__(self):
         self.now = util.now()
@@ -356,6 +363,16 @@ class Runner:
             self.say("งานของข้อความนั้นไม่อยู่ในคิวแล้ว ภาพนี้ไม่ได้ใช้", reply_to=msg_id)
             return
         state = st["state"]
+        if not job.post:  # a cover for a clip the owner posts by hand
+            if state == "cancelled":
+                self.say(f"{self.title(job)} ยกเลิกไปแล้ว ยังไม่ได้ใช้ภาพนี้", reply_to=msg_id)
+                return
+            st["image"] = {"file_id": file_id, "msg": msg_id, "at": util.iso(self.now)}
+            th = st.setdefault("thumb", {})
+            th.pop("done", None); th["tries"] = 0
+            self.log(st, f"clip cover from telegram msg {msg_id}")
+            self.say(f"✅ ได้ภาพปก{e(job.clip_label)}แล้ว พอคลิปขึ้นเพจ บอทจะตั้งเป็นหน้าปกให้", reply_to=msg_id, job=job)
+            return
         if state in ("live", "done"):
             self.say(f"{self.title(job)} ขึ้นเพจไปแล้ว เปลี่ยนภาพให้ไม่ได้\nถ้าจะเปลี่ยน ต้องแก้เองที่เพจ", reply_to=msg_id)
             return
@@ -726,19 +743,23 @@ class Runner:
         st["request_open"] = False
         if not mid:
             return
-        self.tg.edit(mid, f"{note} · {e(job.page_name)}\n{self.title(job)} ({util.th_time(job.publish_at)})")
+        when = job.publish_at or job.clip_at
+        self.tg.edit(mid, f"{note} · {e(job.page_name)}\n{self.title(job)}" + (f" ({util.th_time(when)})" if when else ""))
         self.tg.unpin(mid)
         self.log(st, f"request closed: {note}")
 
     def tidy_request(self, job, st: dict) -> None:
         if "request_open" not in st and st.get("request_msg"):  # asked before this feature existed
-            recent = job.publish_at and self.now - job.publish_at < dt.timedelta(days=2)
+            when = job.publish_at or job.clip_at
+            recent = bool(when) and self.now - when < dt.timedelta(days=2)
             st["request_open"] = bool(recent)
             if recent and not st.get("image") and st["state"] in ("wait_image", "new"):
                 self.tg.pin(st["request_msg"])
         if not st.get("request_open"):
             return
         state = st["state"]
+        if not job.post and not st.get("image") and state != "cancelled":
+            return  # a clip cover request stays open until the picture comes, whatever the comments do
         if st.get("image"):
             note = "✅ ได้ภาพแล้ว"
         elif state in ("cancelled", "skipped", "moved", "missed", "live", "done"):
@@ -749,9 +770,11 @@ class Runner:
         self.close_request(job, st, note)
 
     def list_pending(self, reply_to) -> None:
-        waiting = sorted((j for j in self.jobs if j.post and j.mode == "upload" and not self.st[j.id].get("image")
-                          and self.st[j.id]["state"] in ("wait_image", "ask_late") and self.st[j.id].get("request_msg")),
-                         key=lambda j: j.publish_at)
+        waiting = sorted((j for j in self.jobs if j.mode == "upload" and not self.st[j.id].get("image")
+                          and self.st[j.id].get("request_msg")
+                          and (self.st[j.id]["state"] in ("wait_image", "ask_late") if j.post
+                               else self.st[j.id]["state"] != "cancelled")),
+                         key=lambda j: j.publish_at or j.clip_at)
         if not waiting:
             self.say("✅ ไม่มีโพสต์ที่ค้างส่งภาพครับ", reply_to=reply_to)
             return
@@ -759,7 +782,7 @@ class Runner:
                  "แตะที่ข้อความที่อ้างถึงเพื่อดู prompt หรือกด <b>ตอบกลับ</b> ข้อความด้านล่างแล้วแนบภาพได้เลย",
                  reply_to=reply_to)
         for j in waiting:
-            self.say(f"🎨 {e(j.page_name)} · {util.th_time(j.publish_at)}\n{self.title(j)}",
+            self.say(f"🎨 {e(j.page_name)} · {util.th_time(j.publish_at or j.clip_at)}\n{self.title(j)}",
                      reply_to=self.st[j.id]["request_msg"], job=j, kind="request")
 
     # ---------------- going to Facebook
@@ -1077,6 +1100,7 @@ class Runner:
         if job.flag == "hold" or st["state"] in ("cancelled", "skipped"):
             return
         self.clip_reminder(job, st)
+        self.cover_request(job, st)
         self.clip_thumb(job, st)
         if not self.pending_comments(job, st):
             st["state"] = "done"
@@ -1085,17 +1109,44 @@ class Runner:
         if self.comments(job, st):
             st["state"] = "done"
 
+    def cover_request(self, job, st: dict) -> None:
+        """Clip jobs with their own cover prompt (image.mode upload): ask the owner for the cover on Telegram,
+        from a day before the clip, the same way as post images (reply to the message with the picture)."""
+        if job.mode != "upload" or not job.clip_at or st.get("image") or st["state"] == "cancelled":
+            return
+        if self.now < job.clip_at - dt.timedelta(hours=config.COVER_ASK_HOURS):
+            return
+        if self.now > job.clip_at + dt.timedelta(hours=24):
+            return
+        req_hash = short_hash(job.prompt, job.tool, job.tool_note)
+        if st.get("request_hash") == req_hash:
+            return
+        tool = TOOLS.get(job.tool.lower(), job.tool or "ChatGPT")
+        head = [f"🖼️ <b>ขอภาพปก{e(job.clip_label)}</b> · {e(job.page_name)}", self.title(job),
+                f"ลงคลิป {util.th_time(job.clip_at)} · ส่งภาพก่อนลงคลิปได้เลย (แนวตั้ง 9:16)",
+                f"ทำใน <b>{e(tool)}</b>" + (f" · {e(job.tool_note)}" if job.tool_note else "")]
+        tail = "👉 ทำเสร็จแล้ว กด <b>ตอบกลับ (Reply)</b> ข้อความนี้ แล้วแนบภาพ พอคลิปขึ้นเพจ บอทจะตั้งเป็นหน้าปกให้"
+        text = "\n".join(head) + f"\n\n<b>Prompt</b> (แตะกล่องเพื่อคัดลอก)\n<pre>{e(job.prompt)}</pre>\n\n" + tail
+        mid = self.say(text, job=job, kind="request")
+        if mid:
+            st.update(request_msg=mid, request_open=True, request_at=util.iso(self.now), request_hash=req_hash)
+            self.tg.pin(mid)
+            self.log(st, "asked for the clip cover")
+
     def clip_thumb(self, job, st: dict) -> None:
         """Once the owner's clip is on the page, give it a cover made from the story image (thumb_from) with a
         big label. If Facebook refuses (e.g. some reels), send the cover on Telegram to set by hand."""
-        if not job.thumb_from or (st.get("thumb") or {}).get("done") or self.now > (job.clip_at or self.now) + dt.timedelta(hours=48):
+        own = job.mode == "upload"
+        if not (job.thumb_from or own) or (st.get("thumb") or {}).get("done") or self.now > (job.clip_at or self.now) + dt.timedelta(hours=48):
             return
+        if own and not st.get("image"):
+            return  # waiting for the owner's cover
         th = st.setdefault("thumb", {})
         if int(th.get("tries") or 0) >= config.MAX_FB_ATTEMPTS:
             return
         words = next((c["on"] for c in job.comments if c["on"]), [])
-        src_job = self.by_id.get(job.thumb_from)
-        if not words or not src_job:
+        src_job = self.by_id.get(job.thumb_from) if job.thumb_from else None
+        if not words or not (src_job or own):
             return
         try:
             video = self.find_video(job, words)
@@ -1103,13 +1154,18 @@ class Runner:
             return
         if not video:
             return
-        sst = self.st.get(src_job.id) or {}
+        sst = (self.st.get(src_job.id) or {}) if src_job else {}
         try:
+            if own:
+                jpeg = media.cover_9x16(self.tg.download(st["image"]["file_id"]))
+                raise _Ready(jpeg)
             data = self.tg.download(sst["image"]["file_id"]) if sst.get("image") else media.download(src_job.url) if src_job.url else None
             if not data:
                 return  # the story image is not in yet
             title = (src_job.title or "").replace("ทีเซอร์", "").strip()
             jpeg = media.render_card("thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
+        except _Ready as ready:
+            jpeg = ready.jpeg
         except (MediaError, TGError, KeyError) as err:
             th["tries"] = int(th.get("tries") or 0) + 1
             self.log(st, f"cover problem: {err}")

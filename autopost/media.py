@@ -70,6 +70,18 @@ def fit(data: bytes, how: str) -> Image.Image:
     return bg
 
 
+def cover_9x16(data: bytes) -> bytes:
+    """The owner's own clip cover, as a 1080x1920 JPEG: cropped to 9:16 when close, else padded on a blurred copy."""
+    img = open_image(data)
+    W, H = 1080, 1920
+    if abs(img.width / img.height - W / H) < 0.08:
+        return to_jpeg(ImageOps.fit(img, (W, H), Image.LANCZOS))
+    bg = ImageOps.fit(img, (W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(40))
+    img.thumbnail((W, H), Image.LANCZOS)
+    bg.paste(img, ((W - img.width) // 2, (H - img.height) // 2))
+    return to_jpeg(bg)
+
+
 def to_jpeg(img: Image.Image) -> bytes:
     buf = io.BytesIO()
     img.save(buf, "JPEG", quality=92, optimize=True)

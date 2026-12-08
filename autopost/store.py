@@ -171,6 +171,10 @@ class Job:
                 p.append(f"image.fit ต้องเป็น pad, crop หรือ original (ได้ {self.fit!r})")
         elif not self.comments:
             p.append("post เป็น false แต่ไม่มี comments")
+        if not self.post and self.mode not in ("none", "upload"):
+            p.append("งานคลิปที่ลงเอง ใช้ image.mode ได้แค่ upload (ภาพปกคลิป) หรือ none")
+        if not self.post and self.mode == "upload" and not (self.prompt and self.clip_at):
+            p.append("ภาพปกคลิป (image.mode upload) ต้องมี image.prompt และ clip_at")
         if self.post and (self.clip_at or self.caption):
             p.append("clip_at / caption ใช้ได้เฉพาะงานคลิปที่ลงเอง (post: false)")
         if self.thumb_from and self.post:

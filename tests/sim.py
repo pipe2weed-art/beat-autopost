@@ -1177,6 +1177,31 @@ def scenario_r10_weekly_report():
 
 SCENARIOS += [scenario_r10_weekly_report]
 
+
+def scenario_r11_own_clip_cover():
+    s = Sim("a clip with its own cover prompt: asked a day before, the reply becomes the reel cover")
+    s.job({"version": 1, "id": "2026-11-30-sleeper-ep1clip", "page": "sleeper", "post": False,
+           "title": "คลิป EP.1", "clip_at": "2026-11-30T19:00:00+07:00", "clip_label": "คลิป EP.1",
+           "image": {"mode": "upload", "prompt": "Bold Thai cover 'เมืองใต้ดิน' aspect_ratio: 9:16", "fit": "original"},
+           "comments": [{"text": "EP.2 มาแล้วครับ", "on": ["เดรินคูยู", "EP.1/2"]}]})
+    assert s.run("2026-11-29T10:00:00") == 0
+    none(s.new_msgs(), "ขอภาพปก")                        # too early
+    assert s.run("2026-11-29T14:07:00") == 0
+    req = find(s.new_msgs(), "ขอภาพปกคลิป EP.1", "เมืองใต้ดิน")
+    assert req["id"] in W["pins"]
+    s.reply_photo(req["id"])
+    W["videos"].append({"id": "v89", "page": "111", "description": "เดรินคูยู: เมืองใต้ดิน EP.1/2",
+                        "permalink_url": "/reel/89", "created_time": "2026-11-30T12:10:00+0000"})
+    assert s.run("2026-11-30T19:07:00") == 0
+    find(s.new_msgs(), "ได้ภาพปก")
+    assert W.get("thumbs") == ["v89"], W.get("thumbs")
+    assert req["id"] not in W["pins"]
+    assert s.run("2026-11-30T19:37:00") == 0
+    assert W["thumbs"] == ["v89"]
+
+
+SCENARIOS += [scenario_r11_own_clip_cover]
+
 if __name__ == "__main__":
     only = sys.argv[1:]
     failed = 0

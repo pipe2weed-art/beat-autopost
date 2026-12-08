@@ -106,6 +106,17 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
   Once the clip is on the page the bot makes a 9:16 cover from the teaser image with a big label (EP.1 / EP.2 /
   PODCAST, taken from `clip_label`; override with `"thumb_label"`) and sets it on the clip, or sends it on
   Telegram when Facebook refuses.
+- Clip cover made by the owner (from 8 Dec 2026, when the story entry has "Prompt ปกคลิป EP.1" / "EP.2" / "PODCAST"):
+  give that clip job `"image": {"mode": "upload", "prompt": "<that prompt as written>", "tool": "chatgpt",
+  "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่", "fit": "original", "card": {"template": "none"}}` and leave out
+  `thumb_from`. The bot asks for the picture on Telegram 30 hours before clip_at and sets it as the reel cover once the
+  clip is on the page. Stories without these prompts keep `thumb_from`.
+- Full version ("ฉบับเต็ม", Sleeper and Lore mini docs, from 8 Dec 2026): one more clip job
+  `<EP.2 date + 2 days>-<page>-fullclip`, `post: false`, `clip_at` 20:30 that day, `clip_label` "คลิปฉบับเต็ม",
+  `caption` = the entry's "แคปชันฉบับเต็ม" (or, for older entries: the title + " | ฉบับเต็ม EP.1–2", the EP.1 caption's
+  hook line, the hashtags), `thumb_from` the teaser with `"thumb_label": "ฉบับเต็ม"`, and one comment
+  `on` [<clip word>, "ฉบับเต็ม"] = the entry's "คอมเมนต์ใต้ฉบับเต็ม" (or a short invitation to the PODCAST ending 👇)
+  with `link_to` [<clip word>, "PODCAST"] and a `fallback_text`. The owner joins EP.1 and EP.2 in CapCut and posts it.
 - Comments under a clip the owner posts by hand (story EP.1, EP.2, PODCAST): use a separate job with `"post": false` and
   `"on": [<words that will be in that clip's caption, e.g. the story title and "EP.2/2">]` on each comment; `publish_at` is
   not needed. The system waits until the clip is on the page (up to 48 hours).
