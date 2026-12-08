@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-08-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-08T12:37:07+07:00",
+  "comments": {
+    "7450f086b0b0": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-08T12:37:07+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามตากผ้าเด็กอ่อนทิ้งไว้ตอนกลางคืน",
+  "file": "queue/2026-12-08/2026-12-08-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "bdbbba4980418a37",
+  "request_msg": 248,
+  "request_open": true,
+  "request_at": "2026-12-08T12:37:07+07:00",
+  "request_hash": "c80f364e35",
+  "updated": "2026-12-08T12:38:02+07:00"
+}

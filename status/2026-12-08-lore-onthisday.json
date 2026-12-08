@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-08-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-08T12:37:07+07:00",
+  "comments": {
+    "22fafb438ae0": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-08T12:37:07+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: สนามบินคลาร์ก 1941",
+  "file": "queue/2026-12-08/2026-12-08-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "0c8439a8b1112037",
+  "request_msg": 250,
+  "request_open": true,
+  "request_at": "2026-12-08T12:37:07+07:00",
+  "request_hash": "9abc48f81c",
+  "updated": "2026-12-08T12:38:03+07:00"
+}

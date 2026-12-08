@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908815,
+  "tg_offset": 237908818,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -1062,6 +1062,24 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-08T12:16:31+07:00"
+    },
+    "248": {
+      "job": "2026-12-08-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-08T12:38:01+07:00"
+    },
+    "250": {
+      "job": "2026-12-08-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-08T12:38:02+07:00"
+    },
+    "252": {
+      "job": "2026-12-08-ghost-ghostfile",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-08T12:38:03+07:00"
     }
   },
   "keys": {
@@ -1673,6 +1691,27 @@
       "mode": "live",
       "at": "2026-12-08T12:16:31+07:00",
       "msg": 246
+    },
+    "04f81ee7d4": {
+      "act": "skip",
+      "job": "2026-12-08-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-08T12:38:01+07:00",
+      "msg": 248
+    },
+    "502173759d": {
+      "act": "skip",
+      "job": "2026-12-08-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-08T12:38:02+07:00",
+      "msg": 250
+    },
+    "905ca2ac68": {
+      "act": "skip",
+      "job": "2026-12-08-ghost-ghostfile",
+      "mode": "live",
+      "at": "2026-12-08T12:38:03+07:00",
+      "msg": 252
     }
   },
   "alerts": {},

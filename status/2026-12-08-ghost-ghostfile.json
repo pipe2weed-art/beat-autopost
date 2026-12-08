@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-08-ghost-ghostfile",
+  "state": "wait_image",
+  "created": "2026-12-08T12:37:07+07:00",
+  "comments": {
+    "8fa439471f4b": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-08T12:37:07+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทำเนียบผี: ผีพรายน้ำ",
+  "file": "queue/2026-12-08/2026-12-08-ghost-ghostfile.json",
+  "kind": "ghostfile",
+  "last_hash": "c5786dd3acdbb719",
+  "request_msg": 252,
+  "request_open": true,
+  "request_at": "2026-12-08T12:37:07+07:00",
+  "request_hash": "d76823e8b6",
+  "updated": "2026-12-08T12:38:04+07:00"
+}
