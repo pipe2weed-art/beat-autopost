@@ -1,14 +1,15 @@
 {
   "id": "2026-12-08-sleeper-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-05T10:59:19+07:00",
   "comments": {
     "b2118e335dc7": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-08T19:07:15+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า บั้งไฟพญานาค + EP.1"
-      ]
+      "fallback": true,
+      "id": "1634614495347537_1622412752971671",
+      "at": "2026-12-08T20:37:15+07:00",
+      "target": "1104027839728906_1634614495347537"
     }
   },
   "notified": [],
@@ -19,7 +20,9 @@
     "2026-12-05T15:07:16+07:00 scheduled for 2026-12-08T15:00:00+07:00",
     "2026-12-05T15:07:16+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-08T15:07:15+07:00 live",
-    "2026-12-08T15:07:15+07:00 story posted 1059351943230457"
+    "2026-12-08T15:07:15+07:00 story posted 1059351943230457",
+    "2026-12-08T20:37:15+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า บั้งไฟพญานาค + EP.1",
+    "2026-12-08T20:37:15+07:00 commented on 1104027839728906_1634614495347537"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง บั้งไฟพญานาค: ลูกไฟจากใต้น้ำ หรือจากอีกฝั่งโขง",
@@ -31,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-05T10:59:19+07:00",
   "request_hash": "74ffd4ea49",
-  "updated": "2026-12-08T19:07:38+07:00",
+  "updated": "2026-12-08T20:37:48+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAOkaxPDCBxdv3eUJJNiN9o1StJ_4VgAAowUaxuj7phUFwJv4T4AAXRwAQADAgADeQADPQQ",
     "msg": 164,

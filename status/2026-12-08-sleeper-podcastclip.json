@@ -1,14 +1,15 @@
 {
   "id": "2026-12-08-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-05T10:59:19+07:00",
   "comments": {
     "5635f7d61f7b": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-08T19:07:15+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า บั้งไฟพญานาค + EP.1"
-      ]
+      "fallback": true,
+      "id": "2648990432180851_4650623448519309",
+      "at": "2026-12-08T20:37:15+07:00",
+      "target": "2648990432180851"
     }
   },
   "notified": [
@@ -18,7 +19,9 @@
   "log": [
     "2026-12-08T17:37:16+07:00 clip reminder sent",
     "2026-12-08T19:07:15+07:00 clip is on the page",
-    "2026-12-08T19:07:15+07:00 cover set on 2648990432180851"
+    "2026-12-08T19:07:15+07:00 cover set on 2648990432180851",
+    "2026-12-08T20:37:15+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า บั้งไฟพญานาค + EP.1",
+    "2026-12-08T20:37:15+07:00 commented on 2648990432180851"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST บั้งไฟพญานาค (ลงคลิปเอง)",
@@ -30,6 +33,7 @@
     "video": "2648990432180851",
     "at": "2026-12-08T19:07:15+07:00"
   },
-  "updated": "2026-12-08T19:08:04+07:00",
-  "clip_seen": true
+  "updated": "2026-12-08T20:38:43+07:00",
+  "clip_seen": true,
+  "liked": []
 }

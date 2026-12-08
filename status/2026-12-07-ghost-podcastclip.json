@@ -1,6 +1,6 @@
 {
   "id": "2026-12-07-ghost-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-04T10:57:36+07:00",
   "comments": {
     "f7daf8cc034e": {
@@ -11,27 +11,35 @@
       ]
     },
     "cc9381fab31d": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-05T00:09:33+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า กองกอย + PODCAST"
-      ]
+      "id": "1636359534364317_1909038556929435",
+      "at": "2026-12-08T20:37:15+07:00",
+      "target": "1636359534364317"
     }
   },
   "notified": [
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1636359534364317"
   ],
   "errors": [],
   "log": [
     "2026-12-07T17:37:15+07:00 clip reminder sent",
-    "2026-12-07T19:07:16+07:00 clip reminder sent (late)"
+    "2026-12-07T19:07:16+07:00 clip reminder sent (late)",
+    "2026-12-08T20:37:15+07:00 cover set on 1636359534364317",
+    "2026-12-08T20:37:15+07:00 commented on 1636359534364317"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST กองกอย (ลงคลิปเอง)",
   "file": "queue/2026-12-07/2026-12-07-ghost-podcastclip.json",
-  "thumb": {},
-  "updated": "2026-12-07T19:07:31+07:00",
+  "thumb": {
+    "done": true,
+    "video": "1636359534364317",
+    "at": "2026-12-08T20:37:15+07:00"
+  },
+  "updated": "2026-12-08T20:38:38+07:00",
   "kind": "podcastclip",
-  "angle": "ไทย · ผีพื้นบ้าน"
+  "angle": "ไทย · ผีพื้นบ้าน",
+  "liked": []
 }
