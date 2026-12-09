@@ -1,6 +1,6 @@
 {
   "id": "2026-12-09-sleeper-teaser",
-  "state": "scheduled",
+  "state": "live",
   "created": "2026-12-08T12:11:30+07:00",
   "comments": {
     "70f37b932532": {
@@ -13,7 +13,9 @@
     "2026-12-08T12:11:30+07:00 asked for the image",
     "2026-12-08T14:07:17+07:00 image from telegram msg 256",
     "2026-12-08T14:07:17+07:00 scheduled for 2026-12-09T18:00:00+07:00",
-    "2026-12-08T14:07:17+07:00 request closed: ✅ ได้ภาพแล้ว"
+    "2026-12-08T14:07:17+07:00 request closed: ✅ ได้ภาพแล้ว",
+    "2026-12-09T18:06:43+07:00 live",
+    "2026-12-09T18:06:43+07:00 story posted 1154924230632224"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ แอเรีย 51: แสงบนฟ้าที่ CIA รู้คำตอบมาตลอด… แต่ไม่ยอมบอกคนที่เห็น",
@@ -25,7 +27,7 @@
   "request_open": false,
   "request_at": "2026-12-08T12:11:30+07:00",
   "request_hash": "041a4a02e4",
-  "updated": "2026-12-08T14:09:21+07:00",
+  "updated": "2026-12-09T18:07:33+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIBAAFrF6YFUzptvDluwQfFJwpgGjG3TQACFBlrG_KCwFRTwLcd2HGmnAEAAwIAA3kAAz0E",
     "msg": 256,
@@ -38,8 +40,14 @@
   "posted_at": "2026-12-08T14:07:17+07:00",
   "dry": false,
   "attempts": 0,
-  "link": "",
+  "link": "https://www.facebook.com/1629946329147687/posts/1638124788329841",
   "fb_page": "sleeper",
   "msg_norm": "🛸 แอเรีย 51: แสงบนฟ้าที่ CIA รู้คำตอบมาตลอด… แต่ไม่ยอมบอกคนที่เห็น 🛸 รายงานจานบินเกินครึ่งในอเมริกายุคหนึ่ง… มีเจ้าของ แล้วเจ้าของเงียบอยู่ทำไม? 🌅 ปลายยุค 1950 นักบินเครื่องบินโดยสารหลายคนเห็นแสงวาบเหมือนลูกไฟ อยู่สูงลิบบนฟ้าตอนพลบค่ำ… สูงกว่าที่เครื่องบินลำไหนในยุคนั้นจะขึ้นไปถึง 🏜️ ต้นเรื่องอยู่กลางทะเลทรายเนวาดา ริมทะเลสาบแห้งชื่อกรูมเลก ผืนดินที่บนแผนที่ของรัฐบาลเรียกด้วยรหัส… “พื้นที่ 51” 📨 จดหมายแจ้งเห็นวัตถุประหลาดไหลเข้ากองทัพอากาศไม่หยุด ทีมสอบสวนตัดทิ้งได้เป็นส่วนใหญ่… แต่กลับเขียนบอกคนที่แจ้งมาไม่ได้ ว่าสิ่งที่เห็นคืออะไร 📺 ปี 1989 ชายคนหนึ่งออกทีวีในลาสเวกัส ซ่อนหน้าไว้ในเงามืด เล่าว่าเคยเห็นจานบิน 9 ลำในโรงเก็บในไหล่เขา… แล้วในปี 2013 แฟ้มลับของ CIA ก็เปิดออก 💬 ถ้าคุณเป็นนักบินที่เห็นแสงนั้นบนฟ้า คุณอยากได้คำอธิบายแบบไหน ถึงจะยอมเลิกสงสัยครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #แอเรีย51 #UFO #ทฤษฎีสมคบคิด #CIA #ฐานลับ 📚 แหล่งอ้างอิง 1. National Security Archive — The Secret History of the U-2 and Area 51 2. CBS News — Area 51’s existence acknowledged by CIA in declassified documents 3. NBC News — Area 51 and its purpose declassified: No UFOs, but lots of U-2 spy planes 4. Naval History and Heritage Command — U-2s, UFOs, and Operation Blue Book 5. Live Science — Area 51 Declassified: Documents Reveal Cold War ‘Hide-and-Seek’ 6. ABC News — ‘Botched’ Area 51 event draws only around 75 people after more than 2 million said they would attend",
-  "preview_msg": 270
+  "preview_msg": 270,
+  "live_at": "2026-12-09T18:06:43+07:00",
+  "story": {
+    "id": "1154924230632224",
+    "at": "2026-12-09T18:06:43+07:00"
+  },
+  "liked": []
 }
