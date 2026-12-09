@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "2026-12-11-sleeper-teaser",
+  "page": "sleeper",
+  "post": true,
+  "publish_at": "2026-12-11T18:00:00+07:00",
+  "status": "ready",
+  "title": "ทีเซอร์ ทะเลสาบนีโอส: บ้านไม่พังสักหลัง… แต่ทั้งหมู่บ้านไม่ตื่น",
+  "message": "🌫️ ทะเลสาบนีโอส: บ้านไม่พังสักหลัง… แต่ทั้งหมู่บ้านไม่ตื่น 🌫️\nไม่มีไฟ ไม่มีน้ำท่วม บ้านไม่พังสักหลัง… แล้วอะไรทำให้คน 1,746 คนไม่ตื่นขึ้นมาในเช้าวันเดียวกัน?\n\n🌙 คืนวันที่ 21 สิงหาคม 1986 ราวสามทุ่มครึ่ง หมู่บ้านในหุบเขาใต้ทะเลสาบนีโอส ทางตะวันตกเฉียงเหนือของแคเมอรูน ได้ยินเสียงดังกึกก้องคล้ายระเบิดไกลๆ… แล้วทุกอย่างก็เงียบ\n\n🏚️ เช้าวันรุ่งขึ้น บ้านทุกหลังยังตั้งอยู่ครบ ไร่ข้าวโพดยังเขียว… แต่คนเกือบทั้งหุบไม่ได้ลืมตาขึ้นมาอีก วัวอีกหลายพันตัว นก และแมลง ก็ตายไปพร้อมกัน\n\n👃 คนที่รอดเล่าตรงกันว่า ได้กลิ่นเหมือนดินปืน หรือไข่เน่า บางคนรู้สึกตัวอุ่นๆ เหมือนคนเมา แล้วล้มลงหมดสติ\n\n🌊 แล้วทะเลสาบที่ชาวบ้านเห็นทุกวัน ก็กลายเป็นสีน้ำตาลอมแดง… เหมือนมีบางอย่างพุ่งขึ้นมาจากก้นน้ำ\n\n📂 จนนักวิทยาศาสตร์ไปเจอความจริงที่ทำให้ขนลุก… นี่ไม่ใช่ครั้งแรก\n\n💬 ถ้าคุณเป็นคนสืบเรื่องนี้ คุณจะเริ่มหาเบาะแสจากตรงไหนก่อนครับ?\n\n🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ\n\n#SleeperBeat #เรื่องลึกลับ #ทะเลสาบนีโอส #ทะเลสาบมรณะ #ภัยพิบัติปริศนา #แคเมอรูน #ปริศนาธรรมชาติ\n\n📚 แหล่งอ้างอิง\n1. Encyclopaedia Britannica — Lake Nyos disaster\n2. Scientific American — August 21, 1986: The Lake Nyos Catastrophe\n3. TIME — Cameroon: The Lake of Death\n4. Smithsonian Magazine — Defusing Africa’s Killer Lakes\n5. NASA Earth Observatory — Lake Nyos, Cameroon\n6. HISTORY — Gas cloud kills Cameroon villagers",
+  "image": {
+    "mode": "upload",
+    "prompt": "Cinematic movie poster, vertical 4:5 composition. Dawn in a green volcanic highland valley in Cameroon, 1986: in the foreground, a row of intact mud-brick huts with rusty corrugated iron roofs, clothes still on a line, a kerosene lamp still glowing in one small window, and not a single person anywhere. Above them, at the top of the frame, the rim of a volcanic crater holds a strange rust-red lake, and a thick, low, pale haze is spilling over the crater's edge and sliding slowly down the slope toward the silent village like a slow waterfall. Low camera angle from the village path so the crater and the haze tower over the frame. 8K photorealistic, gritty realism, low-key lighting, anamorphic lens flare, thin haze, rim light, deep navy and ember-orange palette, epic scale. No gore, no bodies, no identifiable real people. Bold Thai title at the top: \"ทะเลสาบนีโอส\". Smaller Thai tagline at the bottom: \"บ้านไม่พังสักหลัง แต่ทั้งหมู่บ้านไม่ตื่น\". Clean, sharp Thai typography spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกโปสเตอร์ มีชื่อเรื่องภาษาไทยบนภาพ เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🌫️ คลิปเต็ม “ทะเลสาบนีโอส” มาแล้วครับ ตามไปดูว่าความตายในคืนนั้นมาจากไหน ได้ที่นี่ 👇",
+      "link_to": [
+        "นีโอส",
+        "EP.1"
+      ],
+      "after": "2026-12-12T19:00:00+07:00",
+      "fallback_text": "🌫️ คลิปเต็ม “ทะเลสาบนีโอส” มาแล้วครับ ตามไปดูว่าความตายในคืนนั้นมาจากไหน ได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "ต่างประเทศ · ภัยพิบัติปริศนา"
+}

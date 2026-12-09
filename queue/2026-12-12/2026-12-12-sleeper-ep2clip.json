@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "2026-12-12-sleeper-ep2clip",
+  "page": "sleeper",
+  "post": false,
+  "title": "คอมเมนต์ใต้คลิป EP.2 นีโอส (ลงคลิปเอง)",
+  "clip_at": "2026-12-12T19:30:00+07:00",
+  "clip_label": "คลิป EP.2",
+  "caption": "ทะเลสาบนีโอส: บ้านไม่พังสักหลัง… แต่ทั้งหมู่บ้านไม่ตื่น EP.2/2\nคำเตือนครั้งแรกมาก่อนสองปี… ทำไมถึงไม่มีใครได้ยิน\n\n#SleeperBeat #เรื่องลึกลับ #ทะเลสาบนีโอส #ทะเลสาบมรณะ #ภัยพิบัติปริศนา #แคเมอรูน #ปริศนาธรรมชาติ",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 9:16 video cover thumbnail made to stop the scroll, bold Sleeper Beat style with the same fixed layout on every cover. Close-up of a French male volcanologist in his 40s, short graying brown hair, sunburned face, khaki field shirt, his eyes wide with suspicion as he looks down at a glass jar of rust-red lake water held up to the light; behind him a dark crater lake with a white water column rising. Glowing light, very high contrast, saturated colors, deep navy and ember-orange palette, 8K photorealistic, cinematic lighting, thin haze, rim light. Very large bold Thai text in the lower center in two colors, bright yellow and white, with a thick black outline, readable even at a small size, spelled exactly: \"ฆาตกรคือทะเลสาบ?\". Under it two small Thai label tags: \"เตือนมาก่อน 2 ปี\" and \"คำตอบใต้น้ำ\". One red rubber stamp with exactly the text \"1,746 ชีวิต\". A small label in the top corner with exactly the text \"EP.2\". Thai text spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos, no identifiable real people, no gore, no bodies. aspect_ratio: 9:16",
+    "tool": "chatgpt",
+    "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "⏪ เพิ่งตามมาใช่ไหมครับ ย้อนดู EP.1 ตั้งแต่เช้าวันที่ทั้งหุบเงียบได้ที่นี่ 👇\n{link2}\n\n🎧 ฟัง PODCAST ฉบับคุยยาวของเรื่องนี้ได้ที่นี่ 👇\n{link}",
+      "on": [
+        "นีโอส",
+        "EP.2/2"
+      ],
+      "link_to_2": [
+        "นีโอส",
+        "EP.1"
+      ],
+      "link_to": [
+        "นีโอส",
+        "PODCAST"
+      ],
+      "fallback_text": "⏪ เพิ่งตามมาใช่ไหมครับ ย้อนดู EP.1 ตั้งแต่เช้าวันที่ทั้งหุบเงียบ และฟัง PODCAST ฉบับคุยยาวของเรื่องนี้ได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "ต่างประเทศ · ภัยพิบัติปริศนา"
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "2026-12-12-sleeper-podcastclip",
+  "page": "sleeper",
+  "post": false,
+  "title": "คอมเมนต์ใต้คลิป PODCAST นีโอส (ลงคลิปเอง)",
+  "clip_at": "2026-12-12T18:00:00+07:00",
+  "clip_label": "คลิป PODCAST",
+  "caption": "🎧 PODCAST | ทะเลสาบนีโอส: บ้านไม่พังสักหลัง… แต่ทั้งหมู่บ้านไม่ตื่น\n\n🌫️ บ้านทุกหลังยังอยู่ครบ แต่คนในหุบเขาไม่ตื่นขึ้นมาอีก… มาฟังสองพิธีกรชวนกันไล่เบาะแสของคืนเดียวในแคเมอรูน ตั้งแต่ตำนานทะเลสาบ ไปจนถึงคำอธิบายของนักวิทยาศาสตร์ และคำถามที่ยังค้างอยู่ถึงวันนี้\n\n💬 ฟังจบแล้ว คุณคิดว่าส่วนไหนของเรื่องนี้ น่ากลัวที่สุดครับ?\n\n#SleeperBeat #เรื่องลึกลับ #ทะเลสาบนีโอส #ทะเลสาบมรณะ #ภัยพิบัติปริศนา #แคเมอรูน #ปริศนาธรรมชาติ",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 9:16 video cover thumbnail made to stop the scroll, bold Sleeper Beat style with the same fixed layout on every cover. A rust-red crater lake seen from the rim at dusk, a pale glowing haze spilling over its edge toward a tiny village of lit huts far below, a single bright white fountain in the middle of the water. Glowing light, very high contrast, saturated colors, deep navy and ember-orange palette, 8K photorealistic, cinematic lighting, thin haze, rim light. Very large bold Thai text in the lower center in two colors, bright yellow and white, with a thick black outline, readable even at a small size, spelled exactly: \"คืนเดียว ทั้งหุบเงียบ\". Under it two small Thai label tags: \"ทะเลสาบมรณะ\" and \"ไล่เบาะแสยาว\". One red rubber stamp with exactly the text \"1,746 ชีวิต\". A small label in the top corner with exactly the text \"PODCAST\". Thai text spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos, no identifiable real people, no gore, no bodies. aspect_ratio: 9:16",
+    "tool": "chatgpt",
+    "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🎬 อยากเห็นหุบเขาที่เงียบสนิทในเช้าวันนั้นเป็นภาพ ตามไปดูคลิปสารคดีได้ที่นี่ 👇",
+      "on": [
+        "นีโอส",
+        "PODCAST"
+      ],
+      "link_to": [
+        "นีโอส",
+        "EP.1"
+      ],
+      "after": "2026-12-12T19:00:00+07:00",
+      "fallback_text": "🎬 อยากเห็นหุบเขาที่เงียบสนิทในเช้าวันนั้นเป็นภาพ ตามไปดูคลิปสารคดีได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "ต่างประเทศ · ภัยพิบัติปริศนา"
+}

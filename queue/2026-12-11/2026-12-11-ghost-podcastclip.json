@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "2026-12-11-ghost-podcastclip",
+  "page": "ghost",
+  "post": false,
+  "title": "คอมเมนต์ใต้คลิป PODCAST ลาโยโรนา (ลงคลิปเอง)",
+  "clip_at": "2026-12-11T18:00:00+07:00",
+  "clip_label": "คลิป PODCAST",
+  "caption": "🎧 PODCAST | หญิงร่ำไห้ ลาโยโรนา: เสียงตามหาลูกริมน้ำ… ที่พาเด็กคนอื่นไปแทน\n\n🌊 เสียงผู้หญิงร้องไห้ตามหาลูกริมแม่น้ำกลางดึก ที่คนเม็กซิโกเล่าต่อกันมาหลายรุ่น… ชวนมาฟังเรื่องของเด็กชายที่กลับบ้านช้าไปหนึ่งคืน และตำนานที่พ่อแม่ใช้เรียกลูกให้รีบกลับบ้านก่อนมืด\n\nเปิดเสียง ปิดไฟ แล้วฟังให้จบนะครับ 🕯️\n\n💬 ฟังจบแล้ว คุณคิดว่าทำไมผีที่ตามหาลูกตัวเอง ถึงน่ากลัวกว่าผีที่ตามล่าคนครับ?\n\n(เรื่องเล่าจากตำนานพื้นบ้าน)\n\n#GhostBeat #ลาโยโรนา #PODCAST #หญิงร่ำไห้ #ผีเม็กซิโก #เรื่องผี",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 9:16 podcast cover thumbnail made to stop the scroll, dark Ghost Beat style. Night on a black river in rural Mexico, cold teal-blue moonlight and thin mist. Center frame, close and towering: a tall woman in a soaked pale white dress with long wet black hair falling over her face so no features are visible, only a dark shape where the face should be, one pale hand reaching toward the camera over the water; behind her, reeds and a single tiny warm lantern on the far bank. High contrast, deep shadows, cold teal-blue and sickly pale tones with one dark red accent, 8K photorealistic, cinematic low-key lighting, thin haze, rim light on her hair. Very large bold Thai text in the lower center in two colors, pale white and dark blood red, with thick black outline, spelled exactly: \"เสียงร้องไห้ริมน้ำ\". Under it two small Thai label tags: \"ผีเม็กซิโก\" and \"ตำนานหญิงร่ำไห้\". One red rubber stamp with exactly the text \"1 ใน 8 ลางร้าย\". A small label in the top corner with exactly the text \"PODCAST\". Thai text spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos, no identifiable real people, no gore. aspect_ratio: 9:16",
+    "tool": "chatgpt",
+    "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "📜 ฟังจบแล้ว แวะอ่านสารานุกรมลาโยโรนา ทั้งที่มาของชื่อ เสียงร้องที่คนจำได้ และลางร้ายก่อนสเปนมาถึง ได้ที่นี่ครับ 👇",
+      "on": [
+        "ลาโยโรนา",
+        "PODCAST"
+      ],
+      "link_to": [
+        "job:2026-12-11-ghost-storyency"
+      ],
+      "fallback_text": "📜 ฟังจบแล้ว แวะอ่านสารานุกรมลาโยโรนา ทั้งที่มาของชื่อ เสียงร้องที่คนจำได้ และลางร้ายก่อนสเปนมาถึง บนหน้าเพจ Ghost Beat ได้เลยครับ"
+    }
+  ],
+  "angle": "ต่างประเทศ · ผีตะวันตก"
+}
