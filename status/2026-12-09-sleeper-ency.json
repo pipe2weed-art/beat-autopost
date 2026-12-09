@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-09-sleeper-ency",
+  "state": "wait_image",
+  "created": "2026-12-09T10:56:43+07:00",
+  "comments": {
+    "eede25d9e8dc": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-09T10:56:43+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรม: เหตุการณ์แช็กฮาร์เบอร์ 1967",
+  "file": "queue/2026-12-09/2026-12-09-sleeper-ency.json",
+  "kind": "ency",
+  "last_hash": "49c4f1a47a014024",
+  "request_msg": 302,
+  "request_open": true,
+  "request_at": "2026-12-09T10:56:43+07:00",
+  "request_hash": "cfb6a0b3cb",
+  "updated": "2026-12-09T10:57:57+07:00"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-09-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-09T10:56:43+07:00",
+  "comments": {
+    "574bc5eac309": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-09T10:56:43+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามแขวนกระดิ่งลมไว้ใกล้หัวนอน",
+  "file": "queue/2026-12-09/2026-12-09-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "f20d29548ddea636",
+  "request_msg": 300,
+  "request_open": true,
+  "request_at": "2026-12-09T10:56:43+07:00",
+  "request_hash": "df98548115",
+  "updated": "2026-12-09T10:57:56+07:00"
+}

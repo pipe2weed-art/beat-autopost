@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-09-ghost-ghostfile",
+  "state": "wait_image",
+  "created": "2026-12-09T10:56:43+07:00",
+  "comments": {
+    "8f8eb6004b1a": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-09T10:56:43+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทำเนียบผี: ผีกะ",
+  "file": "queue/2026-12-09/2026-12-09-ghost-ghostfile.json",
+  "kind": "ghostfile",
+  "last_hash": "246fca69f4f54778",
+  "request_msg": 304,
+  "request_open": true,
+  "request_at": "2026-12-09T10:56:43+07:00",
+  "request_hash": "9f09d8c51a",
+  "updated": "2026-12-09T10:57:58+07:00"
+}
