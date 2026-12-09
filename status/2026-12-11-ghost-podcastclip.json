@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-11-ghost-podcastclip",
+  "state": "comments",
+  "created": "2026-12-09T10:58:26+07:00",
+  "comments": {
+    "4426fac58dee": {
+      "state": "pending",
+      "since": "2026-12-09T10:58:26+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ลาโยโรนา + PODCAST",
+        "โพสต์ 2026-12-11-ghost-storyency ขึ้นเพจ"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คอมเมนต์ใต้คลิป PODCAST ลาโยโรนา (ลงคลิปเอง)",
+  "file": "queue/2026-12-11/2026-12-11-ghost-podcastclip.json",
+  "kind": "podcastclip",
+  "angle": "ต่างประเทศ · ผีตะวันตก",
+  "updated": "2026-12-09T10:59:02+07:00"
+}

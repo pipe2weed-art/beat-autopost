@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-12-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-09T10:58:26+07:00",
+  "comments": {
+    "afa28ddfc45c": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-09T10:58:26+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง ทะเลสาบนีโอส: บ้านไม่พังสักหลัง… แต่ทั้งหมู่บ้านไม่ตื่น",
+  "file": "queue/2026-12-12/2026-12-12-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
+  "last_hash": "164d724c468f7f22",
+  "request_msg": 312,
+  "request_open": true,
+  "request_at": "2026-12-09T10:58:26+07:00",
+  "request_hash": "ceb7220b3a",
+  "updated": "2026-12-09T10:59:06+07:00"
+}

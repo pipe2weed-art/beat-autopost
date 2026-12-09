@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908829,
+  "tg_offset": 237908833,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -1314,6 +1314,30 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-09T10:57:58+07:00"
+    },
+    "306": {
+      "job": "2026-12-10-ghost-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-09T10:59:03+07:00"
+    },
+    "308": {
+      "job": "2026-12-11-ghost-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-09T10:59:04+07:00"
+    },
+    "310": {
+      "job": "2026-12-11-sleeper-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-09T10:59:05+07:00"
+    },
+    "312": {
+      "job": "2026-12-12-sleeper-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-09T10:59:06+07:00"
     }
   },
   "keys": {
@@ -2051,6 +2075,34 @@
       "mode": "live",
       "at": "2026-12-09T10:57:57+07:00",
       "msg": 304
+    },
+    "e7cfba51a7": {
+      "act": "skip",
+      "job": "2026-12-10-ghost-teaser",
+      "mode": "live",
+      "at": "2026-12-09T10:59:02+07:00",
+      "msg": 306
+    },
+    "e73421ad14": {
+      "act": "skip",
+      "job": "2026-12-11-ghost-storyency",
+      "mode": "live",
+      "at": "2026-12-09T10:59:03+07:00",
+      "msg": 308
+    },
+    "d76c7aafc2": {
+      "act": "skip",
+      "job": "2026-12-11-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-09T10:59:04+07:00",
+      "msg": 310
+    },
+    "76e0670aee": {
+      "act": "skip",
+      "job": "2026-12-12-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-09T10:59:05+07:00",
+      "msg": 312
     }
   },
   "alerts": {},

@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-11-ghost-storyency",
+  "state": "wait_image",
+  "created": "2026-12-09T10:58:26+07:00",
+  "comments": {
+    "e8d36f4ba252": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-09T10:58:26+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "สารานุกรมเรื่อง หญิงร่ำไห้ ลาโยโรนา: เสียงตามหาลูกริมน้ำ… ที่พาเด็กคนอื่นไปแทน",
+  "file": "queue/2026-12-11/2026-12-11-ghost-storyency.json",
+  "kind": "storyency",
+  "angle": "ต่างประเทศ · ผีตะวันตก",
+  "last_hash": "0dfd29eccdda8c7c",
+  "request_msg": 308,
+  "request_open": true,
+  "request_at": "2026-12-09T10:58:26+07:00",
+  "request_hash": "84fb1df04a",
+  "updated": "2026-12-09T10:59:04+07:00"
+}
