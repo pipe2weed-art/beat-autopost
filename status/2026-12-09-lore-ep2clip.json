@@ -12,14 +12,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-09T19:07:15+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.2 อ่าวมะนาว (ลงคลิปเอง)",
   "file": "queue/2026-12-09/2026-12-09-lore-ep2clip.json",
   "kind": "ep2clip",
   "angle": "ไทย · สงครามในไทย",
   "thumb": {},
-  "updated": "2026-12-09T18:37:37+07:00"
+  "updated": "2026-12-09T19:07:36+07:00"
 }

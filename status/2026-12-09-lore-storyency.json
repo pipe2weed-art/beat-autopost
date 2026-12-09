@@ -4,7 +4,11 @@
   "created": "2026-12-06T10:57:33+07:00",
   "comments": {
     "06c58ee041e3": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-09T19:07:15+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า อ่าวมะนาว + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-06T10:57:33+07:00",
   "request_hash": "43073050b9",
-  "updated": "2026-12-09T15:07:33+07:00",
+  "updated": "2026-12-09T19:07:33+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAPNaxUBcVafpvNqPmubCxNSjdDzU3sAAmIVaxtqCqhUKyGRZZaYaFwBAAMCAAN5AAM9BA",
     "msg": 205,
