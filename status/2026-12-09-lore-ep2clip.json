@@ -1,28 +1,38 @@
 {
   "id": "2026-12-09-lore-ep2clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-06T10:57:33+07:00",
   "comments": {
     "09b687ca3bcb": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-06T10:57:33+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า อ่าวมะนาว + EP.2/2"
-      ]
+      "id": "1367370318760785_1033358259822278",
+      "at": "2026-12-09T19:51:41+07:00",
+      "target": "1367370318760785"
     }
   },
   "notified": [
-    "clip_soon"
+    "clip_soon",
+    "pin:1367370318760785"
   ],
   "errors": [],
   "log": [
-    "2026-12-09T19:07:15+07:00 clip reminder sent"
+    "2026-12-09T19:07:15+07:00 clip reminder sent",
+    "2026-12-09T19:51:41+07:00 clip is on the page",
+    "2026-12-09T19:51:41+07:00 cover set on 1367370318760785",
+    "2026-12-09T19:51:41+07:00 commented on 1367370318760785"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.2 อ่าวมะนาว (ลงคลิปเอง)",
   "file": "queue/2026-12-09/2026-12-09-lore-ep2clip.json",
   "kind": "ep2clip",
   "angle": "ไทย · สงครามในไทย",
-  "thumb": {},
-  "updated": "2026-12-09T19:37:52+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1367370318760785",
+    "at": "2026-12-09T19:51:41+07:00"
+  },
+  "updated": "2026-12-09T19:52:26+07:00",
+  "clip_seen": true,
+  "liked": []
 }
