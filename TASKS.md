@@ -70,12 +70,17 @@ Never rename an id or move a job after it was pushed; to change a queued post, e
 | Lore วันนี้ในอดีต (no real photo) | 15:00 | `upload`, `prompt` = the AI cover prompt **as written, Thai text included** (owner's choice, 4 Dec 2026: ChatGPT's big textured title looks better than the bot's card), `fit` `original` | `none` |
 | Lore news | 12:00 | real photo → `photo_url` with the card; otherwise `upload` with the AI prompt as written and card `none` | `lore_cover`: `label` = `ข่าวประวัติศาสตร์`, `lines` = [headline ≤ 20 chars] |
 | Lore แฟ้มอาวุธ / บุคคลสำคัญ | 18:00 | `upload`, infographic prompt as written | `none`, `fit` `original` |
+| Lore สมบัติในประวัติศาสตร์ / Sleeper วัตถุปริศนา (real-photo album, from 10 Dec 2026) | 18:00 (Lore) / 15:00 (Sleeper) | `photo_url` = the first ✅ photo's direct file URL, `fit` `pad`, plus `"more": [the other ✅ direct file URLs, in the doc's order, up to 9]`; the post text ends with the photo credits line | `none` (real photos, no bot text on them) |
 | Ghost ข้อห้ามยามค่ำ | T (20:30 until 30 Nov 2026, then 15:00) | `upload`, cover prompt as written (its Thai text stays) | `none`, `fit` `original` |
 | Ghost ทำเนียบผี | 18:00 | `upload`, infographic prompt as written | `none`, `fit` `original` |
 | Teaser / story encyclopedia / PODCAST post (story files) | as in the story's schedule | `upload` with the cover or infographic prompt from the story file | `none`, `fit` `original` |
 
-Kinds for the id: `news`, `spacecard`, `ency` (Sleeper alien/UAP), `onthisday`, `weapon`, `person`, `taboo`, `ghostfile`,
-`teaser`, `storyency`, `podcastpost`.
+Kinds for the id: `news`, `spacecard`, `ency` (Sleeper alien/UAP), `artifact` (Sleeper วัตถุปริศนา), `onthisday`, `weapon`,
+`person`, `treasure` (Lore สมบัติในประวัติศาสตร์), `taboo`, `ghostfile`, `teaser`, `storyency`, `podcastpost`.
+
+Album posts (`image.more`): every link must be a direct image file (jpg/png, not a web page) that the doc marks ✅
+(public domain, CC0, CC BY or CC BY-SA). If a link is a page, a ⚠️ image or broken, leave it out; with fewer than 2
+usable photos, still post with the ones there are.
 
 ### Comments
 

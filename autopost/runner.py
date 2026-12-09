@@ -823,6 +823,9 @@ class Runner:
         jpeg = self.build(job, st, keep_state=replacing)  # the new image first: a bad one never loses the post
         if jpeg is False:
             return
+        more = self.build_more(job, st, keep_state=replacing)
+        if more is False:
+            return
         if replacing:
             outcome = self.take_back(st)
             if outcome == "live":
@@ -841,7 +844,7 @@ class Runner:
             if why == "file changed" and self.once(st, "resched:" + job.hash):
                 self.say(f"✏️ ไฟล์ของ {self.title(job)} ถูกแก้ ตั้งเวลาใหม่ให้", job=job)
             st["state"] = "new"
-        self.publish(job, st, jpeg, when)
+        self.publish(job, st, jpeg, when, more)
 
     def build(self, job, st: dict, keep_state=False):
         """Final image bytes, None for a text-only post, or False when it failed (already reported)."""
@@ -869,6 +872,22 @@ class Runner:
         path.write_bytes(jpeg)
         return jpeg
 
+    def build_more(self, job, st: dict, keep_state=False):
+        """The extra real photos of an album post (image.more), as JPEGs; [] when none, False when one failed."""
+        out = []
+        for i, url in enumerate(job.more, 2):
+            try:
+                out.append(media.to_jpeg(media.fit(media.download(url), "original")))
+            except MediaError as err:
+                if not keep_state:
+                    st["state"] = "ready"
+                self.log(st, f"extra photo {i} problem: {err}")
+                if self.once(st, "media:" + short_hash(job.hash, url)):
+                    self.say(f"⚠️ โหลดภาพที่ {i} ของ {self.title(job)} ไม่ได้: {e(err)}\n"
+                             "จะลองใหม่รอบถัดไป ถ้ายังไม่ได้ ลบลิงก์ภาพนั้นออกจาก image.more", job=job, kind="media_error")
+                return False
+        return out
+
     def adopt(self, job, st: dict, found: dict, when) -> None:
         """Our post is already on the page (lost status, unclear error, renamed job): use it, do not post again."""
         ts = found.get("scheduled_ts")
@@ -888,7 +907,7 @@ class Runner:
         if self.once(st, "adopted:" + found["post_id"]):
             self.say(f"ℹ️ เจอโพสต์ {self.title(job)} บนเพจอยู่แล้ว ระบบใช้อันเดิม ไม่โพสต์ซ้ำ", job=job)
 
-    def publish(self, job, st: dict, jpeg, when) -> None:
+    def publish(self, job, st: dict, jpeg, when, more=None) -> None:
         if when is not None and when - util.now() < MIN * 11:
             when = None  # Facebook needs 10 minutes' notice; a slow run must not fail on that
         ts = int(when.timestamp()) if when else None
@@ -914,7 +933,8 @@ class Runner:
                 self.adopt(job, st, found, when)
                 return
             try:
-                res = fb.create_photo(jpeg, job.message, ts) if jpeg else fb.create_text(job.message, ts)
+                res = (fb.create_photo(jpeg, job.message, ts, more) if jpeg
+                       else fb.create_text(job.message, ts))
             except FBError as err:
                 self.fb_failed(job, st, err)
                 return

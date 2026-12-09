@@ -64,6 +64,12 @@ class Job:
         if self.mode == "ai_prompt":  # images are made by hand, so it works like upload
             self.mode = "upload"
         self.url = str(img.get("url") or "").strip()
+        # extra real photos shown after the first one in the same post (an album of up to 10 photos)
+        more = img.get("more") or []
+        if not isinstance(more, list):
+            self._bad.append("image.more ต้องเป็นรายการลิงก์ภาพ [ ... ]")
+            more = []
+        self.more = [str(u).strip() for u in more if str(u).strip()]
         self.prompt = str(img.get("prompt") or "").strip()
         self.tool = str(img.get("tool") or "").strip()
         self.tool_note = str(img.get("tool_note") or "").strip()
@@ -157,6 +163,13 @@ class Job:
                 p.append(f"image.mode ไม่รู้จัก: {self.mode}")
             if self.mode == "photo_url" and not self.url:
                 p.append("image.mode เป็น photo_url แต่ไม่มี url")
+            if self.more and self.mode != "photo_url":
+                p.append("image.more (ภาพจริงเพิ่ม) ใช้ได้กับ image.mode photo_url เท่านั้น")
+            if len(self.more) > 9:
+                p.append("image.more ใส่ได้ไม่เกิน 9 ภาพ (รวมภาพแรกเป็น 10)")
+            for u in self.more:
+                if not (u.startswith("https://") or u.startswith("http://") or u.startswith("repo:")):
+                    p.append(f"image.more มีลิงก์ที่ใช้ไม่ได้: {u[:60]}")
             if self.template not in config.TEMPLATES:
                 p.append(f"card.template ไม่รู้จัก: {self.template}")
             if self.template != "none" and not self.card["lines"]:

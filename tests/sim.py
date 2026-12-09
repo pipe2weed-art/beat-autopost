@@ -90,10 +90,14 @@ def make_fakes(fb, tg):
                 if ts is not None:
                     assert params.get("published") == "false"
                     assert ts - now_ts >= 600, "Facebook needs at least 10 minutes"
-                attached = json.loads(params["attached_media[0]"])["media_fbid"] if params.get("attached_media[0]") else None
-                if attached:
-                    assert attached in W.get("temp_photos", set()), "attached photo was not uploaded"
-                    assert ts, "a post with an attached temporary photo must be scheduled here"
+                album = [json.loads(params[f"attached_media[{i}]"])["media_fbid"]
+                         for i in range(10) if params.get(f"attached_media[{i}]")]
+                attached = album[0] if album else None
+                for a in album:
+                    assert a in W.get("temp_photos", set()), "attached photo was not uploaded"
+                if attached and len(album) == 1:
+                    assert ts, "a one-photo post with an attached temporary photo must be scheduled here"
+                W.setdefault("albums", {})[post_id] = album
                 W["posts"][post_id] = {"page": parts[0], "ts": ts, "created": now_ts,
                                        "text": params.get("caption") or params.get("message"),
                                        "photo": f"photo{W['seq']}" if parts[1] == "photos" else attached,
@@ -1201,6 +1205,34 @@ def scenario_r11_own_clip_cover():
 
 
 SCENARIOS += [scenario_r11_own_clip_cover]
+
+def scenario_r12_album():
+    s = Sim("real-photo album post (image.more)")
+    more = ["repo:examples/img/space.jpg", "repo:examples/img/news.jpg"]
+    s.job(news_job(id="d1-album", image={"mode": "photo_url", "url": "repo:examples/img/news.jpg", "fit": "pad",
+                                         "more": more, "card": {"template": "none"}}))
+    assert s.run("2026-11-29T08:40:00") == 0
+    st = s.status("d1-album")
+    assert st["state"] == "scheduled", st
+    assert len(W["albums"][st["post_id"]]) == 3, W["albums"]
+    # posted right away (late, owner says now): still one post with all three photos
+    s.job(news_job(id="d1-album2", publish_at="2026-11-29T09:00:00+07:00",
+                   image={"mode": "photo_url", "url": "repo:examples/img/news.jpg", "more": more[:1],
+                          "card": {"template": "none"}}))
+    assert s.run("2026-11-29T09:05:00") == 0
+    st2 = s.status("d1-album2")
+    assert st2["state"] in ("live", "done"), st2
+    assert len(W["albums"][st2["post_id"]]) == 2
+    # a broken extra photo stops the post and says so, the post is not made without it
+    s.job(news_job(id="d1-album3", publish_at="2026-11-29T15:00:00+07:00",
+                   image={"mode": "photo_url", "url": "repo:examples/img/news.jpg", "more": ["repo:examples/img/nope.jpg"],
+                          "card": {"template": "none"}}))
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert s.status("d1-album3")["state"] == "ready"
+    find(s.new_msgs(), "โหลดภาพที่ 2")
+
+
+SCENARIOS += [scenario_r12_album]
 
 if __name__ == "__main__":
     only = sys.argv[1:]

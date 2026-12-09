@@ -78,24 +78,29 @@ class FB:
         return data
 
     # --- writes (callers skip these in DRY_RUN) ---
-    def create_photo(self, jpeg: bytes, caption: str, publish_ts: int | None) -> dict:
+    def create_photo(self, jpeg: bytes, caption: str, publish_ts: int | None, more: list | None = None) -> dict:
         """Post now: one photo upload. Scheduled (the way Meta documents it, so it shows in Business Suite):
-        upload the photo as temporary + unpublished, then make a scheduled /feed post with it attached."""
+        upload the photo as temporary + unpublished, then make a scheduled /feed post with it attached.
+        With `more` (extra JPEGs) every photo is uploaded unpublished and one /feed post carries them all."""
         files = {"source": ("image.jpg", jpeg, "image/jpeg")}
-        if not publish_ts:
+        if not publish_ts and not more:
             data = self._call("POST", f"{self.page_id}/photos", {"caption": caption}, files)
             return {"object_id": str(data.get("id", "")), "post_id": str(data.get("post_id", "") or "")}
-        up = self._call("POST", f"{self.page_id}/photos", {"published": "false", "temporary": "true"}, files)
-        photo_id = str(up.get("id", ""))
-        if not photo_id:
-            raise FBError("Facebook ไม่ส่ง id ของภาพกลับมา")
-        data = self._call("POST", f"{self.page_id}/feed", {
-            "message": caption,
-            "attached_media[0]": json.dumps({"media_fbid": photo_id}),
-            "published": "false",
-            "scheduled_publish_time": str(publish_ts),
-            "unpublished_content_type": "SCHEDULED",
-        })
+        ids = []
+        for i, img in enumerate([jpeg] + list(more or [])):
+            up = self._call("POST", f"{self.page_id}/photos", {"published": "false", "temporary": "true"},
+                            {"source": (f"image{i}.jpg", img, "image/jpeg")})
+            photo_id = str(up.get("id", ""))
+            if not photo_id:
+                raise FBError("Facebook ไม่ส่ง id ของภาพกลับมา")
+            ids.append(photo_id)
+        params = {"message": caption}
+        for i, pid in enumerate(ids):
+            params[f"attached_media[{i}]"] = json.dumps({"media_fbid": pid})
+        if publish_ts:
+            params.update(published="false", scheduled_publish_time=str(publish_ts),
+                          unpublished_content_type="SCHEDULED")
+        data = self._call("POST", f"{self.page_id}/feed", params)
         pid = str(data.get("id", ""))
         return {"object_id": pid, "post_id": pid}
 
