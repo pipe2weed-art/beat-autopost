@@ -7,14 +7,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-09T18:37:16+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.1 อ่าวมะนาว (ลงคลิปเอง)",
   "file": "queue/2026-12-09/2026-12-09-lore-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ไทย · สงครามในไทย",
   "thumb": {},
-  "updated": "2026-12-06T10:58:05+07:00"
+  "updated": "2026-12-09T18:37:37+07:00"
 }
