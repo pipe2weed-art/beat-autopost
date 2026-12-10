@@ -6,15 +6,17 @@
     "33917d5a0869": {
       "state": "done",
       "since": "2026-12-10T19:37:17+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1234582562597458_1148999248035025",
       "at": "2026-12-10T21:07:24+07:00",
-      "target": "1234582562597458"
+      "target": "1234582562597458",
+      "upgraded_at": "2026-12-10T21:37:17+07:00"
     }
   },
   "notified": [
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1234582562597458"
   ],
   "errors": [],
   "log": [
@@ -23,7 +25,8 @@
     "2026-12-10T21:07:24+07:00 clip is on the page",
     "2026-12-10T21:07:24+07:00 cover set on 1234582562597458",
     "2026-12-10T21:07:24+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า แอเรีย 51 + EP.2/2",
-    "2026-12-10T21:07:24+07:00 commented on 1234582562597458"
+    "2026-12-10T21:07:24+07:00 commented on 1234582562597458",
+    "2026-12-10T21:37:17+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 แอเรีย 51 (ลงคลิปเอง)",
@@ -35,7 +38,7 @@
     "video": "1234582562597458",
     "at": "2026-12-10T21:07:24+07:00"
   },
-  "updated": "2026-12-10T21:08:19+07:00",
+  "updated": "2026-12-10T21:37:49+07:00",
   "clip_seen": true,
   "liked": []
 }
