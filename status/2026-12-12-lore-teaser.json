@@ -1,6 +1,6 @@
 {
   "id": "2026-12-12-lore-teaser",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-10T10:57:10+07:00",
   "comments": {
     "3bcd5acfa6c4": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-10T10:57:10+07:00 asked for the image"
+    "2026-12-10T10:57:10+07:00 asked for the image",
+    "2026-12-10T14:02:48+07:00 image from telegram msg 365",
+    "2026-12-10T14:02:48+07:00 scheduled for 2026-12-12T18:00:00+07:00",
+    "2026-12-10T14:02:48+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "lore",
   "title": "ทีเซอร์ อาณาจักรอินคา: 168 คนจับจักรพรรดิที่มีทหารแปดหมื่น",
@@ -19,8 +22,24 @@
   "angle": "ต่างประเทศ · อาณาจักรล่มสลาย",
   "last_hash": "5c8591ca78fea254",
   "request_msg": 355,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-10T10:57:10+07:00",
   "request_hash": "25bf1b8ec5",
-  "updated": "2026-12-10T10:57:54+07:00"
+  "updated": "2026-12-10T14:04:17+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIBbWsaTbCVCP1BxwozgExDsEq8ZjtUAAMUaxtsSthUkupsu9cM4EsBAAMCAAN5AAM9BA",
+    "msg": 365,
+    "at": "2026-12-10T14:02:48+07:00"
+  },
+  "object_id": "909283928942786_122144809845245138",
+  "post_id": "909283928942786_122144809845245138",
+  "hash": "5c8591ca78fea254",
+  "publish_ts": 1797073200,
+  "posted_at": "2026-12-10T14:02:48+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "lore",
+  "msg_norm": "👑 อาณาจักรอินคา: 168 คนจับจักรพรรดิที่มีทหารแปดหมื่น ⚔️ ทหารแปดหมื่นตั้งค่ายอยู่นอกเมือง… แล้วทำไมจักรพรรดิถึงเดินเข้าลาน พร้อมคนหลายพันที่แทบไม่มีใครถืออาวุธ? 🏔️ 16 พฤศจิกายน 1532 เมืองกาฮามาร์กา บนเทือกเขาแอนดีส… ลานกลางเมืองว่างเปล่าผิดปกติ ทหารสเปน 168 คนซ่อนตัวเงียบอยู่ในตึกรอบลาน 👑 อาตาวัลปา จักรพรรดิอินคาที่เพิ่งชนะสงครามกลางเมืองกับพี่น้องของตัวเอง ถูกแบกบนเสลี่ยงเข้ามากลางลาน… กองทัพราวแปดหมื่นของเขาตั้งค่ายอยู่นอกเมือง 📖 นักบวชสเปนเดินออกไปพร้อมหนังสือเล่มเล็ก ตามบันทึกฝ่ายสเปน จักรพรรดิรับหนังสือไปพลิกดู… แล้วโยนทิ้งลงพื้น 🔥 วินาทีต่อมา ปืนใหญ่ลั่นจากตึกหินกลางลาน… และชะตาของอาณาจักรก็เปลี่ยนไปตลอดกาล 💬 ถ้าคุณเป็นจักรพรรดิที่มีทหารแปดหมื่น แล้วเจอคนแปลกหน้าแค่ร้อยกว่าคน คุณจะรับมือยังไงครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Lore Beat เร็วๆ นี้ครับ #LoreBeat #ประวัติศาสตร์สงคราม #อาณาจักรอินคา #อาณาจักรล่มสลาย #อาตาวัลปา #ทองคำอินคา #เปรู 📚 แหล่งอ้างอิง 1. Britannica — Battle of Cajamarca 2. National Geographic — How Spain’s lust for gold doomed the Inca Empire 3. World History Encyclopedia — Pizarro & the Fall of the Inca Empire 4. HISTORY — Pizarro traps Incan emperor Atahualpa 5. PBS — Conquistadors: The Conquest of the Incas 6. Wikipedia — Battle of Cajamarca",
+  "preview_msg": 372
 }
