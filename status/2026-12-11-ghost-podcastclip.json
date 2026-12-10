@@ -14,11 +14,17 @@
   },
   "notified": [],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-10T12:04:47+07:00 asked for the clip cover"
+  ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST ลาโยโรนา (ลงคลิปเอง)",
   "file": "queue/2026-12-11/2026-12-11-ghost-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · ผีตะวันตก",
-  "updated": "2026-12-09T10:59:02+07:00"
+  "updated": "2026-12-10T12:05:19+07:00",
+  "request_msg": 360,
+  "request_open": true,
+  "request_at": "2026-12-10T12:04:47+07:00",
+  "request_hash": "0d4387c6bd"
 }
