@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "2026-12-13-lore-ep1clip",
+  "page": "lore",
+  "post": false,
+  "title": "คอมเมนต์ใต้คลิป EP.1 อินคา (ลงคลิปเอง)",
+  "clip_at": "2026-12-13T19:00:00+07:00",
+  "clip_label": "คลิป EP.1",
+  "caption": "อาณาจักรอินคา: 168 คนจับจักรพรรดิที่มีทหารแปดหมื่น EP.1/2\nลานกลางเมืองว่างเปล่า… แต่ในตึกรอบลาน มีคนกำลังรออยู่\n\n#LoreBeat #ประวัติศาสตร์สงคราม #อาณาจักรอินคา #อาณาจักรล่มสลาย #อาตาวัลปา #ทองคำอินคา #เปรู",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 9:16 video cover thumbnail made to stop the scroll, historical documentary style with the same fixed layout on every cover. Close-up of a Spanish foot soldier (Spanish man, about 25, wiry build, short black beard and a sunburned face, wearing a steel morion helmet and quilted off-white cotton armor) hiding in the shadow of a stone doorway, his tense, frightened eyes staring out toward a bright plaza where a huge crowd and a feathered royal litter are blurred in golden dust behind him. Warm sepia and brown tones like an old photograph or a painting of the era, credible and documentary, strong contrast, dramatic rim light, 8K photorealistic, thin haze. Very large bold Thai text in the lower center in two colors, white and deep blood red, with a thick dark outline, readable even at a small size, spelled exactly: \"168 คน จับจักรพรรดิ?\". Under it two small Thai label tags: \"เปรู 1532\" and \"อาณาจักรอินคา\". One red rubber stamp with exactly the text \"168 คน\". A small label in the top corner with exactly the text \"EP.1\". Thai text spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos, no identifiable real people, no gore, no blood. aspect_ratio: 9:16",
+    "tool": "chatgpt",
+    "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "💰 EP.2 มาแล้ว ข้อเสนอจากห้องขังที่ทำให้ทั้งค่ายสเปนตะลึง ดูต่อได้ที่นี่ 👇",
+      "on": [
+        "อินคา",
+        "EP.1/2"
+      ],
+      "link_to": [
+        "อินคา",
+        "EP.2/2"
+      ],
+      "after": "2026-12-13T19:30:00+07:00",
+      "fallback_text": "💰 EP.2 มาแล้ว ข้อเสนอจากห้องขังที่ทำให้ทั้งค่ายสเปนตะลึง ดูต่อได้บนเพจ Lore Beat ครับ"
+    }
+  ],
+  "angle": "ต่างประเทศ · อาณาจักรล่มสลาย"
+}

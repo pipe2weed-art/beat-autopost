@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "2026-12-13-lore-ep2clip",
+  "page": "lore",
+  "post": false,
+  "title": "คอมเมนต์ใต้คลิป EP.2 อินคา (ลงคลิปเอง)",
+  "clip_at": "2026-12-13T19:30:00+07:00",
+  "clip_label": "คลิป EP.2",
+  "caption": "อาณาจักรอินคา: 168 คนจับจักรพรรดิที่มีทหารแปดหมื่น EP.2/2\nจักรพรรดิในห้องขังเอื้อมมือขึ้นแตะผนัง… แล้วเสนอทองเต็มห้อง\n\n#LoreBeat #ประวัติศาสตร์สงคราม #อาณาจักรอินคา #อาณาจักรล่มสลาย #อาตาวัลปา #ทองคำอินคา #เปรู",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 9:16 video cover thumbnail made to stop the scroll, historical documentary style with the same fixed layout on every cover. Close-up of a young Inca emperor (Andean Indigenous man, about 30, lean upright build, long straight black hair under a woven multicolored headband with a short red wool fringe, large round gold ear spools, deep red wool cloak) in a stone cell, his determined face lit by a shaft of sunlight as he reaches up to touch the wall, a glittering heap of gold vessels blurred behind him. Warm sepia and brown tones like an old photograph or a painting of the era, credible and documentary, strong contrast, dramatic rim light, 8K photorealistic, thin haze. Very large bold Thai text in the lower center in two colors, white and deep blood red, with a thick dark outline, readable even at a small size, spelled exactly: \"ทองเต็มห้อง แลกอิสรภาพ?\". Under it two small Thai label tags: \"ห้องค่าไถ่\" and \"กาฮามาร์กา\". One red rubber stamp with exactly the text \"ราว 6 ตัน\". A small label in the top corner with exactly the text \"EP.2\". Thai text spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos, no identifiable real people, no gore, no blood. aspect_ratio: 9:16",
+    "tool": "chatgpt",
+    "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "⏪ เพิ่งเข้ามาตอนนี้? ย้อนดู EP.1 ตั้งแต่ลานกาฮามาร์กายังเงียบได้ที่นี่ 👇\n{link2}\n\n🎧 อยากฟังมุมที่คลิปเล่าไม่หมด ฟัง PODCAST ได้ที่นี่ 👇\n{link}",
+      "on": [
+        "อินคา",
+        "EP.2/2"
+      ],
+      "link_to_2": [
+        "อินคา",
+        "EP.1"
+      ],
+      "link_to": [
+        "อินคา",
+        "PODCAST"
+      ],
+      "fallback_text": "⏪ เพิ่งเข้ามาตอนนี้? ย้อนดู EP.1 และฟัง PODCAST ของเรื่องนี้ได้บนเพจ Lore Beat ครับ"
+    }
+  ],
+  "angle": "ต่างประเทศ · อาณาจักรล่มสลาย"
+}

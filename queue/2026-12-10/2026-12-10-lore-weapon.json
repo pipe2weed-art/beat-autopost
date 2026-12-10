@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "2026-12-10-lore-weapon",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-10T18:00:00+07:00",
+  "status": "ready",
+  "title": "แฟ้มอาวุธ: หน้าไม้ยิงรัวของจีน",
+  "message": "🏹⚙️ หน้าไม้ที่จีนตั้งชื่อตาม “ขงเบ้ง”… แต่เก่ากว่าขงเบ้งหลายร้อยปี\nแล้วทำไมอาวุธยุคโบราณชิ้นนี้ ยังไปโผล่ในสงครามปี 1894?\n\n🕰️ ยุคและผู้ใช้\nหน้าไม้ยิงรัวของจีนถูกเรียกตามจูกัดเหลียง หรือขงเบ้ง (ค.ศ. 181–234) เพราะบันทึกสามก๊กระบุว่าเขาปรับปรุงหน้าไม้ที่ยิงต่อเนื่องได้ แต่นักโบราณคดีขุดพบหน้าไม้ยิงรัวในสุสานยุครณรัฐ มณฑลหูเป่ย์ ซึ่งเก่ากว่ายุคขงเบ้งหลายร้อยปี\n\n⚙️ จุดเด่น\nซองลูกดอกวางอยู่ด้านบน ทำงานด้วยคันโยก ยิงได้ราว 10 ดอกในเวลาราว 15–20 วินาที ขณะที่หน้าไม้ทั่วไปยิงได้ราว 2 ดอกต่อนาที\n\n📏 จุดอ่อน\nแรงยิงเบา ระยะหวังผลราว 70 เมตร ตำราสมัยราชวงศ์หมิงบันทึกว่าต้องอาบยาพิษที่หัวลูกดอกเพื่อเพิ่มอันตราย\n\n⚔️ เส้นทางในสนามรบ\nหลังสมัยซ่ง หน้าไม้ยิงรัวกลายเป็นอาวุธประจำการของกองทัพจีน และใช้ต่อเนื่องมาจนถึงราชวงศ์ชิง\n\n🔍 เกร็ดที่คนส่วนใหญ่ไม่รู้\nโครงสร้างพื้นฐานของมันแทบไม่เปลี่ยนเลยนับจากยุคที่คิดค้น และยังมีบันทึกว่าถูกใช้จนถึงสงครามจีน–ญี่ปุ่น ปี 1894–1895 ยุคที่อาวุธดินปืนก้าวไปไกลกว่ามันมากแล้ว\n\nถ้าคุณเป็นแม่ทัพเฝ้ากำแพง คุณจะเลือกหน้าไม้ยิงรัวที่เร็วแต่แรงเบา หรือหน้าไม้หนักที่ยิงช้าแต่ทะลุเกราะ เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #แฟ้มอาวุธ #หน้าไม้ #อาวุธโบราณ #ขงเบ้ง #ประวัติศาสตร์จีน\n\n📚 แหล่งอ้างอิง:\n• Wikipedia — Repeating crossbow\n• Mechanical Sciences — Vol. 17 (2026) หน้า 359\n• Ancient Origins — Not a Shot in the Dark: How Crossbows Changed War in Ancient China\n• World History Encyclopedia — Crossbows in Ancient Chinese Warfare",
+  "image": {
+    "mode": "upload",
+    "prompt": "[USER INPUT]\nSUBJECT: หน้าไม้ยิงรัวของจีน (Chinese repeating crossbow, c. 4th–3rd century BC to 1895)\nSUBJECT TYPE: WEAPON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat weapon file — a dark charcoal-brown drafting-board background with faint engineering grid lines, the weapon as one large photorealistic hero render (an ancient Chinese wooden repeating crossbow with a tall box magazine on top and a long lever arm, side view), thin warm-amber technical callout lines and dimension arrows pointing at its parts, one small circular detail inset of the top magazine holding short bolts, muted brown and desaturated steel-gray grade with warm amber accents\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'แฟ้มอาวุธ'; the hero crossbow large in the upper middle; panels stacked top to bottom around it, each with a small line icon and its Thai heading: ยุคและผู้ใช้ / ขนาดและสเปก (with the callout lines on the hero) / จุดเด่น / สนามรบที่ทำให้มีชื่อ / วันนี้เหลืออะไร; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: หน้าไม้ยิงรัวของจีน\nEnglish name: CHINESE REPEATING CROSSBOW\nSeries label: แฟ้มอาวุธ\nPanel ยุคและผู้ใช้:\n- พบในสุสานยุครณรัฐ มณฑลหูเป่ย์\n- ตั้งชื่อตามขงเบ้ง ผู้ปรับปรุง\nPanel ขนาดและสเปก:\n- ยิงราว 10 ดอก ใน 15–20 วินาที\n- ระยะหวังผลราว 70 เมตร\nPanel จุดเด่น:\n- ซองลูกดอกด้านบน + คันโยก\n- เร็วกว่าหน้าไม้ทั่วไปหลายเท่า\nPanel สนามรบที่ทำให้มีชื่อ:\n- อาวุธประจำการหลังสมัยซ่ง\n- ใช้ถึงสงครามจีน–ญี่ปุ่น 1894–1895\nPanel วันนี้เหลืออะไร:\n- โครงสร้างแทบไม่เปลี่ยนนับพันปี\n- รุ่นแรกยิงได้ทีละ 2 ดอก\nClosing line: เร็วแต่เบา จึงต้องพึ่งยาพิษ\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits; no flags, no roundels, no military insignia or emblems, no extremist symbols, no logos, no watermarks, no credits; no blood or gore; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… หน้าไม้ยิงรัวรุ่นที่ขุดพบในสุสานยุครณรัฐ ยิงออกไปทีละ 2 ดอกพร้อมกัน ต่างจากรุ่นหลังที่ยิงทีละดอกต่อเนื่อง\n\n🎧 ใครชอบอาวุธโบราณแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… หน้าไม้ยิงรัวรุ่นที่ขุดพบในสุสานยุครณรัฐ ยิงออกไปทีละ 2 ดอกพร้อมกัน ต่างจากรุ่นหลังที่ยิงทีละดอกต่อเนื่อง\n\n🎧 ใครชอบอาวุธโบราณแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้บนเพจ Lore Beat ครับ"
+    }
+  ]
+}
