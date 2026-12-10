@@ -1,17 +1,19 @@
 {
   "id": "2026-12-09-sleeper-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-08T12:11:30+07:00",
   "comments": {
     "70f37b932532": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-10T19:07:19+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แอเรีย 51 + EP.1"
-      ]
+      "id": "1638124788329841_1462112712673004",
+      "at": "2026-12-10T21:07:24+07:00",
+      "target": "1104027839728906_1638124788329841"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1638124788329841"
+  ],
   "errors": [],
   "log": [
     "2026-12-08T12:11:30+07:00 asked for the image",
@@ -19,7 +21,8 @@
     "2026-12-08T14:07:17+07:00 scheduled for 2026-12-09T18:00:00+07:00",
     "2026-12-08T14:07:17+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-09T18:06:43+07:00 live",
-    "2026-12-09T18:06:43+07:00 story posted 1154924230632224"
+    "2026-12-09T18:06:43+07:00 story posted 1154924230632224",
+    "2026-12-10T21:07:24+07:00 commented on 1104027839728906_1638124788329841"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ แอเรีย 51: แสงบนฟ้าที่ CIA รู้คำตอบมาตลอด… แต่ไม่ยอมบอกคนที่เห็น",
@@ -31,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-08T12:11:30+07:00",
   "request_hash": "041a4a02e4",
-  "updated": "2026-12-10T19:07:29+07:00",
+  "updated": "2026-12-10T21:07:43+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIBAAFrF6YFUzptvDluwQfFJwpgGjG3TQACFBlrG_KCwFRTwLcd2HGmnAEAAwIAA3kAAz0E",
     "msg": 256,
