@@ -91,6 +91,15 @@ class TG:
             res = self._call("sendPhoto", params, files={"photo": ("card.jpg", data, "image/jpeg")})
         return (res or {}).get("message_id")
 
+    def send_file(self, data: bytes, filename: str, caption: str, reply_to=None) -> int | None:
+        """Send bytes as a document (full quality, the owner can save and attach it elsewhere)."""
+        params = {"chat_id": self.chat, "caption": util.cut16(plain(caption), 1024)}
+        if reply_to:
+            params["reply_to_message_id"] = str(reply_to)
+            params["allow_sending_without_reply"] = "true"
+        res = self._call("sendDocument", params, files={"document": (filename, data, "application/octet-stream")})
+        return (res or {}).get("message_id")
+
     def updates(self, offset: int) -> list[dict]:
         res = self._call("getUpdates", {"offset": str(offset), "timeout": "0",
                                         "allowed_updates": json.dumps(["message", "callback_query"])})

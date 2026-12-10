@@ -73,6 +73,8 @@ class Job:
         self.prompt = str(img.get("prompt") or "").strip()
         self.tool = str(img.get("tool") or "").strip()
         self.tool_note = str(img.get("tool_note") or "").strip()
+        # a real photo the owner attaches in the image AI together with the prompt (news / space cards they make)
+        self.ref_url = str(img.get("ref_url") or "").strip()
         self.fit = str(img.get("fit") or "pad").strip().lower()
         card = img.get("card") or {}
         if not isinstance(card, dict):
@@ -163,6 +165,10 @@ class Job:
                 p.append(f"image.mode ไม่รู้จัก: {self.mode}")
             if self.mode == "photo_url" and not self.url:
                 p.append("image.mode เป็น photo_url แต่ไม่มี url")
+            if self.ref_url and self.mode != "upload":
+                p.append("image.ref_url (ภาพจริงให้แนบ) ใช้ได้กับ image.mode upload เท่านั้น")
+            if self.ref_url and not (self.ref_url.startswith(("https://", "http://", "repo:"))):
+                p.append("image.ref_url ต้องเป็นลิงก์ไฟล์ภาพ")
             if self.more and self.mode != "photo_url":
                 p.append("image.more (ภาพจริงเพิ่ม) ใช้ได้กับ image.mode photo_url เท่านั้น")
             if len(self.more) > 9:

@@ -61,14 +61,14 @@ Never rename an id or move a job after it was pushed; to change a queued post, e
 
 | Page / post | time | image | card |
 |---|---|---|---|
-| Sleeper news (with a ✅ real image) | 12:00 | `photo_url` = the best ✅ image's direct file URL, `fit` `crop` | `news`: `label` = line 1 of the on-image headline (e.g. `ข่าวต่างประเทศ`), `lines` = lines 2-3, `highlight` = the key words, `corner` = `ภาพประกอบ` when the photo does not show the event itself, `footer` = `ภาพ: <credit>` |
+| Sleeper news (with a ✅ real image) | 12:00 | OWNER MAKES THE CARD (owner's choice 11 Dec 2026): `upload` with the doc's "Prompt ทำการ์ดข่าวจากภาพจริง (แนบภาพ)" as written, `fit` `original`, and `"ref_url"` = the best ✅ image's direct file URL (the bot sends that photo under the request so the owner attaches it) | `none` |
 | Sleeper news (no ✅ image) | 12:00 | `upload`, `prompt` = the AI image prompt **as written, Thai headline included** (the owner prefers ChatGPT's big on-image text to the bot's card), `fit` `original` | `none` |
-| Sleeper space card (real agency image) | 12:00 | `photo_url`, `fit` `crop` | `space`: `label` = `ปริศนาอวกาศ`, `lines` = the on-image headline lines, `highlight` = key phrases, `footer` = `ภาพ: <credit>` |
+| Sleeper space card (real agency image) | 12:00 | OWNER MAKES THE CARD: `upload` with the doc's "Prompt ใส่พาดหัวบนภาพจริง (แนบภาพ)" as written, `fit` `original`, `"ref_url"` = the agency image's direct file URL | `none` |
 | Sleeper space card (no real image) | 12:00 | `upload`, the AI card prompt **as written, Thai headline included**, `fit` `original` | `none` |
 | Sleeper alien/UAP encyclopedia | 15:00 | `upload`, `prompt` = the infographic prompt as written | `none`, `fit` `original` |
-| Lore วันนี้ในอดีต (usable real photo with a direct file URL) | 15:00 | `photo_url`, `fit` `crop` | `lore_cover`: `label` = `วันนี้ในอดีต`, `lines` = [short Thai title ≤ 20 chars, date line e.g. `7 เม.ย. 1945`], `highlight` = 1 key word of the title, `footer` = `ภาพ: <credit>` |
+| Lore วันนี้ในอดีต (usable real photo with a direct file URL) | 15:00 | OWNER MAKES THE COVER: `upload` with the doc's "Prompt แต่งภาพจริงเป็นปก (แนบภาพจริง)" as written, `fit` `original`, `"ref_url"` = the photo's direct file URL | `none` |
 | Lore วันนี้ในอดีต (no real photo) | 15:00 | `upload`, `prompt` = the AI cover prompt **as written, Thai text included** (owner's choice, 4 Dec 2026: ChatGPT's big textured title looks better than the bot's card), `fit` `original` | `none` |
-| Lore news | 12:00 | real photo → `photo_url` with the card; otherwise `upload` with the AI prompt as written and card `none` | `lore_cover`: `label` = `ข่าวประวัติศาสตร์`, `lines` = [headline ≤ 20 chars] |
+| Lore news | 12:00 | real photo → `upload` with the doc's real-photo prompt as written + `"ref_url"`; otherwise `upload` with the AI prompt as written | `none` |
 | Lore แฟ้มอาวุธ / บุคคลสำคัญ | 18:00 | `upload`, infographic prompt as written | `none`, `fit` `original` |
 | Lore สมบัติในประวัติศาสตร์ / Sleeper วัตถุปริศนา (real-photo album, from 10 Dec 2026) | 18:00 (Lore) / 15:00 (Sleeper) | `photo_url` = the first ✅ photo's direct file URL, `fit` `pad`, plus `"more": [the other ✅ direct file URLs, in the doc's order, up to 9]`; the post text ends with the photo credits line | `none` (real photos, no bot text on them) |
 | Ghost ข้อห้ามยามค่ำ | T (20:30 until 30 Nov 2026, then 15:00) | `upload`, cover prompt as written (its Thai text stays) | `none`, `fit` `original` |
@@ -77,6 +77,11 @@ Never rename an id or move a job after it was pushed; to change a queued post, e
 
 Kinds for the id: `news`, `spacecard`, `ency` (Sleeper alien/UAP), `artifact` (Sleeper วัตถุปริศนา), `onthisday`, `weapon`,
 `person`, `treasure` (Lore สมบัติในประวัติศาสตร์), `taboo`, `ghostfile`, `teaser`, `storyency`, `podcastpost`.
+
+Real photos (owner's choice 11 Dec 2026): a real photo that needs Thai text on it (news, space and วันนี้ในอดีต
+cards) is made by the owner from the doc's "แนบภาพ" prompt with the photo attached, so the job is `upload` + `ref_url`
+and the bot's own cards (`news`, `space`, `lore_cover`) are no longer used. A real photo that needs no text (the album
+series) is posted by the bot itself with `photo_url`.
 
 Album posts (`image.more`): every link must be a direct image file (jpg/png, not a web page) that the doc marks ✅
 (public domain, CC0, CC BY or CC BY-SA). If a link is a page, a ⚠️ image or broken, leave it out; with fewer than 2

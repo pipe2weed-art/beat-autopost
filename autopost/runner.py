@@ -715,6 +715,8 @@ class Runner:
                 f"ทำใน <b>{e(tool)}</b>" + (f" · {e(job.tool_note)}" if job.tool_note else "")]
         if job.template != "none":
             head.append("ระบบจะวางตัวหนังสือบนภาพให้เอง")
+        if job.ref_url:
+            head.append("📎 <b>แนบภาพจริงที่บอทส่งตามมาใต้ข้อความนี้</b> ไปพร้อม prompt")
         tail = "👉 ทำเสร็จแล้ว กด <b>ตอบกลับ (Reply)</b> ข้อความนี้ แล้วแนบภาพ (ส่งแบบไฟล์จะชัดกว่า)"
         prompt_block = f"<b>Prompt</b> (แตะกล่องเพื่อคัดลอก)\n<pre>{e(job.prompt)}</pre>" if job.prompt else ""
         buttons = [[self.btn("⏭ ข้ามโพสต์นี้", "skip", job.id)]]
@@ -726,6 +728,8 @@ class Runner:
             chunk = 3000
             for i in range(0, len(job.prompt), chunk):
                 self.say(f"<pre>{e(job.prompt[i:i + chunk])}</pre>", reply_to=mid, job=job, kind="request")
+        if mid and job.ref_url:
+            self.send_ref(job, mid)
         if mid:
             old = st.get("request_msg")
             if old and str(old) != str(mid) and st.get("request_open"):
@@ -734,8 +738,18 @@ class Runner:
             st["request_open"] = True
             self.tg.pin(mid)
             st["request_at"] = util.iso(self.now)
-            st["request_hash"] = short_hash(job.prompt, job.tool, job.tool_note)
+            st["request_hash"] = short_hash(job.prompt, job.tool, job.tool_note) + ("" if not job.ref_url else short_hash(job.ref_url))
             self.log(st, "asked for the image")
+
+    def send_ref(self, job, mid) -> None:
+        """The real photo for the owner to attach in the image AI, as a file under the request."""
+        try:
+            data = media.download(job.ref_url)
+            name = "ภาพจริง" + (".png" if data[:4] == b"\x89PNG" else ".jpg")
+            self.tg.send_file(data, name, "📎 ภาพจริงสำหรับแนบไปพร้อม prompt (กดบันทึกแล้วแนบในแชตทำภาพ)", reply_to=mid)
+        except Exception as err:  # a missing photo must never stop the request itself
+            self.say("📎 ส่งไฟล์ภาพจริงไม่ได้ เปิดลิงก์นี้แล้วบันทึกภาพเอง:\n" + e(job.ref_url), reply_to=mid, job=job, kind="request")
+            print(f"ref photo for {job.id} not sent: {type(err).__name__}")
 
     def close_request(self, job, st: dict, note: str) -> None:
         """Shrink an answered request to one line and unpin it, so only open requests stand out."""

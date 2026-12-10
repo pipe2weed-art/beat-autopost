@@ -210,6 +210,12 @@ def make_fakes(fb, tg):
                     for b in row:
                         assert "url" in b or len(b["callback_data"].encode()) <= 64
                 return {"message_id": W["seq"]}
+            if method == "sendDocument":
+                W["seq"] += 1
+                W["sent"].append({"id": W["seq"], "kind": method, "text": params.get("caption", ""), "buttons": [],
+                                  "reply_to": params.get("reply_to_message_id"), "at": W["now"].isoformat(),
+                                  "file": files["document"][0]})
+                return {"message_id": W["seq"]}
             if method == "getUpdates":
                 off = int(params.get("offset", 0))
                 return [u for u in W["updates"] if u["update_id"] >= off]
@@ -1232,7 +1238,25 @@ def scenario_r12_album():
     find(s.new_msgs(), "โหลดภาพที่ 2")
 
 
-SCENARIOS += [scenario_r12_album]
+def scenario_r13_ref_photo():
+    s = Sim("owner-made news card: request carries the real photo to attach")
+    s.job(news_job(id="d1-ref", image={"mode": "upload", "prompt": "Use the attached photograph as the base of a news card",
+                                       "tool": "chatgpt", "fit": "original", "card": {"template": "none"},
+                                       "ref_url": "repo:examples/img/news.jpg"}))
+    assert s.run("2026-11-29T08:40:00") == 0
+    msgs = s.new_msgs()
+    req = find(msgs, "แนบภาพจริง")
+    doc = [m for m in msgs if m["kind"] == "sendDocument"]
+    assert doc and str(doc[0]["reply_to"]) == str(req["id"]), doc
+    # a broken photo link still asks for the image and gives the link instead
+    s.job(news_job(id="d1-ref2", publish_at="2026-11-29T15:00:00+07:00",
+                   image={"mode": "upload", "prompt": "card", "card": {"template": "none"},
+                          "ref_url": "repo:examples/img/nope.jpg"}))
+    assert s.run("2026-11-29T09:10:00") == 0
+    find(s.new_msgs(), "ส่งไฟล์ภาพจริงไม่ได้")
+
+
+SCENARIOS += [scenario_r12_album, scenario_r13_ref_photo]
 
 if __name__ == "__main__":
     only = sys.argv[1:]
