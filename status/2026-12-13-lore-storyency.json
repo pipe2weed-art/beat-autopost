@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-13-lore-storyency",
+  "state": "wait_image",
+  "created": "2026-12-10T10:57:10+07:00",
+  "comments": {
+    "32bc3a828752": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-10T10:57:10+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "สารานุกรมเรื่อง อาณาจักรอินคา: 168 คนจับจักรพรรดิที่มีทหารแปดหมื่น",
+  "file": "queue/2026-12-13/2026-12-13-lore-storyency.json",
+  "kind": "storyency",
+  "angle": "ต่างประเทศ · อาณาจักรล่มสลาย",
+  "last_hash": "d62d8260a62ea062",
+  "request_msg": 357,
+  "request_open": true,
+  "request_at": "2026-12-10T10:57:10+07:00",
+  "request_hash": "7c6de4d796",
+  "updated": "2026-12-10T10:57:56+07:00"
+}

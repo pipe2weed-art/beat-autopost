@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-15-lore-fullclip",
+  "state": "comments",
+  "created": "2026-12-10T10:57:10+07:00",
+  "comments": {
+    "e95a9f51bde8": {
+      "state": "pending",
+      "since": "2026-12-10T10:57:10+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า อินคา + ฉบับเต็ม",
+        "คลิปที่มีคำว่า อินคา + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "lore",
+  "title": "คลิปฉบับเต็ม อินคา (ลงคลิปเอง)",
+  "file": "queue/2026-12-15/2026-12-15-lore-fullclip.json",
+  "kind": "fullclip",
+  "angle": "ต่างประเทศ · อาณาจักรล่มสลาย",
+  "thumb": {},
+  "updated": "2026-12-10T10:57:49+07:00"
+}

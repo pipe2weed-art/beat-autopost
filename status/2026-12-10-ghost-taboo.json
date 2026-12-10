@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-10-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-10T10:57:10+07:00",
+  "comments": {
+    "c4602b2c5b42": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-10T10:57:10+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามจุดธูปดอกเดียวในบ้าน",
+  "file": "queue/2026-12-10/2026-12-10-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "0e3c6757e75a71b8",
+  "request_msg": 349,
+  "request_open": true,
+  "request_at": "2026-12-10T10:57:10+07:00",
+  "request_hash": "86f58a7553",
+  "updated": "2026-12-10T10:57:50+07:00"
+}

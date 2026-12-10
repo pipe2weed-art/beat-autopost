@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-10-lore-weapon",
+  "state": "wait_image",
+  "created": "2026-12-10T10:57:10+07:00",
+  "comments": {
+    "b5834a3265f1": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-10T10:57:10+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "แฟ้มอาวุธ: หน้าไม้ยิงรัวของจีน",
+  "file": "queue/2026-12-10/2026-12-10-lore-weapon.json",
+  "kind": "weapon",
+  "last_hash": "c70cd476ded18573",
+  "request_msg": 353,
+  "request_open": true,
+  "request_at": "2026-12-10T10:57:10+07:00",
+  "request_hash": "9b028f69e3",
+  "updated": "2026-12-10T10:57:53+07:00"
+}

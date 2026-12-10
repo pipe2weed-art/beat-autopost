@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-12-lore-teaser",
+  "state": "wait_image",
+  "created": "2026-12-10T10:57:10+07:00",
+  "comments": {
+    "3bcd5acfa6c4": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-10T10:57:10+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "ทีเซอร์ อาณาจักรอินคา: 168 คนจับจักรพรรดิที่มีทหารแปดหมื่น",
+  "file": "queue/2026-12-12/2026-12-12-lore-teaser.json",
+  "kind": "teaser",
+  "angle": "ต่างประเทศ · อาณาจักรล่มสลาย",
+  "last_hash": "5c8591ca78fea254",
+  "request_msg": 355,
+  "request_open": true,
+  "request_at": "2026-12-10T10:57:10+07:00",
+  "request_hash": "25bf1b8ec5",
+  "updated": "2026-12-10T10:57:54+07:00"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-10-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-10T10:57:10+07:00",
+  "comments": {
+    "ae8a88f49886": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-10T10:57:10+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: จม Prince of Wales และ Repulse 1941",
+  "file": "queue/2026-12-10/2026-12-10-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "39978bd99b6aa94c",
+  "request_msg": 351,
+  "request_open": true,
+  "request_at": "2026-12-10T10:57:10+07:00",
+  "request_hash": "de3fa219ed",
+  "updated": "2026-12-10T10:57:52+07:00"
+}
