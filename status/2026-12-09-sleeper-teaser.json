@@ -4,7 +4,11 @@
   "created": "2026-12-08T12:11:30+07:00",
   "comments": {
     "70f37b932532": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-10T19:07:19+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แอเรีย 51 + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-08T12:11:30+07:00",
   "request_hash": "041a4a02e4",
-  "updated": "2026-12-09T18:07:33+07:00",
+  "updated": "2026-12-10T19:07:29+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIBAAFrF6YFUzptvDluwQfFJwpgGjG3TQACFBlrG_KCwFRTwLcd2HGmnAEAAwIAA3kAAz0E",
     "msg": 256,
