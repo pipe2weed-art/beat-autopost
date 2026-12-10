@@ -13,11 +13,13 @@
     }
   },
   "notified": [
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
-    "2026-12-10T19:07:19+07:00 clip reminder sent"
+    "2026-12-10T19:07:19+07:00 clip reminder sent",
+    "2026-12-10T20:37:17+07:00 clip reminder sent (late)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 แอเรีย 51 (ลงคลิปเอง)",
@@ -25,5 +27,5 @@
   "kind": "ep2clip",
   "angle": "ต่างประเทศ · สมคบคิด",
   "thumb": {},
-  "updated": "2026-12-10T19:07:32+07:00"
+  "updated": "2026-12-10T20:37:29+07:00"
 }
