@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-10T20:07:19+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม บั้งไฟพญานาค (ลงคลิปเอง)",
   "file": "queue/2026-12-10/2026-12-10-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "ไทย · ปริศนาไทย",
   "thumb": {},
-  "updated": "2026-12-08T19:08:20+07:00"
+  "updated": "2026-12-10T20:07:39+07:00"
 }
