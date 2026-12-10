@@ -7,14 +7,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_soon"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-10T17:37:22+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST แอเรีย 51 (ลงคลิปเอง)",
   "file": "queue/2026-12-10/2026-12-10-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · สมคบคิด",
   "thumb": {},
-  "updated": "2026-12-08T12:12:20+07:00"
+  "updated": "2026-12-10T17:37:40+07:00"
 }
