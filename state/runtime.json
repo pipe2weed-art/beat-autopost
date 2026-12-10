@@ -1572,6 +1572,12 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-10T14:04:36+07:00"
+    },
+    "374": {
+      "job": "2026-12-10-lore-onthisday",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-10T15:07:33+07:00"
     }
   },
   "keys": {
