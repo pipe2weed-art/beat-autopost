@@ -772,6 +772,9 @@ class Runner:
         if not st.get("request_open"):
             return
         state = st["state"]
+        if not job.post and job.mode != "upload" and not st.get("image") and state != "cancelled":
+            self.close_request(job, st, "🤖 ไม่ต้องส่งภาพแล้ว บอททำหน้าปกให้เอง")
+            return
         if not job.post and not st.get("image") and state != "cancelled":
             return  # a clip cover request stays open until the picture comes, whatever the comments do
         if st.get("image"):
@@ -1254,7 +1257,32 @@ class Runner:
         if late:
             text += "\nถ้าลงไปแล้ว ไม่ต้องทำอะไร ระบบจะคอมเมนต์ให้เองเมื่อเจอคลิป"
         self.say(text, job=job)
+        if not late and job.thumb_from:
+            path = self.thumb_file(job)
+            if path:
+                self.say(f"🖼️ หน้าปก{e(job.clip_label)} ตอนลงคลิปเลือกภาพนี้เป็นปกได้เลย "
+                         "(ถ้าลืม บอทจะพยายามตั้งปกให้หลังคลิปขึ้นเพจ)", job=job, photo=path)
         self.log(st, "clip reminder sent" + (" (late)" if late else ""))
+
+    def thumb_file(self, job):
+        """The 9:16 cover from the story's teaser image with the clip's big label; None if not ready."""
+        src_job = self.by_id.get(job.thumb_from)
+        if not src_job:
+            return None
+        sst = self.st.get(src_job.id) or {}
+        try:
+            data = self.tg.download(sst["image"]["file_id"]) if sst.get("image") else media.download(src_job.url) if src_job.url else None
+            if not data:
+                return None
+            title = (src_job.title or "").replace("ทีเซอร์", "").strip()
+            jpeg = media.render_card("thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
+        except (MediaError, TGError, KeyError) as err:
+            print(f"cover for {job.id} not made: {type(err).__name__}")
+            return None
+        path = config.RENDERED_DIR / f"{job.id}-cover.jpg"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(jpeg)
+        return path
 
     def comments(self, job, st: dict) -> bool:
         """Try every pending comment. True when all of them are finished."""

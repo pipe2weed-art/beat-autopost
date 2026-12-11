@@ -112,15 +112,14 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
 - A story made as PODCAST only, or "the latest PODCAST": `link_to` = [<a word of its title>, "PODCAST"] or just ["PODCAST"],
   with a `fallback_text`.
 - Official footage comment (Sleeper): `{"text": "<comment ending with 👇>", "link": "<the official page URL>"}`.
-- Clip cover: in each of those clip jobs (EP.1, EP.2, PODCAST) add `"thumb_from": "<the story's teaser job id>"`.
+- Clip cover: in each of those clip jobs (EP.1, EP.2, PODCAST) add `"thumb_from": "<the story's teaser job id>"` (see below).
   Once the clip is on the page the bot makes a 9:16 cover from the teaser image with a big label (EP.1 / EP.2 /
   PODCAST, taken from `clip_label`; override with `"thumb_label"`) and sets it on the clip, or sends it on
   Telegram when Facebook refuses.
-- Clip cover made by the owner (from 8 Dec 2026, when the story entry has "Prompt ปกคลิป EP.1" / "EP.2" / "PODCAST"):
-  give that clip job `"image": {"mode": "upload", "prompt": "<that prompt as written>", "tool": "chatgpt",
-  "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่", "fit": "original", "card": {"template": "none"}}` and leave out
-  `thumb_from`. The bot asks for the picture on Telegram 30 hours before clip_at and sets it as the reel cover once the
-  clip is on the page. Stories without these prompts keep `thumb_from`.
+- Clip covers are always made by the bot (owner's decision 11 Dec 2026): every EP.1, EP.2 and PODCAST clip job gets
+  `thumb_from` the teaser (PODCAST: also `"thumb_label": "PODCAST"`) and NO `image`, even when the story entry has
+  "Prompt ปกคลิป …" prompts (ignore those). The bot sends the finished cover with the clip reminder so the owner can
+  pick it when uploading (Facebook does not show a bot-set cover on a landscape PODCAST video), then tries to set it.
 - Full version ("ฉบับเต็ม", Sleeper and Lore mini docs, from 8 Dec 2026): one more clip job
   `<EP.2 date + 2 days>-<page>-fullclip`, `post: false`, `clip_at` 20:30 that day, `clip_label` "คลิปฉบับเต็ม",
   `caption` = the entry's "แคปชันฉบับเต็ม" (or, for older entries: the title + " | ฉบับเต็ม รวม 2 ตอน" — never write "EP.1"/"EP.2" in it, or the EP.1 link search could find it, the EP.1 caption's
