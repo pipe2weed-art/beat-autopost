@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-11T17:56:51+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คลิปฉบับเต็ม อ่าวมะนาว (ลงคลิปเอง)",
   "file": "queue/2026-12-11/2026-12-11-lore-fullclip.json",
   "kind": "fullclip",
   "angle": "ไทย · สงครามในไทย",
   "thumb": {},
-  "updated": "2026-12-09T18:38:28+07:00"
+  "updated": "2026-12-11T17:57:33+07:00"
 }

@@ -1806,6 +1806,30 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-11T17:37:43+07:00"
+    },
+    "431": {
+      "job": "2026-12-11-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T17:57:20+07:00"
+    },
+    "432": {
+      "job": "2026-12-11-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T17:57:33+07:00"
+    },
+    "433": {
+      "job": "2026-12-11-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T17:57:47+07:00"
+    },
+    "434": {
+      "job": "2026-12-11-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T17:57:52+07:00"
     }
   },
   "keys": {
