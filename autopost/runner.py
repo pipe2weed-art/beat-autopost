@@ -1557,10 +1557,14 @@ class Runner:
                        and self.st[j.id]["state"] not in ("cancelled", "skipped", "moved")), key=lambda j: j.clip_at)
         rows = []
         for j in jobs:
-            name = util.short((j.caption.strip().split("\n")[0] if j.caption.strip() else j.title).replace("🎧 PODCAST | ", ""), 50)
-            done = " ✅" if self.st[j.id].get("clip_seen") else ""
-            rows.append(f"• {j.clip_at:%H:%M} <b>{e(j.clip_label.replace('คลิป', '').strip() or j.clip_label)}</b> · "
-                        f"{e(config.PAGES.get(j.page, j.page))} — {e(name)}{done}")
+            first = (j.caption.strip().split("\n")[0] if j.caption.strip() else j.title).replace("🎧 PODCAST | ", "")
+            story = util.short(first.split(":")[0].split("|")[0].strip(), 32)
+            kind = j.clip_label.replace("คลิป", "").strip() or j.clip_label
+            todo = ("ทำใน NotebookLM" if "PODCAST" in kind else "ต่อ EP.1 กับ EP.2 ใน CapCut" if "ฉบับเต็ม" in kind
+                    else "เจนวิดีโอจากไฟล์ xlsx แล้วตัดใน CapCut")
+            done = " ✅ ลงแล้ว" if self.st[j.id].get("clip_seen") else ""
+            rows.append(f"🕒 <b>{j.clip_at:%H:%M}</b> · {e(config.PAGES.get(j.page, j.page))}{done}\n"
+                        f"     {e(kind)} {e(story)} → {e(todo)}")
         return rows
 
     def morning_brief(self) -> None:
@@ -1583,7 +1587,7 @@ class Runner:
         if imgs:
             out.append(f"\n🎨 <b>ภาพที่ต้องส่งวันนี้</b> {len(imgs)} ภาพ (ข้อความขอภาพปักหมุดไว้ด้านบน)")
             out.extend(f"• {j.publish_at:%H:%M} · {e(config.PAGES.get(j.page, j.page))} — {e(util.short(j.title, 45))}" for j in imgs)
-        out.append("\nEP.1 / EP.2 ทำจากไฟล์ xlsx ของเรื่อง · PODCAST ทำใน NotebookLM · ปกคลิปบอททำให้")
+        out.append("\nปกคลิปบอททำให้ · ก่อนลงคลิป 30 นาที บอทจะส่งแคปชันกับภาพปกมาให้")
         if self.say("\n".join(out)):
             self.rt.data["brief_date"] = today
 
