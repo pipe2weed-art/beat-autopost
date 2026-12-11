@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "2026-12-14-sleeper-ep1clip",
+  "page": "sleeper",
+  "post": false,
+  "title": "คอมเมนต์ใต้คลิป EP.1 ตุตันคามุน (ลงคลิปเอง)",
+  "clip_at": "2026-12-14T19:00:00+07:00",
+  "clip_label": "คลิป EP.1",
+  "caption": "คำสาปตุตันคามุน: คนออกเงินตายไม่ถึง 2 เดือน คนขุดอยู่อีก 16 ปี EP.1/2\nสุสานที่เกือบสมบูรณ์ถูกเปิด… แล้วแผลเล็กๆ บนแก้มก็กลายเป็นข่าวทั่วโลก\n\n#SleeperBeat #เรื่องลึกลับ #ตุตันคามุน #คำสาปฟาโรห์ #อียิปต์โบราณ #มัมมี่ #ปริศนาประวัติศาสตร์",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 9:16 video cover thumbnail made to stop the scroll, bold Sleeper Beat style with the same fixed layout on every cover. Close-up of an English aristocrat man in his mid-fifties, thin frail build, pale narrow face with a small grey mustache and round wire-rimmed spectacles, wearing a cream linen three-piece suit, a white panama hat with a black band and a red polka-dot silk scarf at the neck, his face frozen in shock as he stares past the camera; behind him, out of focus, a dark tomb doorway with a single candle flame and gold glinting inside. Glowing light, very high contrast, saturated colors, deep navy and ember-orange palette, 8K photorealistic, cinematic lighting, thin haze, rim light. Very large bold Thai text in the lower center in two colors, bright yellow and white, with a thick black outline, readable even at a small size, spelled exactly: \"เปิดสุสาน แล้วตาย?\". Under it two small Thai label tags: \"อียิปต์ 1923\" and \"หุบเขากษัตริย์\". One red rubber stamp with exactly the text \"ไม่ถึง 2 เดือน\". A small label in the top corner with exactly the text \"EP.1\". Thai text spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos, no identifiable real people, no gore, no bodies. aspect_ratio: 9:16",
+    "tool": "chatgpt",
+    "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🦟 EP.2 มาแล้วครับ ไปตามหากันว่าใครเป็นคนเขียนคำสาปขึ้นมา ดูต่อได้ที่นี่ 👇",
+      "on": [
+        "ตุตันคามุน",
+        "EP.1/2"
+      ],
+      "link_to": [
+        "ตุตันคามุน",
+        "EP.2/2"
+      ],
+      "after": "2026-12-14T19:30:00+07:00",
+      "fallback_text": "🦟 EP.2 มาแล้วครับ ไปตามหากันว่าใครเป็นคนเขียนคำสาปขึ้นมา ดูต่อได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "ต่างประเทศ · อียิปต์ลึกลับ"
+}

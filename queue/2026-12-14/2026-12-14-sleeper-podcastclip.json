@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "2026-12-14-sleeper-podcastclip",
+  "page": "sleeper",
+  "post": false,
+  "title": "คอมเมนต์ใต้คลิป PODCAST ตุตันคามุน (ลงคลิปเอง)",
+  "clip_at": "2026-12-14T18:00:00+07:00",
+  "clip_label": "คลิป PODCAST",
+  "caption": "🎧 PODCAST | คำสาปตุตันคามุน: คนออกเงินตายไม่ถึง 2 เดือน คนขุดอยู่อีก 16 ปี\n\n🏺 ประโยคคำสาปที่ทั้งโลกรู้จัก ไม่เคยมีใครเจอในสุสาน… มาฟังสองพิธีกรชวนกันคุยว่าเรื่องนี้เริ่มจากอะไร และทำไมคำสาปนี้ยังไม่ยอมหายไปจากความเชื่อของคนทั้งโลก\n\n💬 ฟังจบแล้ว คุณคิดว่าอะไรทำให้คนทั้งโลกอยากเชื่อเรื่องคำสาปนี้ครับ?\n\n#SleeperBeat #เรื่องลึกลับ #ตุตันคามุน #คำสาปฟาโรห์ #อียิปต์โบราณ #มัมมี่ #ปริศนาประวัติศาสตร์",
+  "image": {
+    "mode": "upload",
+    "prompt": "Vertical 9:16 video cover thumbnail made to stop the scroll, bold Sleeper Beat style with the same fixed layout on every cover. Close-up of a Thai woman museum visitor in her late twenties, slim build, shoulder-length black hair and a round face, wearing a white blouse, her face lit gold in surprise as she stares at a golden pharaoh funerary mask with a blue-and-gold striped headdress inside a glass case in a dark museum hall. Glowing light, very high contrast, saturated colors, deep navy and ember-orange palette, 8K photorealistic, cinematic lighting, thin haze, rim light. Very large bold Thai text in the lower center in two colors, bright yellow and white, with a thick black outline, readable even at a small size, spelled exactly: \"ทำไมยังกลัวคำสาป?\". Under it two small Thai label tags: \"คุยยาว\" and \"ตุตันคามุน\". One red rubber stamp with exactly the text \"25 คน\". A small label in the top corner with exactly the text \"PODCAST\". Thai text spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos, no identifiable real people, no gore, no bodies. aspect_ratio: 9:16",
+    "tool": "chatgpt",
+    "tool_note": "ปกคลิปแนวตั้ง 9:16 ตัวหนังสือไทยใหญ่",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🎬 อยากเห็นสุสานที่ทำให้ทั้งโลกพูดถึงคำสาป ไปดูคลิปสารคดีได้ที่นี่ 👇",
+      "on": [
+        "ตุตันคามุน",
+        "PODCAST"
+      ],
+      "link_to": [
+        "ตุตันคามุน",
+        "EP.1"
+      ],
+      "after": "2026-12-14T19:00:00+07:00",
+      "fallback_text": "🎬 อยากเห็นสุสานที่ทำให้ทั้งโลกพูดถึงคำสาป ไปดูคลิปสารคดีได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "ต่างประเทศ · อียิปต์ลึกลับ"
+}

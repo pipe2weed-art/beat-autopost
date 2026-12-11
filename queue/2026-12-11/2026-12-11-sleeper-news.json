@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "2026-12-11-sleeper-news",
+  "page": "sleeper",
+  "post": true,
+  "publish_at": "2026-12-11T12:00:00+07:00",
+  "status": "ready",
+  "title": "ข่าว: ยานคู่เบปีโคลอมโบแยกตัวสำเร็จที่ดาวพุธ",
+  "message": "🌌🛰️ ยานคู่ของยุโรปและญี่ปุ่นบินมาราว 8 ปี วนผ่านดาวเคราะห์ 9 ครั้ง… เพื่อมาถึงดาวที่ร้อนได้ราว 430 องศา แต่อาจมีน้ำแข็งซ่อนอยู่\n\n❓ น้ำแข็งไปอยู่บนดาวเคราะห์ที่ใกล้ดวงอาทิตย์ที่สุดได้อย่างไร?\n\n🚀 ภารกิจเบปีโคลอมโบ (BepiColombo) ขององค์การอวกาศยุโรป (ESA) และองค์การสำรวจอวกาศญี่ปุ่น (JAXA) ออกเดินทางเมื่อ 20 ตุลาคม 2018 อาศัยแรงโน้มถ่วงของโลก 1 ครั้ง ดาวศุกร์ 2 ครั้ง และดาวพุธ 6 ครั้ง ช่วยปรับเส้นทาง ก่อนเข้าวงโคจรดาวพุธได้เมื่อ 21 พฤศจิกายน แม้การจุดเครื่องยนต์ครั้งหนึ่งจะดับก่อนกำหนดเพราะซอฟต์แวร์ขัดข้อง\n\n🛰️ เช้ามืดวันที่ 10 ธันวาคม ตามเวลาไทย ยาน 2 ลำที่ติดกันมาตลอดทางก็แยกตัวออกจากกันสำเร็จ ญี่ปุ่นรับสัญญาณแรกจากยาน “มิโอะ” ส่วนยุโรปรับสัญญาณจากยาน MPO ตามมา นี่จึงเป็นภารกิจแรกที่มียาน 2 ลำโคจรรอบดาวพุธพร้อมกัน\n\n🧊 ปริศนาใหญ่อยู่ที่ขั้วดาว กลางวันพื้นผิวร้อนได้ราว 430 องศาเซลเซียส แต่ยาน MESSENGER ของ NASA เคยพบหลักฐานว่าในหลุมอุกกาบาตที่ไม่เคยโดนแสงแดด อาจมีน้ำแข็งซ่อนอยู่ นักวิทยาศาสตร์สงสัยว่าดาวหางหรือดาวเคราะห์น้อยพุ่งชนแล้วนำน้ำมาทิ้งไว้ แต่ยังต้องพิสูจน์อีกมาก\n\n🧲 อีกปริศนาคือสนามแม่เหล็ก ดาวพุธกับโลกเป็นดาวเคราะห์หินเพียง 2 ดวงในระบบสุริยะที่สร้างสนามแม่เหล็กจากแกนกลางของตัวเอง ยาน MPO จะทำแผนที่พื้นผิวและตามหาน้ำแข็ง ส่วนมิโอะจะเฝ้าดูสนามแม่เหล็ก\n\n⏳ งานวิทยาศาสตร์เต็มรูปแบบจะเริ่มราวเมษายน 2027 ตอนนี้จึงยังไม่มีใครตอบได้ว่าน้ำแข็งมีอยู่จริงแค่ไหน\n\n💬 ถ้ายานยืนยันได้ว่ามีน้ำแข็งจริง คุณคิดว่ามันเดินทางมาถึงดาวพุธได้อย่างไรครับ?\n\n#SleeperBeat #เรื่องลี้ลับ #ปริศนาอวกาศ #ข่าวอวกาศ #ดาราศาสตร์ #ดาวพุธ #BepiColombo\n\n📚 แหล่งข้อมูล:\n• ESA — Arrival: BepiColombo becomes first two-spacecraft mission at Mercury\n• ESA — Latest updates: BepiColombo’s arrival at Mercury\n• CNN — Spacecraft reaches major milestone and shares stunning first image on its journey to explore Mercury\n• Universe Today — After more than 8 years and nine flybys, BepiColombo is orbiting Mercury\n• NASA — Mercury Facts\n• NASA JPL — NASA Spacecraft Finds New Mercury Water Ice Evidence\n• MIT News — Scientists discover water ice on Mercury\n\n📷 ภาพ: NASA/JHUAPL/Carnegie Institution of Washington (ภาพขั้วเหนือดาวพุธจากยาน MESSENGER ไม่ใช่ภาพจากภารกิจเบปีโคลอมโบ)",
+  "image": {
+    "mode": "upload",
+    "prompt": "Use the attached photograph as the base of a vertical 4:5 news card for a Thai mystery Facebook page. Keep the photo authentic: do not add, remove or change anything in it, do not turn it into a night scene, do not add any craft, drone, light or object, and do not redraw, sharpen into new detail or colorize it. Place the photo across the middle of a vertical 4:5 canvas over a dark deep-navy background with a subtle teal-green and warm amber glow. In the dark area above the photo, add a small red label 'ข่าวอวกาศ', then the headline in a bold clean Thai font, white, with the words '430 องศา' and 'น้ำแข็ง' in warm amber-yellow: first line 'ยานคู่บินราว 8 ปี ถึงดาวพุธ', second line 'ร้อน 430 องศา แต่อาจมีน้ำแข็ง'. Under the photo, in small light-gray text: 'ภาพประกอบ: ขั้วเหนือดาวพุธจากยาน MESSENGER ไม่ใช่ภาพจากเหตุการณ์' and 'ภาพ: NASA/JHUAPL/Carnegie Institution of Washington'. Thai text must be spelled exactly with no extra vowel or tone marks. No other text, no logos, no watermarks, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "แนบภาพจริงที่บอทส่งให้ แล้วใช้ prompt นี้ทำการ์ดข่าว เช็กตัวสะกดไทย",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    },
+    "ref_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15530/PIA15530.jpg"
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… เบาะแสแรกของน้ำแข็งบนดาวพุธไม่ได้มาจากยานลำไหนเลย แต่มาจากกล้องโทรทรรศน์วิทยุอาเรซีโบบนโลกเมื่อปี 1991 ที่ยิงเรดาร์ไปแล้วพบจุดสะท้อนสว่างที่ขั้วดาว 20 ปีต่อมายาน MESSENGER ของ NASA จึงยืนยันว่าจุดเหล่านั้นอยู่ในหลุมที่แสงแดดส่องไม่ถึงเลย\n🎧 ชอบปริศนาอวกาศแบบนี้ ไปฟังเรื่องลึกลับเต็มๆ ใน PODCAST ล่าสุดของ Sleeper Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… เบาะแสแรกของน้ำแข็งบนดาวพุธไม่ได้มาจากยานลำไหนเลย แต่มาจากกล้องโทรทรรศน์วิทยุอาเรซีโบบนโลกเมื่อปี 1991 ที่ยิงเรดาร์ไปแล้วพบจุดสะท้อนสว่างที่ขั้วดาว 20 ปีต่อมายาน MESSENGER ของ NASA จึงยืนยันว่าจุดเหล่านั้นอยู่ในหลุมที่แสงแดดส่องไม่ถึงเลย\n🎧 ชอบปริศนาอวกาศแบบนี้ ไปฟังเรื่องลึกลับเต็มๆ ใน PODCAST ล่าสุดของ Sleeper Beat ต่อได้บนเพจ Sleeper Beat ครับ"
+    }
+  ]
+}

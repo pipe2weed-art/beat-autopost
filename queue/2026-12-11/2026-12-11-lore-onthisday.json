@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "2026-12-11-lore-onthisday",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-11T15:00:00+07:00",
+  "status": "ready",
+  "title": "วันนี้ในอดีต: ปืนเงียบแห่งเกาะเวก 1941",
+  "message": "⚓ ถูกเรือรบญี่ปุ่นยิงถล่ม… แต่ปืนบนเกาะเวกยังเงียบกริบ\nทำไมพวกเขาถึงยอมรอ ทั้งที่กระสุนตกลงรอบตัว?\n\n🕰️ วันนี้ในอดีต 11 ธันวาคม 1941 ครบ 85 ปีพอดี เกาะปะการังเล็กๆ กลางมหาสมุทรแปซิฟิกแห่งนี้ มีนาวิกโยธินสหรัฐฯ ราว 450 นาย ปืนชายฝั่งขนาด 5 นิ้วเพียง 6 กระบอก และเครื่องบินขับไล่ไวลด์แคตเหลืออยู่แค่หยิบมือ หลังถูกทิ้งระเบิดมาตั้งแต่ 8 ธันวาคม\n\n🌊 เช้ามืดวันนั้น กองเรือญี่ปุ่นทั้งเรือลาดตระเวนและเรือพิฆาต พร้อมทหารยกพลราว 450 นาย แล่นเข้ามาระดมยิงเกาะ แต่ผู้บัญชาการบนเกาะสั่งให้ทุกกระบอกรอ… จนเรือข้าศึกเข้ามาใกล้เพียงราว 4 กิโลเมตร\n\n💥 แล้วปืนชายฝั่งก็คำราม เรือพิฆาต “ฮายาเตะ” ถูกยิงเข้าจุดสำคัญ ระเบิดและจมลงภายในราว 2 นาที กลายเป็นเรือรบผิวน้ำลำแรกของญี่ปุ่นที่จมในสงครามครั้งนี้ ลูกเรือรอดชีวิตเพียงคนเดียว\n\n✈️ ไม่นานหลังจากนั้น ไวลด์แคตที่เหลือบินไล่ตาม ตามบันทึกส่วนใหญ่ ระเบิดขนาด 100 ปอนด์ตกใส่ท้ายเรือพิฆาต “คิซารางิ” ทำให้ระเบิดลึกที่เก็บไว้ปะทุ เรือจมทั้งลำ\n\n🕊️ กองเรือญี่ปุ่นต้องถอยกลับโดยไม่ได้ขึ้นฝั่ง หลายแหล่งยกให้เป็นชัยชนะทางยุทธวิธีครั้งแรกของอเมริกาในสงครามแปซิฟิก… แต่ชัยชนะนี้อยู่ได้ไม่นาน ญี่ปุ่นกลับมาพร้อมกำลังที่ใหญ่กว่า และยึดเกาะเวกได้ในวันที่ 23 ธันวาคม 1941\n\n❓ ถ้าคุณเป็นผู้บัญชาการบนเกาะ คุณจะกล้ารอให้เรือข้าศึกเข้ามาใกล้ขนาดนั้นไหม เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #วันนี้ในอดีต #สงครามโลกครั้งที่2 #สงครามแปซิฟิก #เกาะเวก\n\n📚 แหล่งอ้างอิง:\n• Naval History and Heritage Command — The Forsaken Defenders of Wake Island\n• The National WWII Museum — The Battle of Wake Island: Nation’s Morale Lifted in 1941\n• Wikipedia — Battle of Wake Island",
+  "image": {
+    "mode": "upload",
+    "prompt": "Use the attached historical photograph as the base of a vertical 4:5 cover image for a Thai war-history Facebook page. Keep the photo authentic: do not add, remove or change any person, face, ship, aircraft, vehicle, weapon, building or landscape detail; do not redraw, regenerate, sharpen into new detail or colorize the scene. Only: 1) fit it to a vertical 4:5 frame, extending the edges only with plain matching texture (sky, sea, smoke or a dark vignette) where needed; 2) apply a muted brown, sepia and desaturated steel-gray grade with a subtle warm amber glow, light film grain and a soft dark vignette; 3) add a dark gradient band at the top and bottom to hold the text. Add only this Thai text, spelled exactly, no extra vowel or tone marks, in a bold clean Thai font with strong contrast, kept off faces and away from the edges: small top line 'วันนี้ในอดีต', large title 'ปืนเงียบแห่งเกาะเวก', date line '11 ธ.ค. 1941'. No other text, no logos, no watermarks, no credits, no borders, no added flags or insignia. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "แนบภาพจริงที่บอทส่งให้ แล้วใช้ prompt นี้ทำปก เช็กตัวสะกดไทย",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    },
+    "ref_url": "https://ibiblio.org/hyperwar/OnlineLibrary/photos/images/g410000/g411160.jpg"
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… เกาะเวกถูกโจมตีทางอากาศครั้งแรกในวันที่ 8 ธันวาคม 1941 ไม่กี่ชั่วโมงหลังเพิร์ลฮาร์เบอร์ แต่ที่ฮาวายปฏิทินยังเป็นวันที่ 7 เพราะเกาะเวกอยู่อีกฟากของเส้นแบ่งเขตวันสากล\n\n🎬 ย้อนดูชั่วโมงแรกของสงครามแปซิฟิกในคลิปเต็ม “เพิร์ลฮาร์เบอร์ 1941: 9 นาทีสุดท้ายของแอริโซนา” ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "แอริโซนา",
+        "EP.1"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… เกาะเวกถูกโจมตีทางอากาศครั้งแรกในวันที่ 8 ธันวาคม 1941 ไม่กี่ชั่วโมงหลังเพิร์ลฮาร์เบอร์ แต่ที่ฮาวายปฏิทินยังเป็นวันที่ 7 เพราะเกาะเวกอยู่อีกฟากของเส้นแบ่งเขตวันสากล\n\n🎬 ย้อนดูชั่วโมงแรกของสงครามแปซิฟิกในคลิปเต็ม “เพิร์ลฮาร์เบอร์ 1941: 9 นาทีสุดท้ายของแอริโซนา” ได้บนเพจ Lore Beat ครับ"
+    }
+  ]
+}

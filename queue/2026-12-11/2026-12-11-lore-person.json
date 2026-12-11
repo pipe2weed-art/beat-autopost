@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "2026-12-11-lore-person",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-11T18:00:00+07:00",
+  "status": "ready",
+  "title": "บุคคลสำคัญ: เจงกิสข่าน",
+  "message": "🎖️🐎 เจงกิสข่าน ผู้วางรากฐานจักรวรรดิมองโกล… แต่ไม่มีใครรู้ว่าศพอยู่ที่ไหน\nเกือบ 800 ปีผ่านไป ทำไมยังไม่มีใครหาหลุมศพของเขาเจอ?\n\n🧭 เกิด–เสียชีวิต\nเกิดราวปี 1162 (บางแหล่งว่า 1155 หรือ 1167) และเสียชีวิตในเดือนสิงหาคม 1227 ระหว่างศึกกับอาณาจักรเซี่ยตะวันตกของชาวตังกุต สาเหตุการตายยังไม่แน่ชัด บันทึกโบราณแต่ละฉบับเล่าไม่ตรงกัน\n\n💡 เกร็ดที่คนส่วนใหญ่ไม่รู้\nชื่อเกิดของเขาคือ “เตมูจิน” ซึ่งตั้งตามชื่อผู้นำฝ่ายศัตรูที่บิดาของเขา เยซูไก เอาชนะได้ในช่วงที่เขาลืมตาดูโลก\n\n🎖️ บทบาท\nปี 1206 ที่ประชุมคุรุลไตบริเวณต้นแม่น้ำโอนอน ประกาศให้เขาเป็น “เจงกิสข่าน” ผู้นำสูงสุดของชนเผ่าบนทุ่งหญ้ามองโกล\n\n⚔️ ผลงานที่ทำให้มีชื่อ\nรวมชนเผ่าที่เคยรบกันเองเป็นหนึ่งเดียว แล้วนำทัพบุกอาณาจักรจิ้นทางเหนือของจีนและดินแดนเอเชียกลาง วางรากฐานจักรวรรดิที่ลูกหลานขยายต่อจนกลายเป็นหนึ่งในจักรวรรดิใหญ่ที่สุดในประวัติศาสตร์\n\n💬 เรื่องเล่าที่คนจำ\nมีเรื่องเล่าว่าเขาเกิดมาพร้อมกำมือที่กุมก้อนเลือดไว้ ซึ่งคนยุคนั้นถือเป็นลางบอกอำนาจ\n\n🏛️ สิ่งที่ยังเหลือถึงวันนี้\nร่างของเขาถูกนำกลับมองโกเลีย เชื่อกันว่าฝังอยู่บนหรือใกล้ภูเขาบูร์ฮันฮัลดุน ซึ่งยูเนสโกขึ้นทะเบียนเป็นมรดกโลกในปี 2015 แต่จุดฝังที่แท้จริงยังไม่มีใครยืนยันได้\n\n❓ ถ้าคุณได้ถามเจงกิสข่านหนึ่งคำถาม คุณอยากถามอะไรเขามากที่สุดครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #บุคคลสำคัญ #เจงกิสข่าน #จักรวรรดิมองโกล #ประวัติศาสตร์มองโกเลีย\n\n📚 แหล่งอ้างอิง:\n• Britannica — Genghis Khan\n• Wikipedia — Genghis Khan\n• UNESCO World Heritage Centre — Great Burkhan Khaldun Mountain and its surrounding sacred landscape",
+  "image": {
+    "mode": "upload",
+    "prompt": "[USER INPUT]\nSUBJECT: เจงกิสข่าน (Genghis Khan, c. 1162–1227)\nSUBJECT TYPE: PERSON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat hall of history — a dark brown museum-gallery wall under a soft spotlight, the figure shown only as a faceless silhouette seen from behind on a steppe horse in accurate early-13th-century Mongol attire (fur-trimmed felt coat, leather lamellar armor, round fur-lined cap), with 3 iconic objects displayed like museum pieces: a recurved Mongol composite bow, a conical iron helmet with leather neck guard, and a wooden saddle with stirrups, brass museum-plaque style panels, muted brown and sepia grade with warm amber light\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'บุคคลสำคัญ'; the silhouette rider large in the upper middle; panels stacked top to bottom around it, each with a small line icon and its Thai heading: เกิด–เสียชีวิต / บทบาท / ผลงานที่ทำให้มีชื่อ / ไทม์ไลน์ (a thin horizontal strip with 4 points) / สิ่งที่ยังเหลือถึงวันนี้; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: เจงกิสข่าน\nEnglish name: G E N G H I S   K H A N\nSeries label: บุคคลสำคัญ\nPanel เกิด–เสียชีวิต:\n- เกิดราวปี 1162\n- ชื่อเกิด “เตมูจิน”\n- เสียชีวิต ส.ค. 1227\nPanel บทบาท:\n- ผู้นำสูงสุดชนเผ่ามองโกล\n- ได้ตำแหน่งในปี 1206\nPanel ผลงานที่ทำให้มีชื่อ:\n- รวมชนเผ่าเป็นหนึ่งเดียว\n- บุกอาณาจักรจิ้นและเอเชียกลาง\n- วางรากฐานจักรวรรดิมองโกล\nPanel ไทม์ไลน์:\n- 1162 เกิด (โดยประมาณ)\n- 1206 ได้ชื่อเจงกิสข่าน\n- 1227 เสียชีวิต\n- 2015 บูร์ฮันฮัลดุนเป็นมรดกโลก\nPanel สิ่งที่ยังเหลือถึงวันนี้:\n- หลุมศพยังเป็นปริศนา\n- เชื่อว่าอยู่แถวภูเขาบูร์ฮันฮัลดุน\nClosing line: หลุมศพที่ยังไม่มีใครหาเจอ\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits (the figure only as a faceless silhouette from behind); no flags, no roundels, no military insignia or emblems, no extremist symbols, no logos, no watermarks, no credits; no blood or gore; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… หลังเจงกิสข่านเสียชีวิต ภูเขาบูร์ฮันฮัลดุนถูกประกาศเป็นเขตห้ามเข้า มีชนเผ่าอูเรียงไคเฝ้าอยู่ และตามธรรมเนียมดั้งเดิมจนถึงวันนี้ บนภูเขาลูกนี้ห้ามทำกิจกรรมใดนอกจากพิธีบูชา\n\n🎧 อีกราว 50 ปีต่อมา หลานของเขา กุบไลข่าน ส่งกองทัพเรือข้ามทะเลไปตีญี่ปุ่น… ฟังเรื่องลมกามิกาเซ่ 1281 ใน PODCAST ของ Lore Beat ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "กามิกาเซ่",
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… หลังเจงกิสข่านเสียชีวิต ภูเขาบูร์ฮันฮัลดุนถูกประกาศเป็นเขตห้ามเข้า มีชนเผ่าอูเรียงไคเฝ้าอยู่ และตามธรรมเนียมดั้งเดิมจนถึงวันนี้ บนภูเขาลูกนี้ห้ามทำกิจกรรมใดนอกจากพิธีบูชา\n\n🎧 อีกราว 50 ปีต่อมา หลานของเขา กุบไลข่าน ส่งกองทัพเรือข้ามทะเลไปตีญี่ปุ่น… ฟังเรื่องลมกามิกาเซ่ 1281 ใน PODCAST บนเพจ Lore Beat ได้เลยครับ"
+    }
+  ]
+}
