@@ -12,11 +12,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-11T17:56:51+07:00 clip reminder sent"
+    "2026-12-11T17:56:51+07:00 clip reminder sent",
+    "2026-12-11T20:07:14+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม บั้งไฟพญานาค (ลงคลิปเอง)",
@@ -24,5 +26,5 @@
   "kind": "fullclip",
   "angle": "ไทย · ปริศนาไทย",
   "thumb": {},
-  "updated": "2026-12-11T17:57:52+07:00"
+  "updated": "2026-12-11T20:07:37+07:00"
 }

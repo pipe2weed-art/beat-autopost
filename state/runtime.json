@@ -1872,6 +1872,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-11T19:37:55+07:00"
+    },
+    "442": {
+      "job": "2026-12-11-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T20:07:27+07:00"
+    },
+    "443": {
+      "job": "2026-12-11-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T20:07:37+07:00"
     }
   },
   "keys": {
