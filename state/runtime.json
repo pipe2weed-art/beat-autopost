@@ -1800,6 +1800,12 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-11T15:07:49+07:00"
+    },
+    "430": {
+      "job": "2026-12-11-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T17:37:43+07:00"
     }
   },
   "keys": {
