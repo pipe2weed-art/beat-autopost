@@ -1,30 +1,40 @@
 {
   "id": "2026-12-11-sleeper-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-10T21:17:49+07:00",
   "comments": {
     "4c816565f762": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-10T21:17:49+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า บั้งไฟพญานาค + ฉบับเต็ม"
-      ]
+      "id": "1707892064323180_1123409323994494",
+      "at": "2026-12-11T20:37:13+07:00",
+      "target": "1707892064323180"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1707892064323180"
   ],
   "errors": [],
   "log": [
     "2026-12-11T17:56:51+07:00 clip reminder sent",
-    "2026-12-11T20:07:14+07:00 clip nudge sent"
+    "2026-12-11T20:07:14+07:00 clip nudge sent",
+    "2026-12-11T20:37:13+07:00 clip is on the page",
+    "2026-12-11T20:37:13+07:00 cover set on 1707892064323180",
+    "2026-12-11T20:37:13+07:00 commented on 1707892064323180"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม บั้งไฟพญานาค (ลงคลิปเอง)",
   "file": "queue/2026-12-11/2026-12-11-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "ไทย · ปริศนาไทย",
-  "thumb": {},
-  "updated": "2026-12-11T20:07:37+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1707892064323180",
+    "at": "2026-12-11T20:37:13+07:00"
+  },
+  "updated": "2026-12-11T20:37:59+07:00",
+  "clip_seen": true,
+  "liked": []
 }

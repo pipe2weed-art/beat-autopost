@@ -1,30 +1,40 @@
 {
   "id": "2026-12-11-lore-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-08T12:44:50+07:00",
   "comments": {
     "53a70ab16b87": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-08T12:44:50+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า อ่าวมะนาว + ฉบับเต็ม"
-      ]
+      "id": "1151475977494448_1181270331054130",
+      "at": "2026-12-11T20:37:13+07:00",
+      "target": "1151475977494448"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1151475977494448"
   ],
   "errors": [],
   "log": [
     "2026-12-11T17:56:51+07:00 clip reminder sent",
-    "2026-12-11T20:07:14+07:00 clip nudge sent"
+    "2026-12-11T20:07:14+07:00 clip nudge sent",
+    "2026-12-11T20:37:13+07:00 clip is on the page",
+    "2026-12-11T20:37:13+07:00 cover set on 1151475977494448",
+    "2026-12-11T20:37:13+07:00 commented on 1151475977494448"
   ],
   "page": "lore",
   "title": "คลิปฉบับเต็ม อ่าวมะนาว (ลงคลิปเอง)",
   "file": "queue/2026-12-11/2026-12-11-lore-fullclip.json",
   "kind": "fullclip",
   "angle": "ไทย · สงครามในไทย",
-  "thumb": {},
-  "updated": "2026-12-11T20:07:27+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1151475977494448",
+    "at": "2026-12-11T20:37:13+07:00"
+  },
+  "updated": "2026-12-11T20:37:42+07:00",
+  "clip_seen": true,
+  "liked": []
 }
