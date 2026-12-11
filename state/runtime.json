@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908871,
+  "tg_offset": 237908872,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -1782,6 +1782,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-11T13:07:59+07:00"
+    },
+    "425": {
+      "job": "2026-12-12-sleeper-ep2clip",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-11T13:37:54+07:00"
     }
   },
   "keys": {
