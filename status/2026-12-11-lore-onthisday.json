@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-11-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-11T10:58:36+07:00",
+  "comments": {
+    "83a7d060f7a5": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-11T10:58:36+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: ปืนเงียบแห่งเกาะเวก 1941",
+  "file": "queue/2026-12-11/2026-12-11-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "0847f420216761fb",
+  "request_msg": 398,
+  "request_open": true,
+  "request_at": "2026-12-11T10:58:36+07:00",
+  "request_hash": "b77f6e19f07fc5baab19",
+  "updated": "2026-12-11T10:59:23+07:00"
+}

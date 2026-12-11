@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-11-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-11T10:58:36+07:00",
+  "comments": {
+    "07654b8695a6": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-11T10:58:36+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: เจงกิสข่าน",
+  "file": "queue/2026-12-11/2026-12-11-lore-person.json",
+  "kind": "person",
+  "last_hash": "4d9ba299303959af",
+  "request_msg": 402,
+  "request_open": true,
+  "request_at": "2026-12-11T10:58:36+07:00",
+  "request_hash": "a6527e9951",
+  "updated": "2026-12-11T10:59:37+07:00"
+}

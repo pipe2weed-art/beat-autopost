@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-11-sleeper-news",
+  "state": "wait_image",
+  "created": "2026-12-11T10:58:36+07:00",
+  "comments": {
+    "1341229af40c": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-11T10:58:36+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ข่าว: ยานคู่เบปีโคลอมโบแยกตัวสำเร็จที่ดาวพุธ",
+  "file": "queue/2026-12-11/2026-12-11-sleeper-news.json",
+  "kind": "news",
+  "last_hash": "3ab7af9ff3af695f",
+  "request_msg": 395,
+  "request_open": true,
+  "request_at": "2026-12-11T10:58:36+07:00",
+  "request_hash": "fa6a4d0793e1c838dc03",
+  "updated": "2026-12-11T10:59:20+07:00"
+}
