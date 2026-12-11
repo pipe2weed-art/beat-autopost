@@ -1062,11 +1062,17 @@ def scenario_r5_clip_reminder():
            "title": "คลิป EP.1 เดรินคูยู", "clip_at": "2026-11-29T19:00:00+07:00", "clip_label": "คลิป EP.1",
            "caption": "เดรินคูยู: เมืองใต้ดิน EP.1/2\nบรรทัดฮุก\n#SleeperBeat",
            "comments": [{"text": "EP.2 มาแล้วครับ", "on": ["เดรินคูยู", "EP.1/2"]}]})
-    assert s.run("2026-11-29T18:00:00") == 0
-    none(s.new_msgs(), "ถึงเวลาลง")                     # too early
+    assert s.run("2026-11-29T08:07:00") == 0
+    none(s.new_msgs(), "แคปชันคลิป EP.1")               # before the morning
+    assert s.run("2026-11-29T08:37:00") == 0
+    m = s.new_msgs()
+    assert find(m, "แคปชันคลิป EP.1วันนี้", "<pre>เดรินคูยู: เมืองใต้ดิน EP.1/2"), m
+    assert s.run("2026-11-29T12:07:00") == 0
+    none(s.new_msgs(), "เดรินคูยู")                      # not again during the day
     assert s.run("2026-11-29T18:37:00") == 0
     m = s.new_msgs()
-    assert find(m, "ถึงเวลาลงคลิป EP.1", "<pre>เดรินคูยู: เมืองใต้ดิน EP.1/2"), m
+    find(m, "อีก 30 นาทีลงคลิป EP.1")
+    none(m, "<pre>")                                    # just a nudge, caption already sent
     assert s.run("2026-11-29T19:07:00") == 0
     none(s.new_msgs(), "⏰")                            # no repeat
     assert s.run("2026-11-29T20:07:00") == 0

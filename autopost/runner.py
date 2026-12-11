@@ -1228,13 +1228,15 @@ class Runner:
                          f"แก้คลิปแล้วเลือกภาพนี้เป็นปกได้เลยครับ", job=job, photo=path)
 
     def clip_reminder(self, job, st: dict) -> None:
-        """For a clip the owner posts by hand: 30 min before clip_at send the caption to copy; if the clip
+        """For a clip the owner posts by hand: from the morning (BRIEF_AT) of the clip day send the caption to copy, nudge 30 min before; if the clip
         is still not on the page an hour after clip_at, remind once more. Nothing once the clip is seen."""
         if not job.clip_at or st.get("clip_seen"):
             return
         words = next((c["on"] for c in job.comments if c["on"]), [])
         now = self.now
-        if not words or now < job.clip_at - MIN * 30 or now > job.clip_at + dt.timedelta(hours=6):
+        early_at = job.clip_at.replace(hour=config.BRIEF_AT[0], minute=config.BRIEF_AT[1], second=0, microsecond=0)
+        early_at = min(early_at, job.clip_at - MIN * 30)
+        if not words or now < early_at or now > job.clip_at + dt.timedelta(hours=6):
             return
         try:
             seen = self.find_video(job, words)
@@ -1245,11 +1247,21 @@ class Runner:
             self.log(st, "clip is on the page")
             return
         late = now >= job.clip_at + MIN * 60
-        if not self.once(st, "clip_late" if late else "clip_soon"):
-            return
         page = config.PAGES.get(job.page, job.page)
+        if not late and now < job.clip_at - MIN * 30:
+            if not self.once(st, "clip_early"):
+                return  # the caption went out this morning; nudge again 30 min before
+        elif not late and "clip_early" in st["notified"]:
+            if self.once(st, "clip_soon"):
+                self.say(f"⏰ อีก 30 นาทีลง{e(job.clip_label)} · {e(page)} · {job.clip_at:%H:%M}\n"
+                         f"<b>{e(job.title)}</b>\nแคปชันกับภาพปกส่งไว้แล้วเมื่อเช้า (เลื่อนขึ้นไปดู)", job=job)
+                self.log(st, "clip nudge sent")
+            return
+        elif not self.once(st, "clip_late" if late else "clip_soon"):
+            return
         head = (f"⏰ ยังไม่เห็น{e(job.clip_label)}บนเพจ · {e(page)} · ควรลง {job.clip_at:%H:%M}" if late
-                else f"⏰ ถึงเวลาลง{e(job.clip_label)} · {e(page)} · {job.clip_at:%H:%M}")
+                else f"⏰ ถึงเวลาลง{e(job.clip_label)} · {e(page)} · {job.clip_at:%H:%M}" if now >= job.clip_at - MIN * 30
+                else f"📋 แคปชัน{e(job.clip_label)}วันนี้ · {e(page)} · ลง {job.clip_at:%H:%M} (ลงก่อนหรือหลังเวลานิดหน่อยได้)")
         text = f"{head}\n<b>{e(job.title)}</b>"
         if job.caption.strip():
             text += f"\n\nแคปชัน (แตะที่กล่องเพื่อคัดลอก):\n<pre>{e(job.caption.strip())}</pre>"
@@ -1587,7 +1599,7 @@ class Runner:
         if imgs:
             out.append(f"\n🎨 <b>ภาพที่ต้องส่งวันนี้</b> {len(imgs)} ภาพ (ข้อความขอภาพปักหมุดไว้ด้านบน)")
             out.extend(f"• {j.publish_at:%H:%M} · {e(config.PAGES.get(j.page, j.page))} — {e(util.short(j.title, 45))}" for j in imgs)
-        out.append("\nปกคลิปบอททำให้ · ก่อนลงคลิป 30 นาที บอทจะส่งแคปชันกับภาพปกมาให้")
+        out.append("\nปกคลิปบอททำให้ · แคปชันกับภาพปกของคลิปวันนี้ส่งตามมาใต้ข้อความนี้")
         if self.say("\n".join(out)):
             self.rt.data["brief_date"] = today
 
