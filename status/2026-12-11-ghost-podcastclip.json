@@ -7,8 +7,7 @@
       "state": "pending",
       "since": "2026-12-09T10:58:26+07:00",
       "waiting": [
-        "คลิปที่มีคำว่า ลาโยโรนา + PODCAST",
-        "โพสต์ 2026-12-11-ghost-storyency ขึ้นเพจ"
+        "คลิปที่มีคำว่า ลาโยโรนา + PODCAST"
       ]
     }
   },
@@ -24,7 +23,7 @@
   "file": "queue/2026-12-11/2026-12-11-ghost-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · ผีตะวันตก",
-  "updated": "2026-12-10T14:03:18+07:00",
+  "updated": "2026-12-11T15:07:57+07:00",
   "request_msg": 360,
   "request_open": false,
   "request_at": "2026-12-10T12:04:47+07:00",

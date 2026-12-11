@@ -1788,6 +1788,18 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-11T13:37:54+07:00"
+    },
+    "427": {
+      "job": "2026-12-11-lore-onthisday",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T15:07:35+07:00"
+    },
+    "428": {
+      "job": "2026-12-11-sleeper-artifact",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T15:07:49+07:00"
     }
   },
   "keys": {
