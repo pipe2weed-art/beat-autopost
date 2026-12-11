@@ -196,6 +196,7 @@ class Runner:
                     req = st["cancel_requested"]
                     self.user_stop(st, req.get("act", "cancel"), req.get("reply_to"))
             self.orphans()
+            self.morning_brief()
             self.daily_summary()
             self.weekly_report()
         except Exception:
@@ -1550,6 +1551,41 @@ class Runner:
         if len(out) == 1:
             out.append("ยังไม่มีงาน")
         return "\n".join(out)
+
+    def clip_rows(self, day) -> list[str]:
+        jobs = sorted((j for j in self.jobs if not j.post and j.clip_at and j.clip_at.date() == day
+                       and self.st[j.id]["state"] not in ("cancelled", "skipped", "moved")), key=lambda j: j.clip_at)
+        rows = []
+        for j in jobs:
+            name = util.short((j.caption.strip().split("\n")[0] if j.caption.strip() else j.title).replace("🎧 PODCAST | ", ""), 50)
+            done = " ✅" if self.st[j.id].get("clip_seen") else ""
+            rows.append(f"• {j.clip_at:%H:%M} <b>{e(j.clip_label.replace('คลิป', '').strip() or j.clip_label)}</b> · "
+                        f"{e(config.PAGES.get(j.page, j.page))} — {e(name)}{done}")
+        return rows
+
+    def morning_brief(self) -> None:
+        """Every morning: which clips the owner posts today, which to make for tomorrow, which images are due."""
+        if config.EXAMPLES or config.DRY_RUN:
+            return
+        today = self.now.strftime("%Y-%m-%d")
+        if (self.now.hour, self.now.minute) < config.BRIEF_AT or self.rt.data.get("brief_date") == today:
+            return
+        d = self.now.date()
+        now_rows, next_rows = self.clip_rows(d), self.clip_rows(d + dt.timedelta(days=1))
+        imgs = sorted((j for j in self.jobs if j.post and j.mode == "upload" and j.publish_at and j.publish_at.date() == d
+                       and not self.st[j.id].get("image") and self.st[j.id]["state"] in ("new", "wait_image", "ask_late")),
+                      key=lambda j: j.publish_at)
+        out = [f"☀️ <b>งานของคุณวันนี้</b> · {util.th_date(self.now)}"]
+        out.append("\n🎬 <b>ลงคลิปวันนี้</b>")
+        out.extend(now_rows or ["• ไม่มีคลิปต้องลงวันนี้"])
+        out.append("\n🛠️ <b>ทำคลิปไว้สำหรับพรุ่งนี้</b>")
+        out.extend(next_rows or ["• ไม่มี"])
+        if imgs:
+            out.append(f"\n🎨 <b>ภาพที่ต้องส่งวันนี้</b> {len(imgs)} ภาพ (ข้อความขอภาพปักหมุดไว้ด้านบน)")
+            out.extend(f"• {j.publish_at:%H:%M} · {e(config.PAGES.get(j.page, j.page))} — {e(util.short(j.title, 45))}" for j in imgs)
+        out.append("\nEP.1 / EP.2 ทำจากไฟล์ xlsx ของเรื่อง · PODCAST ทำใน NotebookLM · ปกคลิปบอททำให้")
+        if self.say("\n".join(out)):
+            self.rt.data["brief_date"] = today
 
     def daily_summary(self) -> None:
         if config.EXAMPLES:

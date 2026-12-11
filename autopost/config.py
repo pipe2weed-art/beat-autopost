@@ -56,6 +56,7 @@ TAKE_BACK_BEFORE_MIN = 3        # never pull a scheduled post back this close to
 STORY_KINDS = {"teaser", "storyency", "news", "spacecard"}   # posts that also go up as a Page story
 STORY_WITHIN_HOURS = 6          # only post the story while the post is this fresh
 SUMMARY_HOUR = 22
+BRIEF_AT = (8, 30)               # morning to-do list for the owner (first run after 08:30)
 COVER_ASK_HOURS = 30            # ask for a clip's own cover this long before the clip
 REPORT_WEEKDAY = 6                # weekly numbers report: Sunday (Monday = 0)
 REPORT_HOUR = 21
