@@ -1836,6 +1836,12 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-11T18:07:33+07:00"
+    },
+    "436": {
+      "job": "2026-12-11-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-11T19:07:34+07:00"
     }
   },
   "keys": {
