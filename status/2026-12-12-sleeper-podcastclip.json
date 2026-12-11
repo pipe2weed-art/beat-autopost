@@ -10,16 +10,26 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-11T12:07:23+07:00 asked for the clip cover"
+    "2026-12-11T12:07:23+07:00 asked for the clip cover",
+    "2026-12-11T13:07:20+07:00 clip cover from telegram msg 421",
+    "2026-12-11T13:07:20+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-12/2026-12-12-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "updated": "2026-12-11T12:07:57+07:00",
+  "updated": "2026-12-11T13:08:01+07:00",
   "request_msg": 419,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-11T12:07:23+07:00",
-  "request_hash": "bbbf688eb9"
+  "request_hash": "bbbf688eb9",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIBpWsbkc0_heQRCCHtis-6Igu9w-_KAAIzFGsbbErgVNwnBUGF84sdAQADAgADeQADPQQ",
+    "msg": 421,
+    "at": "2026-12-11T13:07:20+07:00"
+  },
+  "thumb": {
+    "tries": 0
+  }
 }
