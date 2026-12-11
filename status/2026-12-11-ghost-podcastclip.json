@@ -1,19 +1,20 @@
 {
   "id": "2026-12-11-ghost-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-09T10:58:26+07:00",
   "comments": {
     "4426fac58dee": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-09T10:58:26+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ลาโยโรนา + PODCAST"
-      ]
+      "id": "1693211025585899_1161500682953535",
+      "at": "2026-12-11T19:37:17+07:00",
+      "target": "1693211025585899"
     }
   },
   "notified": [
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1693211025585899"
   ],
   "errors": [],
   "log": [
@@ -21,14 +22,17 @@
     "2026-12-10T14:02:48+07:00 clip cover from telegram msg 367",
     "2026-12-10T14:02:48+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-11T17:37:17+07:00 clip reminder sent",
-    "2026-12-11T19:07:19+07:00 clip reminder sent (late)"
+    "2026-12-11T19:07:19+07:00 clip reminder sent (late)",
+    "2026-12-11T19:37:17+07:00 clip is on the page",
+    "2026-12-11T19:37:17+07:00 cover set on 1693211025585899",
+    "2026-12-11T19:37:17+07:00 commented on 1693211025585899"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST ลาโยโรนา (ลงคลิปเอง)",
   "file": "queue/2026-12-11/2026-12-11-ghost-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · ผีตะวันตก",
-  "updated": "2026-12-11T19:07:34+07:00",
+  "updated": "2026-12-11T19:37:55+07:00",
   "request_msg": 360,
   "request_open": false,
   "request_at": "2026-12-10T12:04:47+07:00",
@@ -39,6 +43,11 @@
     "at": "2026-12-10T14:02:48+07:00"
   },
   "thumb": {
-    "tries": 0
-  }
+    "tries": 0,
+    "done": true,
+    "video": "1693211025585899",
+    "at": "2026-12-11T19:37:17+07:00"
+  },
+  "clip_seen": true,
+  "liked": []
 }
