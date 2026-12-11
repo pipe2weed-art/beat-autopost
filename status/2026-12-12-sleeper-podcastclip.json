@@ -9,11 +9,17 @@
   },
   "notified": [],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-11T12:07:23+07:00 asked for the clip cover"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-12/2026-12-12-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "updated": "2026-12-09T10:59:02+07:00"
+  "updated": "2026-12-11T12:07:57+07:00",
+  "request_msg": 419,
+  "request_open": true,
+  "request_at": "2026-12-11T12:07:23+07:00",
+  "request_hash": "bbbf688eb9"
 }
