@@ -356,6 +356,10 @@ class Runner:
             self.log(st, "user said post now")
         elif act == "pick":
             self.attach(job_id, payload.get("file"), payload.get("img_msg"))
+        elif act == "answer":
+            st.update(answer=payload.get("choice", ""), answer_at=util.iso(self.now), state="done")
+            self.log(st, f"owner answered: {payload.get('choice', '')}")
+            self.say(f"✅ รับทราบ: {e(payload.get('choice', ''))}\nClaude จะจัดการให้ในรอบเข้าคิวถัดไป", reply_to=msg_id)
 
     def attach(self, job_id: str, file_id: str, msg_id) -> None:
         job = self.by_id.get(job_id)
@@ -1127,6 +1131,16 @@ class Runner:
         if self.comments(job, st):
             st["state"] = "done"
 
+    def ask_owner(self, job, st: dict) -> None:
+        """Send the job's question once at ask.at, with one button per choice; the answer lands in the status."""
+        if st.get("asked") or self.now < job.ask_at:
+            return
+        buttons = [[self.btn(c, "answer", job.id, choice=c)] for c in job.ask_choices]
+        mid = self.say(f"❓ <b>{e(job.title)}</b>\n\n{e(job.ask_text)}\n\nกดปุ่มด้านล่างเพื่อตอบ", buttons, job=job)
+        if mid:
+            st["asked"] = mid
+            self.log(st, "question sent")
+
     def step_comment_job(self, job, st: dict) -> None:
         if job.flag == "cancel":
             if st["state"] != "cancelled":
@@ -1136,6 +1150,10 @@ class Runner:
         if st["state"] == "cancelled":
             st["state"] = "new"
         if job.flag == "hold" or st["state"] in ("cancelled", "skipped"):
+            return
+        if job.ask_text and not st.get("answer"):
+            self.ask_owner(job, st)
+            st["state"] = "comments"
             return
         self.clip_reminder(job, st)
         self.cover_request(job, st)

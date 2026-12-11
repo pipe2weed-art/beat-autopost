@@ -1303,3 +1303,23 @@ if __name__ == "__main__":
             traceback.print_exc()
     print("all good" if not failed else f"{failed} failed")
     sys.exit(1 if failed else 0)
+
+
+def scenario_r15_ask_owner():
+    s = Sim("a question with answer buttons, sent once at ask.at, answer saved in the status")
+    s.job({"version": 1, "id": "2026-11-29-sleeper-ask", "page": "sleeper", "post": False, "title": "ผลทดลอง",
+           "ask": {"at": "2026-11-29T21:00:00+07:00", "text": "ใช้ภาพเดียวต่อไหม", "choices": ["ใช้ต่อ", "กลับแบบเดิม"]},
+           "comments": []})
+    assert s.run("2026-11-29T20:37:00") == 0
+    none(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
+    assert s.run("2026-11-29T21:07:00") == 0
+    m = find(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
+    s.press(m, "กลับแบบเดิม")
+    assert s.run("2026-11-29T21:37:00") == 0
+    find(s.new_msgs(), "รับทราบ: กลับแบบเดิม")
+    assert s.status("2026-11-29-sleeper-ask")["answer"] == "กลับแบบเดิม"
+    assert s.run("2026-11-29T22:07:00") == 0
+    none(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
+
+
+SCENARIOS += [scenario_r15_ask_owner]

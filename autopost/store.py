@@ -95,6 +95,11 @@ class Job:
         # a clip the owner posts by hand (post: false): remind them at clip_at with the caption to copy
         self.clip_at = self._time(data.get("clip_at"), base, "clip_at") if data.get("clip_at") else None
         self.caption = str(data.get("caption") or "")
+        # a question for the owner on Telegram with answer buttons (post: false): {"at", "text", "choices"}
+        ask = data.get("ask") if isinstance(data.get("ask"), dict) else {}
+        self.ask_text = str(ask.get("text") or "").strip()
+        self.ask_choices = [str(c).strip() for c in (ask.get("choices") or []) if str(c).strip()]
+        self.ask_at = self._time(ask.get("at"), base, "ask.at") if ask.get("at") else None
         self.clip_label = str(data.get("clip_label") or "คลิป").strip()
         # cover for that clip: made from the image of another job (usually the story teaser) plus a label
         self.thumb_from = str(data.get("thumb_from") or "").strip()
@@ -188,8 +193,10 @@ class Job:
                 p.append("การ์ดต้องมีภาพ (image.mode เป็น none ไม่ได้)")
             if self.fit not in ("pad", "crop", "original"):
                 p.append(f"image.fit ต้องเป็น pad, crop หรือ original (ได้ {self.fit!r})")
-        elif not self.comments:
+        elif not self.comments and not self.ask_text:
             p.append("post เป็น false แต่ไม่มี comments")
+        if self.ask_text and (self.post or not self.ask_at or not 2 <= len(self.ask_choices) <= 4):
+            p.append("ask ใช้ได้เฉพาะ post: false และต้องมี ask.at และ ask.choices 2-4 ข้อ")
         if not self.post and self.mode not in ("none", "upload"):
             p.append("งานคลิปที่ลงเอง ใช้ image.mode ได้แค่ upload (ภาพปกคลิป) หรือ none")
         if not self.post and self.mode == "upload" and not (self.prompt and self.clip_at):

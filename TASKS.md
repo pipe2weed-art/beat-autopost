@@ -86,6 +86,12 @@ Album posts (`image.more`): every link must be a direct image file (jpg/png, not
 (public domain, CC0, CC BY or CC BY-SA). If a link is a page, a ⚠️ image or broken, leave it out; with fewer than 2
 usable photos, still post with the ones there are.
 
+### A question for the owner (Telegram buttons)
+
+A job with `"post": false`, `"comments": []` and `"ask": {"at": "<time +07:00>", "text": "<plain Thai question with the
+numbers>", "choices": ["<answer 1>", "<answer 2>"]}` (2-4 short choices): the bot sends the question once at `ask.at`
+with one button per choice. The answer is saved in `status/<id>.json` as `"answer"`; read it there (git pull) and act on it.
+
 ### Comments
 
 Each comment from the message becomes one entry in `comments` (it is posted under the post once it is live):
