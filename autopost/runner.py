@@ -358,7 +358,7 @@ class Runner:
         elif act == "pick":
             self.attach(job_id, payload.get("file"), payload.get("img_msg"))
         elif act == "srt_done":
-            self.close_srt_ask(job_id, "✅ ส่ง .srt PODCAST ให้ Claude แล้ว")
+            self.close_srt_ask(job_id, "✅ ได้ตารางภาพ PODCAST แล้ว")
         elif act == "answer":
             st.update(answer=payload.get("choice", ""), answer_at=util.iso(self.now), state="done")
             self.log(st, f"owner answered: {payload.get('choice', '')}")
@@ -1632,7 +1632,7 @@ class Runner:
         for jid, p in list(pins.items()):  # the PODCAST went out (or left the queue): unpin the ask
             job = self.by_id.get(jid)
             if job is None or not job.clip_at or self.now > job.clip_at:
-                self.close_srt_ask(jid, "⌛ ปิดคำขอ .srt แล้ว")
+                self.close_srt_ask(jid, "⌛ ปิดข้อความเตรียม PODCAST แล้ว")
         if (self.now.hour, self.now.minute) < config.BRIEF_AT:
             return
         done = self.rt.data.setdefault("srt_ask", [])
@@ -1644,22 +1644,39 @@ class Runner:
             first = (j.caption.strip().split("\n")[0] if j.caption.strip() else j.title).replace("🎧 PODCAST | ", "")
             story = first.split("|")[0].strip()
             page = config.PAGES.get(j.page, j.page)
-            order = (f"ทำตารางภาพ PODCAST เพจ {page} เรื่อง {story}\n"
-                     "แนบ: ไฟล์ .srt ของ PODCAST + ไฟล์ xlsx สารคดีของเรื่องนี้ (ถ้ามี)\n\n"
-                     "ทำตามกฎตารางภาพ PODCAST ที่บันทึกไว้ในความจำ (facebook-pages):\n"
-                     "- ไฟล์ xlsx แยกของ PODCAST ไม่ปนกับไฟล์ MINI DOC\n"
-                     "- ตารางโครงเดียวกับชีต \"ตาราง 15 ช็อต\": Shot No., Visual, Voiceover, Prompt 1, Prompt 2\n"
-                     "- Visual ขึ้นต้นด้วยเวลาจาก .srt แบบ \"⏱ 00:00:00,000 → 00:00:10,200 → 00:00:21,400 · 2 ภาพ\" แล้วตามด้วยคำอธิบายภาพสั้นๆ\n"
-                     "- Prompt ภาพนิ่ง 16:9 ภาพละประมาณ 10 วิ ปิดท้ายด้วย aspect_ratio: 16:9 ใช้กฎ prompt เดิม\n"
-                     "- ถ้ามีไฟล์ xlsx สารคดี ให้หน้าตาตัวละครและฉากตรงกับคลิป mini doc\n"
-                     "- ชื่อไฟล์ภาพ 1-1, 1-2, 2-1 … เพื่อใช้กับแอป \"เรียงภาพตาม SRT\" โหมด Podcast")
+            style = {
+                "lore": "epic big-budget historical war film still",
+                "sleeper": "epic big-budget mystery thriller film still",
+                "ghost": "big-budget atmospheric horror film still, cold desaturated green tone",
+            }.get(j.page, "epic big-budget film still")
+            order = ("จาก .srt ที่คุณเพิ่งทำ ช่วยทำ \"ตารางภาพ PODCAST\" สำหรับเจนภาพนิ่ง 16:9 ตามกฎนี้ทุกข้อ\n"
+                     f"(เพจ {page} เรื่อง {story})\n\n"
+                     "รูปแบบตาราง: 5 คอลัมน์ ชื่อหัวตารางตามนี้เป๊ะ: Shot No. | Visual | Voiceover | Prompt 1 | Prompt 2\n"
+                     "- Shot No. = เลขแถว 1, 2, 3 … (ประมาณ 1 แถวต่อ 20 วินาที)\n"
+                     "- แถวละ 2 ภาพ (ภาพละประมาณ 10 วินาที) ถ้าช่วงสั้นใช้ภาพเดียวและเว้น Prompt 2 ว่าง\n"
+                     "- Visual ต้องขึ้นต้นด้วยเวลาจาก .srt รูปแบบ hh:mm:ss,mmm ตรงกับ .srt เป๊ะ:\n"
+                     "  2 ภาพ: \"⏱ 00:00:00,000 → 00:00:10,200 → 00:00:21,400 · 2 ภาพ\"\n"
+                     "  1 ภาพ: \"⏱ 00:00:21,400 → 00:00:30,000 · ภาพเดียว\"\n"
+                     "  แล้วต่อด้วยคำอธิบายภาพภาษาไทยสั้นๆ\n"
+                     "- เวลาแถวต่อไปต้องเริ่มตรงกับเวลาจบของแถวก่อน และแถวแรกเริ่มที่ 00:00:00,000 แถวสุดท้ายจบที่เวลาจบของ .srt\n"
+                     "- Voiceover = ข้อความใน .srt ช่วงเวลานั้น\n\n"
+                     "กฎภาพ:\n"
+                     "- ภาพแรก (Shot 1 ภาพ 1) ต้องแสดงสิ่งที่ประโยคเปิดพูดถึงตรงๆ และเป็นภาพที่แรงและยิ่งใหญ่ที่สุดของคลิป ให้คนหยุดเลื่อนฟีด ห้ามเป็นภาพวิวทั่วไป\n"
+                     "- ทุกภาพต้องแสดงสิ่งที่กำลังคุยกันในช่วงเวลานั้นให้ชัดที่สุด\n"
+                     "- Prompt เป็นภาษาอังกฤษ ภาพนิ่ง ไม่ใช่วิดีโอ\n"
+                     "- ทุก prompt ขึ้นต้นด้วยประโยคบอกยุค สถานที่ และสภาพอากาศ (ห้ามใส่วงเล็บ [ ])\n"
+                     "- ห้ามใช้ชื่อคนจริง ใช้บทบาทแทน เช่น \"an emperor\", \"a soldier\"\n"
+                     "- ทุกภาพที่มีตัวละคร ต้องเขียนลักษณะ 4 อย่างครบทุกครั้ง: เพศและเชื้อชาติ, อายุและรูปร่าง, ผมและใบหน้า, เครื่องแต่งกายละเอียด ตัวละครเดิมต้องเขียนเหมือนเดิมทุกภาพ เสื้อผ้าตรงยุค\n"
+                     f"- สไตล์: {style}, 8K photorealistic, dramatic cinematic lighting, strong contrast, rim light, volumetric haze, anamorphic lens, rich film color grade, sense of grand scale\n"
+                     "- ทุก prompt ลงท้ายด้วยข้อความนี้เป๊ะ: clean image without overlays, no captions, no timestamps, no on-screen text, no watermarks, no letterboxing, no borders, fill the frame, aspect_ratio: 16:9\n\n"
+                     "ตอบเป็นตารางเดียวครบทุกแถวจนจบคลิป ไม่ต้องอธิบายอื่น")
             text = (f"🎧 <b>เตรียม PODCAST พรุ่งนี้</b> · {e(page)}\n"
                     f"เรื่อง {e(story)} (ลงพรุ่งนี้ {j.clip_at:%H:%M})\n\n"
                     "1. ทำเสียงใน NotebookLM แล้วให้ Gemini ทำไฟล์ .srt\n"
-                    "2. เปิดแชต Claude ใหม่ วางข้อความด้านล่าง แนบ .srt + ไฟล์ xlsx ของเรื่อง แล้วกดปุ่ม ✅ ใต้ข้อความนี้\n"
-                    "3. ได้ตารางแล้วเจนภาพ ใส่แอปเรียงภาพตาม SRT โหมด Podcast\n\n"
+                    "2. ในแชต Gemini เดิม วางข้อความด้านล่าง ได้ตารางแล้วกด Export to Sheets → File → Download → .xlsx แล้วกดปุ่ม ✅ ใต้ข้อความนี้\n"
+                    "3. เจนภาพจากตาราง ใส่แอปเรียงภาพตาม SRT โหมด Podcast (ลาก .srt + ตาราง .xlsx + ไฟล์เสียง + ภาพ)\n\n"
                     f"<pre>{e(order)}</pre>")
-            mid = self.say(text, buttons=[[self.btn("✅ ส่ง .srt ให้ Claude แล้ว", "srt_done", j.id)]])
+            mid = self.say(text, buttons=[[self.btn("✅ ได้ตารางภาพแล้ว", "srt_done", j.id)]])
             if mid:
                 done.append(j.id)
                 pins[j.id] = {"msg": mid, "head": f"{page} · {story}"}
