@@ -15,21 +15,23 @@
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2026-12-11T13:37:16+07:00 asked for the clip cover",
     "2026-12-11T16:08:27+07:00 request closed: 🤖 ไม่ต้องส่งภาพแล้ว บอททำหน้าปกให้เอง",
     "2026-12-12T08:37:13+07:00 clip reminder sent",
-    "2026-12-12T19:07:14+07:00 clip nudge sent"
+    "2026-12-12T19:07:14+07:00 clip nudge sent",
+    "2026-12-12T20:37:21+07:00 clip reminder sent (late)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-12/2026-12-12-sleeper-ep2clip.json",
   "kind": "ep2clip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "updated": "2026-12-12T19:07:38+07:00",
+  "updated": "2026-12-12T20:37:49+07:00",
   "request_msg": 425,
   "request_open": false,
   "request_at": "2026-12-11T13:37:16+07:00",

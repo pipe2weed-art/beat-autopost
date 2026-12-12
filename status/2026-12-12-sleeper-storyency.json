@@ -1,15 +1,15 @@
 {
   "id": "2026-12-12-sleeper-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-09T10:58:26+07:00",
   "comments": {
     "afa28ddfc45c": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-12T19:07:14+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า นีโอส + PODCAST",
-        "คลิปที่มีคำว่า นีโอส + EP.1"
-      ]
+      "fallback": true,
+      "id": "1639222034886783_1082385920974335",
+      "at": "2026-12-12T20:37:21+07:00",
+      "target": "1104027839728906_1639222034886783"
     }
   },
   "notified": [],
@@ -20,7 +20,9 @@
     "2026-12-09T11:52:13+07:00 scheduled for 2026-12-12T15:00:00+07:00",
     "2026-12-09T11:52:13+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-12T15:07:16+07:00 live",
-    "2026-12-12T15:07:16+07:00 story posted 1198612912593714"
+    "2026-12-12T15:07:16+07:00 story posted 1198612912593714",
+    "2026-12-12T20:37:21+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า นีโอส + PODCAST; คลิปที่มีคำว่า นีโอส + EP.1",
+    "2026-12-12T20:37:21+07:00 commented on 1104027839728906_1639222034886783"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง ทะเลสาบนีโอส: บ้านไม่พังสักหลัง… แต่ทั้งหมู่บ้านไม่ตื่น",
@@ -32,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-09T10:58:26+07:00",
   "request_hash": "ceb7220b3a",
-  "updated": "2026-12-12T19:07:35+07:00",
+  "updated": "2026-12-12T20:37:47+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIBRmsY3E0FroRtkAsRSee5AAGiITzUSQACjBJrGzoTyFT6gr96Fj1vygEAAwIAA3kAAz0E",
     "msg": 326,

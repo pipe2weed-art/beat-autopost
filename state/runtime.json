@@ -2088,6 +2088,12 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-12T20:07:43+07:00"
+    },
+    "490": {
+      "job": "2026-12-12-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-12T20:37:49+07:00"
     }
   },
   "keys": {
@@ -3153,5 +3159,8 @@
   "deferred": {},
   "summary_date": "2026-12-11",
   "report_week": "2026-W49",
-  "brief_date": "2026-12-12"
+  "brief_date": "2026-12-12",
+  "srt_ask": [
+    "2026-12-13-lore-podcastclip"
+  ]
 }
