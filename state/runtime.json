@@ -2094,6 +2094,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-12T20:37:49+07:00"
+    },
+    "492": {
+      "job": "2026-12-12-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-12T21:07:42+07:00"
+    },
+    "493": {
+      "job": "2026-12-12-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-12T21:07:46+07:00"
     }
   },
   "keys": {
@@ -3162,5 +3174,6 @@
   "brief_date": "2026-12-12",
   "srt_ask": [
     "2026-12-13-lore-podcastclip"
-  ]
+  ],
+  "srt_pins": {}
 }

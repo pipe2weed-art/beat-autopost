@@ -1,15 +1,15 @@
 {
   "id": "2026-12-12-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-09T10:58:26+07:00",
   "comments": {
     "2845ae30508c": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-12T19:07:14+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า นีโอส + PODCAST",
-        "คลิปที่มีคำว่า นีโอส + EP.1"
-      ]
+      "fallback": true,
+      "id": "1428639385766061_2224461011781974",
+      "at": "2026-12-12T21:07:16+07:00",
+      "target": "1428639385766061"
     }
   },
   "notified": [
@@ -24,14 +24,18 @@
     "2026-12-11T13:07:20+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-12T08:37:13+07:00 clip reminder sent",
     "2026-12-12T17:36:27+07:00 clip nudge sent",
-    "2026-12-12T19:07:14+07:00 clip reminder sent (late)"
+    "2026-12-12T19:07:14+07:00 clip reminder sent (late)",
+    "2026-12-12T21:07:16+07:00 clip is on the page",
+    "2026-12-12T21:07:16+07:00 cover set on 1428639385766061",
+    "2026-12-12T21:07:16+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า นีโอส + EP.1",
+    "2026-12-12T21:07:16+07:00 commented on 1428639385766061"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-12/2026-12-12-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "updated": "2026-12-12T19:07:38+07:00",
+  "updated": "2026-12-12T21:07:46+07:00",
   "request_msg": 419,
   "request_open": false,
   "request_at": "2026-12-11T12:07:23+07:00",
@@ -42,6 +46,11 @@
     "at": "2026-12-11T13:07:20+07:00"
   },
   "thumb": {
-    "tries": 0
-  }
+    "tries": 0,
+    "done": true,
+    "video": "1428639385766061",
+    "at": "2026-12-12T21:07:16+07:00"
+  },
+  "clip_seen": true,
+  "liked": []
 }
