@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908878,
+  "tg_offset": 237908883,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -2016,6 +2016,36 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-12T12:08:10+07:00"
+    },
+    "478": {
+      "job": "2026-12-12-ghost-taboo",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-12T12:38:14+07:00"
+    },
+    "479": {
+      "job": "2026-12-12-lore-onthisday",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-12T12:38:25+07:00"
+    },
+    "480": {
+      "job": "2026-12-12-ghost-ghostfile",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-12T12:38:33+07:00"
+    },
+    "481": {
+      "job": "2026-12-14-ghost-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-12T12:38:43+07:00"
+    },
+    "482": {
+      "job": "2026-12-15-ghost-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-12T12:38:51+07:00"
     }
   },
   "keys": {
@@ -3040,6 +3070,41 @@
       "mode": "live",
       "at": "2026-12-12T08:28:47+07:00",
       "msg": 462
+    },
+    "73068550ed": {
+      "act": "cancel",
+      "job": "2026-12-12-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-12T12:38:12+07:00",
+      "msg": 478
+    },
+    "7d6902a3f3": {
+      "act": "cancel",
+      "job": "2026-12-12-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-12T12:38:23+07:00",
+      "msg": 479
+    },
+    "f1742bdf2b": {
+      "act": "cancel",
+      "job": "2026-12-12-ghost-ghostfile",
+      "mode": "live",
+      "at": "2026-12-12T12:38:31+07:00",
+      "msg": 480
+    },
+    "1ad427f88e": {
+      "act": "cancel",
+      "job": "2026-12-14-ghost-teaser",
+      "mode": "live",
+      "at": "2026-12-12T12:38:41+07:00",
+      "msg": 481
+    },
+    "269f95b443": {
+      "act": "cancel",
+      "job": "2026-12-15-ghost-storyency",
+      "mode": "live",
+      "at": "2026-12-12T12:38:50+07:00",
+      "msg": 482
     }
   },
   "alerts": {},
