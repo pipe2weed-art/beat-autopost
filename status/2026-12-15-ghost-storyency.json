@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-15-ghost-storyency",
+  "state": "wait_image",
+  "created": "2026-12-12T08:27:26+07:00",
+  "comments": {
+    "51cb1a9bb0a6": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-12T08:27:26+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "สารานุกรมเรื่อง บ้านวินเชสเตอร์: 160 ห้องจากเงินปืน… บ้านที่ห้ามสร้างเสร็จ",
+  "file": "queue/2026-12-15/2026-12-15-ghost-storyency.json",
+  "kind": "storyency",
+  "angle": "สะพาน · เงินกับผี",
+  "last_hash": "df2d834fa18d5ce9",
+  "request_msg": 462,
+  "request_open": true,
+  "request_at": "2026-12-12T08:27:26+07:00",
+  "request_hash": "227140d25d",
+  "updated": "2026-12-12T08:28:49+07:00"
+}

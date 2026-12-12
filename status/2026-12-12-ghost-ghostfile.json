@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-12-ghost-ghostfile",
+  "state": "wait_image",
+  "created": "2026-12-12T08:27:26+07:00",
+  "comments": {
+    "44b4ef233fdc": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-12T08:27:26+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทำเนียบผี: ผีแม่ม่าย",
+  "file": "queue/2026-12-12/2026-12-12-ghost-ghostfile.json",
+  "kind": "ghostfile",
+  "last_hash": "50e2d63639d84280",
+  "request_msg": 458,
+  "request_open": true,
+  "request_at": "2026-12-12T08:27:26+07:00",
+  "request_hash": "0e5e0a4b90",
+  "updated": "2026-12-12T08:28:46+07:00"
+}

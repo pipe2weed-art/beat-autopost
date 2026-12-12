@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-14-ghost-teaser",
+  "state": "wait_image",
+  "created": "2026-12-12T08:27:26+07:00",
+  "comments": {
+    "852c9834f695": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-12T08:27:26+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทีเซอร์ บ้านวินเชสเตอร์: 160 ห้องจากเงินปืน… บ้านที่ห้ามสร้างเสร็จ",
+  "file": "queue/2026-12-14/2026-12-14-ghost-teaser.json",
+  "kind": "teaser",
+  "angle": "สะพาน · เงินกับผี",
+  "last_hash": "1d6f0c86c3924658",
+  "request_msg": 460,
+  "request_open": true,
+  "request_at": "2026-12-12T08:27:26+07:00",
+  "request_hash": "d089691908",
+  "updated": "2026-12-12T08:28:47+07:00"
+}

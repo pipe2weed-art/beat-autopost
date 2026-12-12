@@ -1932,6 +1932,42 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-12T03:54:09+07:00"
+    },
+    "453": {
+      "job": "2026-12-12-sleeper-news",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-12T08:28:42+07:00"
+    },
+    "454": {
+      "job": "2026-12-12-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-12T08:28:43+07:00"
+    },
+    "456": {
+      "job": "2026-12-12-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-12T08:28:44+07:00"
+    },
+    "458": {
+      "job": "2026-12-12-ghost-ghostfile",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-12T08:28:45+07:00"
+    },
+    "460": {
+      "job": "2026-12-14-ghost-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-12T08:28:47+07:00"
+    },
+    "462": {
+      "job": "2026-12-15-ghost-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-12T08:28:48+07:00"
     }
   },
   "keys": {
@@ -2914,6 +2950,48 @@
       "mode": "live",
       "at": "2026-12-12T03:54:07+07:00",
       "msg": 452
+    },
+    "d6d12d35cb": {
+      "act": "cancel",
+      "job": "2026-12-12-sleeper-news",
+      "mode": "live",
+      "at": "2026-12-12T08:28:39+07:00",
+      "msg": 453
+    },
+    "213ad8c577": {
+      "act": "skip",
+      "job": "2026-12-12-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-12T08:28:42+07:00",
+      "msg": 454
+    },
+    "ab696f4bde": {
+      "act": "skip",
+      "job": "2026-12-12-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-12T08:28:43+07:00",
+      "msg": 456
+    },
+    "6695e87f4e": {
+      "act": "skip",
+      "job": "2026-12-12-ghost-ghostfile",
+      "mode": "live",
+      "at": "2026-12-12T08:28:45+07:00",
+      "msg": 458
+    },
+    "f9b209c7e7": {
+      "act": "skip",
+      "job": "2026-12-14-ghost-teaser",
+      "mode": "live",
+      "at": "2026-12-12T08:28:46+07:00",
+      "msg": 460
+    },
+    "5f3d2ae264": {
+      "act": "skip",
+      "job": "2026-12-15-ghost-storyency",
+      "mode": "live",
+      "at": "2026-12-12T08:28:47+07:00",
+      "msg": 462
     }
   },
   "alerts": {},

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-12-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-12T08:27:26+07:00",
+  "comments": {
+    "8f79efcfb521": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-12T08:27:26+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: เหตุการณ์ซีอาน 1936",
+  "file": "queue/2026-12-12/2026-12-12-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "b687d056c5ccbb8f",
+  "request_msg": 456,
+  "request_open": true,
+  "request_at": "2026-12-12T08:27:26+07:00",
+  "request_hash": "80d8e3ec58",
+  "updated": "2026-12-12T08:28:45+07:00"
+}

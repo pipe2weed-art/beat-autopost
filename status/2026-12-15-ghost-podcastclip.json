@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-15-ghost-podcastclip",
+  "state": "comments",
+  "created": "2026-12-12T08:27:26+07:00",
+  "comments": {
+    "e182c4c3ded9": {
+      "state": "pending",
+      "since": "2026-12-12T08:27:26+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า วินเชสเตอร์ + PODCAST",
+        "โพสต์ 2026-12-15-ghost-storyency ขึ้นเพจ"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คอมเมนต์ใต้คลิป PODCAST วินเชสเตอร์ (ลงคลิปเอง)",
+  "file": "queue/2026-12-15/2026-12-15-ghost-podcastclip.json",
+  "kind": "podcastclip",
+  "angle": "สะพาน · เงินกับผี",
+  "thumb": {},
+  "updated": "2026-12-12T08:28:21+07:00"
+}
