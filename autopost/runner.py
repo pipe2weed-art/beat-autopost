@@ -1655,8 +1655,8 @@ class Runner:
                      "- ชื่อไฟล์ภาพ 1-1, 1-2, 2-1 … เพื่อใช้กับแอป \"เรียงภาพตาม SRT\" โหมด Podcast")
             text = (f"🎧 <b>เตรียม PODCAST พรุ่งนี้</b> · {e(page)}\n"
                     f"เรื่อง {e(story)} (ลงพรุ่งนี้ {j.clip_at:%H:%M})\n\n"
-                    "1. ทำเสียงใน NotebookLM แล้วทำไฟล์ .srt\n"
-                    "2. เปิดแชต Claude ใหม่ วางข้อความด้านล่าง แนบ .srt + ไฟล์ xlsx ของเรื่อง\n"
+                    "1. ทำเสียงใน NotebookLM แล้วให้ Gemini ทำไฟล์ .srt\n"
+                    "2. เปิดแชต Claude ใหม่ วางข้อความด้านล่าง แนบ .srt + ไฟล์ xlsx ของเรื่อง แล้วกดปุ่ม ✅ ใต้ข้อความนี้\n"
                     "3. ได้ตารางแล้วเจนภาพ ใส่แอปเรียงภาพตาม SRT โหมด Podcast\n\n"
                     f"<pre>{e(order)}</pre>")
             mid = self.say(text, buttons=[[self.btn("✅ ส่ง .srt ให้ Claude แล้ว", "srt_done", j.id)]])
