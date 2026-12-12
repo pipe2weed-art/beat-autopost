@@ -197,6 +197,7 @@ class Runner:
                     self.user_stop(st, req.get("act", "cancel"), req.get("reply_to"))
             self.orphans()
             self.morning_brief()
+            self.podcast_srt_ask()
             self.daily_summary()
             self.weekly_report()
         except Exception:
@@ -1620,6 +1621,38 @@ class Runner:
         out.append("\nปกคลิปบอททำให้ · แคปชันกับภาพปกของคลิปวันนี้ส่งตามมาใต้ข้อความนี้")
         if self.say("\n".join(out)):
             self.rt.data["brief_date"] = today
+
+    def podcast_srt_ask(self) -> None:
+        """The day before a PODCAST clip: ask for its .srt, with a ready-to-copy order for a new Claude chat."""
+        if config.EXAMPLES or config.DRY_RUN or (self.now.hour, self.now.minute) < config.BRIEF_AT:
+            return
+        done = self.rt.data.setdefault("srt_ask", [])
+        tomorrow = self.now.date() + dt.timedelta(days=1)
+        for j in self.jobs:
+            if (j.post or not j.clip_at or j.clip_at.date() != tomorrow or "PODCAST" not in (j.clip_label or "")
+                    or j.id in done or self.st[j.id]["state"] in ("cancelled", "skipped", "moved")):
+                continue
+            first = (j.caption.strip().split("\n")[0] if j.caption.strip() else j.title).replace("🎧 PODCAST | ", "")
+            story = first.split("|")[0].strip()
+            page = config.PAGES.get(j.page, j.page)
+            order = (f"ทำตารางภาพ PODCAST เพจ {page} เรื่อง {story}\n"
+                     "แนบ: ไฟล์ .srt ของ PODCAST + ไฟล์ xlsx สารคดีของเรื่องนี้ (ถ้ามี)\n\n"
+                     "ทำตามกฎตารางภาพ PODCAST ที่บันทึกไว้ในความจำ (facebook-pages):\n"
+                     "- ไฟล์ xlsx แยกของ PODCAST ไม่ปนกับไฟล์ MINI DOC\n"
+                     "- ตารางโครงเดียวกับชีต \"ตาราง 15 ช็อต\": Shot No., Visual, Voiceover, Prompt 1, Prompt 2\n"
+                     "- Visual ขึ้นต้นด้วยเวลาจาก .srt แบบ \"⏱ 00:00:00,000 → 00:00:10,200 → 00:00:21,400 · 2 ภาพ\" แล้วตามด้วยคำอธิบายภาพสั้นๆ\n"
+                     "- Prompt ภาพนิ่ง 16:9 ภาพละประมาณ 10 วิ ปิดท้ายด้วย aspect_ratio: 16:9 ใช้กฎ prompt เดิม\n"
+                     "- ถ้ามีไฟล์ xlsx สารคดี ให้หน้าตาตัวละครและฉากตรงกับคลิป mini doc\n"
+                     "- ชื่อไฟล์ภาพ 1-1, 1-2, 2-1 … เพื่อใช้กับแอป \"เรียงภาพตาม SRT\" โหมด Podcast")
+            text = (f"🎧 <b>เตรียม PODCAST พรุ่งนี้</b> · {e(page)}\n"
+                    f"เรื่อง {e(story)} (ลงพรุ่งนี้ {j.clip_at:%H:%M})\n\n"
+                    "1. ทำเสียงใน NotebookLM แล้วทำไฟล์ .srt\n"
+                    "2. เปิดแชต Claude ใหม่ วางข้อความด้านล่าง แนบ .srt + ไฟล์ xlsx ของเรื่อง\n"
+                    "3. ได้ตารางแล้วเจนภาพ ใส่แอปเรียงภาพตาม SRT โหมด Podcast\n\n"
+                    f"<pre>{e(order)}</pre>")
+            if self.say(text):
+                done.append(j.id)
+        del done[:-50]
 
     def daily_summary(self) -> None:
         if config.EXAMPLES:

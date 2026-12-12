@@ -1283,6 +1283,25 @@ def scenario_r14_morning_brief():
 SCENARIOS += [scenario_r14_morning_brief]
 
 
+def scenario_r16_podcast_srt_ask():
+    s = Sim("the day before a PODCAST clip: ask for the .srt with a copyable order, once")
+    s.job({"version": 1, "id": "2026-11-30-sleeper-podcastclip", "page": "sleeper", "post": False, "title": "x",
+           "clip_at": "2026-11-30T18:00:00+07:00", "clip_label": "คลิป PODCAST",
+           "caption": "🎧 PODCAST | ทะเลสาบนีโอส: บ้านไม่พังสักหลัง", "comments": [{"text": "ดูต่อ", "on": ["นีโอส"]}]})
+    assert s.run("2026-11-29T08:07:00") == 0
+    none(s.new_msgs(), "เตรียม PODCAST")
+    assert s.run("2026-11-29T08:37:00") == 0
+    m = find(s.new_msgs(), "เตรียม PODCAST พรุ่งนี้", "ทะเลสาบนีโอส", "<pre>", "ทำตารางภาพ PODCAST เพจ Sleeper Beat")
+    assert "18:00" in m["text"], m["text"]
+    assert s.run("2026-11-29T09:07:00") == 0
+    none(s.new_msgs(), "เตรียม PODCAST")
+    assert s.run("2026-11-30T08:37:00") == 0
+    none(s.new_msgs(), "เตรียม PODCAST")               # not on the clip day itself
+
+
+SCENARIOS += [scenario_r16_podcast_srt_ask]
+
+
 if __name__ == "__main__":
     only = sys.argv[1:]
     failed = 0
