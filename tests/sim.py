@@ -1293,10 +1293,30 @@ def scenario_r16_podcast_srt_ask():
     assert s.run("2026-11-29T08:37:00") == 0
     m = find(s.new_msgs(), "เตรียม PODCAST พรุ่งนี้", "ทะเลสาบนีโอส", "<pre>", "ทำตารางภาพ PODCAST เพจ Sleeper Beat")
     assert "18:00" in m["text"], m["text"]
+    assert m["id"] in W.get("pins", set())              # pinned until the owner says it was sent
     assert s.run("2026-11-29T09:07:00") == 0
     none(s.new_msgs(), "เตรียม PODCAST")
+    s.press(m, "ส่ง .srt")
+    assert s.run("2026-11-29T09:37:00") == 0
+    assert m["id"] not in W.get("pins", set())
+    assert any(mid == m["id"] and "ส่ง .srt PODCAST ให้ Claude แล้ว" in t for mid, t in W.get("tg_edits", []))
     assert s.run("2026-11-30T08:37:00") == 0
     none(s.new_msgs(), "เตรียม PODCAST")               # not on the clip day itself
+
+
+def scenario_r17_srt_ask_unpins_after_clip():
+    s = Sim("an unanswered .srt ask is unpinned once the PODCAST time has passed")
+    s.job({"version": 1, "id": "2026-11-30-ghost-podcastclip", "page": "ghost", "post": False, "title": "x",
+           "clip_at": "2026-11-30T18:00:00+07:00", "clip_label": "คลิป PODCAST",
+           "caption": "🎧 PODCAST | บ้านวินเชสเตอร์", "comments": [{"text": "ดูต่อ", "on": ["วินเชสเตอร์"]}]})
+    assert s.run("2026-11-29T08:37:00") == 0
+    m = find(s.new_msgs(), "เตรียม PODCAST", "Ghost Beat")
+    assert m["id"] in W.get("pins", set())
+    assert s.run("2026-11-30T18:07:00") == 0
+    assert m["id"] not in W.get("pins", set())
+
+
+SCENARIOS += [scenario_r17_srt_ask_unpins_after_clip]
 
 
 SCENARIOS += [scenario_r16_podcast_srt_ask]

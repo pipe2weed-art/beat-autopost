@@ -357,6 +357,8 @@ class Runner:
             self.log(st, "user said post now")
         elif act == "pick":
             self.attach(job_id, payload.get("file"), payload.get("img_msg"))
+        elif act == "srt_done":
+            self.close_srt_ask(job_id, "✅ ส่ง .srt PODCAST ให้ Claude แล้ว")
         elif act == "answer":
             st.update(answer=payload.get("choice", ""), answer_at=util.iso(self.now), state="done")
             self.log(st, f"owner answered: {payload.get('choice', '')}")
@@ -1624,7 +1626,14 @@ class Runner:
 
     def podcast_srt_ask(self) -> None:
         """The day before a PODCAST clip: ask for its .srt, with a ready-to-copy order for a new Claude chat."""
-        if config.EXAMPLES or config.DRY_RUN or (self.now.hour, self.now.minute) < config.BRIEF_AT:
+        if config.EXAMPLES or config.DRY_RUN:
+            return
+        pins = self.rt.data.setdefault("srt_pins", {})
+        for jid, p in list(pins.items()):  # the PODCAST went out (or left the queue): unpin the ask
+            job = self.by_id.get(jid)
+            if job is None or not job.clip_at or self.now > job.clip_at:
+                self.close_srt_ask(jid, "⌛ ปิดคำขอ .srt แล้ว")
+        if (self.now.hour, self.now.minute) < config.BRIEF_AT:
             return
         done = self.rt.data.setdefault("srt_ask", [])
         tomorrow = self.now.date() + dt.timedelta(days=1)
@@ -1650,9 +1659,19 @@ class Runner:
                     "2. เปิดแชต Claude ใหม่ วางข้อความด้านล่าง แนบ .srt + ไฟล์ xlsx ของเรื่อง\n"
                     "3. ได้ตารางแล้วเจนภาพ ใส่แอปเรียงภาพตาม SRT โหมด Podcast\n\n"
                     f"<pre>{e(order)}</pre>")
-            if self.say(text):
+            mid = self.say(text, buttons=[[self.btn("✅ ส่ง .srt ให้ Claude แล้ว", "srt_done", j.id)]])
+            if mid:
                 done.append(j.id)
+                pins[j.id] = {"msg": mid, "head": f"{page} · {story}"}
+                self.tg.pin(mid)
         del done[:-50]
+
+    def close_srt_ask(self, job_id: str, note: str) -> None:
+        p = self.rt.data.setdefault("srt_pins", {}).pop(job_id, None)
+        if not p:
+            return
+        self.tg.edit(p["msg"], f"{note} · {e(p['head'])}")
+        self.tg.unpin(p["msg"])
 
     def daily_summary(self) -> None:
         if config.EXAMPLES:
