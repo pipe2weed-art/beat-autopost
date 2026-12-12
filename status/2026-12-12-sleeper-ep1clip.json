@@ -4,7 +4,12 @@
   "created": "2026-12-09T10:58:26+07:00",
   "comments": {
     "cd051b0251f0": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-12T19:37:14+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า นีโอส + EP.1/2",
+        "คลิปที่มีคำว่า นีโอส + EP.2/2"
+      ]
     }
   },
   "notified": [
@@ -23,7 +28,7 @@
   "file": "queue/2026-12-12/2026-12-12-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "updated": "2026-12-12T18:37:40+07:00",
+  "updated": "2026-12-12T19:37:36+07:00",
   "request_msg": 423,
   "request_open": false,
   "request_at": "2026-12-11T13:07:20+07:00",
