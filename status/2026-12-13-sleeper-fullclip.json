@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-13-sleeper-fullclip",
+  "state": "comments",
+  "created": "2026-12-12T20:42:45+07:00",
+  "comments": {
+    "dfad48739091": {
+      "state": "pending",
+      "since": "2026-12-12T20:42:45+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แอเรีย 51 + ฉบับเต็ม"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คลิปฉบับเต็ม แอเรีย 51 (ลงคลิปเอง)",
+  "file": "queue/2026-12-13/2026-12-13-sleeper-fullclip.json",
+  "kind": "fullclip",
+  "angle": "ต่างประเทศ · สมคบคิด",
+  "thumb": {},
+  "updated": "2026-12-12T20:43:25+07:00"
+}
