@@ -127,8 +127,11 @@ class FB:
     def delete(self, object_id: str) -> None:
         self._call("DELETE", object_id)
 
-    def comment(self, object_id: str, message: str) -> str:
-        data = self._call("POST", f"{object_id}/comments", {"message": message})
+    def comment(self, object_id: str, message: str, photo: str = "") -> str:
+        params = {"message": message}
+        if photo:
+            params["attachment_url"] = photo  # Facebook fetches the image and shows it in the comment
+        data = self._call("POST", f"{object_id}/comments", params)
         return str(data.get("id", ""))
 
     def set_thumbnail(self, video_id: str, jpeg: bytes) -> None:

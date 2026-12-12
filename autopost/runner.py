@@ -1527,7 +1527,7 @@ class Runner:
                     return
             if not cid:
                 try:
-                    cid = fb.comment(target, text)
+                    cid = fb.comment(target, text, c.get("photo", ""))
                 except FBError as err:
                     cs["attempts"] = int(cs.get("attempts") or 0) + 1
                     if err.ambiguous:

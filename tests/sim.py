@@ -128,7 +128,8 @@ def make_fakes(fb, tg):
                 else:
                     assert any(v["id"] == obj for v in W["videos"]), f"unknown object {obj}"
                 W["seq"] += 1
-                W["comments"].append({"on": obj, "text": params["message"], "id": f"c{W['seq']}"})
+                W["comments"].append({"on": obj, "text": params["message"], "id": f"c{W['seq']}",
+                                      "photo": params.get("attachment_url", "")})
                 return {"id": f"c{W['seq']}"}
             if method == "POST" and len(parts) == 2 and parts[1] == "likes":
                 W.setdefault("likes", []).append(parts[0])
@@ -1322,6 +1323,41 @@ SCENARIOS += [scenario_r17_srt_ask_unpins_after_clip]
 SCENARIOS += [scenario_r16_podcast_srt_ask]
 
 
+def scenario_r15_ask_owner():
+    s = Sim("a question with answer buttons, sent once at ask.at, answer saved in the status")
+    s.job({"version": 1, "id": "2026-11-29-sleeper-ask", "page": "sleeper", "post": False, "title": "ผลทดลอง",
+           "ask": {"at": "2026-11-29T21:00:00+07:00", "text": "ใช้ภาพเดียวต่อไหม", "choices": ["ใช้ต่อ", "กลับแบบเดิม"]},
+           "comments": []})
+    assert s.run("2026-11-29T20:37:00") == 0
+    none(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
+    assert s.run("2026-11-29T21:07:00") == 0
+    m = find(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
+    s.press(m, "กลับแบบเดิม")
+    assert s.run("2026-11-29T21:37:00") == 0
+    find(s.new_msgs(), "รับทราบ: กลับแบบเดิม")
+    assert s.status("2026-11-29-sleeper-ask")["answer"] == "กลับแบบเดิม"
+    assert s.run("2026-11-29T22:07:00") == 0
+    none(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
+
+
+SCENARIOS += [scenario_r15_ask_owner]
+
+
+def scenario_r16_photo_comment():
+    s = Sim("a comment can carry a real photo (attachment_url)")
+    s.job({"version": 1, "id": "2026-11-29-sleeper-ep2x", "page": "sleeper", "post": False, "title": "x",
+           "clip_at": "2026-11-29T19:00:00+07:00", "clip_label": "คลิป EP.2", "caption": "เดรินคูยู EP.2/2",
+           "comments": [{"text": "📸 ภาพจริง: ทางเข้าเมืองใต้ดิน\nภาพ: Wikimedia Commons (CC0)", "on": ["เดรินคูยู", "EP.2/2"],
+                         "photo": "https://upload.wikimedia.org/x.jpg"}]})
+    W["videos"].append({"id": "v77", "page": "111", "description": "เดรินคูยู EP.2/2", "published": True,
+                        "created_time": "2026-11-29T12:01:00+0000"})
+    assert s.run("2026-11-29T19:37:00") == 0
+    assert any(c.get("photo") == "https://upload.wikimedia.org/x.jpg" and c["on"] == "v77" for c in W["comments"]), W["comments"]
+
+
+SCENARIOS += [scenario_r16_photo_comment]
+
+
 if __name__ == "__main__":
     only = sys.argv[1:]
     failed = 0
@@ -1342,23 +1378,3 @@ if __name__ == "__main__":
             traceback.print_exc()
     print("all good" if not failed else f"{failed} failed")
     sys.exit(1 if failed else 0)
-
-
-def scenario_r15_ask_owner():
-    s = Sim("a question with answer buttons, sent once at ask.at, answer saved in the status")
-    s.job({"version": 1, "id": "2026-11-29-sleeper-ask", "page": "sleeper", "post": False, "title": "ผลทดลอง",
-           "ask": {"at": "2026-11-29T21:00:00+07:00", "text": "ใช้ภาพเดียวต่อไหม", "choices": ["ใช้ต่อ", "กลับแบบเดิม"]},
-           "comments": []})
-    assert s.run("2026-11-29T20:37:00") == 0
-    none(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
-    assert s.run("2026-11-29T21:07:00") == 0
-    m = find(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
-    s.press(m, "กลับแบบเดิม")
-    assert s.run("2026-11-29T21:37:00") == 0
-    find(s.new_msgs(), "รับทราบ: กลับแบบเดิม")
-    assert s.status("2026-11-29-sleeper-ask")["answer"] == "กลับแบบเดิม"
-    assert s.run("2026-11-29T22:07:00") == 0
-    none(s.new_msgs(), "ใช้ภาพเดียวต่อไหม")
-
-
-SCENARIOS += [scenario_r15_ask_owner]

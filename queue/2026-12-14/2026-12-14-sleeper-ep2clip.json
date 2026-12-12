@@ -23,6 +23,22 @@
         "PODCAST"
       ],
       "fallback_text": "⏪ เพิ่งมาเจอตอนจบใช่ไหมครับ ย้อนดู EP.1 และฟัง PODCAST ของเรื่องนี้ได้บนเพจ Sleeper Beat ครับ"
+    },
+    {
+      "text": "📸 ภาพจริง: ตราประทับบนประตูในสุสานตุตันคามุน ถ่ายโดยแฮร์รี เบอร์ตัน ช่างภาพของคณะขุดค้น\nภาพ: Harry Burton (สาธารณสมบัติ)",
+      "on": [
+        "ตุตันคามุน",
+        "EP.2/2"
+      ],
+      "photo": "https://www.worldhistory.org/uploads/images/6599.jpg"
+    },
+    {
+      "text": "📸 ภาพจริง: โฮเวิร์ด คาร์เตอร์ ผู้ขุดพบสุสาน ถ่ายเมื่อ 8 พฤษภาคม 1924\nภาพ: National Photo Company Collection หอสมุดรัฐสภาสหรัฐฯ (สาธารณสมบัติ)",
+      "on": [
+        "ตุตันคามุน",
+        "EP.2/2"
+      ],
+      "photo": "https://www.worldhistory.org/uploads/images/2743.jpg"
     }
   ],
   "angle": "ต่างประเทศ · อียิปต์ลึกลับ",

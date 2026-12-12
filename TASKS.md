@@ -86,6 +86,14 @@ Album posts (`image.more`): every link must be a direct image file (jpg/png, not
 (public domain, CC0, CC BY or CC BY-SA). If a link is a page, a ⚠️ image or broken, leave it out; with fewer than 2
 usable photos, still post with the ones there are.
 
+### Real photos as comments (owner's choice 12 Dec 2026)
+
+Real photos are no longer inserted into the clips. A story entry's "ภาพจริง (คอมเมนต์ใต้ EP.2)" list (older entries:
+"ภาพจริงแทรก") becomes extra comments on the EP.2 clip job, one comment per photo (2-3 photos, skip any marked as
+possibly showing remains or violence, skip ones without a direct file URL): `{"text": "📸 ภาพจริง: <what it shows>\nภาพ:
+<credit, no domains>", "on": <same words as the EP.2 job's first comment>, "photo": "<direct file URL>"}`. Facebook
+fetches the file (attachment_url). Ghost PODCAST-only stories: on the PODCAST clip job instead.
+
 ### A question for the owner (Telegram buttons)
 
 A job with `"post": false`, `"comments": []` and `"ask": {"at": "<time +07:00>", "text": "<plain Thai question with the
