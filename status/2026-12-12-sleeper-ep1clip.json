@@ -7,18 +7,21 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
   "log": [
     "2026-12-11T13:07:20+07:00 asked for the clip cover",
-    "2026-12-11T16:08:27+07:00 request closed: 🤖 ไม่ต้องส่งภาพแล้ว บอททำหน้าปกให้เอง"
+    "2026-12-11T16:08:27+07:00 request closed: 🤖 ไม่ต้องส่งภาพแล้ว บอททำหน้าปกให้เอง",
+    "2026-12-12T08:37:13+07:00 clip reminder sent"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-12/2026-12-12-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "updated": "2026-12-11T16:09:20+07:00",
+  "updated": "2026-12-12T08:37:46+07:00",
   "request_msg": 423,
   "request_open": false,
   "request_at": "2026-12-11T13:07:20+07:00",
