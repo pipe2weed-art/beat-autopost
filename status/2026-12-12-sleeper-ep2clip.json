@@ -6,16 +6,18 @@
     "083762d48165": {
       "state": "done",
       "since": "2026-12-09T10:58:26+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1630137739153440_1467113148355725",
       "at": "2026-12-12T21:37:15+07:00",
-      "target": "1630137739153440"
+      "target": "1630137739153440",
+      "upgraded_at": "2026-12-12T23:26:51+07:00"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1630137739153440"
   ],
   "errors": [],
   "log": [
@@ -27,14 +29,15 @@
     "2026-12-12T21:37:15+07:00 clip is on the page",
     "2026-12-12T21:37:15+07:00 cover set on 1630137739153440",
     "2026-12-12T21:37:15+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า นีโอส + EP.1",
-    "2026-12-12T21:37:15+07:00 commented on 1630137739153440"
+    "2026-12-12T21:37:15+07:00 commented on 1630137739153440",
+    "2026-12-12T23:26:51+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-12/2026-12-12-sleeper-ep2clip.json",
   "kind": "ep2clip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "updated": "2026-12-12T21:37:57+07:00",
+  "updated": "2026-12-12T23:27:59+07:00",
   "request_msg": 425,
   "request_open": false,
   "request_at": "2026-12-11T13:37:16+07:00",

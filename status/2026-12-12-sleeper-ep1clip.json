@@ -1,20 +1,21 @@
 {
   "id": "2026-12-12-sleeper-ep1clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-09T10:58:26+07:00",
   "comments": {
     "cd051b0251f0": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-12T19:37:14+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า นีโอส + EP.1/2"
-      ]
+      "id": "1192115819929352_1486201326786354",
+      "at": "2026-12-12T23:26:51+07:00",
+      "target": "1192115819929352"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1192115819929352"
   ],
   "errors": [],
   "log": [
@@ -22,17 +23,26 @@
     "2026-12-11T16:08:27+07:00 request closed: 🤖 ไม่ต้องส่งภาพแล้ว บอททำหน้าปกให้เอง",
     "2026-12-12T08:37:13+07:00 clip reminder sent",
     "2026-12-12T18:37:14+07:00 clip nudge sent",
-    "2026-12-12T20:07:18+07:00 clip reminder sent (late)"
+    "2026-12-12T20:07:18+07:00 clip reminder sent (late)",
+    "2026-12-12T23:26:51+07:00 clip is on the page",
+    "2026-12-12T23:26:51+07:00 cover set on 1192115819929352",
+    "2026-12-12T23:26:51+07:00 commented on 1192115819929352"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-12/2026-12-12-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "updated": "2026-12-12T21:37:35+07:00",
+  "updated": "2026-12-12T23:27:54+07:00",
   "request_msg": 423,
   "request_open": false,
   "request_at": "2026-12-11T13:07:20+07:00",
   "request_hash": "a0544b7ad3",
-  "thumb": {}
+  "thumb": {
+    "done": true,
+    "video": "1192115819929352",
+    "at": "2026-12-12T23:26:51+07:00"
+  },
+  "clip_seen": true,
+  "liked": []
 }
