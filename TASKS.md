@@ -86,6 +86,15 @@ Album posts (`image.more`): every link must be a direct image file (jpg/png, not
 (public domain, CC0, CC BY or CC BY-SA). If a link is a page, a ⚠️ image or broken, leave it out; with fewer than 2
 usable photos, still post with the ones there are.
 
+### Every post's comment carries a link (owner's choice 13 Dec 2026)
+
+Every post gets at least one comment with a link. When the doc's comment has no 👇 line (taboo, วันนี้ในอดีต, a "no
+matching story" encyclopedia comment, or a comment that names an old clip the bot cannot find by caption words), keep
+it and add a second comment inviting readers to the page's latest PODCAST, ending with 👇, `link_to ["PODCAST"]`, plus
+`fallback_text`. When the doc gives an official footage page ("🎥 คอมเมนต์คลิปต้นฉบับ" with a "🔗 ลิงก์…" line), add that
+comment too with the official URL written on its own line after the 👇 (no link_to). Links are allowed in comments,
+never in post text.
+
 ### Real photos as comments (owner's choice 12 Dec 2026)
 
 Real photos are no longer inserted into the clips. A story entry's "ภาพจริง (คอมเมนต์ใต้ EP.2)" list (older entries:
