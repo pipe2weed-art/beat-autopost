@@ -2382,6 +2382,24 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-13T20:07:58+07:00"
+    },
+    "554": {
+      "job": "2026-12-13-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T20:38:10+07:00"
+    },
+    "555": {
+      "job": "2026-12-13-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T20:38:15+07:00"
+    },
+    "556": {
+      "job": "2026-12-13-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T20:38:16+07:00"
     }
   },
   "keys": {

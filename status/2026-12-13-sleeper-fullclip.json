@@ -1,30 +1,40 @@
 {
   "id": "2026-12-13-sleeper-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-12T20:42:45+07:00",
   "comments": {
     "dfad48739091": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-12T20:42:45+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แอเรีย 51 + ฉบับเต็ม"
-      ]
+      "id": "1845609823175861_1845280643023035",
+      "at": "2026-12-13T20:37:12+07:00",
+      "target": "1845609823175861"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1845609823175861"
   ],
   "errors": [],
   "log": [
     "2026-12-13T08:37:13+07:00 clip reminder sent",
-    "2026-12-13T20:07:16+07:00 clip nudge sent"
+    "2026-12-13T20:07:16+07:00 clip nudge sent",
+    "2026-12-13T20:37:12+07:00 clip is on the page",
+    "2026-12-13T20:37:12+07:00 cover set on 1845609823175861",
+    "2026-12-13T20:37:12+07:00 commented on 1845609823175861"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม แอเรีย 51 (ลงคลิปเอง)",
   "file": "queue/2026-12-13/2026-12-13-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "ต่างประเทศ · สมคบคิด",
-  "thumb": {},
-  "updated": "2026-12-13T20:07:58+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1845609823175861",
+    "at": "2026-12-13T20:37:12+07:00"
+  },
+  "updated": "2026-12-13T20:38:16+07:00",
+  "clip_seen": true,
+  "liked": []
 }
