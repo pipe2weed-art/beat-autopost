@@ -1,14 +1,15 @@
 {
   "id": "2026-12-13-lore-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-10T10:57:10+07:00",
   "comments": {
     "32bc3a828752": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-13T19:07:17+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า อินคา + EP.1"
-      ]
+      "fallback": true,
+      "id": "122144811213245138_980268691630433",
+      "at": "2026-12-13T20:50:44+07:00",
+      "target": "909283928942786_122144811213245138"
     }
   },
   "notified": [],
@@ -19,7 +20,9 @@
     "2026-12-10T14:02:48+07:00 scheduled for 2026-12-13T15:00:00+07:00",
     "2026-12-10T14:02:48+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-13T15:07:17+07:00 live",
-    "2026-12-13T15:07:17+07:00 story posted 3720127131488138"
+    "2026-12-13T15:07:17+07:00 story posted 3720127131488138",
+    "2026-12-13T20:50:44+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า อินคา + EP.1",
+    "2026-12-13T20:50:44+07:00 commented on 909283928942786_122144811213245138"
   ],
   "page": "lore",
   "title": "สารานุกรมเรื่อง อาณาจักรอินคา: 168 คนจับจักรพรรดิที่มีทหารแปดหมื่น",
@@ -31,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-10T10:57:10+07:00",
   "request_hash": "7c6de4d796",
-  "updated": "2026-12-13T19:07:40+07:00",
+  "updated": "2026-12-13T20:51:09+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIBbmsaTf4GgqfltnEn_SxRFc-DKruqAAIKFGsbbErYVPumqKNq20dkAQADAgADeQADPQQ",
     "msg": 366,
