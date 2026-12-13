@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908883,
+  "tg_offset": 237908888,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -2220,6 +2220,54 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-13T08:29:05+07:00"
+    },
+    "519": {
+      "job": "2026-12-13-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T08:37:33+07:00"
+    },
+    "520": {
+      "job": "2026-12-13-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T08:37:42+07:00"
+    },
+    "521": {
+      "job": "2026-12-13-lore-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T08:37:43+07:00"
+    },
+    "522": {
+      "job": "2026-12-13-lore-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T08:37:47+07:00"
+    },
+    "523": {
+      "job": "2026-12-13-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T08:37:47+07:00"
+    },
+    "524": {
+      "job": "2026-12-13-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T08:37:52+07:00"
+    },
+    "525": {
+      "job": "2026-12-13-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T08:38:08+07:00"
+    },
+    "526": {
+      "job": "2026-12-13-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T08:38:13+07:00"
     }
   },
   "keys": {
@@ -3321,15 +3369,28 @@
       "mode": "live",
       "at": "2026-12-13T08:29:05+07:00",
       "msg": 517
+    },
+    "0b9df4fa95": {
+      "act": "srt_done",
+      "job": "2026-12-14-sleeper-podcastclip",
+      "mode": "live",
+      "at": "2026-12-13T08:38:26+07:00",
+      "msg": 528
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-12",
   "report_week": "2026-W49",
-  "brief_date": "2026-12-12",
+  "brief_date": "2026-12-13",
   "srt_ask": [
-    "2026-12-13-lore-podcastclip"
+    "2026-12-13-lore-podcastclip",
+    "2026-12-14-sleeper-podcastclip"
   ],
-  "srt_pins": {}
+  "srt_pins": {
+    "2026-12-14-sleeper-podcastclip": {
+      "msg": 528,
+      "head": "Sleeper Beat · คำสาปตุตันคามุน: คนออกเงินตายไม่ถึง 2 เดือน คนขุดอยู่อีก 16 ปี"
+    }
+  }
 }

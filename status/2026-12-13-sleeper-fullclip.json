@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-13T08:37:13+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม แอเรีย 51 (ลงคลิปเอง)",
   "file": "queue/2026-12-13/2026-12-13-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "ต่างประเทศ · สมคบคิด",
   "thumb": {},
-  "updated": "2026-12-12T20:43:25+07:00"
+  "updated": "2026-12-13T08:38:13+07:00"
 }
