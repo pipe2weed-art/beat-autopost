@@ -14,13 +14,20 @@
   "errors": [],
   "log": [
     "2026-12-13T08:37:13+07:00 clip reminder sent",
-    "2026-12-13T17:37:12+07:00 clip nudge sent"
+    "2026-12-13T17:37:12+07:00 clip nudge sent",
+    "2026-12-13T18:07:16+07:00 clip is on the page",
+    "2026-12-13T18:07:16+07:00 cover set on 1028038913687191"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST อินคา (ลงคลิปเอง)",
   "file": "queue/2026-12-13/2026-12-13-lore-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · อาณาจักรล่มสลาย",
-  "updated": "2026-12-13T17:37:35+07:00",
-  "thumb": {}
+  "updated": "2026-12-13T18:08:50+07:00",
+  "thumb": {
+    "done": true,
+    "video": "1028038913687191",
+    "at": "2026-12-13T18:07:16+07:00"
+  },
+  "clip_seen": true
 }
