@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-13-sleeper-ency",
+  "state": "wait_image",
+  "created": "2026-12-13T08:28:03+07:00",
+  "comments": {
+    "cebae7eea1fa": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-13T08:28:03+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรม: คลื่นยูเอฟโอเบลเยียม",
+  "file": "queue/2026-12-13/2026-12-13-sleeper-ency.json",
+  "kind": "ency",
+  "last_hash": "a6eb402898ceddd8",
+  "request_msg": 511,
+  "request_open": true,
+  "request_at": "2026-12-13T08:28:03+07:00",
+  "request_hash": "11d202c601",
+  "updated": "2026-12-13T08:29:02+07:00"
+}

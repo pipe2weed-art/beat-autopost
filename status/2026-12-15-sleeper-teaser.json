@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-15-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-13T08:28:03+07:00",
+  "comments": {
+    "fa35c21e36a6": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-13T08:28:03+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ อะพอลโล 11: ธงที่สะบัดบนดวงจันทร์… ที่ไม่มีลม",
+  "file": "queue/2026-12-15/2026-12-15-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "ต่างประเทศ · สมคบคิด",
+  "last_hash": "b11d5dcbc0e7f0ea",
+  "request_msg": 515,
+  "request_open": true,
+  "request_at": "2026-12-13T08:28:03+07:00",
+  "request_hash": "dc7d205e91",
+  "updated": "2026-12-13T08:29:05+07:00"
+}

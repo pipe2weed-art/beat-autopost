@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-13-ghost-ghostfile",
+  "state": "wait_image",
+  "created": "2026-12-13T08:28:03+07:00",
+  "comments": {
+    "68de0abf0da7": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-13T08:28:03+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทำเนียบผี: ปู่โสมเฝ้าทรัพย์",
+  "file": "queue/2026-12-13/2026-12-13-ghost-ghostfile.json",
+  "kind": "ghostfile",
+  "last_hash": "ee596370d5efd503",
+  "request_msg": 513,
+  "request_open": true,
+  "request_at": "2026-12-13T08:28:03+07:00",
+  "request_hash": "c36c07ce66",
+  "updated": "2026-12-13T08:29:03+07:00"
+}

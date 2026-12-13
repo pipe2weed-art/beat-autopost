@@ -2184,6 +2184,42 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-12T23:28:04+07:00"
+    },
+    "508": {
+      "job": "2026-12-13-sleeper-spacecard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-13T08:29:00+07:00"
+    },
+    "509": {
+      "job": "2026-12-13-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-13T08:29:01+07:00"
+    },
+    "511": {
+      "job": "2026-12-13-sleeper-ency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-13T08:29:02+07:00"
+    },
+    "513": {
+      "job": "2026-12-13-ghost-ghostfile",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-13T08:29:03+07:00"
+    },
+    "515": {
+      "job": "2026-12-15-sleeper-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-13T08:29:04+07:00"
+    },
+    "517": {
+      "job": "2026-12-16-sleeper-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-13T08:29:05+07:00"
     }
   },
   "keys": {
@@ -3243,6 +3279,48 @@
       "mode": "live",
       "at": "2026-12-12T12:38:50+07:00",
       "msg": 482
+    },
+    "bf819d2b10": {
+      "act": "cancel",
+      "job": "2026-12-13-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-13T08:28:58+07:00",
+      "msg": 508
+    },
+    "2fe6301485": {
+      "act": "skip",
+      "job": "2026-12-13-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-13T08:29:00+07:00",
+      "msg": 509
+    },
+    "1c2f490a89": {
+      "act": "skip",
+      "job": "2026-12-13-sleeper-ency",
+      "mode": "live",
+      "at": "2026-12-13T08:29:01+07:00",
+      "msg": 511
+    },
+    "88a68e7134": {
+      "act": "skip",
+      "job": "2026-12-13-ghost-ghostfile",
+      "mode": "live",
+      "at": "2026-12-13T08:29:02+07:00",
+      "msg": 513
+    },
+    "065c187d38": {
+      "act": "skip",
+      "job": "2026-12-15-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-13T08:29:03+07:00",
+      "msg": 515
+    },
+    "9d99da6d4b": {
+      "act": "skip",
+      "job": "2026-12-16-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-13T08:29:05+07:00",
+      "msg": 517
     }
   },
   "alerts": {},

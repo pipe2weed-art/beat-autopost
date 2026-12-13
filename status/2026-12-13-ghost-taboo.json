@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-13-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-13T08:28:03+07:00",
+  "comments": {
+    "94a42b881407": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-13T08:28:03+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามเอาของจากงานศพกลับเข้าบ้าน",
+  "file": "queue/2026-12-13/2026-12-13-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "7759c46a9bf31583",
+  "request_msg": 509,
+  "request_open": true,
+  "request_at": "2026-12-13T08:28:03+07:00",
+  "request_hash": "559f1d93fe",
+  "updated": "2026-12-13T08:29:01+07:00"
+}

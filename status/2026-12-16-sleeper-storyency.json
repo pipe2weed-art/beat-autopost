@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-16-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-13T08:28:03+07:00",
+  "comments": {
+    "3bebd694b565": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-13T08:28:03+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง อะพอลโล 11: ธงที่สะบัดบนดวงจันทร์… ที่ไม่มีลม",
+  "file": "queue/2026-12-16/2026-12-16-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "ต่างประเทศ · สมคบคิด",
+  "last_hash": "2c98d4601bce4c72",
+  "request_msg": 517,
+  "request_open": true,
+  "request_at": "2026-12-13T08:28:03+07:00",
+  "request_hash": "e58e4bb172",
+  "updated": "2026-12-13T08:29:06+07:00"
+}
