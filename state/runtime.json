@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908889,
+  "tg_offset": 237908894,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -2268,6 +2268,42 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-13T08:38:13+07:00"
+    },
+    "535": {
+      "job": "2026-12-13-sleeper-spacecard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-13T12:07:55+07:00"
+    },
+    "536": {
+      "job": "2026-12-13-ghost-taboo",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-13T12:08:31+07:00"
+    },
+    "537": {
+      "job": "2026-12-13-sleeper-ency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-13T12:08:39+07:00"
+    },
+    "538": {
+      "job": "2026-12-13-ghost-ghostfile",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-13T12:08:48+07:00"
+    },
+    "539": {
+      "job": "2026-12-15-sleeper-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-13T12:08:56+07:00"
+    },
+    "540": {
+      "job": "2026-12-16-sleeper-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-13T12:09:03+07:00"
     }
   },
   "keys": {
@@ -3376,6 +3412,41 @@
       "mode": "live",
       "at": "2026-12-13T08:38:26+07:00",
       "msg": 528
+    },
+    "d7cacef6d5": {
+      "act": "cancel",
+      "job": "2026-12-13-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-13T12:08:29+07:00",
+      "msg": 536
+    },
+    "2bba60ac70": {
+      "act": "cancel",
+      "job": "2026-12-13-sleeper-ency",
+      "mode": "live",
+      "at": "2026-12-13T12:08:37+07:00",
+      "msg": 537
+    },
+    "1ef4d1f22a": {
+      "act": "cancel",
+      "job": "2026-12-13-ghost-ghostfile",
+      "mode": "live",
+      "at": "2026-12-13T12:08:46+07:00",
+      "msg": 538
+    },
+    "9b21f8f3be": {
+      "act": "cancel",
+      "job": "2026-12-15-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-13T12:08:54+07:00",
+      "msg": 539
+    },
+    "0829caaaca": {
+      "act": "cancel",
+      "job": "2026-12-16-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-13T12:09:02+07:00",
+      "msg": 540
     }
   },
   "alerts": {},

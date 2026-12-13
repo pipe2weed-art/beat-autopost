@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-sleeper-teaser",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-13T08:28:03+07:00",
   "comments": {
     "fa35c21e36a6": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-13T08:28:03+07:00 asked for the image"
+    "2026-12-13T08:28:03+07:00 asked for the image",
+    "2026-12-13T12:07:14+07:00 image from telegram msg 533",
+    "2026-12-13T12:07:14+07:00 scheduled for 2026-12-15T18:00:00+07:00",
+    "2026-12-13T12:07:14+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ อะพอลโล 11: ธงที่สะบัดบนดวงจันทร์… ที่ไม่มีลม",
@@ -19,8 +22,24 @@
   "angle": "ต่างประเทศ · สมคบคิด",
   "last_hash": "b11d5dcbc0e7f0ea",
   "request_msg": 515,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-13T08:28:03+07:00",
   "request_hash": "dc7d205e91",
-  "updated": "2026-12-13T08:29:05+07:00"
+  "updated": "2026-12-13T12:08:57+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAICFWseJGGzB3FhD2PsZh5m_ESiMSdEAAIaFGsbXIzwVBv5ClHoPLkcAQADAgADeQADPQQ",
+    "msg": 533,
+    "at": "2026-12-13T12:07:14+07:00"
+  },
+  "object_id": "1104027839728906_1643858737756446",
+  "post_id": "1104027839728906_1643858737756446",
+  "hash": "b11d5dcbc0e7f0ea",
+  "publish_ts": 1797332400,
+  "posted_at": "2026-12-13T12:07:14+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "sleeper",
+  "msg_norm": "🌕 อะพอลโล 11: ธงที่สะบัดบนดวงจันทร์… ที่ไม่มีลม 🌕 ดวงจันทร์ไม่มีอากาศให้ลมพัด… แล้วทำไมธงผืนนี้ยังไหวต่อหน้าคนทั้งโลก? 🚀 กรกฎาคม 1969 ยานอีเกิลของภารกิจอะพอลโล 11 ลงจอดบนดวงจันทร์ ภาพนักบินอวกาศสองคนกับธงชาติอเมริกา ส่งตรงถึงจอโทรทัศน์ทั่วโลก 🏳️ แต่คนที่ดูภาพซ้ำหลายรอบเริ่มสังเกตว่า… ผ้าผืนนั้นยังขยับอยู่ ทั้งที่บนดวงจันทร์ไม่มีลม 📖 ปี 1976 บิล เคย์ซิง อดีตนักเขียนเอกสารเทคนิคของบริษัทจรวด ออกหนังสือที่ชื่อแปลว่า “เราไม่เคยไปดวงจันทร์” ทฤษฎีว่าทุกอย่างถ่ายในสตูดิโอจึงเริ่มแพร่ไปทั่ว 🌌 เบาะแสถัดมาคือท้องฟ้า… ในภาพถ่ายบนดวงจันทร์ ฟ้ามืดสนิท แต่ไม่มีดาวให้เห็นสักดวง 🛰️ แล้วภาพจากยาน LRO ของนาซาที่เผยแพร่ปี 2012 ก็เห็นเงาธงยังตั้งอยู่ 5 จุด… ยกเว้นจุดลงจอดแรก ที่ธงผืนซึ่งเคยสะบัดให้โลกดู ไม่อยู่ตรงนั้นแล้ว ❓ ธงผืนนั้นหายไปไหน… และมันขยับได้ยังไงตั้งแต่แรก? 💬 ถ้าคุณได้นั่งดูภาพสดจากดวงจันทร์ในปี 1969 คุณคิดว่าตัวเองจะเชื่อทันที หรือจะเริ่มสงสัยตรงไหนก่อนครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #อะพอลโล11 #ทฤษฎีสมคบคิด #ดวงจันทร์ #ปริศนาอวกาศ #นาซา 📚 แหล่งอ้างอิง 1. NASA Space Science Data Coordinated Archive — Apollo 11, AS11-40-5875 2. National Geographic — Apollo 11 Hoax Photos: 8 Moon Landing Myths Busted 3. Axios — Remembering Apollo 11's short-lived American flag 4. Live Science — Apollo Moon Landing Flags Still Standing, Photos Reveal 5. University of Manchester — Moon landing conspiracy theories 6. The Planetary Society — Why are there no stars in most space images?",
+  "preview_msg": 539
 }
