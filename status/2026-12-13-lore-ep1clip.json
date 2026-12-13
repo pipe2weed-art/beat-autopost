@@ -1,32 +1,42 @@
 {
   "id": "2026-12-13-lore-ep1clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-10T10:57:10+07:00",
   "comments": {
     "cd7687a1bb83": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-13T19:37:15+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า อินคา + EP.1/2"
-      ]
+      "id": "1032071015952679_4089025827904813",
+      "at": "2026-12-13T21:37:18+07:00",
+      "target": "1032071015952679"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1032071015952679"
   ],
   "errors": [],
   "log": [
     "2026-12-13T08:37:13+07:00 clip reminder sent",
     "2026-12-13T18:37:14+07:00 clip nudge sent",
-    "2026-12-13T20:07:16+07:00 clip reminder sent (late)"
+    "2026-12-13T20:07:16+07:00 clip reminder sent (late)",
+    "2026-12-13T21:37:18+07:00 clip is on the page",
+    "2026-12-13T21:37:18+07:00 cover set on 1032071015952679",
+    "2026-12-13T21:37:18+07:00 commented on 1032071015952679"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.1 อินคา (ลงคลิปเอง)",
   "file": "queue/2026-12-13/2026-12-13-lore-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · อาณาจักรล่มสลาย",
-  "updated": "2026-12-13T20:07:39+07:00",
-  "thumb": {}
+  "updated": "2026-12-13T21:38:19+07:00",
+  "thumb": {
+    "done": true,
+    "video": "1032071015952679",
+    "at": "2026-12-13T21:37:18+07:00"
+  },
+  "clip_seen": true,
+  "liked": []
 }
