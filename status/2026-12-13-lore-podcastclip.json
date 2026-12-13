@@ -4,7 +4,11 @@
   "created": "2026-12-10T10:57:10+07:00",
   "comments": {
     "78e892156154": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-13T19:07:17+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า อินคา + EP.1"
+      ]
     }
   },
   "notified": [
@@ -23,7 +27,7 @@
   "file": "queue/2026-12-13/2026-12-13-lore-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · อาณาจักรล่มสลาย",
-  "updated": "2026-12-13T18:08:50+07:00",
+  "updated": "2026-12-13T19:07:43+07:00",
   "thumb": {
     "done": true,
     "video": "1028038913687191",

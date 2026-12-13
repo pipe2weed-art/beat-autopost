@@ -4,7 +4,11 @@
   "created": "2026-12-10T10:57:10+07:00",
   "comments": {
     "3bcd5acfa6c4": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-13T19:07:17+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า อินคา + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-10T10:57:10+07:00",
   "request_hash": "25bf1b8ec5",
-  "updated": "2026-12-12T18:07:48+07:00",
+  "updated": "2026-12-13T19:07:36+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIBbWsaTbCVCP1BxwozgExDsEq8ZjtUAAMUaxtsSthUkupsu9cM4EsBAAMCAAN5AAM9BA",
     "msg": 365,
