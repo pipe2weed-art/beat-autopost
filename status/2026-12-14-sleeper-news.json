@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-14-sleeper-news",
+  "state": "wait_image",
+  "created": "2026-12-14T13:06:53+07:00",
+  "comments": {
+    "3d0846ce9ecd": {
+      "state": "pending"
+    },
+    "edc40c306d1c": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-14T13:06:53+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ข่าว: แฟ้ม UAP ชุดที่ 9 วัตถุคล้ายควัน (เลื่อนจาก 12:00)",
+  "file": "queue/2026-12-14/2026-12-14-sleeper-news.json",
+  "kind": "news",
+  "last_hash": "4954dc4c3bc8beb1",
+  "request_msg": 584,
+  "request_open": true,
+  "request_at": "2026-12-14T13:06:53+07:00",
+  "request_hash": "7abd8fdd62",
+  "updated": "2026-12-14T13:08:14+07:00"
+}

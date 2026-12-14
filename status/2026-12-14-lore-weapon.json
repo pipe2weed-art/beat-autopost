@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-14-lore-weapon",
+  "state": "wait_image",
+  "created": "2026-12-14T13:06:53+07:00",
+  "comments": {
+    "0ad40c49bbe4": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-14T13:06:53+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "แฟ้มอาวุธ: ปืนใหญ่ยักษ์ของออร์บัน",
+  "file": "queue/2026-12-14/2026-12-14-lore-weapon.json",
+  "kind": "weapon",
+  "last_hash": "d557143fe7a703c1",
+  "request_msg": 590,
+  "request_open": true,
+  "request_at": "2026-12-14T13:06:53+07:00",
+  "request_hash": "c95a51d98d",
+  "updated": "2026-12-14T13:08:17+07:00"
+}

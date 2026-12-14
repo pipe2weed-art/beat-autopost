@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-14-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-14T13:06:53+07:00",
+  "comments": {
+    "5b7307ef13b7": {
+      "state": "pending"
+    },
+    "b708b0cddc70": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-14T13:06:53+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามพาเด็กเล็กออกนอกบ้านตอนโพล้เพล้",
+  "file": "queue/2026-12-14/2026-12-14-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "7827051f86da5c43",
+  "request_msg": 586,
+  "request_open": true,
+  "request_at": "2026-12-14T13:06:53+07:00",
+  "request_hash": "1ebba02400",
+  "updated": "2026-12-14T13:08:15+07:00"
+}

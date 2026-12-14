@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-14-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-14T13:06:53+07:00",
+  "comments": {
+    "e49fc3ebc43f": {
+      "state": "pending"
+    },
+    "365d502e64ef": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-14T13:06:53+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: วันสุดท้ายของจอร์จ วอชิงตัน 1799",
+  "file": "queue/2026-12-14/2026-12-14-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "5a2b23a6f2b1ecb4",
+  "request_msg": 588,
+  "request_open": true,
+  "request_at": "2026-12-14T13:06:53+07:00",
+  "request_hash": "d84a5d2ad1",
+  "updated": "2026-12-14T13:08:16+07:00"
+}
