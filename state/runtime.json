@@ -2580,6 +2580,18 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-14T14:08:53+07:00"
+    },
+    "602": {
+      "job": "2026-12-14-ghost-taboo",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T15:07:51+07:00"
+    },
+    "603": {
+      "job": "2026-12-14-lore-onthisday",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T15:08:16+07:00"
     }
   },
   "keys": {
