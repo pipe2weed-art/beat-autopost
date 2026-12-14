@@ -14,13 +14,20 @@
   "errors": [],
   "log": [
     "2026-12-14T08:37:16+07:00 clip reminder sent",
-    "2026-12-14T18:37:15+07:00 clip nudge sent"
+    "2026-12-14T18:37:15+07:00 clip nudge sent",
+    "2026-12-14T19:07:15+07:00 clip is on the page",
+    "2026-12-14T19:07:15+07:00 cover set on 4779280319025523"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 ตุตันคามุน (ลงคลิปเอง)",
   "file": "queue/2026-12-14/2026-12-14-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · อียิปต์ลึกลับ",
-  "updated": "2026-12-14T18:37:42+07:00",
-  "thumb": {}
+  "updated": "2026-12-14T19:08:03+07:00",
+  "thumb": {
+    "done": true,
+    "video": "4779280319025523",
+    "at": "2026-12-14T19:07:15+07:00"
+  },
+  "clip_seen": true
 }

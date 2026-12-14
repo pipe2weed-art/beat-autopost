@@ -1,14 +1,19 @@
 {
   "id": "2026-12-14-sleeper-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-11T10:58:36+07:00",
   "comments": {
     "003cabeedd9a": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-14T19:07:15+07:00",
+      "id": "1642366647905655_1177349811612756",
+      "at": "2026-12-14T19:07:15+07:00",
+      "target": "1104027839728906_1642366647905655"
     }
   },
   "notified": [
-    "resched:7a66b703be3c97d3"
+    "resched:7a66b703be3c97d3",
+    "pin:1104027839728906_1642366647905655"
   ],
   "errors": [],
   "log": [
@@ -20,7 +25,8 @@
     "2026-12-12T03:53:03+07:00 old scheduled post taken back (file changed)",
     "2026-12-12T03:53:03+07:00 scheduled for 2026-12-14T15:00:00+07:00",
     "2026-12-14T15:07:22+07:00 live",
-    "2026-12-14T15:07:22+07:00 story posted 4466234093641939"
+    "2026-12-14T15:07:22+07:00 story posted 4466234093641939",
+    "2026-12-14T19:07:15+07:00 commented on 1104027839728906_1642366647905655"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง คำสาปตุตันคามุน: คนออกเงินตายไม่ถึง 2 เดือน คนขุดอยู่อีก 16 ปี",
@@ -32,7 +38,7 @@
   "request_open": false,
   "request_at": "2026-12-11T10:58:36+07:00",
   "request_hash": "5177ef6555",
-  "updated": "2026-12-14T15:08:24+07:00",
+  "updated": "2026-12-14T19:07:43+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIBnmsbgHIgeMaATeFKBrro1qDKa9SVAAIPFGsbbErgVCkYf4iuk4UlAQADAgADeQADPQQ",
     "msg": 414,

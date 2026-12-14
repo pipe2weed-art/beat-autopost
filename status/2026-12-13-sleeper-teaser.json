@@ -1,13 +1,19 @@
 {
   "id": "2026-12-13-sleeper-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-11T10:58:36+07:00",
   "comments": {
     "f36129d475d4": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-14T19:07:15+07:00",
+      "id": "1641551821320471_4626431420906180",
+      "at": "2026-12-14T19:07:15+07:00",
+      "target": "1104027839728906_1641551821320471"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1641551821320471"
+  ],
   "errors": [],
   "log": [
     "2026-12-11T10:58:36+07:00 asked for the image",
@@ -15,7 +21,8 @@
     "2026-12-11T11:57:02+07:00 scheduled for 2026-12-13T18:00:00+07:00",
     "2026-12-11T11:57:02+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-13T18:07:16+07:00 live",
-    "2026-12-13T18:07:16+07:00 story posted 1608977497619163"
+    "2026-12-13T18:07:16+07:00 story posted 1608977497619163",
+    "2026-12-14T19:07:15+07:00 commented on 1104027839728906_1641551821320471"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ คำสาปตุตันคามุน: คนออกเงินตายไม่ถึง 2 เดือน คนขุดอยู่อีก 16 ปี",
@@ -27,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-11T10:58:36+07:00",
   "request_hash": "642c5dfe69",
-  "updated": "2026-12-13T18:08:11+07:00",
+  "updated": "2026-12-14T19:07:37+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIBnWsbf_RSKiddv0Mb8tEIwCuWRQUhAAINFGsbbErgVD2sSi-EG8D0AQADAgADeQADPQQ",
     "msg": 413,

@@ -1,33 +1,40 @@
 {
   "id": "2026-12-14-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-11T10:58:36+07:00",
   "comments": {
     "7bb7204513c6": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-14T19:07:15+07:00",
+      "id": "1491544153074536_1182172531015415",
+      "at": "2026-12-14T19:07:15+07:00",
+      "target": "1491544153074536"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1491544153074536"
   ],
   "errors": [],
   "log": [
     "2026-12-14T08:37:16+07:00 clip reminder sent",
     "2026-12-14T17:37:14+07:00 clip nudge sent",
     "2026-12-14T18:37:15+07:00 clip is on the page",
-    "2026-12-14T18:37:15+07:00 cover set on 1491544153074536"
+    "2026-12-14T18:37:15+07:00 cover set on 1491544153074536",
+    "2026-12-14T19:07:15+07:00 commented on 1491544153074536"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST ตุตันคามุน (ลงคลิปเอง)",
   "file": "queue/2026-12-14/2026-12-14-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · อียิปต์ลึกลับ",
-  "updated": "2026-12-14T18:38:00+07:00",
+  "updated": "2026-12-14T19:08:08+07:00",
   "thumb": {
     "done": true,
     "video": "1491544153074536",
     "at": "2026-12-14T18:37:15+07:00"
   },
-  "clip_seen": true
+  "clip_seen": true,
+  "liked": []
 }
