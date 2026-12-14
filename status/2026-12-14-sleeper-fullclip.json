@@ -1,30 +1,40 @@
 {
   "id": "2026-12-14-sleeper-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-09T10:58:26+07:00",
   "comments": {
     "341a5ea2b543": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-09T10:58:26+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า นีโอส + ฉบับเต็ม"
-      ]
+      "id": "1165787829532343_1671005228404247",
+      "at": "2026-12-14T21:07:16+07:00",
+      "target": "1165787829532343"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1165787829532343"
   ],
   "errors": [],
   "log": [
     "2026-12-14T08:37:16+07:00 clip reminder sent",
-    "2026-12-14T20:07:17+07:00 clip nudge sent"
+    "2026-12-14T20:07:17+07:00 clip nudge sent",
+    "2026-12-14T21:07:16+07:00 clip is on the page",
+    "2026-12-14T21:07:16+07:00 cover set on 1165787829532343",
+    "2026-12-14T21:07:16+07:00 commented on 1165787829532343"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-14/2026-12-14-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
-  "thumb": {},
-  "updated": "2026-12-14T20:07:49+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1165787829532343",
+    "at": "2026-12-14T21:07:16+07:00"
+  },
+  "updated": "2026-12-14T21:08:10+07:00",
+  "clip_seen": true,
+  "liked": []
 }
