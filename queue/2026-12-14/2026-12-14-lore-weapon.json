@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "2026-12-14-lore-weapon",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-14T18:00:00+07:00",
+  "status": "ready",
+  "title": "แฟ้มอาวุธ: ปืนใหญ่ยักษ์ของออร์บัน",
+  "message": "💣🏰 ปืนใหญ่ที่ทลายคอนสแตนติโนเปิล… เคยถูกเสนอให้คอนสแตนติโนเปิลก่อน\nทำไมจักรพรรดิไบแซนไทน์ถึงปล่อยอาวุธที่จะมาทำลายเมืองตัวเองหลุดมือไป?\n\n🕰️ ยุคและผู้ใช้\nปี 1452 “ออร์บัน” ช่างหล่อโลหะชาวฮังการีจากแคว้นทรานซิลเวเนีย มาเสนอตัวรับใช้จักรพรรดิคอนสแตนตินที่ 11 แต่ไบแซนไทน์ไม่มีเงินจ้างและไม่มีวัตถุดิบพอ เขาจึงหันไปหาสุลต่านเมห์เมตที่ 2 แห่งออตโตมัน ผู้พร้อมให้ทั้งเงินและวัตถุดิบ\n\n📏 ขนาดและสเปก\nปืนสำริดยาวราว 8 เมตร ปากลำกล้องกว้างราว 76 เซนติเมตร ยิงลูกหินหนักราวครึ่งตัน หล่อเสร็จในราวสามเดือนที่เมืองเอดีร์เน และต้องใช้วัว 60 ตัวกับคนราว 200 คนลากไปถึงหน้ากำแพงเมือง\n\n🤫 เกร็ดที่คนส่วนใหญ่ไม่รู้\nยักษ์ตัวนี้ยิงได้เพียงราววันละ 7 นัด เพราะความร้อนจากการยิงแต่ละครั้ง และไม่นานลำกล้องก็เริ่มร้าว ต้องรัดด้วยห่วงเหล็ก… ก่อนจะร้าวซ้ำอีก\n\n⚔️ สนามรบที่ทำให้มีชื่อ\nปืนใหญ่ออตโตมันเริ่มระดมยิงกำแพงคอนสแตนติโนเปิลตั้งแต่ 6 เมษายน 1453 จนกรุงแตกในวันที่ 29 พฤษภาคม 1453 ปิดฉากจักรวรรดิไบแซนไทน์\n\n🏛️ วันนี้เหลืออะไร\nปืนกระบอกนั้นถูกทิ้งไปหลังใช้การไม่ได้ แต่ปืนใหญ่ออตโตมันรุ่นหลังที่สร้างตามแบบเดียวกัน ยังตั้งอยู่ที่ป้อมฟอร์ตเนลสัน ประเทศอังกฤษ\n\n❓ ถ้าคุณเป็นจักรพรรดิคอนสแตนตินในวันที่ออร์บันมาเคาะประตู คุณจะหาเงินจ้างเขาให้ได้ด้วยวิธีไหนครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #แฟ้มอาวุธ #คอนสแตนติโนเปิล #จักรวรรดิออตโตมัน #ปืนใหญ่\n\n📚 แหล่งอ้างอิง:\n• Wikipedia — Basilic (cannon)\n• Wikipedia — Orbán (ironmaster)\n• HistoryNet — The Guns of Constantinople\n• EBSCO Research Starters — Siege of Constantinople (1453)\n• Royal Armouries — Voice of the Guns",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "[USER INPUT]\nSUBJECT: ปืนใหญ่ยักษ์ของออร์บัน (Orban's Great Bombard / Basilic, 1453)\nSUBJECT TYPE: WEAPON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat weapon file — a dark charcoal-brown drafting-board background with faint engineering grid lines, the weapon as one large photorealistic hero render, thin warm-amber technical callout lines and dimension arrows pointing at its parts, one small circular detail or cutaway inset, muted brown and desaturated steel-gray grade with warm amber accents\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'แฟ้มอาวุธ'; the hero subject large in the upper middle: a massive 15th-century cast-bronze bombard lying on a heavy timber cradle, long thick barrel, a huge round stone ball beside its muzzle for scale; one dimension arrow along the barrel and one across the muzzle; a small circular inset showing a crack in the bronze bound by iron hoops; panels stacked top to bottom around it, each with a small line icon and its Thai heading: ยุคและผู้ใช้ / ขนาดและสเปก (with the callout lines on the hero) / จุดเด่น / สนามรบที่ทำให้มีชื่อ / วันนี้เหลืออะไร; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: ปืนใหญ่ยักษ์ของออร์บัน\nEnglish name: O R B A N ' S   G R E A T   B O M B A R D\nSeries label: แฟ้มอาวุธ\nPanel ยุคและผู้ใช้:\n- ปี 1452 ช่างหล่อชาวฮังการี\n- เสนอไบแซนไทน์ก่อน แต่ไม่มีเงินจ้าง\n- สุดท้ายรับใช้ออตโตมัน\nPanel ขนาดและสเปก:\n- ยาวราว 8 เมตร\n- ปากลำกล้องราว 76 ซม.\n- ลูกหินหนักราวครึ่งตัน\nPanel จุดเด่น:\n- ใช้วัว 60 ตัว คนราว 200 คนลาก\n- ยิงได้ราววันละ 7 นัด\n- ลำกล้องร้าว ต้องรัดห่วงเหล็ก\nPanel สนามรบที่ทำให้มีชื่อ:\n- ล้อมคอนสแตนติโนเปิล 1453\n- เริ่มยิง 6 เม.ย. 1453\n- กรุงแตก 29 พ.ค. 1453\nPanel วันนี้เหลืออะไร:\n- ปืนต้นฉบับถูกทิ้งหลังใช้การไม่ได้\n- ปืนรุ่นหลังแบบเดียวกันอยู่ที่ฟอร์ตเนลสัน อังกฤษ\nClosing line: ปืนที่ไบแซนไทน์จ้างไม่ไหว กลายเป็นปืนที่ทลายกำแพงของตัวเอง\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits; no flags, no roundels, no military insignia or emblems, no crescent symbols, no extremist symbols, no logos, no watermarks, no credits; no blood or gore; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… ปืนใหญ่ออตโตมันรุ่นหลังที่ป้อมฟอร์ตเนลสัน หล่อแยกเป็นสองท่อน คือลำกล้องกับห้องดินปืน แล้วขันเกลียวเข้าหากันเหมือนฝาขวด เพื่อให้ขนย้ายยักษ์ตัวนี้ได้ง่ายขึ้น\n🎧 ใครชอบอาวุธที่เปลี่ยนชะตาสงครามแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… ปืนใหญ่ออตโตมันรุ่นหลังที่ป้อมฟอร์ตเนลสัน หล่อแยกเป็นสองท่อน คือลำกล้องกับห้องดินปืน แล้วขันเกลียวเข้าหากันเหมือนฝาขวด เพื่อให้ขนย้ายยักษ์ตัวนี้ได้ง่ายขึ้น\n🎧 ใครชอบอาวุธที่เปลี่ยนชะตาสงครามแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้บนเพจ Lore Beat ครับ"
+    }
+  ]
+}
