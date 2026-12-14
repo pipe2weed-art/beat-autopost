@@ -2472,6 +2472,54 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-13T21:38:30+07:00"
+    },
+    "573": {
+      "job": "2026-12-14-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T08:37:43+07:00"
+    },
+    "574": {
+      "job": "2026-12-14-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T08:38:03+07:00"
+    },
+    "575": {
+      "job": "2026-12-14-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T08:38:04+07:00"
+    },
+    "576": {
+      "job": "2026-12-14-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T08:38:10+07:00"
+    },
+    "577": {
+      "job": "2026-12-14-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T08:38:10+07:00"
+    },
+    "578": {
+      "job": "2026-12-14-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T08:38:17+07:00"
+    },
+    "579": {
+      "job": "2026-12-14-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T08:38:18+07:00"
+    },
+    "580": {
+      "job": "2026-12-14-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-14T08:38:23+07:00"
     }
   },
   "keys": {
@@ -3615,21 +3663,33 @@
       "mode": "live",
       "at": "2026-12-13T12:09:02+07:00",
       "msg": 540
+    },
+    "e886a6e3b4": {
+      "act": "srt_done",
+      "job": "2026-12-15-ghost-podcastclip",
+      "mode": "live",
+      "at": "2026-12-14T08:38:56+07:00",
+      "msg": 582
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-13",
   "report_week": "2026-W50",
-  "brief_date": "2026-12-13",
+  "brief_date": "2026-12-14",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
-    "2026-12-14-sleeper-podcastclip"
+    "2026-12-14-sleeper-podcastclip",
+    "2026-12-15-ghost-podcastclip"
   ],
   "srt_pins": {
     "2026-12-14-sleeper-podcastclip": {
       "msg": 528,
       "head": "Sleeper Beat · คำสาปตุตันคามุน: คนออกเงินตายไม่ถึง 2 เดือน คนขุดอยู่อีก 16 ปี"
+    },
+    "2026-12-15-ghost-podcastclip": {
+      "msg": 582,
+      "head": "Ghost Beat · บ้านวินเชสเตอร์: 160 ห้องจากเงินปืน… บ้านที่ห้ามสร้างเสร็จ"
     }
   }
 }

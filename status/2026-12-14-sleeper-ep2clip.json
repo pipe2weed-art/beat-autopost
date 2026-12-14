@@ -27,14 +27,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-14T08:37:16+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 ตุตันคามุน (ลงคลิปเอง)",
   "file": "queue/2026-12-14/2026-12-14-sleeper-ep2clip.json",
   "kind": "ep2clip",
   "angle": "ต่างประเทศ · อียิปต์ลึกลับ",
-  "updated": "2026-12-12T21:11:29+07:00",
+  "updated": "2026-12-14T08:38:10+07:00",
   "thumb": {}
 }

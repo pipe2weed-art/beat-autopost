@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-14T08:37:16+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม นีโอส (ลงคลิปเอง)",
   "file": "queue/2026-12-14/2026-12-14-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "ต่างประเทศ · ภัยพิบัติปริศนา",
   "thumb": {},
-  "updated": "2026-12-12T21:08:02+07:00"
+  "updated": "2026-12-14T08:38:17+07:00"
 }
