@@ -12,11 +12,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-15T08:37:17+07:00 clip reminder sent"
+    "2026-12-15T08:37:17+07:00 clip reminder sent",
+    "2026-12-15T17:37:13+07:00 clip nudge sent"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST วินเชสเตอร์ (ลงคลิปเอง)",
@@ -24,5 +26,5 @@
   "kind": "podcastclip",
   "angle": "สะพาน · เงินกับผี",
   "thumb": {},
-  "updated": "2026-12-15T15:08:31+07:00"
+  "updated": "2026-12-15T17:37:30+07:00"
 }
