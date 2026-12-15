@@ -158,7 +158,7 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
 
 Never put a link or a domain inside `message`. Links only go in comments.
 
-Stories: once a `teaser`, `storyency`, `news`, `spacecard` or Lore `onthisday` (owner's choice 15 Dec 2026) post is live, the system also posts its image as a Page
+Stories: once a `teaser`, `storyency`, `news`, `spacecard` Lore `onthisday` or Ghost `taboo` (owner's choice 15 Dec 2026) post is live, the system also posts its image as a Page
 story by itself. Add `"story": false` to a job to stop that, or `"story": true` to add a story to another kind.
 
 ## 3. Check, then push
