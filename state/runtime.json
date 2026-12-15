@@ -2862,6 +2862,12 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-15T17:37:30+07:00"
+    },
+    "667": {
+      "job": "2026-12-15-lore-person",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-15T18:03:03+07:00"
     }
   },
   "keys": {
@@ -4215,10 +4221,6 @@
     "2026-12-16-sleeper-podcastclip"
   ],
   "srt_pins": {
-    "2026-12-15-ghost-podcastclip": {
-      "msg": 582,
-      "head": "Ghost Beat · บ้านวินเชสเตอร์: 160 ห้องจากเงินปืน… บ้านที่ห้ามสร้างเสร็จ"
-    },
     "2026-12-16-sleeper-podcastclip": {
       "msg": 631,
       "head": "Sleeper Beat · อะพอลโล 11: ธงที่สะบัดบนดวงจันทร์… ที่ไม่มีลม"
