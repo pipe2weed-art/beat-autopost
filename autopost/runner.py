@@ -1282,7 +1282,7 @@ class Runner:
             return
         head = (f"⏰ ยังไม่เห็น{e(job.clip_label)}บนเพจ · {e(page)} · ควรลง {job.clip_at:%H:%M}" if late
                 else f"⏰ ถึงเวลาลง{e(job.clip_label)} · {e(page)} · {job.clip_at:%H:%M}" if now >= job.clip_at - MIN * 30
-                else f"📋 แคปชัน{e(job.clip_label)}วันนี้ · {e(page)} · ลง {job.clip_at:%H:%M} (ลงก่อนหรือหลังเวลานิดหน่อยได้)")
+                else f"📋 แคปชัน{e(job.clip_label)}วันนี้ · {e(page)} · ลง {job.clip_at:%H:%M} (ลงก่อนหรือหลังเวลานิดหน่อยได้ ลงแล้วกดแชร์คลิปลงสตอรี่เพจด้วย)")
         text = f"{head}\n<b>{e(job.title)}</b>"
         if job.caption.strip():
             text += f"\n\nแคปชัน (แตะที่กล่องเพื่อคัดลอก):\n<pre>{e(job.caption.strip())}</pre>"

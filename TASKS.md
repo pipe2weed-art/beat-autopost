@@ -86,6 +86,12 @@ Album posts (`image.more`): every link must be a direct image file (jpg/png, not
 (public domain, CC0, CC BY or CC BY-SA). If a link is a page, a ⚠️ image or broken, leave it out; with fewer than 2
 usable photos, still post with the ones there are.
 
+### Ghost stories are mini docs again (owner's choice 15 Dec 2026)
+
+From the Ghost story with the 18 Dec 2026 teaser on, Ghost stories are queued exactly like Sleeper and Lore mini docs:
+teaser, storyency, podcastclip, ep1clip, ep2clip and a fullclip 2 days later 20:30, with the same comment links (EP.1 /
+EP.2 / PODCAST) and real-photo comments under EP.2. Older PODCAST-only Ghost stories keep their old rules.
+
 ### Every post's comment carries a link (owner's choice 13 Dec 2026)
 
 Every post gets at least one comment with a link. When the doc's comment has no 👇 line (taboo, วันนี้ในอดีต, a "no
