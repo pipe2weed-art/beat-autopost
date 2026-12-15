@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "2026-12-15-lore-person",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-15T18:00:00+07:00",
+  "status": "ready",
+  "title": "บุคคลสำคัญ: ซาลาดิน",
+  "message": "🎖️⚔️ ซาลาดิน สุลต่านผู้พิชิตเยรูซาเล็ม… แต่ตอนตายมีเงินไม่พอจัดงานศพตัวเอง\nผู้ปกครองตั้งแต่อียิปต์ถึงซีเรีย แล้วสมบัติหายไปไหนหมด?\n\n🧭 เกิด–เสียชีวิต\nชื่อจริงคือยูซุฟ เกิดราวปี 1137–1138 ที่เมืองติกริต ประเทศอิรักในปัจจุบัน ในครอบครัวเชื้อสายเคิร์ด เสียชีวิตที่ดามัสกัสเมื่อ 4 มีนาคม 1193 ด้วยวัยราว 55 ปี\n\n🎖️ บทบาท\nขึ้นเป็นเสนาบดีใหญ่ของอียิปต์ในปี 1169 ก่อนก่อตั้งราชวงศ์อัยยูบิด และรวมอียิปต์กับซีเรียไว้ใต้อำนาจเดียว\n\n⚔️ ผลงานที่ทำให้มีชื่อ\n4 กรกฎาคม 1187 เขาเอาชนะกองทัพครูเสดที่กำลังขาดน้ำในยุทธการฮัตติน แล้ววันที่ 2 ตุลาคมปีเดียวกัน เยรูซาเล็มก็ยอมจำนน หลังอยู่ในมือครูเสดมา 88 ปี เขายอมให้ชาวเมืองจ่ายค่าไถ่แลกอิสรภาพ แต่ผู้ที่ไม่มีเงินจ่ายกว่าหมื่นคนต้องตกเป็นทาส\n\n🗡️ รอดมือนักฆ่าสองครั้ง\nปี 1175 และ 1176 กลุ่มแอสซาซินบุกลอบสังหารเขาถึงในค่ายทหาร แต่ล้มเหลวทั้งสองครั้ง\n\n💰 สมบัติหายไปไหน\nบันทึกของคนใกล้ชิดเล่าว่า เมื่อเขาสิ้นใจ ในคลังเหลือทองเพียงชิ้นเดียวกับเหรียญเงินไม่ถึง 50 เหรียญ เพราะเขาแจกจ่ายทรัพย์สินไปเกือบหมดตั้งแต่ยังมีชีวิต\n\n🏛️ เกร็ดที่คนส่วนใหญ่ไม่รู้\nปี 1898 จักรพรรดิวิลเฮล์มที่ 2 แห่งเยอรมนีมอบพวงหรีดสำริดปิดทองไว้ที่สุสานของซาลาดินในดามัสกัส แต่วันนี้พวงหรีดนั้นไปอยู่ที่พิพิธภัณฑ์สงครามจักรวรรดิของอังกฤษ คนที่นำไปมอบให้คือ “ลอว์เรนซ์แห่งอาระเบีย” ในวันที่ 11 พฤศจิกายน 1918 วันเดียวกับที่สงครามโลกครั้งที่ 1 หยุดยิง\n\n❓ ถ้าคุณมีอำนาจและทรัพย์สมบัติเท่าซาลาดิน คุณอยากให้คนรุ่นหลังจดจำคุณจากเรื่องอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #บุคคลสำคัญ #ซาลาดิน #สงครามครูเสด #เยรูซาเล็ม #ยุทธการฮัตติน\n\n📚 แหล่งอ้างอิง:\n• History — Saladin\n• World History Encyclopedia — Saladin\n• World History Encyclopedia — Saladin’s Conquest of Jerusalem, 1187\n• Imperial War Museums — Who Was Lawrence of Arabia?\n• Wikipedia — Saladin",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "[USER INPUT]\nSUBJECT: ซาลาดิน (Saladin, c. 1137–1193)\nSUBJECT TYPE: PERSON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat hall of history — a dark brown museum-gallery wall under a soft spotlight, the figure shown only as a faceless silhouette seen from behind in accurate late-12th-century Near Eastern attire (long layered robe over mail, a wrapped turban around a pointed helmet, a cloak over the shoulders), with 3 iconic objects displayed like museum pieces: a pointed 12th-century steel helmet with a mail neck guard, a straight-bladed medieval Near Eastern sword in its scabbard, and an open, almost empty wooden treasure chest holding one single piece of gold and a few silver coins, brass museum-plaque style panels, muted brown and sepia grade with warm amber light\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'บุคคลสำคัญ'; the silhouette figure large in the upper middle with the almost empty chest clearly lit beside it; panels stacked top to bottom around it, each with a small line icon and its Thai heading: เกิด–เสียชีวิต / บทบาท / ผลงานที่ทำให้มีชื่อ / ไทม์ไลน์ (a thin horizontal strip with 4 points) / สิ่งที่ยังเหลือถึงวันนี้; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: ซาลาดิน\nEnglish name: S A L A D I N\nSeries label: บุคคลสำคัญ\nPanel เกิด–เสียชีวิต:\n- เกิดราวปี 1137 ที่ติกริต\n- เสียชีวิต 4 มี.ค. 1193\nPanel บทบาท:\n- สุลต่านอียิปต์และซีเรีย\n- ผู้ก่อตั้งราชวงศ์อัยยูบิด\nPanel ผลงานที่ทำให้มีชื่อ:\n- ชนะครูเสดที่ฮัตติน\n- เยรูซาเล็มยอมจำนน\n- รอดนักฆ่าสองครั้ง\nPanel ไทม์ไลน์:\n- 1169 คุมอียิปต์\n- 1187 ได้เยรูซาเล็ม\n- 1192 สงบศึกครูเสด\n- 1193 เสียชีวิต\nPanel สิ่งที่ยังเหลือถึงวันนี้:\n- สุสานในดามัสกัส\n- พวงหรีดอยู่ในอังกฤษ\nClosing line: ในคลังเหลือทองเพียงชิ้นเดียว\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits (the figure only as a faceless silhouette from behind); no flags, no roundels, no military insignia or emblems, no religious symbols, no extremist symbols, no logos, no watermarks, no credits; no blood or gore; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… ซาลาดินกับริชาร์ดใจสิงห์ คู่ปรับแห่งสงครามครูเสดครั้งที่ 3 ไม่เคยพบหน้ากันเลย แต่ทั้งสองฝ่ายตกลงสงบศึกกันได้ในปี 1192 โดยเยรูซาเล็มยังอยู่ใต้การปกครองของซาลาดิน และผู้แสวงบุญชาวคริสต์ที่ไม่ถืออาวุธเข้าเมืองได้\n\n🎬 ดูเรื่องราวของสงครามครูเสดต่อในคลิปเต็มบนเพจ Lore Beat ได้เลยครับ"
+    },
+    {
+      "text": "🎧 ชอบเรื่องนักรบในประวัติศาสตร์แบบนี้ ฟังเรื่องเต็มใน PODCAST ล่าสุดของ Lore Beat ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 ชอบเรื่องนักรบในประวัติศาสตร์แบบนี้ ฟังเรื่องเต็มใน PODCAST ล่าสุดบนเพจ Lore Beat ได้เลยครับ"
+    }
+  ]
+}
