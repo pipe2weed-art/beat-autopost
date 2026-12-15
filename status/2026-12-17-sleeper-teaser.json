@@ -1,6 +1,6 @@
 {
   "id": "2026-12-17-sleeper-teaser",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-15T13:07:40+07:00",
   "comments": {
     "8faa6d71396a": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-15T13:07:40+07:00 asked for the image"
+    "2026-12-15T13:07:40+07:00 asked for the image",
+    "2026-12-15T14:37:13+07:00 image from telegram msg 655",
+    "2026-12-15T14:37:13+07:00 scheduled for 2026-12-17T18:00:00+07:00",
+    "2026-12-15T14:37:13+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ เอเลี่ยนโบราณ: คนขับยานอวกาศ… บนฝาโลงอายุ 1,300 ปี",
@@ -19,8 +22,24 @@
   "angle": "ต่างประเทศ · เอเลี่ยนโบราณ",
   "last_hash": "57eba70af36b0577",
   "request_msg": 644,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-15T13:07:40+07:00",
   "request_hash": "1c9d527293",
-  "updated": "2026-12-15T13:08:37+07:00"
+  "updated": "2026-12-15T14:38:17+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAICj2sg5zpmvFlw4rd6_7o3ishee6TMAAJJFGsbS8QJVRbiUzEjkOpzAQADAgADeQADPQQ",
+    "msg": 655,
+    "at": "2026-12-15T14:37:13+07:00"
+  },
+  "object_id": "1104027839728906_1646279690847684",
+  "post_id": "1104027839728906_1646279690847684",
+  "hash": "57eba70af36b0577",
+  "publish_ts": 1797505200,
+  "posted_at": "2026-12-15T14:37:13+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "sleeper",
+  "msg_norm": "👽 เอเลี่ยนโบราณ: คนขับยานอวกาศ… บนฝาโลงอายุ 1,300 ปี 🗿 มือเหมือนจับคันบังคับ ใต้ตัวมีอะไรคล้ายเปลวไฟ… แล้วทำไมภาพนี้ไปอยู่บนฝาโลงของกษัตริย์มายา? 🌴 กลางป่าเมืองปาเลงเก ประเทศเม็กซิโก นักโบราณคดีชื่ออัลแบร์โต รุซ สังเกตเห็นแผ่นหินบนพื้นวิหาร มีรูเจาะเรียงสองแถว และมีจุกหินอุดไว้ทุกรู 🪨 ข้างใต้คือบันไดลงไปในพีระมิด… แต่มีคนขนหินกับดินมาถมไว้จนแน่น ทีมของเขาต้องขนออกอยู่ 4 ฤดูกาลขุดค้น 🔦 15 มิถุนายน 1952 แผ่นหินสามเหลี่ยมที่ก้นบันไดถูกเลื่อนออก ลำแสงแรกส่องไปเจอฝาโลงหินสลักยาวเกือบ 4 เมตร 🚀 ปี 1968 นักเขียนชาวสวิส เอริช ฟอน แดนิเคน บอกคนทั้งโลกว่า ชายบนฝาโลงคือนักบินอวกาศโบราณ… นักโบราณคดีส่ายหน้า แต่ภาพนี้ก็ดังไม่หยุด ❓ ที่แปลกกว่านั้น จารึกบอกว่าเจ้าของโลงตายตอนอายุ 80… แต่ฟันของเขาดูเหมือนคนอายุราว 40 ตกลงใครนอนอยู่ในนั้น? 💬 ถ้าคุณเป็นคนแรกที่ส่องไฟไปเจอภาพนี้ คุณจะคิดว่ามันคือภาพอะไรครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #เอเลี่ยนโบราณ #อารยธรรมมายา #ปาคาล #ปาเลงเก #ปริศนาโบราณคดี 📚 แหล่งอ้างอิง 1. INAH — Boletín 372: tumba de Pakal, Palenque 2. Studio Matrx — Tomb of Pakal, Palenque 3. Mesoweb — Joel Skidmore, report on the age of Pakal 4. Ancient Origins — Does the Palenque Sarcophagus Lid Show an Astronaut in a Spacecraft? 5. World History Encyclopedia — K’inich Janaab’ Pakal 6. The Star — Erich von Daniken, Swiss writer who spawned alien archaeology, dies at 90",
+  "preview_msg": 660
 }
