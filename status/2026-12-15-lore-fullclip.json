@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-15T08:37:17+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คลิปฉบับเต็ม อินคา (ลงคลิปเอง)",
   "file": "queue/2026-12-15/2026-12-15-lore-fullclip.json",
   "kind": "fullclip",
   "angle": "ต่างประเทศ · อาณาจักรล่มสลาย",
   "thumb": {},
-  "updated": "2026-12-13T18:09:14+07:00"
+  "updated": "2026-12-15T08:38:19+07:00"
 }
