@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-sleeper-ency",
-  "state": "wait_image",
+  "state": "ask_late",
   "created": "2026-12-15T13:05:51+07:00",
   "comments": {
     "2f9bf359a215": {
@@ -13,7 +13,10 @@
   ],
   "errors": [],
   "log": [
-    "2026-12-15T13:05:51+07:00 asked for the image"
+    "2026-12-15T13:05:51+07:00 asked for the image",
+    "2026-12-15T17:07:16+07:00 image from telegram msg 664",
+    "2026-12-15T17:07:16+07:00 asked whether to post late",
+    "2026-12-15T17:07:16+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "สารานุกรม: เหตุการณ์เวสทอลล์ 1966 (ทดลองภาพเดียว)",
@@ -21,8 +24,13 @@
   "kind": "ency",
   "last_hash": "eb66720ce5ad54d7",
   "request_msg": 636,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-15T13:05:51+07:00",
   "request_hash": "0217b9e4ea",
-  "updated": "2026-12-15T15:08:07+07:00"
+  "updated": "2026-12-15T17:07:23+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAICmGshERhi9ng0e5qmCJ9lo4ggPFAzAAIGFWsbS8QJVVVLnClVSgzwAQADAgADeQADPQQ",
+    "msg": 664,
+    "at": "2026-12-15T17:07:16+07:00"
+  }
 }
