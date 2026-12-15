@@ -2802,6 +2802,12 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-15T13:38:33+07:00"
+    },
+    "652": {
+      "job": "2026-12-15-sleeper-spacecard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-15T13:58:57+07:00"
     }
   },
   "keys": {
