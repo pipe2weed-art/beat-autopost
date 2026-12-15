@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-18-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-15T13:07:40+07:00",
+  "comments": {
+    "d29c95684541": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-15T13:07:40+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง เอเลี่ยนโบราณ: คนขับยานอวกาศ… บนฝาโลงอายุ 1,300 ปี",
+  "file": "queue/2026-12-18/2026-12-18-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "ต่างประเทศ · เอเลี่ยนโบราณ",
+  "last_hash": "e173760e78e206c7",
+  "request_msg": 646,
+  "request_open": true,
+  "request_at": "2026-12-15T13:07:40+07:00",
+  "request_hash": "b55b97d2a2",
+  "updated": "2026-12-15T13:08:38+07:00"
+}

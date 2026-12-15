@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-17-lore-storyency",
+  "state": "wait_image",
+  "created": "2026-12-15T13:07:40+07:00",
+  "comments": {
+    "6d30cea912ac": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-15T13:07:40+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "สารานุกรมเรื่อง สะพานข้ามแม่น้ำแคว: แม่น้ำได้ชื่อใหม่… คนตายนับหมื่นไม่มีใครจดชื่อ 🚂",
+  "file": "queue/2026-12-17/2026-12-17-lore-storyency.json",
+  "kind": "storyency",
+  "angle": "ไทย · สงครามโลก",
+  "last_hash": "ae94db33cd12fdc3",
+  "request_msg": 642,
+  "request_open": true,
+  "request_at": "2026-12-15T13:07:40+07:00",
+  "request_hash": "1182879cfd",
+  "updated": "2026-12-15T13:08:36+07:00"
+}

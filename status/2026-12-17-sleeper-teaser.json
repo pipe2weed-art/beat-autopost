@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-17-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-15T13:07:40+07:00",
+  "comments": {
+    "8faa6d71396a": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-15T13:07:40+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ เอเลี่ยนโบราณ: คนขับยานอวกาศ… บนฝาโลงอายุ 1,300 ปี",
+  "file": "queue/2026-12-17/2026-12-17-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "ต่างประเทศ · เอเลี่ยนโบราณ",
+  "last_hash": "57eba70af36b0577",
+  "request_msg": 644,
+  "request_open": true,
+  "request_at": "2026-12-15T13:07:40+07:00",
+  "request_hash": "1c9d527293",
+  "updated": "2026-12-15T13:08:37+07:00"
+}

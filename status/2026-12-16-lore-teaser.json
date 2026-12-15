@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-16-lore-teaser",
+  "state": "wait_image",
+  "created": "2026-12-15T13:07:40+07:00",
+  "comments": {
+    "0a1b03775b74": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-15T13:07:40+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "ทีเซอร์ สะพานข้ามแม่น้ำแคว: แม่น้ำได้ชื่อใหม่… คนตายนับหมื่นไม่มีใครจดชื่อ 🚂",
+  "file": "queue/2026-12-16/2026-12-16-lore-teaser.json",
+  "kind": "teaser",
+  "angle": "ไทย · สงครามโลก",
+  "last_hash": "cc7ae491b77ab8cc",
+  "request_msg": 640,
+  "request_open": true,
+  "request_at": "2026-12-15T13:07:40+07:00",
+  "request_hash": "122058c980",
+  "updated": "2026-12-15T13:08:34+07:00"
+}
