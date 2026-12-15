@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "2026-12-17-lore-storyency",
+  "page": "lore",
+  "post": true,
+  "publish_at": "2026-12-17T15:00:00+07:00",
+  "status": "ready",
+  "title": "สารานุกรมเรื่อง สะพานข้ามแม่น้ำแคว: แม่น้ำได้ชื่อใหม่… คนตายนับหมื่นไม่มีใครจดชื่อ 🚂",
+  "message": "📜 สะพานข้ามแม่น้ำแคว — สะพานเหล็กชื่อดังของเมืองกาญจน์ ที่ชิ้นส่วนถูกรื้อมาจากสะพานบนเกาะชวา 📜\nเหล็กหนักทั้งช่วงถูกขนข้ามทะเลมาเมืองไทย… แล้วทำไมวันนี้รูปทรงของมันถึงไม่เหมือนกันทั้งสะพาน?\n\n📍 สถานที่: บ้านท่ามะขาม จังหวัดกาญจนบุรี บนทางรถไฟสายไทย-พม่า\n\n🔩 โครงเหล็ก: 11 ช่วงจากชวา วางบนตอม่อคอนกรีต ใช้งานได้ราวกลางปี 2486\n\n🪵 สะพานอีกแห่งที่หายไป: ก่อนหน้านั้นมีสะพานไม้อยู่ใกล้กัน เสร็จราวเดือนกุมภาพันธ์ 2486 วันนี้ไม่เหลือแล้ว\n\n💣 ช่วงถูกทิ้งระเบิด: ปลายเดือนพฤศจิกายน 2487 ถึงมิถุนายน 2488 ช่วงเหล็กหลายช่วงร่วงลงแม่น้ำ\n\n🔍 เกร็ดที่คนส่วนใหญ่ไม่รู้: ดูรูปทรงเหล็กก็แยกอายุได้ ช่วงที่โครงด้านบนโค้งคือของเดิมยุคสงคราม ส่วนสองช่วงทรงเหลี่ยมกลางสะพาน มาจากญี่ปุ่นหลังสงครามจบ\n\n🚆 วันนี้: รถไฟสายน้ำตกยังวิ่งผ่านสะพานนี้อยู่\n\n❓ ปริศนาที่ยังไม่มีคำตอบ: ทั้งเส้นทางมีคนตายกี่คน ยังไม่มีใครรู้จำนวนจริง เพราะแรงงานเอเชียไม่เคยมีบัญชีรายชื่อ\n\n💬 ถ้าได้กลับไปยืนบนสะพานนี้อีกครั้ง คุณอยากเล่าเรื่องไหนให้คนที่ไปด้วยฟังครับ?\n\n🎬 ติดตามคลิปเต็ม “สะพานข้ามแม่น้ำแคว” ได้ที่เพจ Lore Beat เร็วๆ นี้ครับ\n\n#LoreBeat #ประวัติศาสตร์สงคราม #สะพานข้ามแม่น้ำแคว #ทางรถไฟสายมรณะ #กาญจนบุรี #สงครามโลกครั้งที่2 #แม่กลอง\n\n📚 แหล่งอ้างอิง\n1. Australian Department of Veterans’ Affairs, Anzac Portal — The Bridge on the River Kwai\n2. Australian War Memorial — Steel bridge over the Mae Klong River, Tamarkan\n3. The Man in Seat 61 — A visit to the Bridge on the River Kwai\n4. PBS Secrets of the Dead — The Bridges of the Thailand-Burma Railway\n5. BiblioAsia, National Library Board Singapore — My Grandfather Was a Rōmusha",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "Vertical 4:5 infographic in an \"old history file\" style: a weathered parchment dossier opened on a dark wooden table under warm lamplight, aged yellowed paper with torn edges. At its center one single piece of evidence in close-up: a heavy rusted riveted steel joint from an old railway bridge span, lying on the paper beside a simple ink sketch of two bridge span shapes, one with a curved top and one with a straight angular top. Around it a faded map of a river with no lettering, wax drips and ink stains. No people in the image. Warm sepia and blood-red accents, cinematic low-key light, 8K detail. No gore, no bodies, no logos.\nTEXT CONTENT (Thai, spelled exactly as written):\nBig Thai title at the top: \"แฟ้มประวัติศาสตร์: สะพานเหล็กจากชวา\"\nSix small note cards, each with a bold Thai heading and one short Thai line under it, exactly:\n1. \"ที่มา\" — \"รื้อมาจากเกาะชวา\"\n2. \"โครงเหล็ก\" — \"11 ช่วง บนตอม่อปูน\"\n3. \"ใช้งานได้\" — \"ราวกลางปี 2486\"\n4. \"ช่วงโค้ง\" — \"ของเดิมยุคสงคราม\"\n5. \"สองช่วงเหลี่ยม\" — \"มาจากญี่ปุ่นหลังสงคราม\"\n6. \"วันนี้\" — \"รถไฟยังวิ่งผ่าน\"\nA highlighted box at the bottom: \"❓ ปริศนาที่ยังไม่มีคำตอบ\" with one line: \"คนตายจริงกี่คน?\"\nOne red wax stamp on the file with no lettering.\nNo paragraphs, no other text, no English text, no watermarks, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… ปี 2569 เขื่อนวชิราลงกรณลดน้ำในอ่างเพื่อซ่อมบำรุง สถานีรถไฟบ้านนิเถะของทางรถไฟสายนี้ที่สังขละบุรี ซึ่งจมน้ำอยู่กว่า 40 ปี จึงโผล่ขึ้นมาให้เห็นอีกครั้ง\n\n🚂 อยากเห็นวันที่เชลยต้องประกอบสะพานเหล็กกลางแม่น้ำ ดู EP.1 ได้ที่นี่ 👇\n{link2}\n\n🎧 อยากฟังสองพิธีกรคุยเรื่องสะพานนี้กันยาวๆ ฟัง PODCAST ได้ที่นี่ 👇\n{link}",
+      "link_to_2": [
+        "สะพานข้ามแม่น้ำแคว",
+        "EP.1"
+      ],
+      "link_to": [
+        "สะพานข้ามแม่น้ำแคว",
+        "PODCAST"
+      ],
+      "after": "2026-12-17T19:00:00+07:00",
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… ปี 2569 เขื่อนวชิราลงกรณลดน้ำในอ่างเพื่อซ่อมบำรุง สถานีรถไฟบ้านนิเถะของทางรถไฟสายนี้ที่สังขละบุรี ซึ่งจมน้ำอยู่กว่า 40 ปี จึงโผล่ขึ้นมาให้เห็นอีกครั้ง\n\n🎬 ดู EP.1 และฟัง PODCAST เรื่องนี้ได้บนเพจ Lore Beat ครับ"
+    }
+  ],
+  "angle": "ไทย · สงครามโลก"
+}
