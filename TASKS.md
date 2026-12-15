@@ -103,6 +103,10 @@ possibly showing remains or violence, skip ones without a direct file URL): `{"t
 <credit, no domains>", "on": <same words as the EP.2 job's first comment>, "photo": "<direct file URL>"}`. Facebook
 fetches the file (attachment_url). Ghost PODCAST-only stories: on the PODCAST clip job instead.
 
+Split between EP.2 and PODCAST (owner's choice 15 Dec 2026), for mini docs: with 2 or more photos, the LAST photo
+goes on the PODCAST clip job instead (`"on"` = the PODCAST job's first comment words, e.g. `[<word>, "PODCAST"]`), the
+rest stay on EP.2; with only 1 photo it stays on EP.2. So both clips carry a real photo with a short fact.
+
 ### A question for the owner (Telegram buttons)
 
 A job with `"post": false`, `"comments": []` and `"ask": {"at": "<time +07:00>", "text": "<plain Thai question with the
