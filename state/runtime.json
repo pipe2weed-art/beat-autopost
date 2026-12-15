@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908918,
+  "tg_offset": 237908920,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -2808,6 +2808,24 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-15T13:58:57+07:00"
+    },
+    "656": {
+      "job": "2026-12-15-sleeper-ency",
+      "kind": "remind",
+      "mode": "live",
+      "at": "2026-12-15T14:08:11+07:00"
+    },
+    "657": {
+      "job": "2026-12-16-lore-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-15T14:08:22+07:00"
+    },
+    "658": {
+      "job": "2026-12-17-lore-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-15T14:08:34+07:00"
     }
   },
   "keys": {
@@ -4091,6 +4109,27 @@
       "mode": "live",
       "at": "2026-12-15T13:38:30+07:00",
       "msg": 651
+    },
+    "3c18fe6508": {
+      "act": "skip",
+      "job": "2026-12-15-sleeper-ency",
+      "mode": "live",
+      "at": "2026-12-15T14:08:10+07:00",
+      "msg": 656
+    },
+    "d4e6aa160f": {
+      "act": "cancel",
+      "job": "2026-12-16-lore-teaser",
+      "mode": "live",
+      "at": "2026-12-15T14:08:20+07:00",
+      "msg": 657
+    },
+    "4fc6b762b2": {
+      "act": "cancel",
+      "job": "2026-12-17-lore-storyency",
+      "mode": "live",
+      "at": "2026-12-15T14:08:31+07:00",
+      "msg": 658
     }
   },
   "alerts": {},
