@@ -5,6 +5,13 @@
   "comments": {
     "51d1156818a5": {
       "state": "pending"
+    },
+    "e0abc141c842": {
+      "state": "pending",
+      "since": "2026-12-15T15:48:52+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + PODCAST"
+      ]
     }
   },
   "notified": [],
@@ -16,5 +23,5 @@
   "kind": "podcastclip",
   "angle": "ไทย · สงครามโลก",
   "thumb": {},
-  "updated": "2026-12-15T13:08:33+07:00"
+  "updated": "2026-12-15T15:49:49+07:00"
 }
