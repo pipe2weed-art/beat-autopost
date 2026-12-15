@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-15T13:05:51+07:00",
+  "comments": {
+    "20adf248288f": {
+      "state": "pending"
+    },
+    "1313ece0d581": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-15T13:05:51+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: หมู่บ้านที่ตายแล้วแห่งแวร์เดิง 1916",
+  "file": "queue/2026-12-15/2026-12-15-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "48ebc70ba30ffe22",
+  "request_msg": 634,
+  "request_open": true,
+  "request_at": "2026-12-15T13:05:51+07:00",
+  "request_hash": "5656dea0b4",
+  "updated": "2026-12-15T13:07:16+07:00"
+}

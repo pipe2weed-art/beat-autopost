@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-15T13:05:51+07:00",
+  "comments": {
+    "eb677ccda81c": {
+      "state": "pending"
+    },
+    "cc71851b0d71": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-15T13:05:51+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: ซาลาดิน",
+  "file": "queue/2026-12-15/2026-12-15-lore-person.json",
+  "kind": "person",
+  "last_hash": "caf478d03bad0163",
+  "request_msg": 638,
+  "request_open": true,
+  "request_at": "2026-12-15T13:05:51+07:00",
+  "request_hash": "b0508f1668",
+  "updated": "2026-12-15T13:07:19+07:00"
+}

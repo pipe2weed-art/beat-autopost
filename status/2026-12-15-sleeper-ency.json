@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-15-sleeper-ency",
+  "state": "wait_image",
+  "created": "2026-12-15T13:05:51+07:00",
+  "comments": {
+    "2f9bf359a215": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-15T13:05:51+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรม: เหตุการณ์เวสทอลล์ 1966 (ทดลองภาพเดียว)",
+  "file": "queue/2026-12-15/2026-12-15-sleeper-ency.json",
+  "kind": "ency",
+  "last_hash": "eb66720ce5ad54d7",
+  "request_msg": 636,
+  "request_open": true,
+  "request_at": "2026-12-15T13:05:51+07:00",
+  "request_hash": "0217b9e4ea",
+  "updated": "2026-12-15T13:07:18+07:00"
+}
