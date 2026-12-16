@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908930,
+  "tg_offset": 237908932,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -4243,13 +4243,6 @@
       "at": "2026-12-14T14:08:52+07:00",
       "msg": 601
     },
-    "347f042506": {
-      "act": "srt_done",
-      "job": "2026-12-16-sleeper-podcastclip",
-      "mode": "live",
-      "at": "2026-12-15T08:38:40+07:00",
-      "msg": 631
-    },
     "53b77e4141": {
       "act": "cancel",
       "job": "2026-12-15-sleeper-spacecard",
@@ -4439,10 +4432,6 @@
     "2026-12-17-lore-podcastclip"
   ],
   "srt_pins": {
-    "2026-12-16-sleeper-podcastclip": {
-      "msg": 631,
-      "head": "Sleeper Beat · อะพอลโล 11: ธงที่สะบัดบนดวงจันทร์… ที่ไม่มีลม"
-    },
     "2026-12-17-lore-podcastclip": {
       "msg": 700,
       "head": "Lore Beat · สะพานข้ามแม่น้ำแคว: แม่น้ำได้ชื่อใหม่… คนตายนับหมื่นไม่มีใครจดชื่อ"
