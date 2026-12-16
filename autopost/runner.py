@@ -245,6 +245,8 @@ class Runner:
             fresh = []
         for u in fresh:
             self.rt.data["tg_offset"] = max(int(self.rt.data["tg_offset"]), int(u["update_id"]) + 1)
+        kinds = [("button" if "callback_query" in u else "message" if "message" in u else "other") for u in fresh]
+        print(f"telegram: {len(fresh)} new updates {kinds}", flush=True)
         for u in pending + fresh:
             try:
                 if "callback_query" in u:
@@ -303,6 +305,9 @@ class Runner:
         if doc:
             self.say("รับได้แค่ไฟล์ภาพ (jpg / png / webp)", reply_to=mid)
             return
+        rid = (m.get("reply_to_message") or {}).get("message_id")
+        if rid and text and self.typed_button(u, m, rid, text):
+            return
         low = text.lower()
         if low.startswith("/status") or text in ("สถานะ", "งาน"):
             self.say(self.overview(), reply_to=mid)
@@ -312,6 +317,24 @@ class Runner:
             self.list_pending(mid)
         elif low.startswith("/start") or low.startswith("/help") or text == "วิธีใช้":
             self.say(HELP, reply_to=mid)
+
+    TYPED = {"now": ("โพสต์เลย", "โพสต์", "post"), "skip": ("ข้าม", "skip"), "cancel": ("ยกเลิก", "cancel"),
+             "srt_done": ("ได้ตาราง", "ได้ตารางภาพแล้ว", "ได้แล้ว", "done"), "undo": ("เอากลับ", "undo")}
+
+    def typed_button(self, u: dict, m: dict, rid, text: str) -> bool:
+        """Owner replies to a bot message with a word instead of pressing its button (buttons can fail to arrive)."""
+        t = text.replace(" ", "").lower()
+        acts = [a for a, words in self.TYPED.items() if any(t.startswith(w.replace(" ", "")) for w in words)]
+        if not acts:
+            return False
+        keys = [k for k, v in self.rt.data["keys"].items() if str(v.get("msg")) == str(rid) and v.get("act") in acts]
+        if not keys:
+            self.say("ข้อความนั้นไม่มีปุ่มนี้ที่ยังใช้ได้ (อาจทำไปแล้ว)", reply_to=m.get("message_id"))
+            return True
+        print(f"typed button: {acts} on msg {rid}", flush=True)
+        self.on_button({"callback_query": {"id": "", "data": "k:" + keys[0], "from": m.get("from"),
+                                           "message": {"message_id": rid, "chat": m.get("chat")}}})
+        return True
 
     def on_button(self, u: dict) -> None:
         q = u["callback_query"]
@@ -324,7 +347,10 @@ class Runner:
         payload = self.rt.data["keys"].get(key)
         msg_id = msg.get("message_id")
         if not payload or (payload.get("msg") and msg_id and str(payload["msg"]) != str(msg_id)):
+            print(f"button refused: key known={bool(payload)} key_msg={(payload or {}).get('msg')} pressed_msg={msg_id}", flush=True)
             self.tg.answer(q.get("id", ""), "ปุ่มนี้หมดอายุแล้ว")
+            if q.get("id") == "":  # typed fallback: tell the owner, since there is no toast
+                self.say("ข้อความนั้นไม่มีปุ่มที่ใช้ได้แล้ว", reply_to=msg_id)
             return
         if self.other_mode(payload.get("mode"), u, msg_id):
             self.tg.answer(q.get("id", ""), "รับแล้ว")
