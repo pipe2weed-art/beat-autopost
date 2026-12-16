@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908929,
+  "tg_offset": 237908930,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -3024,6 +3024,12 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-16T08:38:10+07:00"
+    },
+    "702": {
+      "job": "2026-12-16-lore-onthisday",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-16T09:08:05+07:00"
     }
   },
   "keys": {
@@ -4405,6 +4411,13 @@
       "mode": "live",
       "at": "2026-12-16T08:38:38+07:00",
       "msg": 700
+    },
+    "e51a66c6bc": {
+      "act": "cancel",
+      "job": "2026-12-16-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-16T09:08:03+07:00",
+      "msg": 702
     }
   },
   "alerts": {},
