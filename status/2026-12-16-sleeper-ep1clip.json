@@ -8,11 +8,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-16T08:37:14+07:00 clip reminder sent"
+    "2026-12-16T08:37:14+07:00 clip reminder sent",
+    "2026-12-16T18:37:14+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 อะพอลโล (ลงคลิปเอง)",
@@ -20,5 +22,5 @@
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · สมคบคิด",
   "thumb": {},
-  "updated": "2026-12-16T08:37:53+07:00"
+  "updated": "2026-12-16T18:37:29+07:00"
 }
