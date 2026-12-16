@@ -64,7 +64,7 @@ LIKE_COMMENTS_HOURS = 48         # like viewers' comments on our posts and clips
 LIKE_PER_RUN = 40                # at most this many likes per post or clip in one run
 # story cycles: (first teaser day, days per cycle). The nightly summary warns when a teaser day in the next
 # STORY_WARN_DAYS days has no "<date>-<page>-teaser" job yet, so the owner orders the next story in time.
-STORY_CYCLES = {"sleeper": ("2026-11-13", 2), "lore": ("2026-11-14", 4), "ghost": ("2026-11-16", 4)}
+STORY_CYCLES = {"sleeper": ("2026-11-13", 2), "lore": ("2026-12-20", 6), "ghost": ("2026-12-22", 6)}  # 6-day cycle from 17 Dec 2026: S, L, S, G, S, rest
 STORY_WARN_DAYS = 2
 MAX_FB_ATTEMPTS = 3
 

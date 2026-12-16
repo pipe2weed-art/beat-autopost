@@ -201,3 +201,17 @@ Keep sending the task's usual message (it is the record and the manual fallback)
   one bullet per queued post, then a blank line.
 - Replace the final "post X at HH:MM" schedule reminder line with: `📲 ระบบจะส่งข้อความขอภาพใน Telegram ทำภาพแล้วกดตอบกลับ (Reply) ข้อความนั้น ระบบจะตั้งเวลาโพสต์และคอมเมนต์ให้เอง`.
 - Everything else (summaries, the code blocks, backups, the doc line) stays as the task prompt says.
+
+## Story cycle from 17 Dec 2026 (owner's plan; wins over any older day formula, including the daily queue message)
+
+6-day mini doc cycle: Sleeper, Lore, Sleeper, Ghost, Sleeper, rest (about 25 stories a month).
+- Sleeper teaser days: unchanged (every other day; D from 13 Nov 2026 even).
+- Lore teaser days: 20 Dec 2026, then every 6 days (L = days since 20 Dec 2026; L mod 6 = 0).
+- Ghost teaser days: 22 Dec 2026, then every 6 days (G = days since 22 Dec 2026; G mod 6 = 0).
+- Clip day = teaser day + 1 (storyency 15:00, PODCAST 18:00, EP.1 19:00, EP.2 19:30).
+- Fullclip = a day with no EP or PODCAST clip of that page: Sleeper EP.2 + 3 days, Lore and Ghost EP.2 + 2 days.
+Daily posts (from 20 Dec for Lore, 22 Dec for Ghost; before that the old 4-day pattern still runs):
+- Lore: L mod 6 = 1 (clip day) → no daily posts; every other day → onthisday 15:00; and on L mod 6 = 2, 3, 4, 5 also the 18:00
+  series post (weapon/treasure on 2 and 4, person on 3 and 5) — the Lore daily task writes whichever it made.
+- Ghost: G mod 6 = 1 (clip day) → no daily posts; every other day → taboo at 15:00; on G mod 6 = 2, 3, 4, 5 also ghostfile 18:00.
+Already queued jobs are not moved (e.g. Ghost teaser 18 Dec stays).
