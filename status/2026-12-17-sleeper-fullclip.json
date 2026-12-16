@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-17-sleeper-fullclip",
+  "state": "comments",
+  "created": "2026-12-16T20:01:01+07:00",
+  "comments": {
+    "96d91cbd4b6c": {
+      "state": "pending",
+      "since": "2026-12-16T20:01:01+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ตุตันคามุน + ฉบับเต็ม"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คลิปฉบับเต็ม ตุตันคามุน (ลงคลิปเอง)",
+  "file": "queue/2026-12-17/2026-12-17-sleeper-fullclip.json",
+  "kind": "fullclip",
+  "angle": "ต่างประเทศ · อียิปต์ลึกลับ",
+  "thumb": {},
+  "updated": "2026-12-16T20:02:30+07:00"
+}

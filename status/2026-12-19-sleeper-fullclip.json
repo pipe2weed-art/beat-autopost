@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-19-sleeper-fullclip",
+  "state": "comments",
+  "created": "2026-12-16T20:01:01+07:00",
+  "comments": {
+    "67742db849fa": {
+      "state": "pending",
+      "since": "2026-12-16T20:01:01+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า อะพอลโล + ฉบับเต็ม"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คลิปฉบับเต็ม อะพอลโล (ลงคลิปเอง)",
+  "file": "queue/2026-12-19/2026-12-19-sleeper-fullclip.json",
+  "kind": "fullclip",
+  "angle": "ต่างประเทศ · สมคบคิด",
+  "thumb": {},
+  "updated": "2026-12-16T20:02:38+07:00"
+}
