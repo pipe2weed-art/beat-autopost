@@ -1,18 +1,19 @@
 {
   "id": "2026-12-16-sleeper-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-13T08:28:03+07:00",
   "comments": {
     "3bebd694b565": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-16T19:07:17+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า อะพอลโล + PODCAST",
-        "คลิปที่มีคำว่า อะพอลโล + EP.1"
-      ]
+      "id": "1643859161089737_1518832100104106",
+      "at": "2026-12-16T19:37:16+07:00",
+      "target": "1104027839728906_1643859161089737"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1643859161089737"
+  ],
   "errors": [],
   "log": [
     "2026-12-13T08:28:03+07:00 asked for the image",
@@ -20,7 +21,8 @@
     "2026-12-13T12:07:14+07:00 scheduled for 2026-12-16T15:00:00+07:00",
     "2026-12-13T12:07:14+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-16T15:07:11+07:00 live",
-    "2026-12-16T15:07:11+07:00 story posted 1209310641445703"
+    "2026-12-16T15:07:11+07:00 story posted 1209310641445703",
+    "2026-12-16T19:37:16+07:00 commented on 1104027839728906_1643859161089737"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง อะพอลโล 11: ธงที่สะบัดบนดวงจันทร์… ที่ไม่มีลม",
@@ -32,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-13T08:28:03+07:00",
   "request_hash": "e58e4bb172",
-  "updated": "2026-12-16T19:07:35+07:00",
+  "updated": "2026-12-16T19:37:35+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAICFmseJNn6k08h2HbZ4aoVX_MVVosgAAIcFGsbXIzwVGTinJMUsZQ1AQADAgADeQADPQQ",
     "msg": 534,

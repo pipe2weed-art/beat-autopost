@@ -4,7 +4,11 @@
   "created": "2026-12-13T08:28:03+07:00",
   "comments": {
     "3677e2cc5f57": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-16T19:37:16+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า อะพอลโล + EP.2/2"
+      ]
     }
   },
   "notified": [
@@ -14,13 +18,20 @@
   "errors": [],
   "log": [
     "2026-12-16T08:37:14+07:00 clip reminder sent",
-    "2026-12-16T18:37:14+07:00 clip nudge sent"
+    "2026-12-16T18:37:14+07:00 clip nudge sent",
+    "2026-12-16T19:37:16+07:00 clip is on the page",
+    "2026-12-16T19:37:16+07:00 cover set on 2211176033607171"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 อะพอลโล (ลงคลิปเอง)",
   "file": "queue/2026-12-16/2026-12-16-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · สมคบคิด",
-  "thumb": {},
-  "updated": "2026-12-16T18:37:29+07:00"
+  "thumb": {
+    "done": true,
+    "video": "2211176033607171",
+    "at": "2026-12-16T19:37:16+07:00"
+  },
+  "updated": "2026-12-16T19:37:45+07:00",
+  "clip_seen": true
 }

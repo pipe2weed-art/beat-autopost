@@ -1,33 +1,42 @@
 {
   "id": "2026-12-16-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-13T08:28:03+07:00",
   "comments": {
     "03aa718ec673": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-16T19:07:17+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า อะพอลโล + PODCAST",
-        "คลิปที่มีคำว่า อะพอลโล + EP.1"
-      ]
+      "id": "2045980806097522_1477069120620847",
+      "at": "2026-12-16T19:37:16+07:00",
+      "target": "2045980806097522"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:2045980806097522"
   ],
   "errors": [],
   "log": [
     "2026-12-16T08:37:14+07:00 clip reminder sent",
     "2026-12-16T17:37:14+07:00 clip nudge sent",
-    "2026-12-16T19:07:17+07:00 clip reminder sent (late)"
+    "2026-12-16T19:07:17+07:00 clip reminder sent (late)",
+    "2026-12-16T19:37:16+07:00 clip is on the page",
+    "2026-12-16T19:37:16+07:00 cover set on 2045980806097522",
+    "2026-12-16T19:37:16+07:00 commented on 2045980806097522"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST อะพอลโล (ลงคลิปเอง)",
   "file": "queue/2026-12-16/2026-12-16-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · สมคบคิด",
-  "thumb": {},
-  "updated": "2026-12-16T19:07:39+07:00"
+  "thumb": {
+    "done": true,
+    "video": "2045980806097522",
+    "at": "2026-12-16T19:37:16+07:00"
+  },
+  "updated": "2026-12-16T19:37:55+07:00",
+  "clip_seen": true,
+  "liked": []
 }
