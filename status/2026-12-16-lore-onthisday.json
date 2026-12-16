@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-16-lore-onthisday",
+  "state": "ready",
+  "created": "2026-12-16T08:28:42+07:00",
+  "comments": {
+    "c9cb75ecc7e3": {
+      "state": "pending"
+    },
+    "365d502e64ef": {
+      "state": "pending"
+    }
+  },
+  "notified": [
+    "media:ad3b9551f7"
+  ],
+  "errors": [],
+  "log": [
+    "2026-12-16T08:28:42+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: เรือยักษ์ยามาโตะเข้าประจำการ 1941",
+  "file": "queue/2026-12-16/2026-12-16-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "294ca49290e85045",
+  "updated": "2026-12-16T08:29:37+07:00"
+}

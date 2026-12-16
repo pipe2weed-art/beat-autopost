@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-16-ghost-ghostfile",
+  "state": "wait_image",
+  "created": "2026-12-16T08:28:42+07:00",
+  "comments": {
+    "face0b0387c0": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-16T08:28:42+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทำเนียบผี: ผีตายโหง",
+  "file": "queue/2026-12-16/2026-12-16-ghost-ghostfile.json",
+  "kind": "ghostfile",
+  "last_hash": "07aa6b2f7ea980ee",
+  "request_msg": 685,
+  "request_open": true,
+  "request_at": "2026-12-16T08:28:42+07:00",
+  "request_hash": "0860645d73",
+  "updated": "2026-12-16T08:29:38+07:00"
+}

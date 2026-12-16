@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-19-ghost-storyency",
+  "state": "wait_image",
+  "created": "2026-12-16T08:28:42+07:00",
+  "comments": {
+    "919147f5d374": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-16T08:28:42+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "สารานุกรมเรื่อง เพชรโฮป: แลกคืนได้… ถ้ามีคนในบ้านตาย",
+  "file": "queue/2026-12-19/2026-12-19-ghost-storyency.json",
+  "kind": "storyency",
+  "angle": "สะพาน · เงินกับผี",
+  "last_hash": "15a64799de10ffb4",
+  "request_msg": 689,
+  "request_open": true,
+  "request_at": "2026-12-16T08:28:42+07:00",
+  "request_hash": "c3848eb27f",
+  "updated": "2026-12-16T08:29:40+07:00"
+}

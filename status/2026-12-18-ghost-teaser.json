@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-18-ghost-teaser",
+  "state": "wait_image",
+  "created": "2026-12-16T08:28:42+07:00",
+  "comments": {
+    "2738943810cc": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-16T08:28:42+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทีเซอร์ เพชรโฮป: แลกคืนได้… ถ้ามีคนในบ้านตาย",
+  "file": "queue/2026-12-18/2026-12-18-ghost-teaser.json",
+  "kind": "teaser",
+  "angle": "สะพาน · เงินกับผี",
+  "last_hash": "0efc42c53d4660e1",
+  "request_msg": 687,
+  "request_open": true,
+  "request_at": "2026-12-16T08:28:42+07:00",
+  "request_hash": "66e405bf39",
+  "updated": "2026-12-16T08:29:39+07:00"
+}

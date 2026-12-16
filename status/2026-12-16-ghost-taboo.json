@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-16-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-16T08:28:42+07:00",
+  "comments": {
+    "cb346f499584": {
+      "state": "pending"
+    },
+    "b708b0cddc70": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-16T08:28:42+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามนอนหันเท้าไปทางประตู",
+  "file": "queue/2026-12-16/2026-12-16-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "addbd4190389e7fa",
+  "request_msg": 682,
+  "request_open": true,
+  "request_at": "2026-12-16T08:28:42+07:00",
+  "request_hash": "082f3460c3",
+  "updated": "2026-12-16T08:29:36+07:00"
+}

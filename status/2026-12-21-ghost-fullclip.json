@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-21-ghost-fullclip",
+  "state": "comments",
+  "created": "2026-12-16T08:28:42+07:00",
+  "comments": {
+    "67e61647de5f": {
+      "state": "pending",
+      "since": "2026-12-16T08:28:42+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า เพชรโฮป + ฉบับเต็ม",
+        "คลิปที่มีคำว่า เพชรโฮป + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คลิปฉบับเต็ม เพชรโฮป (ลงคลิปเอง)",
+  "file": "queue/2026-12-21/2026-12-21-ghost-fullclip.json",
+  "kind": "fullclip",
+  "angle": "สะพาน · เงินกับผี",
+  "thumb": {},
+  "updated": "2026-12-16T08:29:22+07:00"
+}
