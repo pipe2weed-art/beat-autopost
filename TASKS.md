@@ -89,7 +89,7 @@ usable photos, still post with the ones there are.
 ### Ghost stories are mini docs again (owner's choice 15 Dec 2026)
 
 From the Ghost story with the 18 Dec 2026 teaser on, Ghost stories are queued exactly like Sleeper and Lore mini docs:
-teaser, storyency, podcastclip, ep1clip, ep2clip and a fullclip 2 days later 20:30, with the same comment links (EP.1 /
+teaser, storyency, podcastclip, ep1clip, ep2clip and a fullclip on the page's next no-clip day 20:30 (Sleeper +3 days, Lore/Ghost +2), with the same comment links (EP.1 /
 EP.2 / PODCAST) and real-photo comments under EP.2. Older PODCAST-only Ghost stories keep their old rules.
 
 ### Every post's comment carries a link (owner's choice 13 Dec 2026)
@@ -153,7 +153,9 @@ Each comment from the message becomes one entry in `comments` (it is posted unde
   "Prompt ปกคลิป …" prompts (ignore those). The bot sends the finished cover with the clip reminder so the owner can
   pick it when uploading (Facebook does not show a bot-set cover on a landscape PODCAST video), then tries to set it.
 - Full version ("ฉบับเต็ม", Sleeper and Lore mini docs, from 8 Dec 2026): one more clip job
-  `<EP.2 date + 2 days>-<page>-fullclip`, `post: false`, `clip_at` 20:30 that day, `clip_label` "คลิปฉบับเต็ม",
+  `<fullclip date>-<page>-fullclip`, `post: false`, `clip_at` 20:30 that day, where the fullclip date is a day with NO EP or PODCAST
+  clip of that page (owner's choice 16 Dec 2026, so they don't split views): Sleeper = EP.2 date + 3 days (its teaser day), Lore and
+  Ghost = EP.2 date + 2 days; `clip_label` "คลิปฉบับเต็ม",
   `caption` = the entry's "แคปชันฉบับเต็ม" (or, for older entries: the title + " | ฉบับเต็ม รวม 2 ตอน" — never write "EP.1"/"EP.2" in it, or the EP.1 link search could find it, the EP.1 caption's
   hook line, the hashtags), `thumb_from` the teaser with `"thumb_label": "ฉบับเต็ม"`, and one comment
   `on` [<clip word>, "ฉบับเต็ม"] = the entry's "คอมเมนต์ใต้ฉบับเต็ม" (or a short invitation to the PODCAST ending 👇)
