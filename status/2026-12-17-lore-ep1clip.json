@@ -6,16 +6,18 @@
     "effa2877b7b0": {
       "state": "done",
       "since": "2026-12-17T19:37:15+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1164196829552921_1943102847044435",
       "at": "2026-12-17T21:07:19+07:00",
-      "target": "1164196829552921"
+      "target": "1164196829552921",
+      "upgraded_at": "2026-12-17T21:37:17+07:00"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1164196829552921"
   ],
   "errors": [],
   "log": [
@@ -25,7 +27,8 @@
     "2026-12-17T21:07:19+07:00 clip is on the page",
     "2026-12-17T21:07:19+07:00 cover set on 1164196829552921",
     "2026-12-17T21:07:19+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + EP.2/2",
-    "2026-12-17T21:07:19+07:00 commented on 1164196829552921"
+    "2026-12-17T21:07:19+07:00 commented on 1164196829552921",
+    "2026-12-17T21:37:17+07:00 fallback comment edited to add the clip link"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.1 สะพานข้ามแม่น้ำแคว (ลงคลิปเอง)",
@@ -37,7 +40,7 @@
     "video": "1164196829552921",
     "at": "2026-12-17T21:07:19+07:00"
   },
-  "updated": "2026-12-17T21:08:03+07:00",
+  "updated": "2026-12-17T21:37:35+07:00",
   "clip_seen": true,
   "liked": []
 }
