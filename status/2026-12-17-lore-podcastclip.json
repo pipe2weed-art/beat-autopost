@@ -14,14 +14,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-17T08:37:16+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST สะพานข้ามแม่น้ำแคว (ลงคลิปเอง)",
   "file": "queue/2026-12-17/2026-12-17-lore-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ไทย · สงครามโลก",
   "thumb": {},
-  "updated": "2026-12-15T15:49:49+07:00"
+  "updated": "2026-12-17T08:37:57+07:00"
 }
