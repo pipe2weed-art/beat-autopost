@@ -1,30 +1,40 @@
 {
   "id": "2026-12-17-sleeper-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-16T20:01:01+07:00",
   "comments": {
     "96d91cbd4b6c": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-16T20:01:01+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ตุตันคามุน + ฉบับเต็ม"
-      ]
+      "id": "30293854700301715_1503932578362103",
+      "at": "2026-12-17T20:37:16+07:00",
+      "target": "30293854700301715"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:30293854700301715"
   ],
   "errors": [],
   "log": [
     "2026-12-17T08:37:16+07:00 clip reminder sent",
-    "2026-12-17T20:07:21+07:00 clip nudge sent"
+    "2026-12-17T20:07:21+07:00 clip nudge sent",
+    "2026-12-17T20:37:16+07:00 clip is on the page",
+    "2026-12-17T20:37:16+07:00 cover set on 30293854700301715",
+    "2026-12-17T20:37:16+07:00 commented on 30293854700301715"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม ตุตันคามุน (ลงคลิปเอง)",
   "file": "queue/2026-12-17/2026-12-17-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "ต่างประเทศ · อียิปต์ลึกลับ",
-  "thumb": {},
-  "updated": "2026-12-17T20:08:00+07:00"
+  "thumb": {
+    "done": true,
+    "video": "30293854700301715",
+    "at": "2026-12-17T20:37:16+07:00"
+  },
+  "updated": "2026-12-17T20:38:11+07:00",
+  "clip_seen": true,
+  "liked": []
 }
