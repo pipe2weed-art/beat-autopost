@@ -12,11 +12,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-17T08:37:16+07:00 clip reminder sent"
+    "2026-12-17T08:37:16+07:00 clip reminder sent",
+    "2026-12-17T20:07:21+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม ตุตันคามุน (ลงคลิปเอง)",
@@ -24,5 +26,5 @@
   "kind": "fullclip",
   "angle": "ต่างประเทศ · อียิปต์ลึกลับ",
   "thumb": {},
-  "updated": "2026-12-17T08:38:12+07:00"
+  "updated": "2026-12-17T20:08:00+07:00"
 }
