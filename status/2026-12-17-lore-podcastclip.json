@@ -15,11 +15,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-17T08:37:16+07:00 clip reminder sent"
+    "2026-12-17T08:37:16+07:00 clip reminder sent",
+    "2026-12-17T17:37:26+07:00 clip nudge sent"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST สะพานข้ามแม่น้ำแคว (ลงคลิปเอง)",
@@ -27,5 +29,5 @@
   "kind": "podcastclip",
   "angle": "ไทย · สงครามโลก",
   "thumb": {},
-  "updated": "2026-12-17T08:37:57+07:00"
+  "updated": "2026-12-17T17:37:40+07:00"
 }
