@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-19-sleeper-teaser",
+  "page": "sleeper",
+  "publish_at": "2026-12-19T18:00:00+07:00",
+  "title": "ทีเซอร์ เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์",
+  "message": "🍄 เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์ 🐜\nใต้ใบไม้ในป่าเมืองตรัง นักวิจัยเจอมดตายคาใบ 2,243 ตัว… แต่เจอตัวเป็นๆ แค่ 2 ตัว เกิดอะไรขึ้นที่นี่?\n\n🌿 ป่าเขาช่อง จังหวัดตรัง ทีมวิจัยพลิกใบไม้ดูทีละใบ ใต้ใบมีมดห้อยอยู่ ขากรรไกรล็อกแน่นกับเส้นใบ ตายไปแล้ว แต่ไม่ยอมหลุด\n\n🌳 ที่แปลกคือ มดพวกนี้ทำรังอยู่บนยอดไม้ สูงราว 20 เมตร… แล้วมันลงมาตายใกล้พื้นทำไม?\n\n🍄 คำตอบงอกออกมาจากหลังหัวของมันเอง เป็นก้านรายาวกว่าตัวมดเป็นเท่าตัว ราตัวนี้โตอยู่ข้างใน ไม่นานมดก็เริ่มชัก ร่วงลงมา แล้วเดินออกไปตัวเดียว\n\n📏 จุดที่มันหยุด ส่วนใหญ่สูงจากพื้นราว 25 เซนติเมตร ตรงที่ความชื้นพอเหมาะกับรา… ไม่ใช่ที่ที่มดอยากอยู่\n\n🔬 วันนี้ยังไม่มีหลักฐานว่าราตัวนี้เคยติดคน แต่พอนักวิจัยผ่ามดออกดูว่ามันคุมมดยังไง สิ่งที่เจอ… ไม่ตรงกับที่คนส่วนใหญ่คิด\n\n💬 ถ้าคุณเดินป่าแล้วพลิกใบไม้ไปเจอมดแบบนี้เรียงกันเป็นแถว คุณจะคิดว่าเกิดอะไรขึ้นครับ?\n\n🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ\n\n#SleeperBeat #เรื่องลึกลับ #เชื้อราซอมบี้ #มดซอมบี้ #ป่าเขาช่อง #ตรัง #ปริศนาธรรมชาติ\n\n📚 แหล่งอ้างอิง\n1. PLoS ONE — Graveyards on the Move: The Spatio-Temporal Distribution of Dead Ophiocordyceps-Infected Ants\n2. BMC Ecology — Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection\n3. Scientific American — Fungus Makes Zombie Ants Do All the Work\n4. Penn State — Zombie ant brains left intact by fungal parasite\n5. National Geographic — Could a parasitic fungus evolve to control humans?",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "Cinematic movie poster, vertical 4:5 composition. A tropical rainforest research camp in Trang Province, southern Thailand, 2007, deep blue dusk with thin mist. In the extreme foreground, large and razor sharp, the underside of one green leaf with one carpenter ant about eight millimeters long with a glossy reddish-brown body, a darker brown head, six long thin legs and two bent antennae (exactly six legs, no wings, no extra limbs, not a spider), hanging by its jaws clamped onto the leaf vein, with one single thin dark brown stalk growing out of the back of the ant's head, about twice the length of its body, with one small rounded reddish-brown bump partway up (no mushroom cap, no tentacles, no glow, no leaves, no second stalk). Behind the leaf, in the middle of the frame, a Thai woman field biologist in her mid-thirties with a slim build, black hair in one low braid, thick black-rimmed glasses and a small mole under her left eye, wearing an olive-green long-sleeved field shirt, khaki trousers, a tan bucket hat and a bright orange headlamp strap over the hat, stares at the ant with wide frightened eyes, her face lit by the warm orange beam of her headlamp. On the pale canvas tent wall behind her falls her own large dark shadow, and in the shadow only, one thin curved stalk rises from the back of the head, exactly like the ant's (the stalk appears only in the shadow, her real head is normal and unharmed). Epic scale, quiet dread, deep mystery. 8K photorealistic, gritty realism, low-key lighting, anamorphic lens flare, thin haze, rim light, deep navy and ember-orange palette. No gore, no wounds, no monsters, no masks, no film or game characters, no identifiable real people. Bold Thai title at the top: \"เชื้อราซอมบี้\". Smaller Thai tagline at the bottom: \"ถ้าวันหนึ่งมันเลือกมนุษย์\". Clean, sharp Thai typography spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกโปสเตอร์ มีชื่อเรื่องภาษาไทยบนภาพ เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🍄 คลิปเต็ม “เชื้อราซอมบี้” มาแล้วครับ ผ่ามดออกดูแล้วเจออะไร และมันจะข้ามมาหาเราได้ไหม ดูได้ที่นี่ 👇",
+      "link_to": [
+        "ราซอมบี้",
+        "EP.1"
+      ],
+      "after": "2026-12-20T19:00:00+07:00",
+      "fallback_text": "🍄 คลิปเต็ม “เชื้อราซอมบี้” มาแล้วครับ ผ่ามดออกดูแล้วเจออะไร และมันจะข้ามมาหาเราได้ไหม ดูได้ ได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์"
+}
