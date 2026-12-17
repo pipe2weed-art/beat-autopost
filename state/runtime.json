@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908942,
+  "tg_offset": 237908947,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -3288,6 +3288,36 @@
       "kind": "remind",
       "mode": "live",
       "at": "2026-12-17T14:07:53+07:00"
+    },
+    "764": {
+      "job": "2026-12-17-ghost-taboo",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-17T14:37:54+07:00"
+    },
+    "765": {
+      "job": "2026-12-17-sleeper-ency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-17T14:38:05+07:00"
+    },
+    "766": {
+      "job": "2026-12-17-ghost-ghostfile",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-17T14:38:14+07:00"
+    },
+    "767": {
+      "job": "2026-12-19-sleeper-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-17T14:38:24+07:00"
+    },
+    "768": {
+      "job": "2026-12-20-sleeper-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-17T14:38:34+07:00"
     }
   },
   "keys": {
@@ -4760,6 +4790,41 @@
       "mode": "live",
       "at": "2026-12-17T14:07:52+07:00",
       "msg": 758
+    },
+    "b6217c17ad": {
+      "act": "cancel",
+      "job": "2026-12-17-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-17T14:37:52+07:00",
+      "msg": 764
+    },
+    "28b991b46c": {
+      "act": "cancel",
+      "job": "2026-12-17-sleeper-ency",
+      "mode": "live",
+      "at": "2026-12-17T14:38:02+07:00",
+      "msg": 765
+    },
+    "6ae891d004": {
+      "act": "cancel",
+      "job": "2026-12-17-ghost-ghostfile",
+      "mode": "live",
+      "at": "2026-12-17T14:38:12+07:00",
+      "msg": 766
+    },
+    "6dd0431e65": {
+      "act": "cancel",
+      "job": "2026-12-19-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-17T14:38:22+07:00",
+      "msg": 767
+    },
+    "b50e006e34": {
+      "act": "cancel",
+      "job": "2026-12-20-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-17T14:38:31+07:00",
+      "msg": 768
     }
   },
   "alerts": {},

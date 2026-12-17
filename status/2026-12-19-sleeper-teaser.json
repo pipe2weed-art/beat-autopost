@@ -1,6 +1,6 @@
 {
   "id": "2026-12-19-sleeper-teaser",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-17T08:28:26+07:00",
   "comments": {
     "cb86ae212f72": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-17T08:28:26+07:00 asked for the image"
+    "2026-12-17T08:28:26+07:00 asked for the image",
+    "2026-12-17T14:37:16+07:00 image from telegram msg 762",
+    "2026-12-17T14:37:16+07:00 scheduled for 2026-12-19T18:00:00+07:00",
+    "2026-12-17T14:37:16+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์",
@@ -19,8 +22,24 @@
   "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
   "last_hash": "4760c45617c15bbe",
   "request_msg": 741,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-17T08:28:26+07:00",
   "request_hash": "94b49502d4",
-  "updated": "2026-12-17T08:29:36+07:00"
+  "updated": "2026-12-17T14:38:25+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIC-msjj0j6O04WXRcpx-oD5efQJBfSAAKWE2sb0qgYVQLmh5WvH6ndAQADAgADeQADPQQ",
+    "msg": 762,
+    "at": "2026-12-17T14:37:16+07:00"
+  },
+  "object_id": "1104027839728906_1648538987288421",
+  "post_id": "1104027839728906_1648538987288421",
+  "hash": "4760c45617c15bbe",
+  "publish_ts": 1797678000,
+  "posted_at": "2026-12-17T14:37:16+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "sleeper",
+  "msg_norm": "🍄 เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์ 🐜 ใต้ใบไม้ในป่าเมืองตรัง นักวิจัยเจอมดตายคาใบ 2,243 ตัว… แต่เจอตัวเป็นๆ แค่ 2 ตัว เกิดอะไรขึ้นที่นี่? 🌿 ป่าเขาช่อง จังหวัดตรัง ทีมวิจัยพลิกใบไม้ดูทีละใบ ใต้ใบมีมดห้อยอยู่ ขากรรไกรล็อกแน่นกับเส้นใบ ตายไปแล้ว แต่ไม่ยอมหลุด 🌳 ที่แปลกคือ มดพวกนี้ทำรังอยู่บนยอดไม้ สูงราว 20 เมตร… แล้วมันลงมาตายใกล้พื้นทำไม? 🍄 คำตอบงอกออกมาจากหลังหัวของมันเอง เป็นก้านรายาวกว่าตัวมดเป็นเท่าตัว ราตัวนี้โตอยู่ข้างใน ไม่นานมดก็เริ่มชัก ร่วงลงมา แล้วเดินออกไปตัวเดียว 📏 จุดที่มันหยุด ส่วนใหญ่สูงจากพื้นราว 25 เซนติเมตร ตรงที่ความชื้นพอเหมาะกับรา… ไม่ใช่ที่ที่มดอยากอยู่ 🔬 วันนี้ยังไม่มีหลักฐานว่าราตัวนี้เคยติดคน แต่พอนักวิจัยผ่ามดออกดูว่ามันคุมมดยังไง สิ่งที่เจอ… ไม่ตรงกับที่คนส่วนใหญ่คิด 💬 ถ้าคุณเดินป่าแล้วพลิกใบไม้ไปเจอมดแบบนี้เรียงกันเป็นแถว คุณจะคิดว่าเกิดอะไรขึ้นครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #เชื้อราซอมบี้ #มดซอมบี้ #ป่าเขาช่อง #ตรัง #ปริศนาธรรมชาติ 📚 แหล่งอ้างอิง 1. PLoS ONE — Graveyards on the Move: The Spatio-Temporal Distribution of Dead Ophiocordyceps-Infected Ants 2. BMC Ecology — Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection 3. Scientific American — Fungus Makes Zombie Ants Do All the Work 4. Penn State — Zombie ant brains left intact by fungal parasite 5. National Geographic — Could a parasitic fungus evolve to control humans?",
+  "preview_msg": 767
 }
