@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-19-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-17T08:28:26+07:00",
+  "comments": {
+    "cb86ae212f72": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-17T08:28:26+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์",
+  "file": "queue/2026-12-19/2026-12-19-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
+  "last_hash": "4760c45617c15bbe",
+  "request_msg": 741,
+  "request_open": true,
+  "request_at": "2026-12-17T08:28:26+07:00",
+  "request_hash": "94b49502d4",
+  "updated": "2026-12-17T08:29:36+07:00"
+}

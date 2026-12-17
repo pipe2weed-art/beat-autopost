@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-23-sleeper-fullclip",
+  "state": "comments",
+  "created": "2026-12-17T08:28:26+07:00",
+  "comments": {
+    "e3d23798af53": {
+      "state": "pending",
+      "since": "2026-12-17T08:28:26+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ราซอมบี้ + ฉบับเต็ม",
+        "คลิปที่มีคำว่า ราซอมบี้ + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คลิปฉบับเต็ม เชื้อราซอมบี้ (ลงคลิปเอง)",
+  "file": "queue/2026-12-23/2026-12-23-sleeper-fullclip.json",
+  "kind": "fullclip",
+  "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
+  "thumb": {},
+  "updated": "2026-12-17T08:29:16+07:00"
+}

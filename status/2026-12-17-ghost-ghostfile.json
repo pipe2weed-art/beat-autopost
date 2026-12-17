@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-ghost-ghostfile",
+  "state": "wait_image",
+  "created": "2026-12-17T08:28:26+07:00",
+  "comments": {
+    "a9103fca9816": {
+      "state": "pending"
+    },
+    "b6aad59f7e0e": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-17T08:28:26+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทำเนียบผี: ผีตายทั้งกลม",
+  "file": "queue/2026-12-17/2026-12-17-ghost-ghostfile.json",
+  "kind": "ghostfile",
+  "last_hash": "a06f9213efc771b1",
+  "request_msg": 739,
+  "request_open": true,
+  "request_at": "2026-12-17T08:28:26+07:00",
+  "request_hash": "8c5c01cb07",
+  "updated": "2026-12-17T08:29:35+07:00"
+}

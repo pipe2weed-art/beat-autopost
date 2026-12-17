@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-17T08:28:26+07:00",
+  "comments": {
+    "626e44e7474f": {
+      "state": "pending"
+    },
+    "f67eedfe1580": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-17T08:28:26+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามนอนใต้ขื่อ",
+  "file": "queue/2026-12-17/2026-12-17-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "6195f7f0c73911de",
+  "request_msg": 735,
+  "request_open": true,
+  "request_at": "2026-12-17T08:28:26+07:00",
+  "request_hash": "5bed62f56c",
+  "updated": "2026-12-17T08:29:33+07:00"
+}
