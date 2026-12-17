@@ -4,7 +4,12 @@
   "created": "2026-12-15T13:07:40+07:00",
   "comments": {
     "6d30cea912ac": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-17T19:07:15+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + PODCAST",
+        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +32,7 @@
   "request_open": false,
   "request_at": "2026-12-15T13:07:40+07:00",
   "request_hash": "1182879cfd",
-  "updated": "2026-12-17T15:08:07+07:00",
+  "updated": "2026-12-17T19:07:34+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAICjmsg5uTpC_YwvkZDMxO-VW4dnBbpAAJHFGsbS8QJVTqUoOixakRRAQADAgADeQADPQQ",
     "msg": 654,

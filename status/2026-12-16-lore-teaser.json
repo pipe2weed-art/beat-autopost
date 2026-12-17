@@ -4,7 +4,11 @@
   "created": "2026-12-15T13:07:40+07:00",
   "comments": {
     "0a1b03775b74": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-17T19:07:15+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-15T13:07:40+07:00",
   "request_hash": "122058c980",
-  "updated": "2026-12-16T18:04:12+07:00",
+  "updated": "2026-12-17T19:07:33+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAICjWsg5hnHkmqUEYXzLX6PvJxBh_NdAAJGFGsbS8QJVQkclitIXjx3AQADAgADeQADPQQ",
     "msg": 653,

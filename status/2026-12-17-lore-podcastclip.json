@@ -4,7 +4,12 @@
   "created": "2026-12-15T13:07:40+07:00",
   "comments": {
     "51d1156818a5": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-17T19:07:15+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + PODCAST",
+        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + EP.1"
+      ]
     },
     "e0abc141c842": {
       "state": "pending",
@@ -16,12 +21,14 @@
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2026-12-17T08:37:16+07:00 clip reminder sent",
-    "2026-12-17T17:37:26+07:00 clip nudge sent"
+    "2026-12-17T17:37:26+07:00 clip nudge sent",
+    "2026-12-17T19:07:15+07:00 clip reminder sent (late)"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST สะพานข้ามแม่น้ำแคว (ลงคลิปเอง)",
@@ -29,5 +36,5 @@
   "kind": "podcastclip",
   "angle": "ไทย · สงครามโลก",
   "thumb": {},
-  "updated": "2026-12-17T17:37:40+07:00"
+  "updated": "2026-12-17T19:07:42+07:00"
 }
