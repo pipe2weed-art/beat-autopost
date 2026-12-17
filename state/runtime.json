@@ -3396,6 +3396,66 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-17T20:38:11+07:00"
+    },
+    "782": {
+      "job": "2026-12-16-lore-teaser",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:07:37+07:00"
+    },
+    "783": {
+      "job": "2026-12-16-lore-teaser",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:07:37+07:00"
+    },
+    "784": {
+      "job": "2026-12-17-lore-storyency",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:07:43+07:00"
+    },
+    "785": {
+      "job": "2026-12-17-lore-storyency",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:07:43+07:00"
+    },
+    "786": {
+      "job": "2026-12-17-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:08:01+07:00"
+    },
+    "787": {
+      "job": "2026-12-17-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:08:03+07:00"
+    },
+    "788": {
+      "job": "2026-12-17-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:08:09+07:00"
+    },
+    "789": {
+      "job": "2026-12-17-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:08:14+07:00"
+    },
+    "790": {
+      "job": "2026-12-17-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:08:15+07:00"
+    },
+    "791": {
+      "job": "2026-12-17-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-17T21:08:21+07:00"
     }
   },
   "keys": {

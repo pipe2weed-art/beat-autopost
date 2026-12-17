@@ -1,15 +1,15 @@
 {
   "id": "2026-12-17-lore-ep1clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-15T13:07:40+07:00",
   "comments": {
     "effa2877b7b0": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-17T19:37:15+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + EP.1/2",
-        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + EP.2/2"
-      ]
+      "fallback": true,
+      "id": "1164196829552921_1943102847044435",
+      "at": "2026-12-17T21:07:19+07:00",
+      "target": "1164196829552921"
     }
   },
   "notified": [
@@ -21,13 +21,23 @@
   "log": [
     "2026-12-17T08:37:16+07:00 clip reminder sent",
     "2026-12-17T18:37:14+07:00 clip nudge sent",
-    "2026-12-17T20:07:21+07:00 clip reminder sent (late)"
+    "2026-12-17T20:07:21+07:00 clip reminder sent (late)",
+    "2026-12-17T21:07:19+07:00 clip is on the page",
+    "2026-12-17T21:07:19+07:00 cover set on 1164196829552921",
+    "2026-12-17T21:07:19+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + EP.2/2",
+    "2026-12-17T21:07:19+07:00 commented on 1164196829552921"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.1 สะพานข้ามแม่น้ำแคว (ลงคลิปเอง)",
   "file": "queue/2026-12-17/2026-12-17-lore-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ไทย · สงครามโลก",
-  "thumb": {},
-  "updated": "2026-12-17T20:07:44+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1164196829552921",
+    "at": "2026-12-17T21:07:19+07:00"
+  },
+  "updated": "2026-12-17T21:08:03+07:00",
+  "clip_seen": true,
+  "liked": []
 }

@@ -1,40 +1,50 @@
 {
   "id": "2026-12-17-lore-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-15T13:07:40+07:00",
   "comments": {
     "51d1156818a5": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-17T19:07:15+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + PODCAST",
-        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + EP.1"
-      ]
+      "id": "1755826699498815_2219373725602152",
+      "at": "2026-12-17T21:07:19+07:00",
+      "target": "1755826699498815"
     },
     "e0abc141c842": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-15T15:48:52+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า สะพานข้ามแม่น้ำแคว + PODCAST"
-      ]
+      "id": "1755826699498815_4806938412870131",
+      "at": "2026-12-17T21:07:19+07:00",
+      "target": "1755826699498815"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1755826699498815"
   ],
   "errors": [],
   "log": [
     "2026-12-17T08:37:16+07:00 clip reminder sent",
     "2026-12-17T17:37:26+07:00 clip nudge sent",
-    "2026-12-17T19:07:15+07:00 clip reminder sent (late)"
+    "2026-12-17T19:07:15+07:00 clip reminder sent (late)",
+    "2026-12-17T21:07:19+07:00 clip is on the page",
+    "2026-12-17T21:07:19+07:00 cover set on 1755826699498815",
+    "2026-12-17T21:07:19+07:00 commented on 1755826699498815",
+    "2026-12-17T21:07:19+07:00 commented on 1755826699498815"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST สะพานข้ามแม่น้ำแคว (ลงคลิปเอง)",
   "file": "queue/2026-12-17/2026-12-17-lore-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ไทย · สงครามโลก",
-  "thumb": {},
-  "updated": "2026-12-17T19:07:42+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1755826699498815",
+    "at": "2026-12-17T21:07:19+07:00"
+  },
+  "updated": "2026-12-17T21:08:21+07:00",
+  "clip_seen": true,
+  "liked": []
 }
