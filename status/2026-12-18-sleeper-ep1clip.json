@@ -6,16 +6,18 @@
     "99ef7afbb284": {
       "state": "done",
       "since": "2026-12-18T19:37:21+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1174626775439328_1118650731261901",
       "at": "2026-12-18T21:07:30+07:00",
-      "target": "1174626775439328"
+      "target": "1174626775439328",
+      "upgraded_at": "2026-12-18T21:37:25+07:00"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1174626775439328"
   ],
   "errors": [],
   "log": [
@@ -26,7 +28,8 @@
     "2026-12-18T21:04:43+07:00 cover problem: โหลดภาพจาก Telegram ไม่ได้ (ConnectionError)",
     "2026-12-18T21:07:30+07:00 cover set on 1174626775439328",
     "2026-12-18T21:07:30+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า เอเลี่ยนโบราณ + EP.2/2",
-    "2026-12-18T21:07:30+07:00 commented on 1174626775439328"
+    "2026-12-18T21:07:30+07:00 commented on 1174626775439328",
+    "2026-12-18T21:37:25+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 เอเลี่ยนโบราณ (ลงคลิปเอง)",
@@ -39,7 +42,7 @@
     "video": "1174626775439328",
     "at": "2026-12-18T21:07:30+07:00"
   },
-  "updated": "2026-12-18T21:08:06+07:00",
+  "updated": "2026-12-18T21:37:48+07:00",
   "clip_seen": true,
   "liked": []
 }
