@@ -105,7 +105,7 @@ class Collector:
 
 
 KIND_TH = {"teaser": "ทีเซอร์", "storyency": "สารานุกรมเรื่อง", "podcastclip": "คลิป PODCAST", "ep1clip": "คลิป EP.1",
-           "ep2clip": "คลิป EP.2", "fullclip": "คลิปฉบับเต็ม", "news": "ข่าว", "spacecard": "การ์ดอวกาศ", "spacecard2": "การ์ดอวกาศ 15:00", "ency": "สารานุกรม",
+           "ep2clip": "คลิป EP.2", "fullclip": "คลิปฉบับเต็ม", "news": "ข่าว", "spacecard": "การ์ดอวกาศ", "spacecard2": "การ์ดอวกาศ 15:00", "histcard": "การ์ดประวัติศาสตร์", "ency": "สารานุกรม",
            "onthisday": "วันนี้ในอดีต", "weapon": "แฟ้มอาวุธ", "person": "บุคคลสำคัญ", "taboo": "ข้อห้ามยามค่ำ",
            "ghostfile": "ทำเนียบผี", "treasure": "สมบัติในประวัติศาสตร์", "artifact": "วัตถุปริศนา", "podcastpost": "โพสต์ PODCAST"}
 

@@ -213,6 +213,34 @@ def _lore_html(img: str, c: dict) -> str:
 <div class="top"></div><div class="bot"></div>{corner}{label}<div class="text">{body}</div>{foot}"""
 
 
+def _lore_news_html(img: str, c: dict) -> str:
+    """Lore Beat history news card (test from 20 Dec 2026): Sleeper news layout (small label + big Thai headline,
+    real photo below) in Lore's brown/sepia tone."""
+    lines = "".join(f'<div class="fit line">{t}</div>' for t in c["lines"])
+    label = f'<div class="label">{c["label"]}</div>' if c["label"] else ""
+    foot = f'<div class="foot fit">{c["footer"]}</div>' if c["footer"] else ""
+    corner = f'<div class="corner">{c["corner"]}</div>' if c["corner"] else ""
+    return f"""<style>
+body{{background:#1A130D}}
+.glow{{position:absolute;inset:0;background:
+ radial-gradient(900px 600px at 0% 0%,rgba(190,120,50,.22),transparent 60%),
+ radial-gradient(800px 600px at 100% 100%,rgba(120,120,130,.14),transparent 60%)}}
+.grain{{position:absolute;inset:0;background-image:url("{GRAIN}");opacity:.08;mix-blend-mode:overlay}}
+.head{{position:absolute;left:0;right:0;top:0;height:560px;display:flex;flex-direction:column;justify-content:center;
+ padding:40px 64px 30px}}
+.label{{align-self:flex-start;background:#A3241B;color:#fff;font-weight:600;font-size:34px;line-height:1.35;
+ padding:6px 22px 8px;border-radius:10px;margin-bottom:22px}}
+.line{{color:#fff;font-weight:700;font-size:76px;line-height:1.3;text-shadow:0 3px 14px rgba(0,0,0,.45)}}
+.hl{{color:#F0B85A}}
+.photo{{position:absolute;left:0;right:0;bottom:0;height:790px;overflow:hidden}}
+.photo img{{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.35) saturate(.75) contrast(1.05)}}
+.photo .corner{{top:24px}}
+.foot{{position:absolute;left:0;right:0;bottom:0;padding:40px 36px 18px;text-align:right;color:#E8DCC6;font-size:24px;
+ background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,0))}}
+</style><div class="glow"></div><div class="grain"></div><div class="head">{label}{lines}</div>
+<div class="photo"><img src="{img}">{corner}{foot}</div>"""
+
+
 def _thumb_html(img: str, c: dict) -> str:
     """9:16 clip cover: the story poster on a blurred copy of itself, a big label (EP.1 / EP.2 / PODCAST) on top."""
     label = f'<div class="tl fit">{c["label"]}</div>' if c["label"] else ""
@@ -229,7 +257,7 @@ html,body{{width:1080px!important;height:1920px!important}}
 </style><img class="blur" src="{img}"><img class="poster" src="{img}">{label}{title}"""
 
 
-BUILDERS = {"news": _news_html, "space": _space_html, "lore_cover": _lore_html, "thumb": _thumb_html}
+BUILDERS = {"news": _news_html, "space": _space_html, "lore_cover": _lore_html, "lore_news": _lore_news_html, "thumb": _thumb_html}
 SIZES = {"thumb": (1080, 1920)}
 
 # shrink any one-line text that is wider than its box (Thai lines are written by hand, never wrapped)

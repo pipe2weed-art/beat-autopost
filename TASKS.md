@@ -36,7 +36,7 @@ Never rename an id or move a job after it was pushed; to change a queued post, e
     "tool": "chatgpt | gemini",
     "tool_note": "<short Thai note for the owner, optional>",
     "fit": "original | crop | pad",
-    "card": {"template": "none | news | space | lore_cover", "label": "", "lines": [], "highlight": [], "corner": "", "footer": ""}
+    "card": {"template": "none | news | space | lore_cover | lore_news", "label": "", "lines": [], "highlight": [], "corner": "", "footer": ""}
   },
   "comments": [
     {"text": "<comment>", "link": "<fixed URL>", "link_to": ["<caption word>", "EP.1"], "fallback_text": "<comment without a link>"}
@@ -201,6 +201,17 @@ Keep sending the task's usual message (it is the record and the manual fallback)
   one bullet per queued post, then a blank line.
 - Replace the final "post X at HH:MM" schedule reminder line with: `📲 ระบบจะส่งข้อความขอภาพใน Telegram ทำภาพแล้วกดตอบกลับ (Reply) ข้อความนั้น ระบบจะตั้งเวลาโพสต์และคอมเมนต์ให้เอง`.
 - Everything else (summaries, the code blocks, backups, the doc line) stays as the task prompt says.
+
+## Lore 12:00 card test (owner's choice 18 Dec 2026, 20 Dec 2026 - 2 Jan 2027)
+
+Every day (also the Lore clip day) a 12:00 Lore card with the Sleeper news-card layout in Lore colours: card template
+`lore_news` (`label` = line 1 of the doc's "พาดหัวบนภาพ", e.g. `ข่าวประวัติศาสตร์`, `lines` = lines 2-3, `highlight` = the
+key words, `corner` `ภาพประกอบ` when the photo does not show the event, `footer` `ภาพ: <credit>`), `photo_url` = the
+✅ real photo, `fit` `crop`. Kind `news` when the doc section is "### ข่าว:" (fresh, fact-checked news), kind `histcard`
+when it is "### การ์ดประวัติศาสตร์:" (real photo + one shocking verified fact). Both also go up as Page stories. Comments
+as the doc gives them (a 👇 link to the matching story, `link_to` + `fallback_text`; otherwise the latest PODCAST). Never
+a photo with a watermark or another company's credit on it. On 3 Jan 2027 the main chat compares their views with the
+Lore 12:00 posts before 20 Dec and asks the owner in Telegram.
 
 ## Sleeper plan of 18 Dec 2026 (owner's choice)
 
