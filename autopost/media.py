@@ -241,6 +241,35 @@ body{{background:#1A130D}}
 <div class="photo"><img src="{img}">{corner}{foot}</div>"""
 
 
+def _ghost_news_html(img: str, c: dict) -> str:
+    """Ghost Beat real-photo card (test from 20 Dec 2026): Sleeper news layout (small label + big Thai headline,
+    real photo below) in Ghost's cold blue-green tone."""
+    lines = "".join(f'<div class="fit line">{t}</div>' for t in c["lines"])
+    label = f'<div class="label">{c["label"]}</div>' if c["label"] else ""
+    foot = f'<div class="foot fit">{c["footer"]}</div>' if c["footer"] else ""
+    corner = f'<div class="corner">{c["corner"]}</div>' if c["corner"] else ""
+    return f"""<style>
+body{{background:#06110F}}
+.glow{{position:absolute;inset:0;background:
+ radial-gradient(900px 600px at 0% 0%,rgba(60,190,160,.20),transparent 60%),
+ radial-gradient(800px 600px at 100% 100%,rgba(40,90,120,.22),transparent 60%)}}
+.grain{{position:absolute;inset:0;background-image:url("{GRAIN}");opacity:.07;mix-blend-mode:overlay}}
+.head{{position:absolute;left:0;right:0;top:0;height:560px;display:flex;flex-direction:column;justify-content:center;
+ padding:40px 64px 30px}}
+.label{{align-self:flex-start;background:#1F6F62;color:#E9FFF8;font-weight:600;font-size:34px;line-height:1.35;
+ padding:6px 22px 8px;border-radius:10px;margin-bottom:22px}}
+.line{{color:#fff;font-weight:700;font-size:76px;line-height:1.3;text-shadow:0 3px 14px rgba(0,0,0,.5)}}
+.hl{{color:#9BF2D6}}
+.photo{{position:absolute;left:0;right:0;bottom:0;height:790px;overflow:hidden}}
+.photo img{{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.55) contrast(1.08) brightness(.88) hue-rotate(-8deg)}}
+.tint{{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,60,55,.35),rgba(0,0,0,.15))}}
+.photo .corner{{top:24px}}
+.foot{{position:absolute;left:0;right:0;bottom:0;padding:40px 36px 18px;text-align:right;color:#D3EAE4;font-size:24px;
+ background:linear-gradient(to top,rgba(0,0,0,.78),rgba(0,0,0,0))}}
+</style><div class="glow"></div><div class="grain"></div><div class="head">{label}{lines}</div>
+<div class="photo"><img src="{img}"><div class="tint"></div>{corner}{foot}</div>"""
+
+
 def _thumb_html(img: str, c: dict) -> str:
     """9:16 clip cover: the story poster on a blurred copy of itself, a big label (EP.1 / EP.2 / PODCAST) on top."""
     label = f'<div class="tl fit">{c["label"]}</div>' if c["label"] else ""
@@ -257,7 +286,7 @@ html,body{{width:1080px!important;height:1920px!important}}
 </style><img class="blur" src="{img}"><img class="poster" src="{img}">{label}{title}"""
 
 
-BUILDERS = {"news": _news_html, "space": _space_html, "lore_cover": _lore_html, "lore_news": _lore_news_html, "thumb": _thumb_html}
+BUILDERS = {"news": _news_html, "space": _space_html, "lore_cover": _lore_html, "lore_news": _lore_news_html, "ghost_news": _ghost_news_html, "thumb": _thumb_html}
 SIZES = {"thumb": (1080, 1920)}
 
 # shrink any one-line text that is wider than its box (Thai lines are written by hand, never wrapped)

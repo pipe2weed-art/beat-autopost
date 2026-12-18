@@ -36,7 +36,7 @@ Never rename an id or move a job after it was pushed; to change a queued post, e
     "tool": "chatgpt | gemini",
     "tool_note": "<short Thai note for the owner, optional>",
     "fit": "original | crop | pad",
-    "card": {"template": "none | news | space | lore_cover | lore_news", "label": "", "lines": [], "highlight": [], "corner": "", "footer": ""}
+    "card": {"template": "none | news | space | lore_cover | lore_news | ghost_news", "label": "", "lines": [], "highlight": [], "corner": "", "footer": ""}
   },
   "comments": [
     {"text": "<comment>", "link": "<fixed URL>", "link_to": ["<caption word>", "EP.1"], "fallback_text": "<comment without a link>"}
@@ -201,6 +201,15 @@ Keep sending the task's usual message (it is the record and the manual fallback)
   one bullet per queued post, then a blank line.
 - Replace the final "post X at HH:MM" schedule reminder line with: `📲 ระบบจะส่งข้อความขอภาพใน Telegram ทำภาพแล้วกดตอบกลับ (Reply) ข้อความนั้น ระบบจะตั้งเวลาโพสต์และคอมเมนต์ให้เอง`.
 - Everything else (summaries, the code blocks, backups, the doc line) stays as the task prompt says.
+
+## Ghost 18:00 real-photo card test (owner's choice 18 Dec 2026, 20 Dec 2026 - 2 Jan 2027)
+
+On Ghost days that would carry a ทำเนียบผี (ghostfile) at 18:00, the doc has "### การ์ดภาพจริง:" instead: queue it as
+kind `ghostcard` at 18:00, card template `ghost_news` (Sleeper news-card layout in Ghost's cold green; `label` = line 1 of
+the doc's "พาดหัวบนภาพ", `lines` = lines 2-3, `highlight` = key words, `corner` `ภาพประกอบ` when the photo does not show
+the place or object itself, `footer` `ภาพ: <credit>`), `photo_url` = the ✅ photo, `fit` `crop`; also a Page story.
+Taboo at 15:00 unchanged. On 3 Jan 2027 the main chat compares `ghostcard` views with the earlier `ghostfile` posts and
+asks the owner in Telegram.
 
 ## Lore 12:00 card test (owner's choice 18 Dec 2026, 20 Dec 2026 - 2 Jan 2027)
 
