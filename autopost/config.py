@@ -68,7 +68,7 @@ STORY_CYCLES = {"sleeper": ("2026-11-13", 2), "lore": ("2026-12-20", 6), "ghost"
 STORY_WARN_DAYS = 2
 MAX_FB_ATTEMPTS = 3
 
-TEMPLATES = ("news", "space", "lore_cover", "none")
+TEMPLATES = ("news", "space", "lore_cover", "lore_news", "none")
 IMAGE_MODES = ("photo_url", "upload", "none", "ai_prompt")
 
 
