@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-21-lore-storyency",
+  "state": "wait_image",
+  "created": "2026-12-18T08:29:31+07:00",
+  "comments": {
+    "ec7be4953e16": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-18T08:29:31+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "สารานุกรมเรื่อง 300 สปาร์ตัน: ทัพเปอร์เซียนับแสนรออยู่… แต่พวกเขานั่งหวีผม",
+  "file": "queue/2026-12-21/2026-12-21-lore-storyency.json",
+  "kind": "storyency",
+  "angle": "โบราณ · ศึกตำนาน",
+  "last_hash": "6969e16b4bac73ed",
+  "request_msg": 809,
+  "request_open": true,
+  "request_at": "2026-12-18T08:29:31+07:00",
+  "request_hash": "941f6d927a",
+  "updated": "2026-12-18T08:30:26+07:00"
+}

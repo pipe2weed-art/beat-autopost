@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-18-lore-weapon",
+  "state": "wait_image",
+  "created": "2026-12-18T08:29:31+07:00",
+  "comments": {
+    "543dd0926859": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-18T08:29:31+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "แฟ้มอาวุธ: เรือเต่าของเกาหลี",
+  "file": "queue/2026-12-18/2026-12-18-lore-weapon.json",
+  "kind": "weapon",
+  "last_hash": "5e0e9306881f65d8",
+  "request_msg": 805,
+  "request_open": true,
+  "request_at": "2026-12-18T08:29:31+07:00",
+  "request_hash": "0be4e52705",
+  "updated": "2026-12-18T08:30:23+07:00"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-21-lore-podcastclip",
+  "state": "comments",
+  "created": "2026-12-18T08:29:31+07:00",
+  "comments": {
+    "ceea2296f406": {
+      "state": "pending"
+    },
+    "126d153b0579": {
+      "state": "pending",
+      "since": "2026-12-18T08:29:31+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า สปาร์ตัน + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "lore",
+  "title": "คอมเมนต์ใต้คลิป PODCAST 300 สปาร์ตัน (ลงคลิปเอง)",
+  "file": "queue/2026-12-21/2026-12-21-lore-podcastclip.json",
+  "kind": "podcastclip",
+  "angle": "โบราณ · ศึกตำนาน",
+  "thumb": {},
+  "updated": "2026-12-18T08:30:05+07:00"
+}

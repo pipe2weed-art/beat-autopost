@@ -3498,6 +3498,42 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-17T21:38:11+07:00"
+    },
+    "800": {
+      "job": "2026-12-18-sleeper-news",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-18T08:30:19+07:00"
+    },
+    "801": {
+      "job": "2026-12-18-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-18T08:30:20+07:00"
+    },
+    "803": {
+      "job": "2026-12-18-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-18T08:30:21+07:00"
+    },
+    "805": {
+      "job": "2026-12-18-lore-weapon",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-18T08:30:23+07:00"
+    },
+    "807": {
+      "job": "2026-12-20-lore-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-18T08:30:24+07:00"
+    },
+    "809": {
+      "job": "2026-12-21-lore-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-18T08:30:25+07:00"
     }
   },
   "keys": {
@@ -5005,6 +5041,48 @@
       "mode": "live",
       "at": "2026-12-17T14:38:31+07:00",
       "msg": 768
+    },
+    "c7d7cf4873": {
+      "act": "cancel",
+      "job": "2026-12-18-sleeper-news",
+      "mode": "live",
+      "at": "2026-12-18T08:30:17+07:00",
+      "msg": 800
+    },
+    "6749e8a62e": {
+      "act": "skip",
+      "job": "2026-12-18-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-18T08:30:19+07:00",
+      "msg": 801
+    },
+    "fd6bd4245f": {
+      "act": "skip",
+      "job": "2026-12-18-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-18T08:30:21+07:00",
+      "msg": 803
+    },
+    "3d301eda89": {
+      "act": "skip",
+      "job": "2026-12-18-lore-weapon",
+      "mode": "live",
+      "at": "2026-12-18T08:30:22+07:00",
+      "msg": 805
+    },
+    "173e9b85b7": {
+      "act": "skip",
+      "job": "2026-12-20-lore-teaser",
+      "mode": "live",
+      "at": "2026-12-18T08:30:23+07:00",
+      "msg": 807
+    },
+    "fd247fc165": {
+      "act": "skip",
+      "job": "2026-12-21-lore-storyency",
+      "mode": "live",
+      "at": "2026-12-18T08:30:24+07:00",
+      "msg": 809
     }
   },
   "alerts": {},

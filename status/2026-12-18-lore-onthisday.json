@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-18-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-18T08:29:31+07:00",
+  "comments": {
+    "451ebe18b8f7": {
+      "state": "pending"
+    },
+    "1313ece0d581": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-18T08:29:31+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: ญี่ปุ่นขึ้นฝั่งเกาะฮ่องกง 1941",
+  "file": "queue/2026-12-18/2026-12-18-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "08e795284d50e098",
+  "request_msg": 803,
+  "request_open": true,
+  "request_at": "2026-12-18T08:29:31+07:00",
+  "request_hash": "ca2920fb95",
+  "updated": "2026-12-18T08:30:22+07:00"
+}

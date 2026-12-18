@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-20-lore-teaser",
+  "state": "wait_image",
+  "created": "2026-12-18T08:29:31+07:00",
+  "comments": {
+    "1fea40a277da": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-18T08:29:31+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "ทีเซอร์ 300 สปาร์ตัน: ทัพเปอร์เซียนับแสนรออยู่… แต่พวกเขานั่งหวีผม",
+  "file": "queue/2026-12-20/2026-12-20-lore-teaser.json",
+  "kind": "teaser",
+  "angle": "โบราณ · ศึกตำนาน",
+  "last_hash": "e89b2ce1ffc77052",
+  "request_msg": 807,
+  "request_open": true,
+  "request_at": "2026-12-18T08:29:31+07:00",
+  "request_hash": "5c963bbf5b",
+  "updated": "2026-12-18T08:30:24+07:00"
+}

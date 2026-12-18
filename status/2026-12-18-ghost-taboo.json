@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-18-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-18T08:29:31+07:00",
+  "comments": {
+    "fba9470cbdfd": {
+      "state": "pending"
+    },
+    "f67eedfe1580": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-18T08:29:31+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: เห็นอะไรแปลกๆ ตอนกลางคืน อย่าทัก",
+  "file": "queue/2026-12-18/2026-12-18-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "9bae8805ff52e1cd",
+  "request_msg": 801,
+  "request_open": true,
+  "request_at": "2026-12-18T08:29:31+07:00",
+  "request_hash": "c307a7522a",
+  "updated": "2026-12-18T08:30:21+07:00"
+}
