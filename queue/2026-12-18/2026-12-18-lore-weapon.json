@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-18-lore-weapon",
+  "page": "lore",
+  "publish_at": "2026-12-18T18:00:00+07:00",
+  "title": "แฟ้มอาวุธ: เรือเต่าของเกาหลี",
+  "message": "🐢⚔️ เรือเต่าของแม่ทัพเรืออี ซุน-ชิน ไม่มีพิมพ์เขียวจากยุคสงครามเหลือสักแผ่น… แต่วันนี้มีเรือขนาดเท่าจริงจอดให้คนเดินชม\nแล้วคนยุคนี้รู้หน้าตาของมันได้อย่างไร?\n\n🕰️ ยุคและผู้ใช้\nเรือรบของกองทัพเรือโชซอน (เกาหลี) ที่อี ซุน-ชิน ปรับปรุงขึ้นก่อนญี่ปุ่นยกทัพบุกในปี 1592 จำนวนที่สร้างจริงไม่มีใครรู้แน่ บางแหล่งประเมินไว้เพียง 3-5 ลำ\n\n📏 ขนาดและสเปก\nยาวราว 30-35 เมตร หลังคาปิดคลุมดาดฟ้ามิดชิด ช่องปืนใหญ่เรียงสองข้างลำ และมีปืนยิงออกจากปากหัวมังกรที่หัวเรือ\n\n⚙️ จุดเด่น\nหลังคาปักหนามเหล็กแหลม ทหารญี่ปุ่นที่ถนัดกระโดดขึ้นเรือข้าศึกแล้วรบประชิด จึงหมดทางขึ้นเรือ\n🔎 เกร็ดที่คนส่วนใหญ่ไม่รู้: หัวมังกรไม่ได้มีไว้ยิงปืนอย่างเดียว ตามบันทึก มันยังพ่นควันกำมะถันออกมาเป็นม่านควัน บังสายตาฝ่ายตรงข้าม\n\n⚔️ สนามรบที่ทำให้มีชื่อ\nศึกซาชอน ปี 1592 คือครั้งแรกที่อี ซุน-ชิน นำเรือเต่าลงสนาม มันพุ่งนำหน้ากองเรือ 26 ลำเข้าหาข้าศึก และเรือญี่ปุ่นทั้งกองที่จอดอยู่ถูกทำลายจนหมด\n\n🏛️ วันนี้เหลืออะไร\nไม่มีภาพวาดหรือแบบเรือจากยุคสงครามหลงเหลือ เรือจำลองยุคใหม่จึงสร้างตามแบบในหนังสือรวมงานของอี ซุน-ชิน ที่พิมพ์ในปี 1795 ราว 200 ปีหลังสงคราม วันนี้มีเรือจำลองขนาดเท่าจริงจอดอยู่ที่เมืองยอซูและทงยอง\n\n❓ ถ้าคุณมีเรือเต่าอยู่ไม่กี่ลำ คุณจะให้มันพุ่งนำหน้าทัพแบบอี ซุน-ชิน หรือเก็บไว้เป็นไม้ตายสุดท้าย เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #แฟ้มอาวุธ #เรือเต่า #อีซุนชิน #สงครามอิมจิน\n\n📚 แหล่งอ้างอิง:\n• Wikipedia — Turtle ship\n• Wikipedia — Battle of Sacheon (1592)\n• Wikipedia — Yi Sun-sin\n• New World Encyclopedia — Turtle ship\n• The Korea Herald — Do or die naval battles defined Adm. Yi Sun-sin as hero\n• The Asia Business Daily — Geobukseon, Different from the Appearance We Know",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "[USER INPUT]\nSUBJECT: เรือเต่า (Turtle ship / Geobukseon, 1592)\nSUBJECT TYPE: WEAPON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat weapon file — a dark charcoal-brown drafting-board background with faint engineering grid lines, the weapon as one large photorealistic hero render, thin warm-amber technical callout lines and dimension arrows pointing at its parts, one small circular detail or cutaway inset, muted brown and desaturated steel-gray grade with warm amber accents\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'แฟ้มอาวุธ'; the hero subject large in the upper middle: a 16th-century Korean wooden warship with a low rounded covered roof studded with iron spikes, a carved dragon head at the bow breathing pale smoke, a row of oars and small cannon ports along the side, shown in three-quarter view on dark water; thin amber callout lines pointing at the dragon head, the spiked roof and the cannon ports, a dimension arrow along the hull; one small circular inset showing a close-up of the iron spikes on the roof; panels stacked top to bottom around it, each with a small line icon and its Thai heading: ยุคและผู้ใช้ / ขนาดและสเปก / จุดเด่น / สนามรบที่ทำให้มีชื่อ / วันนี้เหลืออะไร; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: เรือเต่า\nEnglish name: T U R T L E   S H I P\nSeries label: แฟ้มอาวุธ\nPanel ยุคและผู้ใช้:\n- กองทัพเรือโชซอน (เกาหลี)\n- ใช้รบญี่ปุ่นตั้งแต่ปี 1592\nPanel ขนาดและสเปก:\n- ยาวราว 30-35 เมตร\n- ปืนใหญ่สองข้างลำ\n- ปืนยิงจากหัวมังกร\nPanel จุดเด่น:\n- หลังคาปักหนามเหล็ก\n- กันข้าศึกปีนขึ้นเรือ\n- หัวมังกรพ่นควันกำมะถัน\nPanel สนามรบที่ทำให้มีชื่อ:\n- ศึกซาชอน ปี 1592\n- ออกรบครั้งแรก\nPanel วันนี้เหลืออะไร:\n- ไม่มีแบบเรือยุคสงคราม\n- เรือจำลองสร้างตามหนังสือปี 1795\n- จอดที่ยอซูและทงยอง\nClosing line: หนามบนหลังคา คือกำแพงกลางทะเล\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits; no flags, no roundels, no military insignia or emblems, no extremist symbols, no logos, no watermarks, no credits; no blood or gore; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… อี ซุน-ชิน ได้รับการยกย่องว่านำทัพเรือรบในสงครามอิมจินราว 23 ครั้งโดยไม่แพ้เลย แม้นักประวัติศาสตร์บางส่วนจะนับจำนวนศึกต่างกันไป\n\n🎧 ใครชอบเรื่องศึกกลางทะเลแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… อี ซุน-ชิน ได้รับการยกย่องว่านำทัพเรือรบในสงครามอิมจินราว 23 ครั้งโดยไม่แพ้เลย แม้นักประวัติศาสตร์บางส่วนจะนับจำนวนศึกต่างกันไป\n\n🎧 ใครชอบเรื่องศึกกลางทะเลแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat บนเพจ Lore Beat ได้เลยครับ"
+    }
+  ]
+}
