@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908947,
+  "tg_offset": 237908952,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -3534,6 +3534,42 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-18T08:30:25+07:00"
+    },
+    "811": {
+      "job": "2026-12-18-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T08:37:38+07:00"
+    },
+    "812": {
+      "job": "2026-12-18-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T08:37:46+07:00"
+    },
+    "813": {
+      "job": "2026-12-18-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T08:37:47+07:00"
+    },
+    "814": {
+      "job": "2026-12-18-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T08:37:51+07:00"
+    },
+    "815": {
+      "job": "2026-12-18-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T08:37:51+07:00"
+    },
+    "816": {
+      "job": "2026-12-18-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T08:37:56+07:00"
     }
   },
   "keys": {
@@ -5083,25 +5119,37 @@
       "mode": "live",
       "at": "2026-12-18T08:30:24+07:00",
       "msg": 809
+    },
+    "a3caa8e37a": {
+      "act": "srt_done",
+      "job": "2026-12-19-ghost-podcastclip",
+      "mode": "live",
+      "at": "2026-12-18T08:38:18+07:00",
+      "msg": 818
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-17",
   "report_week": "2026-W50",
-  "brief_date": "2026-12-17",
+  "brief_date": "2026-12-18",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
     "2026-12-15-ghost-podcastclip",
     "2026-12-16-sleeper-podcastclip",
     "2026-12-17-lore-podcastclip",
-    "2026-12-18-sleeper-podcastclip"
+    "2026-12-18-sleeper-podcastclip",
+    "2026-12-19-ghost-podcastclip"
   ],
   "srt_pins": {
     "2026-12-18-sleeper-podcastclip": {
       "msg": 754,
       "head": "Sleeper Beat · เอเลี่ยนโบราณ: คนขับยานอวกาศ… บนฝาโลงอายุ 1,300 ปี"
+    },
+    "2026-12-19-ghost-podcastclip": {
+      "msg": 818,
+      "head": "Ghost Beat · เพชรโฮป: แลกคืนได้… ถ้ามีคนในบ้านตาย"
     }
   }
 }
