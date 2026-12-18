@@ -3648,6 +3648,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-18T19:07:43+07:00"
+    },
+    "838": {
+      "job": "2026-12-18-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T20:07:52+07:00"
+    },
+    "839": {
+      "job": "2026-12-18-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T20:08:13+07:00"
     }
   },
   "keys": {
