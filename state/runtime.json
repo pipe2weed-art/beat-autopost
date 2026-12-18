@@ -3606,6 +3606,18 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-18T14:08:43+07:00"
+    },
+    "831": {
+      "job": "2026-12-18-ghost-taboo",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T15:07:47+07:00"
+    },
+    "832": {
+      "job": "2026-12-18-lore-onthisday",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-18T15:08:11+07:00"
     }
   },
   "keys": {
