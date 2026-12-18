@@ -75,7 +75,7 @@ Never rename an id or move a job after it was pushed; to change a queued post, e
 | Ghost ทำเนียบผี | 18:00 | `upload`, infographic prompt as written | `none`, `fit` `original` |
 | Teaser / story encyclopedia / PODCAST post (story files) | as in the story's schedule | `upload` with the cover or infographic prompt from the story file | `none`, `fit` `original` |
 
-Kinds for the id: `news`, `spacecard`, `ency` (Sleeper alien/UAP), `artifact` (Sleeper วัตถุปริศนา), `onthisday`, `weapon`,
+Kinds for the id: `news`, `spacecard`, `spacecard2` (Sleeper second space card at 15:00, test 20 Dec 2026 - 2 Jan 2027), `ency` (Sleeper alien/UAP), `artifact` (Sleeper วัตถุปริศนา), `onthisday`, `weapon`,
 `person`, `treasure` (Lore สมบัติในประวัติศาสตร์), `taboo`, `ghostfile`, `teaser`, `storyency`, `podcastpost`.
 
 Real photos: news, space and วันนี้ในอดีต cards with a ✅ real photo are made by the bot (`photo_url` + its `news` /
@@ -201,6 +201,16 @@ Keep sending the task's usual message (it is the record and the manual fallback)
   one bullet per queued post, then a blank line.
 - Replace the final "post X at HH:MM" schedule reminder line with: `📲 ระบบจะส่งข้อความขอภาพใน Telegram ทำภาพแล้วกดตอบกลับ (Reply) ข้อความนั้น ระบบจะตั้งเวลาโพสต์และคอมเมนต์ให้เอง`.
 - Everything else (summaries, the code blocks, backups, the doc line) stays as the task prompt says.
+
+## Sleeper plan of 18 Dec 2026 (owner's choice)
+
+- Test 20 Dec 2026 - 2 Jan 2027: on Sleeper no-clip days (D even) the 15:00 alien encyclopedia is replaced by a second
+  space card, kind `spacecard2` (same fields as `spacecard`, `publish_at` 15:00, also posted as a Page story), from the
+  doc's "### การ์ดปริศนาอวกาศ 15:00:" section. วัตถุปริศนา album days (kind `artifact`) stay. On 3 Jan 2027 the main
+  chat compares `spacecard2` with the encyclopedias (`ency`) before the test (views and revenue) and asks the owner in
+  Telegram (an ask job).
+- Sleeper stories: impossible tech/ancient mysteries 7, space/doomsday 3, UAP/official files 3, science zombie 2 a month;
+  each mini doc opens on the hidden/secret angle; fixed order to 4 Jan 2027 is in the rules doc.
 
 ## Story cycle from 17 Dec 2026 (owner's plan; wins over any older day formula, including the daily queue message)
 
