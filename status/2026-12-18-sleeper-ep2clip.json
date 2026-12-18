@@ -20,11 +20,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-18T08:37:19+07:00 clip reminder sent"
+    "2026-12-18T08:37:19+07:00 clip reminder sent",
+    "2026-12-18T19:07:26+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 เอเลี่ยนโบราณ (ลงคลิปเอง)",
@@ -32,5 +34,5 @@
   "kind": "ep2clip",
   "angle": "ต่างประเทศ · เอเลี่ยนโบราณ",
   "thumb": {},
-  "updated": "2026-12-18T08:37:51+07:00"
+  "updated": "2026-12-18T19:07:42+07:00"
 }
