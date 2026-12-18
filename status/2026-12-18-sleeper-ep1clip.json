@@ -7,7 +7,6 @@
       "state": "pending",
       "since": "2026-12-18T19:37:21+07:00",
       "waiting": [
-        "คลิปที่มีคำว่า เอเลี่ยนโบราณ + EP.1/2",
         "คลิปที่มีคำว่า เอเลี่ยนโบราณ + EP.2/2"
       ]
     }
@@ -21,13 +20,18 @@
   "log": [
     "2026-12-18T08:37:19+07:00 clip reminder sent",
     "2026-12-18T18:37:21+07:00 clip nudge sent",
-    "2026-12-18T20:07:37+07:00 clip reminder sent (late)"
+    "2026-12-18T20:07:37+07:00 clip reminder sent (late)",
+    "2026-12-18T21:04:43+07:00 clip is on the page",
+    "2026-12-18T21:04:43+07:00 cover problem: โหลดภาพจาก Telegram ไม่ได้ (ConnectionError)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 เอเลี่ยนโบราณ (ลงคลิปเอง)",
   "file": "queue/2026-12-18/2026-12-18-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ต่างประเทศ · เอเลี่ยนโบราณ",
-  "thumb": {},
-  "updated": "2026-12-18T20:07:52+07:00"
+  "thumb": {
+    "tries": 1
+  },
+  "updated": "2026-12-18T21:05:11+07:00",
+  "clip_seen": true
 }
