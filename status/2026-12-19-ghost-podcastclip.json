@@ -4,7 +4,11 @@
   "created": "2026-12-16T08:28:42+07:00",
   "comments": {
     "ffdf27274893": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-19T19:07:21+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า เพชรโฮป + PODCAST"
+      ]
     },
     "2ee7f14e92f8": {
       "state": "pending",
@@ -16,12 +20,14 @@
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2026-12-19T08:30:17+07:00 clip reminder sent",
-    "2026-12-19T17:37:22+07:00 clip nudge sent"
+    "2026-12-19T17:37:22+07:00 clip nudge sent",
+    "2026-12-19T19:07:21+07:00 clip reminder sent (late)"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST เพชรโฮป (ลงคลิปเอง)",
@@ -29,5 +35,5 @@
   "kind": "podcastclip",
   "angle": "สะพาน · เงินกับผี",
   "thumb": {},
-  "updated": "2026-12-19T17:37:39+07:00"
+  "updated": "2026-12-19T19:08:08+07:00"
 }

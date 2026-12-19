@@ -4,7 +4,11 @@
   "created": "2026-12-16T08:28:42+07:00",
   "comments": {
     "919147f5d374": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-19T19:07:21+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า เพชรโฮป + PODCAST"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-16T08:28:42+07:00",
   "request_hash": "c3848eb27f",
-  "updated": "2026-12-19T15:07:35+07:00",
+  "updated": "2026-12-19T19:07:47+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAICw2siNd8PxrokgXBoRWppUXlVyzGUAAJkFWsb0qgQVXpKuY_gUaQXAQADAgADeQADPQQ",
     "msg": 707,

@@ -3900,6 +3900,30 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-19T18:37:36+07:00"
+    },
+    "894": {
+      "job": "2026-12-18-ghost-teaser",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T19:07:41+07:00"
+    },
+    "895": {
+      "job": "2026-12-19-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T19:08:06+07:00"
+    },
+    "896": {
+      "job": "2026-12-19-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T19:08:07+07:00"
+    },
+    "897": {
+      "job": "2026-12-19-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T19:08:08+07:00"
     }
   },
   "keys": {

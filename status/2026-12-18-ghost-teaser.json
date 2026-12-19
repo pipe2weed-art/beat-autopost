@@ -1,13 +1,19 @@
 {
   "id": "2026-12-18-ghost-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-16T08:28:42+07:00",
   "comments": {
     "2738943810cc": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-19T19:07:21+07:00",
+      "id": "122133482019270316_1854383258974495",
+      "at": "2026-12-19T19:07:21+07:00",
+      "target": "958253017377035_122133482019270316"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:958253017377035_122133482019270316"
+  ],
   "errors": [],
   "log": [
     "2026-12-16T08:28:42+07:00 asked for the image",
@@ -15,7 +21,8 @@
     "2026-12-16T14:07:17+07:00 scheduled for 2026-12-18T18:00:00+07:00",
     "2026-12-16T14:07:17+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-18T18:07:21+07:00 live",
-    "2026-12-18T18:07:21+07:00 story posted 4762728987304139"
+    "2026-12-18T18:07:21+07:00 story posted 4762728987304139",
+    "2026-12-19T19:07:21+07:00 commented on 958253017377035_122133482019270316"
   ],
   "page": "ghost",
   "title": "ทีเซอร์ เพชรโฮป: แลกคืนได้… ถ้ามีคนในบ้านตาย",
@@ -27,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-16T08:28:42+07:00",
   "request_hash": "66e405bf39",
-  "updated": "2026-12-18T18:07:35+07:00",
+  "updated": "2026-12-19T19:07:42+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAICwmsiNWqnDnOMG71n6_VxkmYZiqZFAAJjFWsb0qgQVTb8Tub2IPivAQADAgADeQADPQQ",
     "msg": 706,
