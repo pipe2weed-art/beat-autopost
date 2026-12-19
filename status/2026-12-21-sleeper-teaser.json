@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-21-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-19T08:30:17+07:00",
+  "comments": {
+    "5c3f737f08b4": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-19T08:30:17+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ บาบา วานก้า: คำทำนายปี 2027",
+  "file": "queue/2026-12-21/2026-12-21-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "อวกาศ/วันสิ้นโลก · คำทำนาย",
+  "last_hash": "56d2f600bdae71b5",
+  "request_msg": 871,
+  "request_open": true,
+  "request_at": "2026-12-19T08:30:17+07:00",
+  "request_hash": "22c97ddcc1",
+  "updated": "2026-12-19T08:32:16+07:00"
+}

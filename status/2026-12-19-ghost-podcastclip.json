@@ -14,14 +14,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-19T08:30:17+07:00 clip reminder sent"
+  ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST เพชรโฮป (ลงคลิปเอง)",
   "file": "queue/2026-12-19/2026-12-19-ghost-podcastclip.json",
   "kind": "podcastclip",
   "angle": "สะพาน · เงินกับผี",
   "thumb": {},
-  "updated": "2026-12-16T08:29:22+07:00"
+  "updated": "2026-12-19T08:31:20+07:00"
 }

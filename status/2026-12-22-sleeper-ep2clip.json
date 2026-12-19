@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-22-sleeper-ep2clip",
+  "state": "comments",
+  "created": "2026-12-19T08:30:17+07:00",
+  "comments": {
+    "c3414eec223b": {
+      "state": "pending",
+      "since": "2026-12-19T08:30:17+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า วานก้า + EP.2/2",
+        "คลิปที่มีคำว่า วานก้า + EP.1"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คอมเมนต์ใต้คลิป EP.2 บาบา วานก้า (ลงคลิปเอง)",
+  "file": "queue/2026-12-22/2026-12-22-sleeper-ep2clip.json",
+  "kind": "ep2clip",
+  "angle": "อวกาศ/วันสิ้นโลก · คำทำนาย",
+  "thumb": {},
+  "updated": "2026-12-19T08:32:04+07:00"
+}

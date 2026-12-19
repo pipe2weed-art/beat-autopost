@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-25-sleeper-fullclip",
+  "state": "comments",
+  "created": "2026-12-19T08:30:17+07:00",
+  "comments": {
+    "4dc1d21201dc": {
+      "state": "pending",
+      "since": "2026-12-19T08:30:17+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า วานก้า + ฉบับเต็ม"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คลิปฉบับเต็ม บาบา วานก้า (ลงคลิปเอง)",
+  "file": "queue/2026-12-25/2026-12-25-sleeper-fullclip.json",
+  "kind": "fullclip",
+  "angle": "อวกาศ/วันสิ้นโลก · คำทำนาย",
+  "thumb": {},
+  "updated": "2026-12-19T08:32:04+07:00"
+}

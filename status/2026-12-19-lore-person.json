@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-19-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-19T08:30:17+07:00",
+  "comments": {
+    "a718a12ba080": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-19T08:30:17+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: โจนออฟอาร์ก",
+  "file": "queue/2026-12-19/2026-12-19-lore-person.json",
+  "kind": "person",
+  "last_hash": "d8d8d030d93c437e",
+  "request_msg": 869,
+  "request_open": true,
+  "request_at": "2026-12-19T08:30:17+07:00",
+  "request_hash": "674dc2459f",
+  "updated": "2026-12-19T08:32:15+07:00"
+}

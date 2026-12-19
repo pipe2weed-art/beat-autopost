@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-19T08:30:17+07:00",
+  "comments": {
+    "40cd44181ac6": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-19T08:30:17+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง บาบา วานก้า: คำทำนายปี 2027",
+  "file": "queue/2026-12-22/2026-12-22-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "อวกาศ/วันสิ้นโลก · คำทำนาย",
+  "last_hash": "7a600be6ef8baa04",
+  "request_msg": 873,
+  "request_open": true,
+  "request_at": "2026-12-19T08:30:17+07:00",
+  "request_hash": "d6e66bcd06",
+  "updated": "2026-12-19T08:32:17+07:00"
+}

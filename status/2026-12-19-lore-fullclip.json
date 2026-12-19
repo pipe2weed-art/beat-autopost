@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-19T08:30:17+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คลิปฉบับเต็ม สะพานข้ามแม่น้ำแคว (ลงคลิปเอง)",
   "file": "queue/2026-12-19/2026-12-19-lore-fullclip.json",
   "kind": "fullclip",
   "angle": "ไทย · สงครามโลก",
   "thumb": {},
-  "updated": "2026-12-17T21:08:42+07:00"
+  "updated": "2026-12-19T08:31:40+07:00"
 }

@@ -3738,6 +3738,102 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-18T21:38:15+07:00"
+    },
+    "854": {
+      "job": "2026-12-19-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:30:36+07:00"
+    },
+    "855": {
+      "job": "2026-12-19-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:31:10+07:00"
+    },
+    "856": {
+      "job": "2026-12-19-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:31:10+07:00"
+    },
+    "857": {
+      "job": "2026-12-19-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:31:15+07:00"
+    },
+    "858": {
+      "job": "2026-12-19-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:31:15+07:00"
+    },
+    "859": {
+      "job": "2026-12-19-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:31:20+07:00"
+    },
+    "860": {
+      "job": "2026-12-19-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:31:35+07:00"
+    },
+    "861": {
+      "job": "2026-12-19-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:31:40+07:00"
+    },
+    "862": {
+      "job": "2026-12-19-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:31:56+07:00"
+    },
+    "863": {
+      "job": "2026-12-19-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T08:32:04+07:00"
+    },
+    "864": {
+      "job": "2026-12-19-sleeper-spacecard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-19T08:32:12+07:00"
+    },
+    "865": {
+      "job": "2026-12-19-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-19T08:32:13+07:00"
+    },
+    "867": {
+      "job": "2026-12-19-sleeper-ency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-19T08:32:14+07:00"
+    },
+    "869": {
+      "job": "2026-12-19-lore-person",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-19T08:32:15+07:00"
+    },
+    "871": {
+      "job": "2026-12-21-sleeper-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-19T08:32:16+07:00"
+    },
+    "873": {
+      "job": "2026-12-22-sleeper-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-19T08:32:17+07:00"
     }
   },
   "keys": {
@@ -5329,13 +5425,62 @@
       "mode": "live",
       "at": "2026-12-18T14:08:41+07:00",
       "msg": 830
+    },
+    "f3da84eb39": {
+      "act": "cancel",
+      "job": "2026-12-19-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-19T08:32:10+07:00",
+      "msg": 864
+    },
+    "7e47c29171": {
+      "act": "skip",
+      "job": "2026-12-19-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-19T08:32:12+07:00",
+      "msg": 865
+    },
+    "2e99498844": {
+      "act": "skip",
+      "job": "2026-12-19-sleeper-ency",
+      "mode": "live",
+      "at": "2026-12-19T08:32:13+07:00",
+      "msg": 867
+    },
+    "07cfe55f18": {
+      "act": "skip",
+      "job": "2026-12-19-lore-person",
+      "mode": "live",
+      "at": "2026-12-19T08:32:14+07:00",
+      "msg": 869
+    },
+    "0cb03fc7da": {
+      "act": "skip",
+      "job": "2026-12-21-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-19T08:32:15+07:00",
+      "msg": 871
+    },
+    "033b2bab9c": {
+      "act": "skip",
+      "job": "2026-12-22-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-19T08:32:16+07:00",
+      "msg": 873
+    },
+    "a0fe4f8271": {
+      "act": "srt_done",
+      "job": "2026-12-20-sleeper-podcastclip",
+      "mode": "live",
+      "at": "2026-12-19T08:32:18+07:00",
+      "msg": 876
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-18",
   "report_week": "2026-W50",
-  "brief_date": "2026-12-18",
+  "brief_date": "2026-12-19",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -5343,12 +5488,17 @@
     "2026-12-16-sleeper-podcastclip",
     "2026-12-17-lore-podcastclip",
     "2026-12-18-sleeper-podcastclip",
-    "2026-12-19-ghost-podcastclip"
+    "2026-12-19-ghost-podcastclip",
+    "2026-12-20-sleeper-podcastclip"
   ],
   "srt_pins": {
     "2026-12-19-ghost-podcastclip": {
       "msg": 818,
       "head": "Ghost Beat · เพชรโฮป: แลกคืนได้… ถ้ามีคนในบ้านตาย"
+    },
+    "2026-12-20-sleeper-podcastclip": {
+      "msg": 876,
+      "head": "Sleeper Beat · เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์"
     }
   }
 }

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-19-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-19T08:30:17+07:00",
+  "comments": {
+    "3ea03da96d5b": {
+      "state": "pending"
+    },
+    "365d502e64ef": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-19T08:30:17+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: ตอร์ปิโดมนุษย์บุกอเล็กซานเดรีย 1941",
+  "file": "queue/2026-12-19/2026-12-19-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "a4d4bafde622f466",
+  "request_msg": 865,
+  "request_open": true,
+  "request_at": "2026-12-19T08:30:17+07:00",
+  "request_hash": "3cb9dfe454",
+  "updated": "2026-12-19T08:32:13+07:00"
+}

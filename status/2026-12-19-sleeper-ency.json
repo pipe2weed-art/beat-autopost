@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-19-sleeper-ency",
+  "state": "wait_image",
+  "created": "2026-12-19T08:30:17+07:00",
+  "comments": {
+    "cd36c46f0db5": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-19T08:30:17+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรม: เที่ยวบิน 1628 เหนืออะแลสกา (1986)",
+  "file": "queue/2026-12-19/2026-12-19-sleeper-ency.json",
+  "kind": "ency",
+  "last_hash": "9fea232fed57b545",
+  "request_msg": 867,
+  "request_open": true,
+  "request_at": "2026-12-19T08:30:17+07:00",
+  "request_hash": "ba3254bffa",
+  "updated": "2026-12-19T08:32:14+07:00"
+}
