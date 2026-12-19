@@ -3870,6 +3870,18 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-19T13:08:34+07:00"
+    },
+    "889": {
+      "job": "2026-12-19-lore-onthisday",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T15:08:01+07:00"
+    },
+    "890": {
+      "job": "2026-12-19-sleeper-ency",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T15:08:19+07:00"
     }
   },
   "keys": {
