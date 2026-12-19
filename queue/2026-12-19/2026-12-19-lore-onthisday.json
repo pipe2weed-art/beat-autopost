@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-19-lore-onthisday",
+  "page": "lore",
+  "publish_at": "2026-12-19T15:00:00+07:00",
+  "title": "วันนี้ในอดีต: ตอร์ปิโดมนุษย์บุกอเล็กซานเดรีย 1941",
+  "message": "⚓ วันนี้ในอดีต 19 ธันวาคม 1941 คนแค่ 6 คน ล้มเรือประจัญบาน 2 ลำ\nแต่ทำไมหลังจากนั้น บนดาดฟ้ายังมีแตรวงบรรเลงเหมือนไม่มีอะไรเกิดขึ้น?\n\n🌊 ย้อนไปเมื่อ 85 ปีก่อน ท่าเรืออเล็กซานเดรียในอียิปต์คือฐานของกองเรือเมดิเตอร์เรเนียนของอังกฤษ ที่นั่นจอดเรือประจัญบาน HMS Valiant และ HMS Queen Elizabeth\n\n🤿 คืนวันที่ 18 ธันวาคม เรือดำน้ำอิตาลี “ชีเร” ปล่อยตอร์ปิโดที่มีคนขี่ 3 ลำ ลำละ 2 คน ทหารอิตาลีเรียกมันว่า “มายาเล” ที่แปลว่า “หมู” พวกเขาลอบเข้าไปในท่าเรือท่ามกลางความมืด แล้ววางหัวรบไว้ใต้เป้าหมาย\n\n💣 ลองจินตนาการดูสิครับ… สองคนแรกถูกจับได้ แล้วถูกขังไว้ในเรือ Valiant ลำเดียวกับที่พวกเขาเพิ่งวางระเบิดไว้ข้างใต้ ไม่นานก่อนระเบิดทำงาน ผู้บังคับทีมขอพบกัปตันเพื่อเตือนให้ทิ้งเรือ\n\n🔥 รุ่งเช้าวันที่ 19 ธันวาคม ระเบิดทำให้ Valiant และ Queen Elizabeth เสียหายหนักจนออกรบไม่ได้ไปหลายเดือน เรือบรรทุกน้ำมันและเรือพิฆาตอีกลำก็โดนด้วย ส่วนทหารอิตาลีทั้ง 6 คนถูกจับหมด\n\n🎺 แต่อังกฤษเลือกเงียบ กิจวัตรบนเรือยังดำเนินต่อ ทั้งแตรวงและพิธีชักธง เพื่อให้ฝ่ายตรงข้ามเชื่อว่าเรือทั้งสองยังพร้อมรบ\n\nถ้าคุณเป็นกัปตันเรือ Valiant แล้วเชลยที่เพิ่งจับได้บอกให้ทิ้งเรือ คุณจะเชื่อเขาไหม เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #วันนี้ในอดีต #สงครามโลกครั้งที่2 #ตอร์ปิโดมนุษย์ #เรือประจัญบาน\n\n📚 แหล่งอ้างอิง:\n• Wikipedia — Raid on Alexandria (1941)\n• U.S. Naval Institute Proceedings — Italian Attack on the Alexandria Naval Base\n• The National Interest — Battleships HMS Queen Elizabeth and HMS Valiant: Nearly Sunk by Human Torpedoes",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "8K photorealistic, gritty realism, cinematic low-key lighting, muted brown and desaturated steel-gray color grade with warm amber accents, thin atmospheric haze. Vertical cover image. A half-underwater split view at the surface of a 1941 Mediterranean naval harbor just before dawn: above the waterline, the dark towering silhouette of a massive WWII-era battleship hull with faint amber deck lights; below the waterline, two anonymous divers in 1940s rebreather masks and dark rubber suits ride a long cigar-shaped two-man torpedo through murky green-black water toward the hull, a thin trail of bubbles behind them, a faint shaft of dim light from above. Figures are anonymous with faces hidden by masks, no identifiable real people, no flags, no military insignia or emblems, no extremist symbols, no gore. Short Thai text only, spelled exactly with no extra vowel or tone marks, in a bold clean Thai font with strong contrast, placed in dark areas at the top and bottom: small top line 'วันนี้ในอดีต', large title 'ตอร์ปิโดมนุษย์', date line '19 ธ.ค. 1941'. No other text, no logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 หัวรบใต้เรือ Valiant ไม่ได้ติดกับตัวเรือ แต่ถูกปล่อยลงพื้นทะเลใต้ลำเรือ… Valiant จึงเสียหายน้อยกว่า Queen Elizabeth ที่จอดห่างกันไม่ไกล ถ้าเป็นคุณ คิดว่าอะไรยากที่สุดในภารกิจคืนนั้นครับ?"
+    },
+    {
+      "text": "🎧 ชอบเรื่องจริงในประวัติศาสตร์สงครามแบบนี้ ไปฟังเรื่องเต็มใน PODCAST ล่าสุดของ Lore Beat ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 ชอบเรื่องจริงในประวัติศาสตร์สงครามแบบนี้ ไปฟังเรื่องเต็มใน PODCAST ล่าสุดของ Lore Beat บนเพจ Lore Beat ได้เลยครับ"
+    }
+  ]
+}

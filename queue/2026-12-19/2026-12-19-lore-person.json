@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-19-lore-person",
+  "page": "lore",
+  "publish_at": "2026-12-19T18:00:00+07:00",
+  "title": "บุคคลสำคัญ: โจนออฟอาร์ก",
+  "message": "🎖️🔥 โจนออฟอาร์ก นำทัพชนะตอนอายุ 17 แต่ถูกเผาทั้งเป็นตอนอายุ 19\nแล้วทำไมอีก 489 ปีต่อมา ศาสนจักรเดียวกับที่ตัดสินเธอ กลับประกาศให้เธอเป็นนักบุญ?\n\n🧭 เกิด–เสียชีวิต\nเกิดราวปี 1412 ที่หมู่บ้านดอมเรมี เป็นลูกสาวชาวนา เสียชีวิต 30 พฤษภาคม 1431 ที่เมืองรูอ็อง อายุราว 19 ปี\n\n🎖️ บทบาท\nฝรั่งเศสกำลังเพลี่ยงพล้ำในสงครามร้อยปี เธอเล่าว่าได้ยิน “เสียง” ตั้งแต่อายุ 13 สั่งให้ช่วยชาติ จนได้รับอนุญาตให้ไปกับกองทัพ\n\n⚔️ ผลงานที่ทำให้มีชื่อ\nเมืองออร์เลอ็องถูกอังกฤษล้อมมาตั้งแต่ตุลาคม 1428 เธอเข้าเมืองวันที่ 29 เมษายน 1429 อีก 9 วันต่อมา อังกฤษถอยทัพ ในเดือนกรกฎาคม ชาร์ลที่ 7 ได้ราชาภิเษกที่แร็งส์\n\n💬 เกร็ดที่คนส่วนใหญ่ไม่รู้\nวันที่ 7 พฤษภาคม 1429 เธอถูกลูกธนูยิงเข้าที่ช่วงคอกับไหล่ แต่ทำแผลแล้วกลับไปรบต่อในวันเดียวกัน วันรุ่งขึ้น ออร์เลอ็องก็เป็นอิสระ\n\n🏛️ สิ่งที่ยังเหลือถึงวันนี้\nปี 1430 เธอถูกจับที่กงเปียญ ฝ่ายอังกฤษจ่าย 10,000 เพื่อรับตัวไปพิจารณาคดี ปี 1456 ศาลพิจารณาใหม่ล้างมลทินให้ และวันที่ 16 พฤษภาคม 1920 เธอได้รับการประกาศเป็นนักบุญ\n\nคุณคิดว่าอะไรทำให้ทหารทั้งกองทัพยอมเดินตามเด็กสาวชาวนาวัย 17 ครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #บุคคลสำคัญ #โจนออฟอาร์ก #สงครามร้อยปี #ฝรั่งเศส\n\n📚 แหล่งอ้างอิง:\n• History — Saint Joan of Arc\n• History — Siege of Orléans\n• Wikipedia — Joan of Arc\n• National Geographic — Joan of Arc: warrior, heretic, saint, martyr\n• Biography — Joan of Arc",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "[USER INPUT]\nSUBJECT: โจนออฟอาร์ก (Joan of Arc, c.1412–1431)\nSUBJECT TYPE: PERSON\nLANGUAGE: TH\nSTYLE_MOOD: Lore Beat hall of history — a dark brown museum-gallery wall under a soft spotlight, the figure shown only as a faceless silhouette seen from behind: a slim young woman with short cropped hair in early 15th-century French plate armour, with 3 iconic objects displayed like museum pieces: a 15th-century visored helmet, a long straight medieval sword, and an old parchment map of a walled river city under siege; brass museum-plaque style panels, muted brown and sepia grade with warm amber light\nORIENTATION: VERTICAL (4:5)\nTASK: Create a visually rich history encyclopedia infographic about the SUBJECT.\nCORE LOGIC: Use ONLY the facts written in TEXT CONTENT. Do not invent extra facts, names, dates or numbers.\nCOMPOSITION: a bold title at the top with the English name in spaced capitals under it and a small series label 'บุคคลสำคัญ'; the hero silhouette large in the upper middle; panels stacked top to bottom around it, each with a small line icon and its Thai heading: เกิด–เสียชีวิต / บทบาท / ผลงานที่ทำให้มีชื่อ / ไทม์ไลน์ (a thin horizontal strip with 4 points) / สิ่งที่ยังเหลือถึงวันนี้; and a thin bottom strip with one short Thai closing line.\n\nTEXT CONTENT (render exactly as written, Thai spelling must be exact)\nTitle: โจนออฟอาร์ก\nEnglish name: J O A N   O F   A R C\nSeries label: บุคคลสำคัญ\nPanel เกิด–เสียชีวิต:\n- เกิดราวปี 1412 หมู่บ้านดอมเรมี\n- เสียชีวิต 30 พ.ค. 1431 ที่รูอ็อง\nPanel บทบาท:\n- ลูกสาวชาวนาที่ออกนำทัพ\n- ช่วงสงครามร้อยปี\nPanel ผลงานที่ทำให้มีชื่อ:\n- ปลดล้อมออร์เลอ็องใน 9 วัน\n- ถูกธนูยิงแต่กลับไปรบต่อ\nPanel ไทม์ไลน์:\n- 1429 ออร์เลอ็อง\n- 1429 ราชาภิเษกที่แร็งส์\n- 1430 ถูกจับที่กงเปียญ\n- 1431 ถูกเผาที่รูอ็อง\nPanel สิ่งที่ยังเหลือถึงวันนี้:\n- ปี 1456 ศาลล้างมลทิน\n- ปี 1920 ประกาศเป็นนักบุญ\nClosing line: ถูกเผาตอนอายุ 19 แต่ชื่อยังอยู่ถึงวันนี้\n\nRESTRICTIONS: use only the facts in TEXT CONTENT; no identifiable real people, no faces, no portraits (the person only as a faceless silhouette from behind); no flags, no banners, no roundels, no military insignia or emblems, no extremist symbols, no logos, no watermarks, no credits; no fire, no blood or gore; no black censor bars or empty blocks, every panel carries real information from TEXT CONTENT; Thai text spelled exactly with no stray vowel or tone marks; strict vertical layout. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "อินโฟกราฟิกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… หลังถูกเผาที่รูอ็อง เถ้าของเธอถูกโปรยลงแม่น้ำแซน… วีรสตรีของฝรั่งเศสจึงไม่มีร่างให้ฝังเลย\n🎧 ใครชอบเรื่องคนธรรมดาที่เปลี่ยนสงครามได้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… หลังถูกเผาที่รูอ็อง เถ้าของเธอถูกโปรยลงแม่น้ำแซน… วีรสตรีของฝรั่งเศสจึงไม่มีร่างให้ฝังเลย\n🎧 ใครชอบเรื่องคนธรรมดาที่เปลี่ยนสงครามได้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อบนเพจ Lore Beat ได้เลยครับ"
+    }
+  ]
+}
