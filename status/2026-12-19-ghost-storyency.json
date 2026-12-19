@@ -1,14 +1,15 @@
 {
   "id": "2026-12-19-ghost-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-16T08:28:42+07:00",
   "comments": {
     "919147f5d374": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-19T19:07:21+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เพชรโฮป + PODCAST"
-      ]
+      "fallback": true,
+      "id": "122133482391270316_1644759460178120",
+      "at": "2026-12-19T20:52:43+07:00",
+      "target": "958253017377035_122133482391270316"
     }
   },
   "notified": [],
@@ -19,7 +20,9 @@
     "2026-12-16T14:07:17+07:00 scheduled for 2026-12-19T15:00:00+07:00",
     "2026-12-16T14:07:17+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-19T15:07:23+07:00 live",
-    "2026-12-19T15:07:23+07:00 story posted 1880955599913066"
+    "2026-12-19T15:07:23+07:00 story posted 1880955599913066",
+    "2026-12-19T20:52:43+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า เพชรโฮป + PODCAST",
+    "2026-12-19T20:52:43+07:00 commented on 958253017377035_122133482391270316"
   ],
   "page": "ghost",
   "title": "สารานุกรมเรื่อง เพชรโฮป: แลกคืนได้… ถ้ามีคนในบ้านตาย",
@@ -31,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-16T08:28:42+07:00",
   "request_hash": "c3848eb27f",
-  "updated": "2026-12-19T19:07:47+07:00",
+  "updated": "2026-12-19T20:53:05+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAICw2siNd8PxrokgXBoRWppUXlVyzGUAAJkFWsb0qgQVXpKuY_gUaQXAQADAgADeQADPQQ",
     "msg": 707,
