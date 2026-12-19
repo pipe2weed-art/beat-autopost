@@ -1,6 +1,6 @@
 {
   "id": "2026-12-21-sleeper-teaser",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-19T08:30:17+07:00",
   "comments": {
     "5c3f737f08b4": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-19T08:30:17+07:00 asked for the image"
+    "2026-12-19T08:30:17+07:00 asked for the image",
+    "2026-12-19T13:07:21+07:00 image from telegram msg 884",
+    "2026-12-19T13:07:21+07:00 scheduled for 2026-12-21T18:00:00+07:00",
+    "2026-12-19T13:07:21+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ บาบา วานก้า: คำทำนายปี 2027",
@@ -19,8 +22,24 @@
   "angle": "อวกาศ/วันสิ้นโลก · คำทำนาย",
   "last_hash": "56d2f600bdae71b5",
   "request_msg": 871,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-19T08:30:17+07:00",
   "request_hash": "22c97ddcc1",
-  "updated": "2026-12-19T08:32:16+07:00"
+  "updated": "2026-12-19T13:08:25+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIDdGsmG-WEuvA8UuoW2dsJKrnoi7F6AAL3FmsbGfY4VfPfTi8sXqkKAQADAgADeQADPQQ",
+    "msg": 884,
+    "at": "2026-12-19T13:07:21+07:00"
+  },
+  "object_id": "1104027839728906_1650722007070119",
+  "post_id": "1104027839728906_1650722007070119",
+  "hash": "56d2f600bdae71b5",
+  "publish_ts": 1797850800,
+  "posted_at": "2026-12-19T13:07:21+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "sleeper",
+  "msg_norm": "🔮 บาบา วานก้า: คำทำนายปี 2027 🔮 เธอตายไปแล้ว 30 ปี ไม่มีคำทำนายที่เธอเขียนเองสักบรรทัด… แต่ปีนี้ คำทำนายปี 2027 ในชื่อเธอเพิ่งออกมาใหม่ ใครเป็นคนเขียน? 🌪️ เด็กหญิงชาวบ้านคนหนึ่ง เกิดปี 1911 ที่เมืองสตรูมิตซา เล่ากันว่าพายุหมุนพัดเธอปลิวไปกลางทุ่ง ทรายอัดเข้าตา… หลังจากนั้นเธอก็ค่อยๆ มองไม่เห็น 🏛️ คนบัลแกเรียเรียกเธอว่า บาบา วานก้า ที่แปลกคือ รัฐคอมมิวนิสต์ที่ไม่นับถือศาสนา ช่วงแรกให้ตำรวจคอยจับตาเธอ… แต่พอถึงยุค 60 กลับจ้างเธอ และส่งนักวิจัยมาศึกษาเธอ 👥 คนมาต่อคิวหาเธอจากหลายประเทศ เล่ากันว่าแม้แต่กษัตริย์ก็เคยมา… แต่คนที่ทำหนังสือเรื่องเธอบอกว่า ไม่มีใครจดคำทำนายของเธอไว้เป็นหลักฐาน 📜 เธอเสียชีวิตปี 1996 แต่หลังจากนั้น คำทำนายในชื่อเธอกลับเพิ่มขึ้นทุกปี ปีนี้ลิสต์ปี 2027 บอกว่าจะมีโรคปริศนา และทองคำพุ่ง… แล้วคำทำนายพวกนี้ โผล่มาจากไหนกันแน่? 💬 ถ้ามีคนส่งคำทำนายปี 2027 มาในไลน์กลุ่มครอบครัว คุณจะเชื่อแค่ไหน และเพราะอะไรครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #บาบาวานก้า #คำทำนาย2027 #หมอดูตาบอด #บัลแกเรีย #ทฤษฎีสมคบคิด 📚 แหล่งอ้างอิง 1. BTA — Vanga, aka “Nostradamus of the Balkans”: A Mysterious Personality Respected or Ridiculed 2. Novinite — Baba Vanga: Bulgaria’s Blind Mystic Who Became a Global Myth 3. The Guardian — The myth of Baba Vanga: how a mystic’s prophecies fuel online propaganda 4. History UK — What does Baba Vanga predict for 2027? 5. IBTimes UK — Baba Vanga’s Alleged World War III and Alien Spacecraft Claims for 2026 Go Viral Again Online",
+  "preview_msg": 887
 }
