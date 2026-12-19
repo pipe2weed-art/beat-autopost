@@ -3834,6 +3834,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-19T08:32:17+07:00"
+    },
+    "878": {
+      "job": "2026-12-19-sleeper-spacecard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-19T12:08:09+07:00"
     }
   },
   "keys": {
