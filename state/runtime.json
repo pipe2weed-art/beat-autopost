@@ -4206,6 +4206,24 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-20T20:38:06+07:00"
+    },
+    "957": {
+      "job": "2026-12-20-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T21:04:18+07:00"
+    },
+    "958": {
+      "job": "2026-12-20-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T21:04:22+07:00"
+    },
+    "959": {
+      "job": "2026-12-20-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T21:04:29+07:00"
     }
   },
   "keys": {
@@ -5977,7 +5995,7 @@
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-19",
-  "report_week": "2026-W50",
+  "report_week": "2026-W51",
   "brief_date": "2026-12-20",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",

@@ -1,22 +1,22 @@
 {
   "id": "2026-12-20-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-17T08:28:26+07:00",
   "comments": {
     "596d45f76c92": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-20T19:07:23+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ราซอมบี้ + PODCAST",
-        "คลิปที่มีคำว่า ราซอมบี้ + EP.1"
-      ]
+      "fallback": true,
+      "id": "1388388273281496_2120561561927016",
+      "at": "2026-12-20T21:03:30+07:00",
+      "target": "1388388273281496"
     },
     "c5c8631c98b3": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-17T08:28:26+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ราซอมบี้ + PODCAST"
-      ]
+      "id": "1388388273281496_1493984812338185",
+      "at": "2026-12-20T21:03:30+07:00",
+      "target": "1388388273281496"
     }
   },
   "notified": [
@@ -28,13 +28,24 @@
   "log": [
     "2026-12-20T08:37:18+07:00 clip reminder sent",
     "2026-12-20T17:37:21+07:00 clip nudge sent",
-    "2026-12-20T19:07:23+07:00 clip reminder sent (late)"
+    "2026-12-20T19:07:23+07:00 clip reminder sent (late)",
+    "2026-12-20T21:03:30+07:00 clip is on the page",
+    "2026-12-20T21:03:30+07:00 cover set on 1388388273281496",
+    "2026-12-20T21:03:30+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ราซอมบี้ + EP.1",
+    "2026-12-20T21:03:30+07:00 commented on 1388388273281496",
+    "2026-12-20T21:03:30+07:00 commented on 1388388273281496"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST เชื้อราซอมบี้ (ลงคลิปเอง)",
   "file": "queue/2026-12-20/2026-12-20-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
-  "thumb": {},
-  "updated": "2026-12-20T19:07:55+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1388388273281496",
+    "at": "2026-12-20T21:03:30+07:00"
+  },
+  "updated": "2026-12-20T21:04:29+07:00",
+  "clip_seen": true,
+  "liked": []
 }
