@@ -1,15 +1,15 @@
 {
   "id": "2026-12-20-sleeper-ep1clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-17T08:28:26+07:00",
   "comments": {
     "8bbbbd736640": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-20T19:37:22+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ราซอมบี้ + EP.1/2",
-        "คลิปที่มีคำว่า ราซอมบี้ + EP.2/2"
-      ]
+      "fallback": true,
+      "id": "1141478735373151_2202107637081011",
+      "at": "2026-12-20T21:37:37+07:00",
+      "target": "1141478735373151"
     }
   },
   "notified": [
@@ -21,13 +21,23 @@
   "log": [
     "2026-12-20T08:37:18+07:00 clip reminder sent",
     "2026-12-20T18:37:18+07:00 clip nudge sent",
-    "2026-12-20T20:07:20+07:00 clip reminder sent (late)"
+    "2026-12-20T20:07:20+07:00 clip reminder sent (late)",
+    "2026-12-20T21:37:37+07:00 clip is on the page",
+    "2026-12-20T21:37:37+07:00 cover set on 1141478735373151",
+    "2026-12-20T21:37:37+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ราซอมบี้ + EP.2/2",
+    "2026-12-20T21:37:37+07:00 commented on 1141478735373151"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 เชื้อราซอมบี้ (ลงคลิปเอง)",
   "file": "queue/2026-12-20/2026-12-20-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
-  "thumb": {},
-  "updated": "2026-12-20T20:08:03+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1141478735373151",
+    "at": "2026-12-20T21:37:37+07:00"
+  },
+  "updated": "2026-12-20T21:38:45+07:00",
+  "clip_seen": true,
+  "liked": []
 }

@@ -6,13 +6,16 @@
     "cb86ae212f72": {
       "state": "done",
       "since": "2026-12-20T19:07:23+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1648538987288421_29907020812254559",
       "at": "2026-12-20T20:37:32+07:00",
-      "target": "1104027839728906_1648538987288421"
+      "target": "1104027839728906_1648538987288421",
+      "upgraded_at": "2026-12-20T21:37:37+07:00"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1648538987288421"
+  ],
   "errors": [],
   "log": [
     "2026-12-17T08:28:26+07:00 asked for the image",
@@ -22,7 +25,8 @@
     "2026-12-19T18:07:21+07:00 live",
     "2026-12-19T18:07:21+07:00 story posted 1872773791026344",
     "2026-12-20T20:37:32+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ราซอมบี้ + EP.1",
-    "2026-12-20T20:37:32+07:00 commented on 1104027839728906_1648538987288421"
+    "2026-12-20T20:37:32+07:00 commented on 1104027839728906_1648538987288421",
+    "2026-12-20T21:37:37+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์",
@@ -34,7 +38,7 @@
   "request_open": false,
   "request_at": "2026-12-17T08:28:26+07:00",
   "request_hash": "94b49502d4",
-  "updated": "2026-12-20T20:37:49+07:00",
+  "updated": "2026-12-20T21:38:00+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIC-msjj0j6O04WXRcpx-oD5efQJBfSAAKWE2sb0qgYVQLmh5WvH6ndAQADAgADeQADPQQ",
     "msg": 762,

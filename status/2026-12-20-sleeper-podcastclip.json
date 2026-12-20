@@ -6,10 +6,11 @@
     "596d45f76c92": {
       "state": "done",
       "since": "2026-12-20T19:07:23+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1388388273281496_2120561561927016",
       "at": "2026-12-20T21:03:30+07:00",
-      "target": "1388388273281496"
+      "target": "1388388273281496",
+      "upgraded_at": "2026-12-20T21:37:37+07:00"
     },
     "c5c8631c98b3": {
       "state": "done",
@@ -22,7 +23,8 @@
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1388388273281496"
   ],
   "errors": [],
   "log": [
@@ -33,7 +35,8 @@
     "2026-12-20T21:03:30+07:00 cover set on 1388388273281496",
     "2026-12-20T21:03:30+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ราซอมบี้ + EP.1",
     "2026-12-20T21:03:30+07:00 commented on 1388388273281496",
-    "2026-12-20T21:03:30+07:00 commented on 1388388273281496"
+    "2026-12-20T21:03:30+07:00 commented on 1388388273281496",
+    "2026-12-20T21:37:37+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST เชื้อราซอมบี้ (ลงคลิปเอง)",
@@ -45,7 +48,7 @@
     "video": "1388388273281496",
     "at": "2026-12-20T21:03:30+07:00"
   },
-  "updated": "2026-12-20T21:04:29+07:00",
+  "updated": "2026-12-20T21:38:51+07:00",
   "clip_seen": true,
   "liked": []
 }

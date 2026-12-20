@@ -6,13 +6,16 @@
     "5a3517f045a2": {
       "state": "done",
       "since": "2026-12-20T19:07:23+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1648539133955073_1195850489801790",
       "at": "2026-12-20T20:37:32+07:00",
-      "target": "1104027839728906_1648539133955073"
+      "target": "1104027839728906_1648539133955073",
+      "upgraded_at": "2026-12-20T21:37:37+07:00"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1648539133955073"
+  ],
   "errors": [],
   "log": [
     "2026-12-17T08:28:26+07:00 asked for the image",
@@ -22,7 +25,8 @@
     "2026-12-20T15:01:59+07:00 live",
     "2026-12-20T15:01:59+07:00 story posted 1217270057389856",
     "2026-12-20T20:37:32+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ราซอมบี้ + PODCAST; คลิปที่มีคำว่า ราซอมบี้ + EP.1",
-    "2026-12-20T20:37:32+07:00 commented on 1104027839728906_1648539133955073"
+    "2026-12-20T20:37:32+07:00 commented on 1104027839728906_1648539133955073",
+    "2026-12-20T21:37:37+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์",
@@ -34,7 +38,7 @@
   "request_open": false,
   "request_at": "2026-12-17T08:28:26+07:00",
   "request_hash": "3a33dfe812",
-  "updated": "2026-12-20T20:37:52+07:00",
+  "updated": "2026-12-20T21:38:08+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIC-2sjkBXkyH9gicBU_r94JbWZUuolAAKXE2sb0qgYVT7rovz0hKRzAQADAgADeQADPQQ",
     "msg": 763,
