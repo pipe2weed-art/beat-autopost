@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-23-ghost-storyency",
+  "state": "wait_image",
+  "created": "2026-12-20T08:28:47+07:00",
+  "comments": {
+    "231c208c3415": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-20T08:28:47+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "สารานุกรมเรื่อง บ้านผีญี่ปุ่น: ถูกลงราว 20%… เพราะเคยมีคนตายในนั้น",
+  "file": "queue/2026-12-23/2026-12-23-ghost-storyency.json",
+  "kind": "storyency",
+  "angle": "สะพาน · เงินกับผี",
+  "last_hash": "3363d8ec63dea737",
+  "request_msg": 918,
+  "request_open": true,
+  "request_at": "2026-12-20T08:28:47+07:00",
+  "request_hash": "3954842ae8",
+  "updated": "2026-12-20T08:30:12+07:00"
+}

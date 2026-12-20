@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-20-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-20T08:28:47+07:00",
+  "comments": {
+    "eb4a32f86935": {
+      "state": "pending"
+    },
+    "ea05b8f89690": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-20T08:28:47+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ผ่านศาลริมโค้งตอนค่ำ ต้องบีบแตร",
+  "file": "queue/2026-12-20/2026-12-20-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "267cfb467731c2cb",
+  "request_msg": 911,
+  "request_open": true,
+  "request_at": "2026-12-20T08:28:47+07:00",
+  "request_hash": "1768daedc0",
+  "updated": "2026-12-20T08:30:07+07:00"
+}

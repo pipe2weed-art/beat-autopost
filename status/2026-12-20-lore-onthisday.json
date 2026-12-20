@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-20-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-20T08:28:47+07:00",
+  "comments": {
+    "eefb48cf2790": {
+      "state": "pending"
+    },
+    "365d502e64ef": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-20T08:28:47+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: ศึกแรกของเสือบิน 1941",
+  "file": "queue/2026-12-20/2026-12-20-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "e58ea57b18347472",
+  "request_msg": 913,
+  "request_open": true,
+  "request_at": "2026-12-20T08:28:47+07:00",
+  "request_hash": "4f9abb3d44",
+  "updated": "2026-12-20T08:30:09+07:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-20-ghost-ghostcard",
+  "state": "ready",
+  "created": "2026-12-20T08:28:47+07:00",
+  "comments": {
+    "b33e79d98296": {
+      "state": "pending"
+    }
+  },
+  "notified": [
+    "media:03e048459c"
+  ],
+  "errors": [],
+  "log": [
+    "2026-12-20T08:28:47+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)"
+  ],
+  "page": "ghost",
+  "title": "การ์ดภาพจริง: หอคอยแห่งลอนดอนกับอีกา 6 ตัว",
+  "file": "queue/2026-12-20/2026-12-20-ghost-ghostcard.json",
+  "kind": "ghostcard",
+  "last_hash": "3cfcf2bf4e578f40",
+  "updated": "2026-12-20T08:30:10+07:00"
+}

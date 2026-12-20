@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-25-ghost-fullclip",
+  "state": "comments",
+  "created": "2026-12-20T08:28:47+07:00",
+  "comments": {
+    "fb2718ef6808": {
+      "state": "pending",
+      "since": "2026-12-20T08:28:47+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า บ้านผีญี่ปุ่น + ฉบับเต็ม",
+        "คลิปที่มีคำว่า บ้านผีญี่ปุ่น + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คลิปฉบับเต็ม บ้านผีญี่ปุ่น (ลงคลิปเอง)",
+  "file": "queue/2026-12-25/2026-12-25-ghost-fullclip.json",
+  "kind": "fullclip",
+  "angle": "สะพาน · เงินกับผี",
+  "thumb": {},
+  "updated": "2026-12-20T08:29:42+07:00"
+}

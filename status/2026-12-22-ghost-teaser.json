@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22-ghost-teaser",
+  "state": "wait_image",
+  "created": "2026-12-20T08:28:47+07:00",
+  "comments": {
+    "9f59c239c9a5": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-20T08:28:47+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทีเซอร์ บ้านผีญี่ปุ่น: ถูกลงราว 20%… เพราะเคยมีคนตายในนั้น",
+  "file": "queue/2026-12-22/2026-12-22-ghost-teaser.json",
+  "kind": "teaser",
+  "angle": "สะพาน · เงินกับผี",
+  "last_hash": "cf774c1fe9154ba9",
+  "request_msg": 916,
+  "request_open": true,
+  "request_at": "2026-12-20T08:28:47+07:00",
+  "request_hash": "6dad63eb38",
+  "updated": "2026-12-20T08:30:11+07:00"
+}
