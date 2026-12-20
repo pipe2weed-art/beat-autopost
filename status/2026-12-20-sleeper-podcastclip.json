@@ -4,7 +4,12 @@
   "created": "2026-12-17T08:28:26+07:00",
   "comments": {
     "596d45f76c92": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-20T19:07:23+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ราซอมบี้ + PODCAST",
+        "คลิปที่มีคำว่า ราซอมบี้ + EP.1"
+      ]
     },
     "c5c8631c98b3": {
       "state": "pending",
@@ -16,12 +21,14 @@
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2026-12-20T08:37:18+07:00 clip reminder sent",
-    "2026-12-20T17:37:21+07:00 clip nudge sent"
+    "2026-12-20T17:37:21+07:00 clip nudge sent",
+    "2026-12-20T19:07:23+07:00 clip reminder sent (late)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST เชื้อราซอมบี้ (ลงคลิปเอง)",
@@ -29,5 +36,5 @@
   "kind": "podcastclip",
   "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
   "thumb": {},
-  "updated": "2026-12-20T17:38:10+07:00"
+  "updated": "2026-12-20T19:07:55+07:00"
 }

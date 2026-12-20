@@ -4,7 +4,11 @@
   "created": "2026-12-17T08:28:26+07:00",
   "comments": {
     "cb86ae212f72": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-20T19:07:23+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ราซอมบี้ + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-17T08:28:26+07:00",
   "request_hash": "94b49502d4",
-  "updated": "2026-12-19T18:07:47+07:00",
+  "updated": "2026-12-20T19:07:39+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIC-msjj0j6O04WXRcpx-oD5efQJBfSAAKWE2sb0qgYVQLmh5WvH6ndAQADAgADeQADPQQ",
     "msg": 762,

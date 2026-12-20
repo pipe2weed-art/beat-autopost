@@ -28,11 +28,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-20T08:37:18+07:00 clip reminder sent"
+    "2026-12-20T08:37:18+07:00 clip reminder sent",
+    "2026-12-20T19:07:23+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 เชื้อราซอมบี้ (ลงคลิปเอง)",
@@ -40,5 +42,5 @@
   "kind": "ep2clip",
   "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
   "thumb": {},
-  "updated": "2026-12-20T08:38:18+07:00"
+  "updated": "2026-12-20T19:07:55+07:00"
 }
