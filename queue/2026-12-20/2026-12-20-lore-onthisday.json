@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-20-lore-onthisday",
+  "page": "lore",
+  "publish_at": "2026-12-20T15:00:00+07:00",
+  "title": "วันนี้ในอดีต: ศึกแรกของเสือบิน 1941",
+  "message": "✈️ วันนี้ในอดีต 20 ธันวาคม 1941 ครบ 85 ปีศึกแรกของ “เสือบิน”\nทิ้งระเบิด 10 ลำบุกคุนหมิง… ทำไมบินกลับไม่ครบ ทั้งที่ฝ่ายรับไม่เสียนักบินสักคน?\n\n🗺️ 85 ปีก่อน เพียง 12 วันหลังเพิร์ลฮาร์เบอร์ เครื่องบินทิ้งระเบิด Ki-48 ของญี่ปุ่น 10 ลำ บินขึ้นจากสนามบินใกล้ฮานอย มุ่งหน้าถล่มคุนหมิง เมืองปลายทางของถนนสายพม่าทางตอนใต้ของจีน ที่เคยโดนทิ้งระเบิดโดยแทบไม่มีใครขวาง\n\n✈️ แต่วันนั้นต่างออกไป เครื่องบินขับไล่ P-40 ของ “กองอาสาสมัครอเมริกัน” หรือ AVG ที่โลกจำในชื่อ “เสือบิน” (Flying Tigers) พุ่งขึ้นสกัดกลางฟ้าเป็นครั้งแรก\n\n💥 ตามบันทึกที่ยอมรับกันกว้างที่สุด ทิ้งระเบิดถูกยิงตกใกล้เมือง 3 ลำ อีกลำตกระหว่างทางกลับ บางแหล่งระบุว่ากลับถึงฐานได้เพียงลำเดียว ส่วนเสือบินเสียเครื่องเพียงลำเดียวเพราะน้ำมันหมดจนต้องร่อนลงฉุกเฉิน นักบินรอดปลอดภัย\n\n💵 นักบินกลุ่มนี้ได้เงินเดือนราว 600 ดอลลาร์ สูงกว่าเงินเดือนทหารเดิม 2–3 เท่า และมีคำสัญญาโบนัส 500 ดอลลาร์ต่อเครื่องบินญี่ปุ่นหนึ่งลำที่ทำลายได้\n\n🦈 เกร็ดที่คนส่วนใหญ่ไม่รู้ ลายปากฉลามอันโด่งดังไม่ได้คิดขึ้นเอง แต่ลอกจากเครื่องบินอังกฤษในแอฟริกาเหนือ ซึ่งลอกต่อมาจากเครื่องบินเยอรมันอีกทอดหนึ่ง\n\n📍 อีกราวสามเดือนต่อมา ฝูงบินเดียวกันนี้บินข้ามมาโจมตีสนามบินของญี่ปุ่นที่เชียงใหม่ในวันที่ 24 มีนาคม 1942\n\nถ้าคุณเป็นนักบินที่มีเครื่องบินน้อยกว่าศัตรูทุกครั้ง คุณจะเลือกรบแบบไหนเพื่อให้ได้เปรียบ เพราะอะไรครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #วันนี้ในอดีต #สงครามโลกครั้งที่2 #เสือบิน #สงครามทางอากาศ\n\n📚 แหล่งอ้างอิง:\n• Air & Space Forces Magazine — The Flying Tigers\n• This Day in Aviation — 20 December 1941\n• Wikipedia — Flying Tigers\n• NPR — The Flying Tigers: How a group of Americans ended up fighting for China in WWII",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "8K photorealistic, gritty realism, cinematic low-key lighting, muted brown and desaturated steel-gray color grade with warm amber accents, thin atmospheric haze. December 1941, the sky above the mountains around Kunming in southern China, cold clear winter morning. A Curtiss P-40 fighter of 1941 with shark-mouth nose art banks hard toward a loose formation of twin-engine 1940s light bombers in the distance, gun smoke trails and a burning bomber falling in a long black smoke line, sunlight catching the canopy, the pilot only a tiny dark silhouette inside the cockpit. Plain unmarked aircraft surfaces: no flags, no roundels, no military insignia or emblems, no extremist symbols, no identifiable real people, no gore. Short Thai text only, spelled exactly with no extra vowel or tone marks, in a bold clean Thai font with strong contrast, kept away from the edges: small top line 'วันนี้ในอดีต', large title 'ศึกแรกของเสือบิน', date line '20 ธ.ค. 1941'. No other text, no logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกมีตัวหนังสือไทย เช็กตัวสะกดก่อนส่ง",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… ก่อนขึ้นรบจริง นักบินเสือบินฝึกกันที่สนามบินใกล้เมืองตองอูในพม่า และที่นั่นผู้บังคับบัญชาต้องตั้ง “ห้องเรียน” ขึ้นมาสอนใหม่ เพราะหลายคนอ้างประสบการณ์บินขับไล่เกินจริง ถ้าคุณเป็นครูฝึก คุณจะสอนอะไรเป็นอย่างแรกครับ?"
+    },
+    {
+      "text": "🎧 ชอบเรื่องจริงในประวัติศาสตร์สงครามแบบนี้ ไปฟังเรื่องเต็มใน PODCAST ล่าสุดของ Lore Beat ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 ชอบเรื่องจริงในประวัติศาสตร์สงครามแบบนี้ ไปฟังเรื่องเต็มใน PODCAST ล่าสุดของ Lore Beat บนเพจ Lore Beat ได้เลยครับ"
+    }
+  ]
+}
