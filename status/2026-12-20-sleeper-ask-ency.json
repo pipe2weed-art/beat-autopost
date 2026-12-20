@@ -1,17 +1,20 @@
 {
   "id": "2026-12-20-sleeper-ask-ency",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-20T21:47:19+07:00",
   "comments": {},
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-20T21:59:07+07:00 question sent"
+    "2026-12-20T21:59:07+07:00 question sent",
+    "2026-12-20T23:07:21+07:00 owner answered: ใช้ภาพเดียวต่อ + ลองกับ Lore/Ghost"
   ],
   "page": "sleeper",
   "title": "ผลทดลองสารานุกรมภาพเดียว",
   "file": "queue/2026-12-20/2026-12-20-sleeper-ask-ency.json",
   "kind": "ency",
-  "updated": "2026-12-20T21:59:45+07:00",
-  "asked": 978
+  "updated": "2026-12-20T23:07:52+07:00",
+  "asked": 978,
+  "answer": "ใช้ภาพเดียวต่อ + ลองกับ Lore/Ghost",
+  "answer_at": "2026-12-20T23:07:21+07:00"
 }
