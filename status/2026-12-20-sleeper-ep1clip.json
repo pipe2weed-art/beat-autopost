@@ -6,16 +6,18 @@
     "8bbbbd736640": {
       "state": "done",
       "since": "2026-12-20T19:37:22+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1141478735373151_2202107637081011",
       "at": "2026-12-20T21:37:37+07:00",
-      "target": "1141478735373151"
+      "target": "1141478735373151",
+      "upgraded_at": "2026-12-20T21:47:19+07:00"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1141478735373151"
   ],
   "errors": [],
   "log": [
@@ -25,7 +27,8 @@
     "2026-12-20T21:37:37+07:00 clip is on the page",
     "2026-12-20T21:37:37+07:00 cover set on 1141478735373151",
     "2026-12-20T21:37:37+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ราซอมบี้ + EP.2/2",
-    "2026-12-20T21:37:37+07:00 commented on 1141478735373151"
+    "2026-12-20T21:37:37+07:00 commented on 1141478735373151",
+    "2026-12-20T21:47:19+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 เชื้อราซอมบี้ (ลงคลิปเอง)",
@@ -37,7 +40,7 @@
     "video": "1141478735373151",
     "at": "2026-12-20T21:37:37+07:00"
   },
-  "updated": "2026-12-20T21:38:45+07:00",
+  "updated": "2026-12-20T21:47:55+07:00",
   "clip_seen": true,
   "liked": []
 }
