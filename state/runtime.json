@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908969,
+  "tg_offset": 237908973,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -4026,6 +4026,42 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-20T08:30:12+07:00"
+    },
+    "920": {
+      "job": "2026-12-20-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T08:38:04+07:00"
+    },
+    "921": {
+      "job": "2026-12-20-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T08:38:13+07:00"
+    },
+    "922": {
+      "job": "2026-12-20-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T08:38:13+07:00"
+    },
+    "923": {
+      "job": "2026-12-20-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T08:38:18+07:00"
+    },
+    "924": {
+      "job": "2026-12-20-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T08:38:18+07:00"
+    },
+    "925": {
+      "job": "2026-12-20-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-20T08:38:23+07:00"
     }
   },
   "keys": {
@@ -5736,13 +5772,20 @@
       "mode": "live",
       "at": "2026-12-20T08:30:11+07:00",
       "msg": 918
+    },
+    "a4e082e5e2": {
+      "act": "srt_done",
+      "job": "2026-12-21-lore-podcastclip",
+      "mode": "live",
+      "at": "2026-12-20T08:38:24+07:00",
+      "msg": 927
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-19",
   "report_week": "2026-W50",
-  "brief_date": "2026-12-19",
+  "brief_date": "2026-12-20",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -5751,12 +5794,17 @@
     "2026-12-17-lore-podcastclip",
     "2026-12-18-sleeper-podcastclip",
     "2026-12-19-ghost-podcastclip",
-    "2026-12-20-sleeper-podcastclip"
+    "2026-12-20-sleeper-podcastclip",
+    "2026-12-21-lore-podcastclip"
   ],
   "srt_pins": {
     "2026-12-20-sleeper-podcastclip": {
       "msg": 876,
       "head": "Sleeper Beat · เชื้อราซอมบี้: ถ้าวันหนึ่งมันเลือกมนุษย์"
+    },
+    "2026-12-21-lore-podcastclip": {
+      "msg": 927,
+      "head": "Lore Beat · 300 สปาร์ตัน: ทัพเปอร์เซียนับแสนรออยู่… แต่พวกเขานั่งหวีผม"
     }
   }
 }

@@ -14,14 +14,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-20T08:37:18+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST เชื้อราซอมบี้ (ลงคลิปเอง)",
   "file": "queue/2026-12-20/2026-12-20-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
   "thumb": {},
-  "updated": "2026-12-17T08:29:16+07:00"
+  "updated": "2026-12-20T08:38:23+07:00"
 }

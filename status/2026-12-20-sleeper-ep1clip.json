@@ -7,14 +7,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-20T08:37:18+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 เชื้อราซอมบี้ (ลงคลิปเอง)",
   "file": "queue/2026-12-20/2026-12-20-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "ซอมบี้/ธรรมชาติประหลาด · วิทยาศาสตร์",
   "thumb": {},
-  "updated": "2026-12-17T08:29:16+07:00"
+  "updated": "2026-12-20T08:38:13+07:00"
 }
