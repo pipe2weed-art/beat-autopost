@@ -20,12 +20,13 @@
     "2026-12-20T09:56:01+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)",
     "2026-12-20T10:07:22+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)",
     "2026-12-20T10:37:41+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)",
-    "2026-12-20T10:56:28+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)"
+    "2026-12-20T10:56:28+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)",
+    "2026-12-20T11:07:19+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)"
   ],
   "page": "lore",
   "title": "การ์ดประวัติศาสตร์: USS Indianapolis",
   "file": "queue/2026-12-20/2026-12-20-lore-histcard.json",
   "kind": "histcard",
   "last_hash": "58e7b854fcd411f5",
-  "updated": "2026-12-20T10:57:13+07:00"
+  "updated": "2026-12-20T11:07:58+07:00"
 }
