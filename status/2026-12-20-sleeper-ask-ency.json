@@ -5,10 +5,13 @@
   "comments": {},
   "notified": [],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-20T21:59:07+07:00 question sent"
+  ],
   "page": "sleeper",
   "title": "ผลทดลองสารานุกรมภาพเดียว",
   "file": "queue/2026-12-20/2026-12-20-sleeper-ask-ency.json",
   "kind": "ency",
-  "updated": "2026-12-20T21:47:48+07:00"
+  "updated": "2026-12-20T21:59:45+07:00",
+  "asked": 978
 }
