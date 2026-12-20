@@ -6,10 +6,11 @@
     "76ca6a335cfd": {
       "state": "done",
       "since": "2026-12-16T08:28:42+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1515792293797189_1705408601626944",
       "at": "2026-12-19T19:37:21+07:00",
-      "target": "1515792293797189"
+      "target": "1515792293797189",
+      "upgraded_at": "2026-12-20T18:37:18+07:00"
     },
     "e30dbc309108": {
       "state": "done",
@@ -28,7 +29,8 @@
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1515792293797189"
   ],
   "errors": [],
   "log": [
@@ -39,7 +41,8 @@
     "2026-12-19T19:37:21+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า เพชรโฮป + PODCAST",
     "2026-12-19T19:37:21+07:00 commented on 1515792293797189",
     "2026-12-19T19:37:21+07:00 commented on 1515792293797189",
-    "2026-12-19T19:37:21+07:00 commented on 1515792293797189"
+    "2026-12-19T19:37:21+07:00 commented on 1515792293797189",
+    "2026-12-20T18:37:18+07:00 fallback comment edited to add the clip link"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป EP.2 เพชรโฮป (ลงคลิปเอง)",
@@ -51,7 +54,7 @@
     "video": "1515792293797189",
     "at": "2026-12-19T19:37:21+07:00"
   },
-  "updated": "2026-12-19T19:38:09+07:00",
+  "updated": "2026-12-20T18:37:47+07:00",
   "clip_seen": true,
   "liked": []
 }

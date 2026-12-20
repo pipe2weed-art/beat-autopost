@@ -1,39 +1,48 @@
 {
   "id": "2026-12-19-ghost-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-16T08:28:42+07:00",
   "comments": {
     "ffdf27274893": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-19T19:07:21+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เพชรโฮป + PODCAST"
-      ]
+      "id": "30212652238327246_2122808441676142",
+      "at": "2026-12-20T18:37:18+07:00",
+      "target": "30212652238327246"
     },
     "2ee7f14e92f8": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-16T08:28:42+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เพชรโฮป + PODCAST"
-      ]
+      "id": "30212652238327246_1030373543480006",
+      "at": "2026-12-20T18:37:18+07:00",
+      "target": "30212652238327246"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:30212652238327246"
   ],
   "errors": [],
   "log": [
     "2026-12-19T08:30:17+07:00 clip reminder sent",
     "2026-12-19T17:37:22+07:00 clip nudge sent",
-    "2026-12-19T19:07:21+07:00 clip reminder sent (late)"
+    "2026-12-19T19:07:21+07:00 clip reminder sent (late)",
+    "2026-12-20T18:37:18+07:00 cover set on 30212652238327246",
+    "2026-12-20T18:37:18+07:00 commented on 30212652238327246",
+    "2026-12-20T18:37:18+07:00 commented on 30212652238327246"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST เพชรโฮป (ลงคลิปเอง)",
   "file": "queue/2026-12-19/2026-12-19-ghost-podcastclip.json",
   "kind": "podcastclip",
   "angle": "สะพาน · เงินกับผี",
-  "thumb": {},
-  "updated": "2026-12-19T19:08:08+07:00"
+  "thumb": {
+    "done": true,
+    "video": "30212652238327246",
+    "at": "2026-12-20T18:37:18+07:00"
+  },
+  "updated": "2026-12-20T18:38:07+07:00",
+  "liked": []
 }
