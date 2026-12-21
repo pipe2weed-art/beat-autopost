@@ -20,11 +20,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-21T08:37:19+07:00 clip reminder sent"
+    "2026-12-21T08:37:19+07:00 clip reminder sent",
+    "2026-12-21T19:07:21+07:00 clip nudge sent"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.2 300 สปาร์ตัน (ลงคลิปเอง)",
@@ -32,5 +34,5 @@
   "kind": "ep2clip",
   "angle": "โบราณ · ศึกตำนาน",
   "thumb": {},
-  "updated": "2026-12-21T08:38:22+07:00"
+  "updated": "2026-12-21T19:07:58+07:00"
 }
