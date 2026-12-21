@@ -4434,6 +4434,24 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-21T19:07:59+07:00"
+    },
+    "1003": {
+      "job": "2026-12-21-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T20:07:59+07:00"
+    },
+    "1004": {
+      "job": "2026-12-21-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T20:08:00+07:00"
+    },
+    "1005": {
+      "job": "2026-12-21-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T20:08:00+07:00"
     }
   },
   "keys": {
