@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-lore-histcard",
-  "state": "ask_late",
+  "state": "missed",
   "created": "2026-12-20T08:28:47+07:00",
   "comments": {
     "9446345e010b": {
@@ -27,12 +27,13 @@
     "2026-12-20T12:07:34+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)",
     "2026-12-20T12:37:31+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)",
     "2026-12-20T12:50:28+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (SSLError)",
-    "2026-12-20T13:07:19+07:00 asked whether to post late"
+    "2026-12-20T13:07:19+07:00 asked whether to post late",
+    "2026-12-21T12:07:21+07:00 no answer to the late question"
   ],
   "page": "lore",
   "title": "การ์ดประวัติศาสตร์: USS Indianapolis",
   "file": "queue/2026-12-20/2026-12-20-lore-histcard.json",
   "kind": "histcard",
   "last_hash": "58e7b854fcd411f5",
-  "updated": "2026-12-20T13:07:31+07:00"
+  "updated": "2026-12-21T12:07:23+07:00"
 }
