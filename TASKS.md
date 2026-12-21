@@ -86,6 +86,21 @@ Album posts (`image.more`): every link must be a direct image file (jpg/png, not
 (public domain, CC0, CC BY or CC BY-SA). If a link is a page, a ⚠️ image or broken, leave it out; with fewer than 2
 usable photos, still post with the ones there are.
 
+### One-image encyclopedia card for all pages (owner's choice 20 Dec 2026)
+
+The Sleeper one-image test (13-19 Dec) beat the infographics (alien encyclopedia avg 946 → 3,217 views, story
+encyclopedia avg 879 → 12,513), and the owner chose in Telegram to keep it with no end date and try it on Lore and Ghost.
+So the encyclopedia-type posts — Sleeper ency and storyency, Lore weapon, person and storyency, Ghost storyency (and
+ทำเนียบผี/ghostfile when it returns after the 18:00 card test) — no longer use the infographic prompt. The job image is
+ONE English prompt: a single photorealistic vertical 4:5 image in the page's own colour style (Sleeper deep navy +
+teal-green + warm amber; Lore muted brown + desaturated steel-gray + warm amber; Ghost cold blue-green, deep shadows,
+thin night mist, any spirit only as a vague half-hidden shape, no gore), the subject in the upper two thirds, then a
+2-3 line Thai puzzle headline in the lower third (key phrase in amber, or pale ghostly green for Ghost) built from a
+verified fact in the post or its 🔍 comment (a storyency never repeats the teaser's title or hook), a small 'ภาพจำลอง'
+label, no other text, aspect_ratio: 4:5. Image "upload", fit "original", card "none", tool_note
+"ภาพเดียว + พาดหัวไทยตัวใหญ่ (ทดลองแทนอินโฟกราฟิก) เช็กตัวสะกด". Album posts (treasure / artifact) and real-photo cards
+stay as they are.
+
 ### Ghost stories are mini docs again (owner's choice 15 Dec 2026)
 
 From the Ghost story with the 18 Dec 2026 teaser on, Ghost stories are queued exactly like Sleeper and Lore mini docs:
