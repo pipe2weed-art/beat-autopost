@@ -4350,6 +4350,66 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-21T08:15:11+07:00"
+    },
+    "986": {
+      "job": "2026-12-21-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:03+07:00"
+    },
+    "987": {
+      "job": "2026-12-21-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:11+07:00"
+    },
+    "988": {
+      "job": "2026-12-21-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:12+07:00"
+    },
+    "989": {
+      "job": "2026-12-21-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:17+07:00"
+    },
+    "990": {
+      "job": "2026-12-21-lore-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:18+07:00"
+    },
+    "991": {
+      "job": "2026-12-21-lore-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:22+07:00"
+    },
+    "992": {
+      "job": "2026-12-21-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:23+07:00"
+    },
+    "993": {
+      "job": "2026-12-21-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:27+07:00"
+    },
+    "994": {
+      "job": "2026-12-21-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:28+07:00"
+    },
+    "995": {
+      "job": "2026-12-21-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T08:38:32+07:00"
     }
   },
   "keys": {
@@ -6153,13 +6213,20 @@
       "mode": "live",
       "at": "2026-12-21T08:15:09+07:00",
       "msg": 985
+    },
+    "2c5703b958": {
+      "act": "srt_done",
+      "job": "2026-12-22-sleeper-podcastclip",
+      "mode": "live",
+      "at": "2026-12-21T08:38:33+07:00",
+      "msg": 997
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-20",
   "report_week": "2026-W51",
-  "brief_date": "2026-12-20",
+  "brief_date": "2026-12-21",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -6169,12 +6236,17 @@
     "2026-12-18-sleeper-podcastclip",
     "2026-12-19-ghost-podcastclip",
     "2026-12-20-sleeper-podcastclip",
-    "2026-12-21-lore-podcastclip"
+    "2026-12-21-lore-podcastclip",
+    "2026-12-22-sleeper-podcastclip"
   ],
   "srt_pins": {
     "2026-12-21-lore-podcastclip": {
       "msg": 927,
       "head": "Lore Beat · 300 สปาร์ตัน: ทัพเปอร์เซียนับแสนรออยู่… แต่พวกเขานั่งหวีผม"
+    },
+    "2026-12-22-sleeper-podcastclip": {
+      "msg": 997,
+      "head": "Sleeper Beat · บาบา วานก้า: คำทำนายปี 2027"
     }
   }
 }
