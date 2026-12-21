@@ -4470,6 +4470,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-21T20:38:22+07:00"
+    },
+    "1009": {
+      "job": "2026-12-21-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T21:37:52+07:00"
+    },
+    "1010": {
+      "job": "2026-12-21-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-21T21:38:05+07:00"
     }
   },
   "keys": {
