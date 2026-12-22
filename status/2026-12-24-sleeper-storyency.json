@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-24-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-22T12:53:46+07:00",
+  "comments": {
+    "ad54d265b7df": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-22T12:53:46+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง ระฆังออกซ์ฟอร์ด: ดังมากว่า 185 ปี… ไม่มีใครรู้ว่าข้างในคืออะไร",
+  "file": "queue/2026-12-24/2026-12-24-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · แบตเตอรี่ปริศนา",
+  "last_hash": "74b53b0f2edf33ff",
+  "request_msg": 1031,
+  "request_open": true,
+  "request_at": "2026-12-22T12:53:46+07:00",
+  "request_hash": "584036326c",
+  "updated": "2026-12-22T12:54:50+07:00"
+}

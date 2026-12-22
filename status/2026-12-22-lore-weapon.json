@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-22-lore-weapon",
+  "state": "wait_image",
+  "created": "2026-12-22T12:53:46+07:00",
+  "comments": {
+    "3344342cbdfc": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-22T12:53:46+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "แฟ้มอาวุธ: ปืนคาบศิลาทาเนงาชิมะ",
+  "file": "queue/2026-12-22/2026-12-22-lore-weapon.json",
+  "kind": "weapon",
+  "last_hash": "8ac850083211245a",
+  "request_msg": 1027,
+  "request_open": true,
+  "request_at": "2026-12-22T12:53:46+07:00",
+  "request_hash": "f57fe8f19e",
+  "updated": "2026-12-22T12:54:48+07:00"
+}

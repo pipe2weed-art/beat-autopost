@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-23-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-22T12:53:46+07:00",
+  "comments": {
+    "01fecd3da2e6": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-22T12:53:46+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ ระฆังออกซ์ฟอร์ด: ดังมากว่า 185 ปี… ไม่มีใครรู้ว่าข้างในคืออะไร",
+  "file": "queue/2026-12-23/2026-12-23-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · แบตเตอรี่ปริศนา",
+  "last_hash": "ebfe56b9df4425e0",
+  "request_msg": 1029,
+  "request_open": true,
+  "request_at": "2026-12-22T12:53:46+07:00",
+  "request_hash": "5bd70405db",
+  "updated": "2026-12-22T12:54:49+07:00"
+}
