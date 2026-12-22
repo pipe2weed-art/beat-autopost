@@ -6,14 +6,16 @@
     "ec7be4953e16": {
       "state": "done",
       "since": "2026-12-21T19:07:21+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "122145859887245138_1167123269398589",
       "at": "2026-12-21T20:37:21+07:00",
-      "target": "909283928942786_122145859887245138"
+      "target": "909283928942786_122145859887245138",
+      "upgraded_at": "2026-12-22T19:37:22+07:00"
     }
   },
   "notified": [
-    "resched:55f4ff6836b35b9b"
+    "resched:55f4ff6836b35b9b",
+    "pin:909283928942786_122145859887245138"
   ],
   "errors": [],
   "log": [
@@ -27,7 +29,8 @@
     "2026-12-21T15:07:21+07:00 live",
     "2026-12-21T15:07:21+07:00 story posted 991387443824807",
     "2026-12-21T20:37:21+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า สปาร์ตัน + EP.1",
-    "2026-12-21T20:37:21+07:00 commented on 909283928942786_122145859887245138"
+    "2026-12-21T20:37:21+07:00 commented on 909283928942786_122145859887245138",
+    "2026-12-22T19:37:22+07:00 fallback comment edited to add the clip link"
   ],
   "page": "lore",
   "title": "สารานุกรมเรื่อง 300 สปาร์ตัน: ทัพเปอร์เซียนับแสนรออยู่… แต่พวกเขานั่งหวีผม",
@@ -39,7 +42,7 @@
   "request_open": false,
   "request_at": "2026-12-18T08:29:31+07:00",
   "request_hash": "941f6d927a",
-  "updated": "2026-12-21T20:37:44+07:00",
+  "updated": "2026-12-22T19:37:46+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIDOWsk1sdk24OC7bdvPAL_j4H3UnaCAAIpUWsbh3UpVXK5D9AZ3IMDAQADAgADeQADPQQ",
     "msg": 825,
