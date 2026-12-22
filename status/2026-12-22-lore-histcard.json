@@ -1,6 +1,6 @@
 {
   "id": "2026-12-22-lore-histcard",
-  "state": "ask_late",
+  "state": "ready",
   "created": "2026-12-22T12:53:46+07:00",
   "comments": {
     "2f116bbb0ac9": {
@@ -19,12 +19,15 @@
     "2026-12-22T13:37:23+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)",
     "2026-12-22T13:41:45+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)",
     "2026-12-22T14:07:20+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)",
-    "2026-12-22T14:28:55+07:00 asked whether to post late"
+    "2026-12-22T14:28:55+07:00 asked whether to post late",
+    "2026-12-22T15:37:24+07:00 user said post now",
+    "2026-12-22T15:37:24+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)"
   ],
   "page": "lore",
   "title": "การ์ดประวัติศาสตร์: กำแพงเมืองจีน มองไม่เห็นจากอวกาศ",
   "file": "queue/2026-12-22/2026-12-22-lore-histcard.json",
   "kind": "histcard",
   "last_hash": "73fa31ffdeb0756e",
-  "updated": "2026-12-22T14:29:07+07:00"
+  "updated": "2026-12-22T15:37:35+07:00",
+  "allow_late": true
 }
