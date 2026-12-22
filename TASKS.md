@@ -269,3 +269,13 @@ Daily posts (from 20 Dec for Lore, 22 Dec for Ghost; before that the old 4-day p
   series post (weapon/treasure on 2 and 4, person on 3 and 5) — the Lore daily task writes whichever it made.
 - Ghost: G mod 6 = 1 (clip day) → no daily posts; every other day → taboo at 15:00; on G mod 6 = 2, 3, 4, 5 also ghostfile 18:00.
 Already queued jobs are not moved (e.g. Ghost teaser 18 Dec stays).
+
+### A watch for a Claude check that may get stuck (owner's choice 22 Dec 2026)
+
+A job with `"post": false`, `"comments": []` and `"watch": {"at": "<time +07:00>", "expect": "<id ending, e.g.
+sleeper-ask-groups>", "text": "<plain Thai note>"}`: at `watch.at` the bot looks for a queue job whose id ends with
+`-<expect>` and is dated on or after the watch job's own date. If there is none, it sends `text` once in Telegram (the
+Claude check run probably waits for an approval in the main chat); if there is one, it stays quiet. Each check run that
+queues an ask job also has a watch job the next morning 09:00; a check that postpones itself moves its watch job too.
+Examples: queue/2027-01-31/2027-01-31-sleeper-watch-groups.json, queue/2027-02-04/2027-02-04-ghost-watch-round1.json,
+queue/2027-02-08/2027-02-08-lore-watch-round1.json.

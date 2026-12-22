@@ -1343,6 +1343,31 @@ def scenario_r15_ask_owner():
 SCENARIOS += [scenario_r15_ask_owner]
 
 
+def scenario_r17_watch():
+    s = Sim("a watch tells the owner once when an expected job never arrived, and stays quiet when it did")
+    s.job({"version": 1, "id": "2027-01-31-sleeper-watch-groups", "page": "sleeper", "post": False,
+           "title": "งานตรวจผลค้าง", "comments": [],
+           "watch": {"at": "2027-02-01T09:00:00+07:00", "expect": "sleeper-ask-groups", "text": "เปิดแชทหลักดู"}}, day="2027-01-31")
+    s.job({"version": 1, "id": "2027-02-04-ghost-watch-round1", "page": "ghost", "post": False,
+           "title": "งานตรวจผล Ghost ค้าง", "comments": [],
+           "watch": {"at": "2027-02-05T09:00:00+07:00", "expect": "ghost-ask-round1", "text": "เปิดแชทหลักดู Ghost"}}, day="2027-02-04")
+    s.job({"version": 1, "id": "2027-02-04-ghost-ask-round1", "page": "ghost", "post": False, "title": "ผลรอบ 1",
+           "ask": {"at": "2027-02-04T21:50:00+07:00", "text": "ผ่านไหม", "choices": ["ผ่าน", "ไม่ผ่าน"]},
+           "comments": []}, day="2027-02-04")
+    assert s.run("2027-02-01T08:37:00") == 0
+    none(s.new_msgs(), "เปิดแชทหลักดู")
+    assert s.run("2027-02-01T09:07:00") == 0
+    find(s.new_msgs(), "งานตรวจผลค้าง", "เปิดแชทหลักดู")
+    assert s.run("2027-02-01T09:37:00") == 0
+    none(s.new_msgs(), "เปิดแชทหลักดู")
+    assert s.run("2027-02-05T09:07:00") == 0
+    none(s.new_msgs(), "เปิดแชทหลักดู Ghost")
+    assert s.status("2027-02-04-ghost-watch-round1")["state"] == "done"
+
+
+SCENARIOS += [scenario_r17_watch]
+
+
 def scenario_r16_photo_comment():
     s = Sim("a comment can carry a real photo (attachment_url)")
     s.job({"version": 1, "id": "2026-11-29-sleeper-ep2x", "page": "sleeper", "post": False, "title": "x",

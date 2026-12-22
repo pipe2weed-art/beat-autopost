@@ -1170,6 +1170,24 @@ class Runner:
             st["asked"] = mid
             self.log(st, "question sent")
 
+    def watch(self, job, st: dict) -> None:
+        """At watch.at: if the expected job (id ending with watch.expect, dated on/after this job) never arrived,
+        tell the owner once; either way the watch is then done."""
+        if st["state"] == "done":
+            return
+        st["state"] = "comments"
+        if self.now < job.watch_at:
+            return
+        since = job.id[:10]
+        got = [j.id for j in self.jobs if j.id != job.id and j.id[:10] >= since
+               and (j.id == job.watch_expect or j.id.endswith("-" + job.watch_expect))]
+        if got:
+            self.log(st, f"expected job arrived: {got[0]}")
+        else:
+            self.say(f"⏰ <b>{e(job.title)}</b>\n\n{e(job.watch_text)}", job=job)
+            self.log(st, "expected job missing, owner told")
+        st["state"] = "done"
+
     def step_comment_job(self, job, st: dict) -> None:
         if job.flag == "cancel":
             if st["state"] != "cancelled":
@@ -1179,6 +1197,9 @@ class Runner:
         if st["state"] == "cancelled":
             st["state"] = "new"
         if job.flag == "hold" or st["state"] in ("cancelled", "skipped"):
+            return
+        if job.watch_expect:
+            self.watch(job, st)
             return
         if job.ask_text and not st.get("answer"):
             self.ask_owner(job, st)
