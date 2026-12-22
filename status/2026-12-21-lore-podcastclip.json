@@ -1,22 +1,22 @@
 {
   "id": "2026-12-21-lore-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-18T08:29:31+07:00",
   "comments": {
     "ceea2296f406": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-21T19:07:21+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า สปาร์ตัน + PODCAST",
-        "คลิปที่มีคำว่า สปาร์ตัน + EP.1"
-      ]
+      "fallback": true,
+      "id": "2712482152497784_1705844317619511",
+      "at": "2026-12-22T19:07:22+07:00",
+      "target": "2712482152497784"
     },
     "126d153b0579": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-18T08:29:31+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า สปาร์ตัน + PODCAST"
-      ]
+      "id": "2712482152497784_1527283749508476",
+      "at": "2026-12-22T19:07:22+07:00",
+      "target": "2712482152497784"
     }
   },
   "notified": [
@@ -28,13 +28,22 @@
   "log": [
     "2026-12-21T08:37:19+07:00 clip reminder sent",
     "2026-12-21T17:37:21+07:00 clip nudge sent",
-    "2026-12-21T19:07:21+07:00 clip reminder sent (late)"
+    "2026-12-21T19:07:21+07:00 clip reminder sent (late)",
+    "2026-12-22T19:07:22+07:00 cover set on 2712482152497784",
+    "2026-12-22T19:07:22+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า สปาร์ตัน + EP.1",
+    "2026-12-22T19:07:22+07:00 commented on 2712482152497784",
+    "2026-12-22T19:07:22+07:00 commented on 2712482152497784"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST 300 สปาร์ตัน (ลงคลิปเอง)",
   "file": "queue/2026-12-21/2026-12-21-lore-podcastclip.json",
   "kind": "podcastclip",
   "angle": "โบราณ · ศึกตำนาน",
-  "thumb": {},
-  "updated": "2026-12-21T19:07:59+07:00"
+  "thumb": {
+    "done": true,
+    "video": "2712482152497784",
+    "at": "2026-12-22T19:07:22+07:00"
+  },
+  "updated": "2026-12-22T19:08:03+07:00",
+  "liked": []
 }
