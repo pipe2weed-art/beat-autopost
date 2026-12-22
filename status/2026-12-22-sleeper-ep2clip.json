@@ -1,30 +1,40 @@
 {
   "id": "2026-12-22-sleeper-ep2clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-19T08:30:17+07:00",
   "comments": {
     "c3414eec223b": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-19T08:30:17+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า วานก้า + EP.2/2"
-      ]
+      "id": "1165692919722424_1814709716424858",
+      "at": "2026-12-22T20:37:21+07:00",
+      "target": "1165692919722424"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1165692919722424"
   ],
   "errors": [],
   "log": [
     "2026-12-22T08:37:19+07:00 clip reminder sent",
-    "2026-12-22T19:07:22+07:00 clip nudge sent"
+    "2026-12-22T19:07:22+07:00 clip nudge sent",
+    "2026-12-22T20:37:21+07:00 clip is on the page",
+    "2026-12-22T20:37:21+07:00 cover set on 1165692919722424",
+    "2026-12-22T20:37:21+07:00 commented on 1165692919722424"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 บาบา วานก้า (ลงคลิปเอง)",
   "file": "queue/2026-12-22/2026-12-22-sleeper-ep2clip.json",
   "kind": "ep2clip",
   "angle": "อวกาศ/วันสิ้นโลก · คำทำนาย",
-  "thumb": {},
-  "updated": "2026-12-22T20:08:26+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1165692919722424",
+    "at": "2026-12-22T20:37:21+07:00"
+  },
+  "updated": "2026-12-22T20:38:10+07:00",
+  "clip_seen": true,
+  "liked": []
 }
