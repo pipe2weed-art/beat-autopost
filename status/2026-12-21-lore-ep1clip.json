@@ -6,16 +6,18 @@
     "40e02da1b618": {
       "state": "done",
       "since": "2026-12-21T19:37:23+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1031421776128275_2233895740842707",
       "at": "2026-12-22T19:37:22+07:00",
-      "target": "1031421776128275"
+      "target": "1031421776128275",
+      "upgraded_at": "2026-12-22T20:07:19+07:00"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1031421776128275"
   ],
   "errors": [],
   "log": [
@@ -24,7 +26,8 @@
     "2026-12-21T20:07:20+07:00 clip reminder sent (late)",
     "2026-12-22T19:37:22+07:00 cover set on 1031421776128275",
     "2026-12-22T19:37:22+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า สปาร์ตัน + EP.2/2",
-    "2026-12-22T19:37:22+07:00 commented on 1031421776128275"
+    "2026-12-22T19:37:22+07:00 commented on 1031421776128275",
+    "2026-12-22T20:07:19+07:00 fallback comment edited to add the clip link"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.1 300 สปาร์ตัน (ลงคลิปเอง)",
@@ -36,6 +39,6 @@
     "video": "1031421776128275",
     "at": "2026-12-22T19:37:22+07:00"
   },
-  "updated": "2026-12-22T19:38:09+07:00",
+  "updated": "2026-12-22T20:07:55+07:00",
   "liked": []
 }
