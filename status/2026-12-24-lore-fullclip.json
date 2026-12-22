@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-24-lore-fullclip",
+  "state": "comments",
+  "created": "2026-12-22T12:30:22+07:00",
+  "comments": {
+    "32394637d4d8": {
+      "state": "pending",
+      "since": "2026-12-22T12:30:22+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า สปาร์ตัน + ฉบับเต็ม"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "lore",
+  "title": "คลิปฉบับเต็ม 300 สปาร์ตัน (ลงคลิปเอง)",
+  "file": "queue/2026-12-24/2026-12-24-lore-fullclip.json",
+  "kind": "fullclip",
+  "angle": "โบราณ · ศึกตำนาน",
+  "thumb": {},
+  "updated": "2026-12-22T12:30:52+07:00"
+}
