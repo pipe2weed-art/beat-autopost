@@ -86,6 +86,14 @@ Album posts (`image.more`): every link must be a direct image file (jpg/png, not
 (public domain, CC0, CC BY or CC BY-SA). If a link is a page, a ⚠️ image or broken, leave it out; with fewer than 2
 usable photos, still post with the ones there are.
 
+### Full-bleed photo card "space_full" (owner's idea 22 Dec 2026, waiting for the owner's OK on the sample)
+
+Like the Bright TV / KornKT cards that drew many likes: the real photo fills the whole 4:5 frame, a full-width red
+banner (card "label") and a big centred Thai headline ("lines", "highlight") over a dark fade at the bottom, the
+credit ("footer") centred under it. The banner "ภาพจริง ไม่ใช่ AI" is ONLY for real telescope/agency photos, never for
+an artist's impression or illustration (then use a plain label such as "ปริศนาอวกาศ" or none). Not used by any page
+task yet.
+
 ### One-image encyclopedia card for all pages (owner's choice 20 Dec 2026)
 
 The Sleeper one-image test (13-19 Dec) beat the infographics (alien encyclopedia avg 946 → 3,217 views, story

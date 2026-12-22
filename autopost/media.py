@@ -184,6 +184,28 @@ def _space_html(img: str, c: dict) -> str:
 <div class="text">{label}{lines}</div>{foot}"""
 
 
+def _space_full_html(img: str, c: dict) -> str:
+    """Sleeper Beat full-bleed photo card (owner's idea 22 Dec 2026, like the Bright TV / KornKT cards): the photo fills
+    the whole 4:5 frame, a full-width red banner (the label, e.g. "ภาพจริง ไม่ใช่ AI" — only for real photos) and a big
+    centred Thai headline over a dark fade at the bottom, small credit under it."""
+    lines = "".join(f'<div class="fit line">{t}</div>' for t in c["lines"])
+    label = f'<div class="banner"><span class="fit">{c["label"]}</span></div>' if c["label"] else ""
+    foot = f'<div class="foot fit">{c["footer"]}</div>' if c["footer"] else ""
+    corner = f'<div class="corner">{c["corner"]}</div>' if c["corner"] else ""
+    return f"""<style>
+.bg{{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}}
+.shade{{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.96) 0%,rgba(0,0,0,.88) 26%,
+ rgba(0,0,0,.45) 46%,rgba(0,0,0,0) 62%)}}
+.text{{position:absolute;left:0;right:0;bottom:92px;text-align:center}}
+.banner{{background:linear-gradient(90deg,rgba(190,20,20,0),#D7261E 14%,#D7261E 86%,rgba(190,20,20,0));
+ margin:0 0 22px;padding:8px 0 14px}}
+.banner span{{color:#fff;font-weight:700;font-size:78px;line-height:1.2;text-shadow:0 3px 12px rgba(0,0,0,.45)}}
+.line{{color:#fff;font-weight:700;font-size:66px;line-height:1.3;padding:0 44px;text-shadow:0 3px 16px rgba(0,0,0,.7)}}
+.foot{{position:absolute;left:40px;right:40px;bottom:34px;color:#C9CED8;font-size:24px;text-align:center}}
+</style><img class="bg" src="{img}"><div class="shade"></div>{corner}
+<div class="text">{label}{lines}</div>{foot}"""
+
+
 def _lore_html(img: str, c: dict) -> str:
     """Lore Beat cover (วันนี้ในอดีต): aged photo look, label on top, title + date line at the bottom."""
     rows = c["lines"]
@@ -286,7 +308,7 @@ html,body{{width:1080px!important;height:1920px!important}}
 </style><img class="blur" src="{img}"><img class="poster" src="{img}">{label}{title}"""
 
 
-BUILDERS = {"news": _news_html, "space": _space_html, "lore_cover": _lore_html, "lore_news": _lore_news_html, "ghost_news": _ghost_news_html, "thumb": _thumb_html}
+BUILDERS = {"news": _news_html, "space": _space_html, "space_full": _space_full_html, "lore_cover": _lore_html, "lore_news": _lore_news_html, "ghost_news": _ghost_news_html, "thumb": _thumb_html}
 SIZES = {"thumb": (1080, 1920)}
 
 # shrink any one-line text that is wider than its box (Thai lines are written by hand, never wrapped)
