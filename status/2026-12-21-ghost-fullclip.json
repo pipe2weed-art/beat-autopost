@@ -1,32 +1,40 @@
 {
   "id": "2026-12-21-ghost-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-16T08:28:42+07:00",
   "comments": {
     "67e61647de5f": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-16T08:28:42+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เพชรโฮป + ฉบับเต็ม"
-      ]
+      "id": "1505043817657547_1433176372222214",
+      "at": "2026-12-22T18:37:22+07:00",
+      "target": "1505043817657547"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1505043817657547"
   ],
   "errors": [],
   "log": [
     "2026-12-21T08:37:19+07:00 clip reminder sent",
     "2026-12-21T20:07:20+07:00 clip nudge sent",
-    "2026-12-21T21:37:21+07:00 clip reminder sent (late)"
+    "2026-12-21T21:37:21+07:00 clip reminder sent (late)",
+    "2026-12-22T18:37:22+07:00 cover set on 1505043817657547",
+    "2026-12-22T18:37:22+07:00 commented on 1505043817657547"
   ],
   "page": "ghost",
   "title": "คลิปฉบับเต็ม เพชรโฮป (ลงคลิปเอง)",
   "file": "queue/2026-12-21/2026-12-21-ghost-fullclip.json",
   "kind": "fullclip",
   "angle": "สะพาน · เงินกับผี",
-  "thumb": {},
-  "updated": "2026-12-21T21:37:52+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1505043817657547",
+    "at": "2026-12-22T18:37:22+07:00"
+  },
+  "updated": "2026-12-22T18:38:23+07:00",
+  "liked": []
 }
