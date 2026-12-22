@@ -1,26 +1,28 @@
 {
   "id": "2026-12-21-sleeper-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-16T20:01:01+07:00",
   "comments": {
     "cefc0e3a6937": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-16T20:01:01+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า เอเลี่ยนโบราณ + ฉบับเต็ม"
-      ]
+      "id": "1497195098488693_2332567854339983",
+      "at": "2026-12-22T14:07:20+07:00",
+      "target": "1497195098488693"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1497195098488693"
   ],
   "errors": [],
   "log": [
     "2026-12-21T08:37:19+07:00 clip reminder sent",
     "2026-12-21T20:07:20+07:00 clip nudge sent",
-    "2026-12-21T21:37:21+07:00 clip reminder sent (late)"
+    "2026-12-21T21:37:21+07:00 clip reminder sent (late)",
+    "2026-12-22T14:07:20+07:00 commented on 1497195098488693"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม เอเลี่ยนโบราณ (ลงคลิปเอง)",
@@ -28,5 +30,6 @@
   "kind": "fullclip",
   "angle": "ต่างประเทศ · เอเลี่ยนโบราณ",
   "thumb": {},
-  "updated": "2026-12-21T21:38:05+07:00"
+  "updated": "2026-12-22T14:07:50+07:00",
+  "liked": []
 }

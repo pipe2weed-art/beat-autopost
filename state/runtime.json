@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908985,
+  "tg_offset": 237908989,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -4578,6 +4578,42 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-22T13:42:48+07:00"
+    },
+    "1039": {
+      "job": "2026-12-21-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-22T14:07:49+07:00"
+    },
+    "1040": {
+      "job": "2026-12-21-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-22T14:07:50+07:00"
+    },
+    "1041": {
+      "job": "2026-12-22-ghost-taboo",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-22T14:08:00+07:00"
+    },
+    "1042": {
+      "job": "2026-12-22-lore-weapon",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-22T14:08:09+07:00"
+    },
+    "1043": {
+      "job": "2026-12-23-sleeper-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-22T14:08:18+07:00"
+    },
+    "1044": {
+      "job": "2026-12-24-sleeper-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-22T14:08:26+07:00"
     }
   },
   "keys": {
@@ -6444,6 +6480,34 @@
       "mode": "live",
       "at": "2026-12-22T13:42:46+07:00",
       "msg": 1034
+    },
+    "7182864a24": {
+      "act": "cancel",
+      "job": "2026-12-22-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-22T14:07:58+07:00",
+      "msg": 1041
+    },
+    "7c53a899e8": {
+      "act": "cancel",
+      "job": "2026-12-22-lore-weapon",
+      "mode": "live",
+      "at": "2026-12-22T14:08:07+07:00",
+      "msg": 1042
+    },
+    "1e2dfb49f0": {
+      "act": "cancel",
+      "job": "2026-12-23-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-22T14:08:16+07:00",
+      "msg": 1043
+    },
+    "2594c4de44": {
+      "act": "cancel",
+      "job": "2026-12-24-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-22T14:08:24+07:00",
+      "msg": 1044
     }
   },
   "alerts": {},
