@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-24-sleeper-spacecard",
+  "state": "wait_image",
+  "created": "2026-12-22T19:08:40+07:00",
+  "comments": {
+    "421b4dcf7285": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-22T19:08:40+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "การ์ดปริศนาอวกาศ: แมงกะพรุนบนดาวอังคาร (การ์ดเต็มกรอบ)",
+  "file": "queue/2026-12-24/2026-12-24-sleeper-spacecard.json",
+  "kind": "spacecard",
+  "last_hash": "0ff4ba2240280007",
+  "request_msg": 1061,
+  "request_open": true,
+  "request_at": "2026-12-22T19:08:40+07:00",
+  "request_hash": "e6b7f0833a",
+  "updated": "2026-12-22T19:09:25+07:00"
+}
