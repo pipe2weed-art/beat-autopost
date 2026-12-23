@@ -5,10 +5,13 @@
   "comments": {},
   "notified": [],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-23T14:07:18+07:00 question sent"
+  ],
   "page": "sleeper",
   "title": "ข้อความก๊อปสำหรับงานคลิป UAP",
   "file": "queue/2026-12-23/2026-12-23-sleeper-ask-uapprompt.json",
   "kind": "uapprompt",
-  "updated": "2026-12-23T13:41:47+07:00"
+  "updated": "2026-12-23T14:07:43+07:00",
+  "asked": 1126
 }
