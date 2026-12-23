@@ -7,7 +7,6 @@
       "state": "pending",
       "since": "2026-12-23T19:07:24+07:00",
       "waiting": [
-        "คลิปที่มีคำว่า บ้านผีญี่ปุ่น + PODCAST",
         "คลิปที่มีคำว่า บ้านผีญี่ปุ่น + EP.1"
       ]
     }
@@ -21,13 +20,20 @@
   "log": [
     "2026-12-23T08:37:21+07:00 clip reminder sent",
     "2026-12-23T17:37:19+07:00 clip nudge sent",
-    "2026-12-23T19:07:24+07:00 clip reminder sent (late)"
+    "2026-12-23T19:07:24+07:00 clip reminder sent (late)",
+    "2026-12-23T20:07:25+07:00 clip is on the page",
+    "2026-12-23T20:07:25+07:00 cover set on 1699898251917710"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST บ้านผีญี่ปุ่น (ลงคลิปเอง)",
   "file": "queue/2026-12-23/2026-12-23-ghost-podcastclip.json",
   "kind": "podcastclip",
   "angle": "สะพาน · เงินกับผี",
-  "thumb": {},
-  "updated": "2026-12-23T19:07:45+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1699898251917710",
+    "at": "2026-12-23T20:07:25+07:00"
+  },
+  "updated": "2026-12-23T20:07:47+07:00",
+  "clip_seen": true
 }
