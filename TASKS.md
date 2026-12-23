@@ -279,3 +279,10 @@ Claude check run probably waits for an approval in the main chat); if there is o
 queues an ask job also has a watch job the next morning 09:00; a check that postpones itself moves its watch job too.
 Examples: queue/2027-01-31/2027-01-31-sleeper-watch-groups.json, queue/2027-02-04/2027-02-04-ghost-watch-round1.json,
 queue/2027-02-08/2027-02-08-lore-watch-round1.json.
+
+### PODCAST covers are landscape 16:9 (owner's choice 23 Dec 2026)
+
+PODCAST clips are landscape, and Facebook's page grid shows them as a thin band, so the 9:16 cover's "PODCAST" label
+was cut off. A clip job with `"thumb_label": "PODCAST"` now gets the `thumb_wide` cover (1920x1080): the story poster
+on the right, a red bar, "PODCAST" big and the story title on the left, over a blurred copy of the poster. EP.1, EP.2
+and ฉบับเต็ม keep the 9:16 `thumb` cover.

@@ -308,8 +308,25 @@ html,body{{width:1080px!important;height:1920px!important}}
 </style><img class="blur" src="{img}"><img class="poster" src="{img}">{label}{title}"""
 
 
-BUILDERS = {"news": _news_html, "space": _space_html, "space_full": _space_full_html, "lore_cover": _lore_html, "lore_news": _lore_news_html, "ghost_news": _ghost_news_html, "thumb": _thumb_html}
-SIZES = {"thumb": (1080, 1920)}
+def _thumb_wide_html(img: str, c: dict) -> str:
+    """16:9 cover for a landscape clip (the PODCAST): the poster on the right, a big label and the title on the left,
+    so Facebook's page grid, which shows a landscape clip as a thin band, still shows what it is (owner's ask 23 Dec 2026)."""
+    label = f'<div class="tl fit">{c["label"]}</div>' if c["label"] else ""
+    title = f'<div class="tt">{c["lines"][0]}</div>' if c["lines"] else ""
+    return f"""<style>
+html,body{{width:1920px!important;height:1080px!important}}
+.blur{{position:absolute;left:-60px;top:-60px;width:2040px;height:1200px;object-fit:cover;filter:blur(40px) brightness(.4)}}
+.poster{{position:absolute;right:70px;top:60px;width:768px;height:960px;object-fit:cover;box-shadow:0 0 60px rgba(0,0,0,.85)}}
+.bar{{position:absolute;left:80px;top:300px;width:220px;height:14px;background:#D7261E}}
+.tl{{position:absolute;left:70px;width:960px;top:340px;color:#fff;font-weight:800;font-size:170px;line-height:1.05;
+ letter-spacing:6px;text-shadow:0 4px 24px rgba(0,0,0,.85)}}
+.tt{{position:absolute;left:80px;width:950px;top:560px;color:#fff;font-weight:700;font-size:84px;line-height:1.3;max-height:330px;overflow:hidden;
+ text-shadow:0 3px 18px rgba(0,0,0,.85)}}
+</style><img class="blur" src="{img}"><img class="poster" src="{img}"><div class="bar"></div>{label}{title}"""
+
+
+BUILDERS = {"thumb_wide": _thumb_wide_html, "news": _news_html, "space": _space_html, "space_full": _space_full_html, "lore_cover": _lore_html, "lore_news": _lore_news_html, "ghost_news": _ghost_news_html, "thumb": _thumb_html}
+SIZES = {"thumb": (1080, 1920), "thumb_wide": (1920, 1080)}
 
 # shrink any one-line text that is wider than its box (Thai lines are written by hand, never wrapped)
 FIT_JS = """() => document.fonts.ready.then(() => {

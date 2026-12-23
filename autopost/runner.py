@@ -1269,7 +1269,7 @@ class Runner:
             if not data:
                 return  # the story image is not in yet
             title = (src_job.title or "").replace("ทีเซอร์", "").strip()
-            jpeg = media.render_card("thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
+            jpeg = media.render_card("thumb_wide" if job.thumb_label == "PODCAST" else "thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
         except _Ready as ready:
             jpeg = ready.jpeg
         except (MediaError, TGError, KeyError) as err:
@@ -1356,7 +1356,7 @@ class Runner:
             if not data:
                 return None
             title = (src_job.title or "").replace("ทีเซอร์", "").strip()
-            jpeg = media.render_card("thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
+            jpeg = media.render_card("thumb_wide" if job.thumb_label == "PODCAST" else "thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
         except (MediaError, TGError, KeyError) as err:
             print(f"cover for {job.id} not made: {type(err).__name__}")
             return None
