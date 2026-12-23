@@ -1073,7 +1073,7 @@ def scenario_r5_clip_reminder():
     assert s.run("2026-11-29T18:37:00") == 0
     m = s.new_msgs()
     find(m, "อีก 30 นาทีลงคลิป EP.1")
-    none(m, "<pre>")                                    # just a nudge, caption already sent
+    find(m, "<pre>เดรินคูยู: เมืองใต้ดิน EP.1/2")           # owner 23 Dec: the nudge repeats the caption
     assert s.run("2026-11-29T19:07:00") == 0
     none(s.new_msgs(), "⏰")                            # no repeat
     assert s.run("2026-11-29T20:07:00") == 0
