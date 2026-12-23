@@ -1,6 +1,6 @@
 {
   "id": "2026-12-25-sleeper-teaser",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-23T08:29:02+07:00",
   "comments": {
     "341b1f5d8973": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-23T08:29:02+07:00 asked for the image"
+    "2026-12-23T08:29:02+07:00 asked for the image",
+    "2026-12-23T11:37:20+07:00 image from telegram msg 1117",
+    "2026-12-23T11:37:20+07:00 scheduled for 2026-12-25T18:00:00+07:00",
+    "2026-12-23T11:37:20+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ สัญญาณวิทยุ 16 วัน: มาตรงนัดจากอีกกาแล็กซี",
@@ -19,8 +22,24 @@
   "angle": "อวกาศ/วันสิ้นโลก · สัญญาณวิทยุปริศนา",
   "last_hash": "f3d6aed5e55fe8e4",
   "request_msg": 1099,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-23T08:29:02+07:00",
   "request_hash": "9422fa92c0",
-  "updated": "2026-12-23T08:30:05+07:00"
+  "updated": "2026-12-23T11:38:34+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIEXWsrT2oaI0hIuWA8Txtdecv4CKy4AAIWE2sbYuRhVQmVThro8TjMAQADAgADeQADPQQ",
+    "msg": 1117,
+    "at": "2026-12-23T11:37:20+07:00"
+  },
+  "object_id": "1104027839728906_1655010443307942",
+  "post_id": "1104027839728906_1655010443307942",
+  "hash": "f3d6aed5e55fe8e4",
+  "publish_ts": 1798196400,
+  "posted_at": "2026-12-23T11:37:20+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "sleeper",
+  "msg_norm": "📡 สัญญาณวิทยุ 16 วัน: มาตรงนัดจากอีกกาแล็กซี… ไม่มีใครรู้ว่าอะไรตั้งเวลา 📡 มันดังอยู่ราว 4 วัน… แล้วเงียบไปราว 12 วัน ทุกรอบตรงเวลา แล้วอะไรในอวกาศที่ตั้งนาฬิกาได้แม่นขนาดนี้? 🔭 ปี 2018 กล้องโทรทรรศน์วิทยุชื่อ CHIME ในแคนาดา ซึ่งหน้าตาเหมือนลานสเก็ตครึ่งท่อและไม่มีชิ้นไหนขยับ จับสัญญาณวิทยุที่สั้นไม่ถึงเสี้ยววินาทีได้ครั้งแล้วครั้งเล่า… ⏳ พอนักดาราศาสตร์เอาวันที่มาเรียงกัน ก็พบว่ามันวนรอบทุก 16 วัน และในวารสาร Nature ทีมที่ค้นพบเขียนว่า นี่เป็นครั้งแรกที่เจอจังหวะแบบนี้ ในต้นทางของสัญญาณประเภทนี้ 🌌 กล้องวิทยุ 8 ตัวตั้งแต่อังกฤษถึงจีนช่วยกันชี้ต้นทาง… มันมาจากกาแล็กซีกังหันที่คล้ายทางช้างเผือก ไกลออกไปราว 500 ล้านปีแสง 🦖 แปลว่าสัญญาณที่มาถึงเราวันนี้ ออกเดินทางมาตั้งแต่ก่อนยุคไดโนเสาร์… แต่ตัวต้นเหตุ ยังไม่มีใครมองเห็น 🤔 แล้วปี 2017 ก่อนจะมีใครเจอจังหวะนี้ นักดาราศาสตร์ฮาร์วาร์ดสองคนเคยเสนอแนวคิดที่พวกเขาเองเรียกว่าการคาดเดา ว่าสัญญาณแบบนี้อาจมาจากเครื่องส่งขนาดยักษ์… 💬 ถ้าคุณเป็นคนแรกที่เห็นสัญญาณนี้มาตรงรอบ คุณจะคิดถึงอะไรเป็นอย่างแรก และเพราะอะไรครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #สัญญาณวิทยุ16วัน #สัญญาณจากอวกาศ #ปริศนาอวกาศ #ดาราศาสตร์ #CHIME 📚 แหล่งอ้างอิง 1. Nature — Periodic activity from a fast radio burst source 2. Nature — A repeating fast radio burst source localized to a nearby spiral galaxy 3. Max Planck Institute for Radio Astronomy — A Repeating Fast Radio Burst from a Spiral Galaxy 4. Nature — Chromatic periodic activity down to 120 megahertz in a fast radio burst 5. The Astrophysical Journal Letters — LOFAR Detection of 110–188 MHz Emission and Frequency-Dependent Activity from FRB 20180916B 6. Smithsonian Magazine — Are Fast Radio Bursts from Alien Spacecraft? It’s Unlikely, but Possible 7. Universe Today — A Rare Fast Radio Burst Has Been Found That Actually Repeats Every 16 Days",
+  "preview_msg": 1121
 }

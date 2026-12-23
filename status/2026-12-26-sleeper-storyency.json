@@ -1,6 +1,6 @@
 {
   "id": "2026-12-26-sleeper-storyency",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-23T08:29:02+07:00",
   "comments": {
     "d3875bfa3cd2": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-23T08:29:02+07:00 asked for the image"
+    "2026-12-23T08:29:02+07:00 asked for the image",
+    "2026-12-23T11:37:20+07:00 image from telegram msg 1118",
+    "2026-12-23T11:37:20+07:00 scheduled for 2026-12-26T15:00:00+07:00",
+    "2026-12-23T11:37:20+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง สัญญาณวิทยุ 16 วัน (ภาพเดียว)",
@@ -19,8 +22,24 @@
   "angle": "อวกาศ/วันสิ้นโลก · สัญญาณวิทยุปริศนา",
   "last_hash": "358e904242c9e075",
   "request_msg": 1101,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-23T08:29:02+07:00",
   "request_hash": "351abb2b0d",
-  "updated": "2026-12-23T08:30:06+07:00"
+  "updated": "2026-12-23T11:38:41+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIEXmsrT6UYWxn69X-mraERwsRyBcC4AAIXE2sbYuRhVZhmtT3lJ9geAQADAgADeQADPQQ",
+    "msg": 1118,
+    "at": "2026-12-23T11:37:20+07:00"
+  },
+  "object_id": "1104027839728906_1655010543307932",
+  "post_id": "1104027839728906_1655010543307932",
+  "hash": "358e904242c9e075",
+  "publish_ts": 1798272000,
+  "posted_at": "2026-12-23T11:37:20+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "sleeper",
+  "msg_norm": "📂 แฟ้มลับ: กล้อง 8 ตัวจากอังกฤษถึงจีน ชี้ต้นทางได้แคบราว 7 ปีแสง… แต่ไม่มีใครเห็นตัวต้นเหตุ 📂 รู้ว่ามันอยู่ตรงไหน… แต่ไม่รู้ว่ามันคืออะไร แล้วตรงนั้นมีอะไรซ่อนอยู่? 👤 ผู้ต้องสงสัย: สัญญาณวิทยุรหัส FRB 20180916B สัญญาณวิทยุแบบแวบเดียวที่ดังซ้ำได้ พบครั้งแรกโดยกล้อง CHIME ในแคนาดา ปี 2018 🌌 ต้นทาง: จุดหนึ่งในแขนของกาแล็กซีกังหันที่คล้ายทางช้างเผือก ไกลจากโลกราว 500 ล้านปีแสง ตรงย่านที่มีดาวเกิดใหม่ ⏳ พฤติกรรม: ดังอยู่ราว 4 วัน เงียบราว 12 วัน วนรอบทุก 16 วัน แต่ละครั้งสั้นไม่ถึงเสี้ยววินาที 🧩 เกร็ดที่คนส่วนใหญ่ไม่รู้: ช่วง 500 วันแรก กล้อง CHIME จับมันได้ 38 ครั้ง… และทุกครั้งตกอยู่ในช่วงแค่ราว 5 วันของรอบ ❓ ปริศนาที่ยังไม่มีคำตอบ: ในจุดกว้างราว 7 ปีแสงนั้น มีอะไรซ่อนอยู่ 💬 ถ้าเราได้เห็นตัวต้นเหตุชัดๆ สักวัน คุณอยากให้มันเป็นอะไรมากที่สุดครับ? 🎬 ติดตามคลิปเต็ม “สัญญาณวิทยุ 16 วัน” ได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #สัญญาณวิทยุ16วัน #สัญญาณจากอวกาศ #ปริศนาอวกาศ #ดาราศาสตร์ #CHIME 📚 แหล่งอ้างอิง 1. Nature — A repeating fast radio burst source localized to a nearby spiral galaxy 2. Max Planck Institute for Radio Astronomy — A Repeating Fast Radio Burst from a Spiral Galaxy 3. Nature — Periodic activity from a fast radio burst source 4. Universe Today — A Rare Fast Radio Burst Has Been Found That Actually Repeats Every 16 Days",
+  "preview_msg": 1122
 }
