@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-23-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-23T08:29:02+07:00",
+  "comments": {
+    "2646f1075a12": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-23T08:29:02+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: โอดะ โนบุนางะ",
+  "file": "queue/2026-12-23/2026-12-23-lore-person.json",
+  "kind": "person",
+  "last_hash": "2eecbb347f0db5d4",
+  "request_msg": 1097,
+  "request_open": true,
+  "request_at": "2026-12-23T08:29:02+07:00",
+  "request_hash": "7d12fa0033",
+  "updated": "2026-12-23T08:30:03+07:00"
+}

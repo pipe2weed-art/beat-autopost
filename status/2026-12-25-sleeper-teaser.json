@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-25-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-23T08:29:02+07:00",
+  "comments": {
+    "341b1f5d8973": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-23T08:29:02+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ สัญญาณวิทยุ 16 วัน: มาตรงนัดจากอีกกาแล็กซี",
+  "file": "queue/2026-12-25/2026-12-25-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "อวกาศ/วันสิ้นโลก · สัญญาณวิทยุปริศนา",
+  "last_hash": "f3d6aed5e55fe8e4",
+  "request_msg": 1099,
+  "request_open": true,
+  "request_at": "2026-12-23T08:29:02+07:00",
+  "request_hash": "9422fa92c0",
+  "updated": "2026-12-23T08:30:05+07:00"
+}

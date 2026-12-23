@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-26-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-23T08:29:02+07:00",
+  "comments": {
+    "d3875bfa3cd2": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-23T08:29:02+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง สัญญาณวิทยุ 16 วัน (ภาพเดียว)",
+  "file": "queue/2026-12-26/2026-12-26-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "อวกาศ/วันสิ้นโลก · สัญญาณวิทยุปริศนา",
+  "last_hash": "358e904242c9e075",
+  "request_msg": 1101,
+  "request_open": true,
+  "request_at": "2026-12-23T08:29:02+07:00",
+  "request_hash": "351abb2b0d",
+  "updated": "2026-12-23T08:30:06+07:00"
+}
