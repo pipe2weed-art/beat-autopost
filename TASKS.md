@@ -286,3 +286,9 @@ PODCAST clips are landscape, and Facebook's page grid shows them as a thin band,
 was cut off. A clip job with `"thumb_label": "PODCAST"` now gets the `thumb_wide` cover (1920x1080): the story poster
 on the right, a red bar, "PODCAST" big and the story title on the left, over a blurred copy of the poster. EP.1, EP.2
 and ฉบับเต็ม keep the 9:16 `thumb` cover.
+
+### Copy boxes in the bot's questions (owner's ask 23 Dec 2026)
+
+In `ask.text` and `watch.text`, a part between ``` fences is sent as a Telegram <pre> block, which the Telegram
+apps show with a copy button. Use it for any text the owner must paste somewhere else (a prompt for a new Claude chat,
+a caption).

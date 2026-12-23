@@ -1160,12 +1160,25 @@ class Runner:
         if self.comments(job, st):
             st["state"] = "done"
 
+    @staticmethod
+    def rich(text: str) -> str:
+        """Escape the owner-facing text, but turn ```...``` parts into <pre> blocks: Telegram shows a copy button
+        on them, so a prompt to paste elsewhere is one tap (owner's ask 23 Dec 2026)."""
+        parts = text.split("```")
+        out = []
+        for i, part in enumerate(parts):
+            if i % 2:
+                out.append("<pre>" + e(part.strip("\n")) + "</pre>")
+            else:
+                out.append(e(part))
+        return "".join(out)
+
     def ask_owner(self, job, st: dict) -> None:
         """Send the job's question once at ask.at, with one button per choice; the answer lands in the status."""
         if st.get("asked") or self.now < job.ask_at:
             return
         buttons = [[self.btn(c, "answer", job.id, choice=c)] for c in job.ask_choices]
-        mid = self.say(f"❓ <b>{e(job.title)}</b>\n\n{e(job.ask_text)}\n\nกดปุ่มด้านล่างเพื่อตอบ", buttons, job=job)
+        mid = self.say(f"❓ <b>{e(job.title)}</b>\n\n{self.rich(job.ask_text)}\n\nกดปุ่มด้านล่างเพื่อตอบ", buttons, job=job)
         if mid:
             st["asked"] = mid
             self.log(st, "question sent")
@@ -1184,7 +1197,7 @@ class Runner:
         if got:
             self.log(st, f"expected job arrived: {got[0]}")
         else:
-            self.say(f"⏰ <b>{e(job.title)}</b>\n\n{e(job.watch_text)}", job=job)
+            self.say(f"⏰ <b>{e(job.title)}</b>\n\n{self.rich(job.watch_text)}", job=job)
             self.log(st, "expected job missing, owner told")
         st["state"] = "done"
 
