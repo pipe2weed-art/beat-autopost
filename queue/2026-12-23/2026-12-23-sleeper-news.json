@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-23-sleeper-news",
+  "page": "sleeper",
+  "publish_at": "2026-12-23T12:00:00+07:00",
+  "title": "ข่าวอวกาศ: สตาร์ชิปกลับมาครบทั้งลำ",
+  "message": "🌌🚀 จรวดทั้งลำขึ้นไปถึงวงโคจร… แล้วกลับลงมาครบทั้งสองท่อน ถูกแขนเหล็กของหอปล่อยคว้าไว้ได้ทั้งคู่ เป็นครั้งแรกของโลก\n\n❓ ทำไมต้องจับจรวดไว้กลางอากาศ แทนที่จะทิ้งไปเหมือนจรวดส่วนใหญ่?\n\n🕰️ เช้ามืดวันที่ 22 ธันวาคม ตามเวลาไทย สเปซเอ็กซ์ (SpaceX) ส่งยานสตาร์ชิป เที่ยวบินทดสอบที่ 16 ขึ้นจากฐานสตาร์เบส รัฐเทกซัส สหรัฐอเมริกา\n\n🦾 ไม่ถึง 10 นาทีหลังปล่อย บูสเตอร์ท่อนล่างบินย้อนกลับมาที่หอ แล้วถูกแขนกลยักษ์สองข้างที่ทีมงานเรียกว่า “ตะเกียบ” หนีบไว้\n\n🛰️ ส่วนตัวยานท่อนบนขึ้นไปปล่อยดาวเทียมสตาร์ลิงก์ 24 ดวง บินวนรอบโลกนานราว 22 ชั่วโมง ก่อนจุดเครื่องยนต์ลดระดับ ฝ่าความร้อนกลับเข้าชั้นบรรยากาศ แล้วร่อนลงมาให้แขนของหอคว้าไว้อีกครั้งเมื่อเช้ามืดวันนี้\n\n📌 ทั้งสองท่อนเคยถูกจับได้มาแล้วคนละเที่ยว แต่ไม่เคยสำเร็จพร้อมกันในเที่ยวเดียว รอยเตอร์รายงานว่านี่คือการกู้จรวดระดับวงโคจรกลับมาได้ครบทั้งลำเป็นครั้งแรก\n\n♻️ นี่คือหัวใจของแนวคิด “ใช้ซ้ำได้ทั้งลำ” ที่สเปซเอ็กซ์ตั้งเป้าไว้ จรวดที่จับกลับมาได้ไม่ต้องสร้างใหม่ทุกเที่ยว แค่ตรวจสภาพ เติมเชื้อเพลิง แล้วส่งขึ้นไปอีกรอบ\n\n🔍 สิ่งที่ยังไม่มีใครตอบได้: อีลอน มัสก์ บอกว่าทั้งสองท่อนจะได้บินซ้ำ แต่ยังไม่มีการยืนยันว่าจะขึ้นบินอีกครั้งเมื่อไร และตัวยานต้องซ่อมมากแค่ไหนหลังผ่านความร้อนขาลง\n\nถ้าวันหนึ่งจรวดขึ้นลงได้ทุกวันเหมือนเครื่องบิน คุณอยากให้มนุษย์ใช้มันไปที่ไหนเป็นที่แรกครับ?\n\n🎨 ภาพประกอบเป็นภาพจำลอง ไม่ใช่ภาพจริงจากเหตุการณ์\n\n#SleeperBeat #เรื่องลี้ลับ #ข่าวอวกาศ #ปริศนาอวกาศ #สตาร์ชิป #SpaceX #จรวด\n\n📚 แหล่งข้อมูล:\n• Reuters — SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket\n• Interesting Engineering — SpaceX catches both Starship stages in historic rocket recovery\n• Teslarati — SpaceX completes first-ever double catch of Starship and Booster",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "A single photorealistic vertical 4:5 image in 8K detail, gritty realism, cinematic low-key lighting with a teal-green base color grade and warm amber accent light. At dusk on a flat coastal plain, a giant shiny stainless-steel cylindrical rocket upper stage with a rounded nose, small dark hexagonal heat-shield tiles on one side and four small control flaps, hovers upright beside a tall steel lattice launch tower; two enormous mechanical catch arms on the tower close gently around the rocket's body, a faint orange engine glow at its base, thin haze and drifting exhaust vapor, rim light along the steel. The rocket and tower fill the upper two thirds; the lower third is darker ground and haze. In the lower third render this Thai text exactly, line by line: first a small red label 'ข่าวอวกาศ', then the headline in a bold clean Thai font, white, with the words 'ครบทั้งลำ' and 'แขนหอปล่อย' in warm amber-yellow: first line 'จรวดยักษ์กลับมาครบทั้งลำ', second line 'ถูกแขนหอปล่อยคว้าไว้ทั้งคู่'. Thai text must be spelled exactly with no extra vowel or tone marks. Add a small 'ภาพจำลอง' label in the top right corner. No identifiable real people, no company names, no logos, no flags, no other text, no watermarks, no credits, no borders, no gore, no imitation of real camera footage, radar or infrared screens or government documents. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ไม่มีภาพจริงที่ใช้ได้ ภาพ AI มีพาดหัวไทย เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… เที่ยวบินก่อนหน้าเมื่อเดือนพฤศจิกายน ตัวยานท่อนบนถูกจับได้แล้ว แต่บูสเตอร์ต้องยกเลิกการจับ เพราะเชื้อเพลิงเหลือไม่พอให้บินกลับอย่างปลอดภัย ครั้งนี้จึงเป็นครั้งแรกที่ได้ครบทั้งคู่\n🎧 ชอบเรื่องอวกาศที่ยังมีคำถามค้างอยู่แบบนี้ ฟังเรื่องลึกลับเต็มเรื่องใน PODCAST ล่าสุดของ Sleeper Beat ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… เที่ยวบินก่อนหน้าเมื่อเดือนพฤศจิกายน ตัวยานท่อนบนถูกจับได้แล้ว แต่บูสเตอร์ต้องยกเลิกการจับ เพราะเชื้อเพลิงเหลือไม่พอให้บินกลับอย่างปลอดภัย ครั้งนี้จึงเป็นครั้งแรกที่ได้ครบทั้งคู่\n🎧 ชอบเรื่องอวกาศที่ยังมีคำถามค้างอยู่แบบนี้ ฟังเรื่องลึกลับเต็มเรื่องใน PODCAST ล่าสุดของ Sleeper Beat บนเพจ Sleeper Beat ได้เลยครับ"
+    }
+  ]
+}

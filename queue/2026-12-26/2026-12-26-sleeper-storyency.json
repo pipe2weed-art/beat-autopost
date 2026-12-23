@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-26-sleeper-storyency",
+  "page": "sleeper",
+  "publish_at": "2026-12-26T15:00:00+07:00",
+  "title": "สารานุกรมเรื่อง สัญญาณวิทยุ 16 วัน (ภาพเดียว)",
+  "message": "📂 แฟ้มลับ: กล้อง 8 ตัวจากอังกฤษถึงจีน ชี้ต้นทางได้แคบราว 7 ปีแสง… แต่ไม่มีใครเห็นตัวต้นเหตุ 📂\nรู้ว่ามันอยู่ตรงไหน… แต่ไม่รู้ว่ามันคืออะไร แล้วตรงนั้นมีอะไรซ่อนอยู่?\n\n👤 ผู้ต้องสงสัย: สัญญาณวิทยุรหัส FRB 20180916B สัญญาณวิทยุแบบแวบเดียวที่ดังซ้ำได้ พบครั้งแรกโดยกล้อง CHIME ในแคนาดา ปี 2018\n\n🌌 ต้นทาง: จุดหนึ่งในแขนของกาแล็กซีกังหันที่คล้ายทางช้างเผือก ไกลจากโลกราว 500 ล้านปีแสง ตรงย่านที่มีดาวเกิดใหม่\n\n⏳ พฤติกรรม: ดังอยู่ราว 4 วัน เงียบราว 12 วัน วนรอบทุก 16 วัน แต่ละครั้งสั้นไม่ถึงเสี้ยววินาที\n\n🧩 เกร็ดที่คนส่วนใหญ่ไม่รู้: ช่วง 500 วันแรก กล้อง CHIME จับมันได้ 38 ครั้ง… และทุกครั้งตกอยู่ในช่วงแค่ราว 5 วันของรอบ\n\n❓ ปริศนาที่ยังไม่มีคำตอบ: ในจุดกว้างราว 7 ปีแสงนั้น มีอะไรซ่อนอยู่\n\n💬 ถ้าเราได้เห็นตัวต้นเหตุชัดๆ สักวัน คุณอยากให้มันเป็นอะไรมากที่สุดครับ?\n\n🎬 ติดตามคลิปเต็ม “สัญญาณวิทยุ 16 วัน” ได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ\n\n#SleeperBeat #เรื่องลึกลับ #สัญญาณวิทยุ16วัน #สัญญาณจากอวกาศ #ปริศนาอวกาศ #ดาราศาสตร์ #CHIME\n\n📚 แหล่งอ้างอิง\n1. Nature — A repeating fast radio burst source localized to a nearby spiral galaxy\n2. Max Planck Institute for Radio Astronomy — A Repeating Fast Radio Burst from a Spiral Galaxy\n3. Nature — Periodic activity from a fast radio burst source\n4. Universe Today — A Rare Fast Radio Burst Has Been Found That Actually Repeats Every 16 Days",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "A single photorealistic vertical 4:5 image in 8K detail, gritty realism, cinematic low-key lighting, deep-navy darkness with a teal-green base color grade and warm amber accent light, thin haze. One piece of evidence in close-up: an old paper desk calendar lying on a cluttered control-room desk at night, a few scattered days circled in red pen close together and long stretches of empty days between them, no readable words or numbers, a coffee mug and a glowing dark monitor softly out of focus behind it, warm amber light from a desk lamp, no people, no hands. The calendar sits in the upper two thirds and the lower third is darker desk surface. Render this headline in the lower third, written exactly line by line in a bold clean Thai font, white, with the phrase '38 ครั้ง' in warm amber-yellow, spelled exactly with no extra vowel or tone marks: first line '500 วัน จับได้ 38 ครั้ง', second line 'ทุกครั้งตกในช่วงแค่ราว 5 วัน'. Add a small 'ภาพจำลอง' label in the top right corner. No other text, no panels, no infographic boxes, no logos, no watermarks, no credits, no borders, no real people, no imitation of real camera footage or documents. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพเดียว + พาดหัวไทยตัวใหญ่ (ทดลองแทนอินโฟกราฟิก) เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… ตอนชี้ตำแหน่ง ทีมยังใช้กล้องเจมิไนบนยอดภูเขาเมานาเคอา ฮาวาย ถ่ายภาพกาแล็กซีต้นทาง จนเห็นว่ามันเป็นกาแล็กซีกังหันคล้ายบ้านของเรา\n\n📡 อยากรู้ว่ากล้องจับสัญญาณนี้ได้ยังไง และทำไมมันมาตรงรอบ ดู EP.1 ได้ที่นี่ 👇\n{link2}\n\n🎧 อยากฟังสองพิธีกรถกกันว่าอะไรอาจเป็นต้นเหตุ ฟัง PODCAST ได้ที่นี่ 👇\n{link}",
+      "link_to_2": [
+        "สัญญาณวิทยุ 16 วัน",
+        "EP.1"
+      ],
+      "link_to": [
+        "สัญญาณวิทยุ 16 วัน",
+        "PODCAST"
+      ],
+      "after": "2026-12-26T19:00:00+07:00",
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… ตอนชี้ตำแหน่ง ทีมยังใช้กล้องเจมิไนบนยอดภูเขาเมานาเคอา ฮาวาย ถ่ายภาพกาแล็กซีต้นทาง จนเห็นว่ามันเป็นกาแล็กซีกังหันคล้ายบ้านของเรา\n\n🔔 ดู EP.1 และฟัง PODCAST เรื่องสัญญาณวิทยุ 16 วันได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "อวกาศ/วันสิ้นโลก · สัญญาณวิทยุปริศนา"
+}
