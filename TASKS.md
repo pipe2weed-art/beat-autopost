@@ -292,3 +292,10 @@ and ฉบับเต็ม keep the 9:16 `thumb` cover.
 In `ask.text` and `watch.text`, a part between ``` fences is sent as a Telegram <pre> block, which the Telegram
 apps show with a copy button. Use it for any text the owner must paste somewhere else (a prompt for a new Claude chat,
 a caption).
+
+### Official UAP clip jobs: the ask carries everything (owner's feedback 23 Dec 2026)
+
+When asking the owner to fetch an official UAP clip, the bot message must hold, ready to paste in one copy box: the
+DVIDS page link of the exact clip, the resolution to pick (about 720p, under 30 MB), and the full prompt for the new
+Claude chat WITH the clip's title, source office and official description already filled in (copied from the DVIDS
+page), plus the line forbidding claims beyond that description. Never leave a "(paste here)" placeholder for the owner.
