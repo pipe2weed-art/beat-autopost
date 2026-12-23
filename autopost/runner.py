@@ -1334,8 +1334,12 @@ class Runner:
                 return  # the caption went out this morning; nudge again 30 min before
         elif not late and "clip_early" in st["notified"]:
             if self.once(st, "clip_soon"):
+                cap = (f"\n\nแคปชัน (แตะที่กล่องเพื่อคัดลอก):\n<pre>{e(job.caption.strip())}</pre>"
+                       if job.caption.strip() else "")
                 self.say(f"⏰ อีก 30 นาทีลง{e(job.clip_label)} · {e(page)} · {job.clip_at:%H:%M}\n"
-                         f"<b>{e(job.title)}</b>\nแคปชันกับภาพปกส่งไว้แล้วเมื่อเช้า (เลื่อนขึ้นไปดู)", job=job)
+                         f"<b>{e(job.title)}</b>{cap}\n\nภาพปกส่งไว้แล้วเมื่อเช้า (เลื่อนขึ้นไปดู)"
+                         + ("\nแคปชันต้องมีคำว่า " + " + ".join(f"“{e(w)}”" for w in words) if words else ""),
+                         job=job)
                 self.log(st, "clip nudge sent")
             return
         elif not self.once(st, "clip_late" if late else "clip_soon"):
