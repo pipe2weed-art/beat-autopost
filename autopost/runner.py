@@ -1488,7 +1488,8 @@ class Runner:
 
     def pin_hint(self, job, st: dict, text: str, target: str) -> None:
         """Facebook has no API to pin a comment, so tell the owner, with a button straight to the post."""
-        if "facebook.com" not in text or not self.once(st, "pin:" + target):
+        official = any(d in text for d in ("dvidshub.net", "navair.navy.mil", "war.gov", "aaro.mil"))
+        if ("facebook.com" not in text and not official) or not self.once(st, "pin:" + target):
             return
         url = st.get("link") if job.post else ""
         url = url or f"https://www.facebook.com/{target}"

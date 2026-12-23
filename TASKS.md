@@ -299,3 +299,11 @@ When asking the owner to fetch an official UAP clip, the bot message must hold, 
 DVIDS page link of the exact clip, the resolution to pick (about 720p, under 30 MB), and the full prompt for the new
 Claude chat WITH the clip's title, source office and official description already filled in (copied from the DVIDS
 page), plus the line forbidding claims beyond that description. Never leave a "(paste here)" placeholder for the owner.
+
+### Long-clip plan (owner's choice 24 Dec 2026)
+
+- Monthly compilation clip (kind compilation, post false, clip_label "คลิปรวมเรื่อง"): 3-4 old ฉบับเต็ม joined by the
+  owner in CapCut, 15-20 min. First: queue/2026-12-31/2026-12-31-sleeper-compilation.json.
+- Repost of old top earners, 1-2 a month, after the main chat checks the old caption against today's rules.
+- Weekly official UAP clip ask (Saturdays, see the daily queue run) and a monthly earnings-CSV ask (1st of the month).
+- The bot's pin hint now also fires for comments carrying an official source link (DVIDS, NAVAIR, war.gov, AARO).
