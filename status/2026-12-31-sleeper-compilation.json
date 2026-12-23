@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-31-sleeper-compilation",
+  "state": "comments",
+  "created": "2026-12-24T00:40:02+07:00",
+  "comments": {
+    "f5de194c0c58": {
+      "state": "pending",
+      "since": "2026-12-24T00:40:02+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า รวมปริศนาแห่งปี"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คลิปรวมเรื่อง: รวมปริศนาแห่งปี 2026 (ลงคลิปเอง · ทดลองคลิปยาว)",
+  "file": "queue/2026-12-31/2026-12-31-sleeper-compilation.json",
+  "kind": "compilation",
+  "angle": "รวมเรื่อง · คลิปยาว",
+  "updated": "2026-12-24T00:40:57+07:00"
+}
