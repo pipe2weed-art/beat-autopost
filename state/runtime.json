@@ -5046,6 +5046,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-23T18:37:33+07:00"
+    },
+    "1132": {
+      "job": "2026-12-23-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T19:07:44+07:00"
+    },
+    "1133": {
+      "job": "2026-12-23-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T19:07:45+07:00"
     }
   },
   "keys": {
