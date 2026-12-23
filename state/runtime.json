@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237908993,
+  "tg_offset": 237908997,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -4914,6 +4914,54 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-23T08:30:05+07:00"
+    },
+    "1103": {
+      "job": "2026-12-23-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T08:37:41+07:00"
+    },
+    "1104": {
+      "job": "2026-12-23-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T08:37:58+07:00"
+    },
+    "1105": {
+      "job": "2026-12-23-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T08:37:58+07:00"
+    },
+    "1106": {
+      "job": "2026-12-23-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T08:38:10+07:00"
+    },
+    "1107": {
+      "job": "2026-12-23-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T08:38:11+07:00"
+    },
+    "1108": {
+      "job": "2026-12-23-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T08:38:16+07:00"
+    },
+    "1109": {
+      "job": "2026-12-23-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T08:38:33+07:00"
+    },
+    "1110": {
+      "job": "2026-12-23-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-23T08:38:38+07:00"
     }
   },
   "keys": {
@@ -6878,13 +6926,20 @@
       "mode": "live",
       "at": "2026-12-23T08:30:05+07:00",
       "msg": 1101
+    },
+    "e0ed31a4e7": {
+      "act": "srt_done",
+      "job": "2026-12-24-sleeper-podcastclip",
+      "mode": "live",
+      "at": "2026-12-23T08:38:52+07:00",
+      "msg": 1112
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-22",
   "report_week": "2026-W51",
-  "brief_date": "2026-12-22",
+  "brief_date": "2026-12-23",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -6896,12 +6951,17 @@
     "2026-12-20-sleeper-podcastclip",
     "2026-12-21-lore-podcastclip",
     "2026-12-22-sleeper-podcastclip",
-    "2026-12-23-ghost-podcastclip"
+    "2026-12-23-ghost-podcastclip",
+    "2026-12-24-sleeper-podcastclip"
   ],
   "srt_pins": {
     "2026-12-23-ghost-podcastclip": {
       "msg": 1019,
       "head": "Ghost Beat · บ้านผีญี่ปุ่น: ถูกลงราว 20%… เพราะเคยมีคนตายในนั้น"
+    },
+    "2026-12-24-sleeper-podcastclip": {
+      "msg": 1112,
+      "head": "Sleeper Beat · ระฆังออกซ์ฟอร์ด: ดังมากว่า 185 ปี… ไม่มีใครรู้ว่าข้างในคืออะไร"
     }
   }
 }

@@ -20,14 +20,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-23T08:37:21+07:00 clip reminder sent"
+  ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป EP.2 บ้านผีญี่ปุ่น (ลงคลิปเอง)",
   "file": "queue/2026-12-23/2026-12-23-ghost-ep2clip.json",
   "kind": "ep2clip",
   "angle": "สะพาน · เงินกับผี",
   "thumb": {},
-  "updated": "2026-12-20T08:29:42+07:00"
+  "updated": "2026-12-23T08:38:10+07:00"
 }
