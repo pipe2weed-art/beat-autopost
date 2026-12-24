@@ -8,11 +8,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-24T08:30:00+07:00 clip reminder sent"
+    "2026-12-24T08:30:00+07:00 clip reminder sent",
+    "2026-12-24T18:37:20+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 ระฆังออกซ์ฟอร์ด (ลงคลิปเอง)",
@@ -20,5 +22,5 @@
   "kind": "ep1clip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · แบตเตอรี่ปริศนา",
   "thumb": {},
-  "updated": "2026-12-24T08:31:12+07:00"
+  "updated": "2026-12-24T18:38:08+07:00"
 }
