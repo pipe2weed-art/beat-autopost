@@ -34,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-22T19:08:40+07:00",
   "request_hash": "e6b7f0833a",
-  "updated": "2026-12-24T12:08:31+07:00",
+  "updated": "2026-12-24T14:37:40+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIEMWsqdgABRDtx-cM0BAsYv9iA-Gyj3QACohRrG2LkWVUv91orCjLwcgEAAwIAA3kAAz0E",
     "msg": 1073,
@@ -56,5 +56,8 @@
     "id": "1160232590255076",
     "at": "2026-12-24T12:07:22+07:00"
   },
-  "liked": []
+  "liked": [
+    "1654297893379197_3274420636237781",
+    "1654297893379197_1187902980648520"
+  ]
 }
