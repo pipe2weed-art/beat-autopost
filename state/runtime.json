@@ -5274,6 +5274,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-24T08:32:15+07:00"
+    },
+    "1176": {
+      "job": "2026-12-24-sleeper-ask-longclips",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T09:37:40+07:00"
     }
   },
   "keys": {
@@ -7375,6 +7381,22 @@
       "mode": "live",
       "at": "2026-12-24T08:32:14+07:00",
       "msg": 1173
+    },
+    "fecf078f70": {
+      "act": "answer",
+      "job": "2026-12-24-sleeper-ask-longclips",
+      "choice": "รับทราบ",
+      "mode": "live",
+      "at": "2026-12-24T09:37:40+07:00",
+      "msg": 1176
+    },
+    "270430e601": {
+      "act": "answer",
+      "job": "2026-12-24-sleeper-ask-longclips",
+      "choice": "ขอคุยในแชทหลัก",
+      "mode": "live",
+      "at": "2026-12-24T09:37:40+07:00",
+      "msg": 1176
     }
   },
   "alerts": {},
