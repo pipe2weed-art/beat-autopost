@@ -5334,6 +5334,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-24T17:38:11+07:00"
+    },
+    "1190": {
+      "job": "2026-12-24-ghost-ghostcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T18:07:32+07:00"
+    },
+    "1191": {
+      "job": "2026-12-24-lore-treasure",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T18:07:57+07:00"
     }
   },
   "keys": {
@@ -7500,10 +7512,5 @@
     "2026-12-23-ghost-podcastclip",
     "2026-12-24-sleeper-podcastclip"
   ],
-  "srt_pins": {
-    "2026-12-24-sleeper-podcastclip": {
-      "msg": 1112,
-      "head": "Sleeper Beat · ระฆังออกซ์ฟอร์ด: ดังมากว่า 185 ปี… ไม่มีใครรู้ว่าข้างในคืออะไร"
-    }
-  }
+  "srt_pins": {}
 }
