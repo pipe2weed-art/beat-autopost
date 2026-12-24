@@ -1685,9 +1685,20 @@ class Runner:
         if imgs:
             out.append(f"\n🎨 <b>ภาพที่ต้องส่งวันนี้</b> {len(imgs)} ภาพ (ข้อความขอภาพปักหมุดไว้ด้านบน)")
             out.extend(f"• {j.publish_at:%H:%M} · {e(config.PAGES.get(j.page, j.page))} — {e(util.short(j.title, 45))}" for j in imgs)
-        out.append("\nปกคลิปบอททำให้ · แคปชันกับภาพปกของคลิปวันนี้ส่งตามมาใต้ข้อความนี้")
-        if self.say("\n".join(out)):
+        bot = sorted((j for j in self.jobs if j.post and j.publish_at and j.publish_at.date() == d
+                      and self.st[j.id]["state"] not in ("cancelled", "skipped", "moved")), key=lambda j: j.publish_at)
+        if bot:
+            out.append(f"\n🤖 <b>บอทโพสต์ให้เองวันนี้</b> {len(bot)} โพสต์")
+            out.extend(f"• {j.publish_at:%H:%M} · {e(config.PAGES.get(j.page, j.page))} — {e(util.short(j.title, 40))}" for j in bot)
+        out.append("\nปกคลิปบอททำให้ · แคปชันกับภาพปกของคลิปวันนี้ส่งตามมาใต้ข้อความนี้ · ข้อความนี้ปักหมุดไว้ทั้งวัน")
+        mid = self.say("\n".join(out))
+        if mid:
             self.rt.data["brief_date"] = today
+            old = self.rt.data.get("brief_msg")
+            if old:  # one pinned to-do list at a time (owner's ask 24 Dec 2026)
+                self.tg.unpin(old)
+            self.tg.pin(mid)
+            self.rt.data["brief_msg"] = mid
 
     def podcast_srt_ask(self) -> None:
         """The day before a PODCAST clip: ask for its .srt, with a ready-to-copy order for a new Claude chat."""

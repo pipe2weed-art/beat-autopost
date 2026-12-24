@@ -1152,16 +1152,20 @@ def scenario_r9_pending_requests():
     assert s.run("2026-11-29T08:40:00") == 0
     r1 = find(s.new_msgs(), "ขอภาพ", "สารานุกรม Grey")
     r2 = find(s.new_msgs(), "ขอภาพ", "ทีเซอร์สอง")
+    brief = {m["id"] for m in W["sent"] if "งานของคุณวันนี้" in m["text"]}
+    W["pins"] -= brief                                # the pinned morning to-do list is not an image request
     assert W["pins"] == {r1["id"], r2["id"]}, W["pins"]
     s.reply_photo(r1["id"])
     s.text("ค้างภาพ")
     assert s.run("2026-11-29T09:10:00") == 0
+    W["pins"] -= brief
     assert W["pins"] == {r2["id"]}
     assert any(mid == r1["id"] and "ได้ภาพแล้ว" in t for mid, t in W["tg_edits"]), W["tg_edits"]
     lst = [m for m in s.new_msgs() if "ทีเซอร์สอง" in m["text"] and str(m["reply_to"]) == str(r2["id"])]
     assert lst and not [m for m in s.new_msgs() if m["text"].startswith("🎨") and "Grey" in m["text"]]
     s.reply_photo(lst[0]["id"])                       # replying to the list line works too
     assert s.run("2026-11-29T09:40:00") == 0
+    W["pins"] -= brief
     assert not W["pins"] and s.status("d9-two")["image"]
     s.text("/pending")
     assert s.run("2026-11-29T10:10:00") == 0
@@ -1277,8 +1281,12 @@ def scenario_r14_morning_brief():
     assert s.run("2026-11-29T08:37:00") == 0
     m = find(s.new_msgs(), "งานของคุณวันนี้", "PODCAST", "ทำคลิปไว้สำหรับพรุ่งนี้", "EP.1")
     assert "19:00" in m["text"], m["text"]
+    assert m["id"] in W["pins"], W["pins"]              # owner 24 Dec: the to-do list is pinned
     assert s.run("2026-11-29T09:07:00") == 0
     none(s.new_msgs(), "งานของคุณวันนี้")               # once a day
+    assert s.run("2026-11-30T08:37:00") == 0
+    m2 = find(s.new_msgs(), "งานของคุณวันนี้")
+    assert m2["id"] in W["pins"] and m["id"] not in W["pins"], W["pins"]   # yesterday's list unpinned
 
 
 SCENARIOS += [scenario_r14_morning_brief]
