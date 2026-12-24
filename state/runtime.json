@@ -5460,6 +5460,36 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-24T21:38:25+07:00"
+    },
+    "1211": {
+      "job": "2026-12-24-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T22:02:34+07:00"
+    },
+    "1212": {
+      "job": "2026-12-24-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T22:02:35+07:00"
+    },
+    "1213": {
+      "job": "2026-12-24-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T22:02:56+07:00"
+    },
+    "1214": {
+      "job": "2026-12-24-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T22:03:00+07:00"
+    },
+    "1215": {
+      "job": "2026-12-24-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T22:03:00+07:00"
     }
   },
   "keys": {
@@ -7609,7 +7639,7 @@
   },
   "alerts": {},
   "deferred": {},
-  "summary_date": "2026-12-23",
+  "summary_date": "2026-12-24",
   "report_week": "2026-W51",
   "brief_date": "2026-12-24",
   "srt_ask": [

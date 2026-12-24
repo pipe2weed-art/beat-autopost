@@ -1,32 +1,42 @@
 {
   "id": "2026-12-24-sleeper-ep2clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-22T12:53:46+07:00",
   "comments": {
     "07b448891f23": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-22T12:53:46+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + EP.2/2"
-      ]
+      "id": "29630499559892835_1753765302782391",
+      "at": "2026-12-24T22:02:09+07:00",
+      "target": "29630499559892835"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:29630499559892835"
   ],
   "errors": [],
   "log": [
     "2026-12-24T08:30:00+07:00 clip reminder sent",
     "2026-12-24T19:07:19+07:00 clip nudge sent",
-    "2026-12-24T20:37:22+07:00 clip reminder sent (late)"
+    "2026-12-24T20:37:22+07:00 clip reminder sent (late)",
+    "2026-12-24T22:02:09+07:00 clip is on the page",
+    "2026-12-24T22:02:09+07:00 cover set on 29630499559892835",
+    "2026-12-24T22:02:09+07:00 commented on 29630499559892835"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.2 ระฆังออกซ์ฟอร์ด (ลงคลิปเอง)",
   "file": "queue/2026-12-24/2026-12-24-sleeper-ep2clip.json",
   "kind": "ep2clip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · แบตเตอรี่ปริศนา",
-  "thumb": {},
-  "updated": "2026-12-24T21:38:21+07:00"
+  "thumb": {
+    "done": true,
+    "video": "29630499559892835",
+    "at": "2026-12-24T22:02:09+07:00"
+  },
+  "updated": "2026-12-24T22:03:01+07:00",
+  "clip_seen": true,
+  "liked": []
 }
