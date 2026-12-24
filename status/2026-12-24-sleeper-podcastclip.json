@@ -1,15 +1,15 @@
 {
   "id": "2026-12-24-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-22T12:53:46+07:00",
   "comments": {
     "9c682aa01013": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-24T19:07:19+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + PODCAST",
-        "คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + EP.1"
-      ]
+      "fallback": true,
+      "id": "1739036064476659_3027184844313092",
+      "at": "2026-12-24T21:07:23+07:00",
+      "target": "1739036064476659"
     }
   },
   "notified": [
@@ -21,13 +21,23 @@
   "log": [
     "2026-12-24T08:30:00+07:00 clip reminder sent",
     "2026-12-24T17:37:20+07:00 clip nudge sent",
-    "2026-12-24T19:07:19+07:00 clip reminder sent (late)"
+    "2026-12-24T19:07:19+07:00 clip reminder sent (late)",
+    "2026-12-24T21:07:23+07:00 clip is on the page",
+    "2026-12-24T21:07:23+07:00 cover set on 1739036064476659",
+    "2026-12-24T21:07:23+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + EP.1",
+    "2026-12-24T21:07:23+07:00 commented on 1739036064476659"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST ระฆังออกซ์ฟอร์ด (ลงคลิปเอง)",
   "file": "queue/2026-12-24/2026-12-24-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · แบตเตอรี่ปริศนา",
-  "thumb": {},
-  "updated": "2026-12-24T19:08:13+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1739036064476659",
+    "at": "2026-12-24T21:07:23+07:00"
+  },
+  "updated": "2026-12-24T21:08:29+07:00",
+  "clip_seen": true,
+  "liked": []
 }

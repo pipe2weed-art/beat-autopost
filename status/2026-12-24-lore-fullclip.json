@@ -1,30 +1,40 @@
 {
   "id": "2026-12-24-lore-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-22T12:30:22+07:00",
   "comments": {
     "32394637d4d8": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-22T12:30:22+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า สปาร์ตัน + ฉบับเต็ม"
-      ]
+      "id": "1676034107597562_2022137788766178",
+      "at": "2026-12-24T21:07:23+07:00",
+      "target": "1676034107597562"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1676034107597562"
   ],
   "errors": [],
   "log": [
     "2026-12-24T08:30:00+07:00 clip reminder sent",
-    "2026-12-24T20:07:22+07:00 clip nudge sent"
+    "2026-12-24T20:07:22+07:00 clip nudge sent",
+    "2026-12-24T21:07:23+07:00 clip is on the page",
+    "2026-12-24T21:07:23+07:00 cover set on 1676034107597562",
+    "2026-12-24T21:07:23+07:00 commented on 1676034107597562"
   ],
   "page": "lore",
   "title": "คลิปฉบับเต็ม 300 สปาร์ตัน (ลงคลิปเอง)",
   "file": "queue/2026-12-24/2026-12-24-lore-fullclip.json",
   "kind": "fullclip",
   "angle": "โบราณ · ศึกตำนาน",
-  "thumb": {},
-  "updated": "2026-12-24T20:08:07+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1676034107597562",
+    "at": "2026-12-24T21:07:23+07:00"
+  },
+  "updated": "2026-12-24T21:08:20+07:00",
+  "clip_seen": true,
+  "liked": []
 }

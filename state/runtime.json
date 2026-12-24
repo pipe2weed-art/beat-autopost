@@ -5382,6 +5382,36 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-24T20:37:58+07:00"
+    },
+    "1198": {
+      "job": "2026-12-24-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T21:08:15+07:00"
+    },
+    "1199": {
+      "job": "2026-12-24-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T21:08:19+07:00"
+    },
+    "1200": {
+      "job": "2026-12-24-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T21:08:20+07:00"
+    },
+    "1201": {
+      "job": "2026-12-24-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T21:08:26+07:00"
+    },
+    "1202": {
+      "job": "2026-12-24-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T21:08:29+07:00"
     }
   },
   "keys": {
