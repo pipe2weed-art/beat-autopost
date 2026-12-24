@@ -6,16 +6,18 @@
     "9c682aa01013": {
       "state": "done",
       "since": "2026-12-24T19:07:19+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1739036064476659_3027184844313092",
       "at": "2026-12-24T21:07:23+07:00",
-      "target": "1739036064476659"
+      "target": "1739036064476659",
+      "upgraded_at": "2026-12-24T21:37:37+07:00"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1739036064476659"
   ],
   "errors": [],
   "log": [
@@ -25,7 +27,8 @@
     "2026-12-24T21:07:23+07:00 clip is on the page",
     "2026-12-24T21:07:23+07:00 cover set on 1739036064476659",
     "2026-12-24T21:07:23+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + EP.1",
-    "2026-12-24T21:07:23+07:00 commented on 1739036064476659"
+    "2026-12-24T21:07:23+07:00 commented on 1739036064476659",
+    "2026-12-24T21:37:37+07:00 fallback comment edited to add the clip link"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST ระฆังออกซ์ฟอร์ด (ลงคลิปเอง)",
@@ -37,7 +40,7 @@
     "video": "1739036064476659",
     "at": "2026-12-24T21:07:23+07:00"
   },
-  "updated": "2026-12-24T21:08:29+07:00",
+  "updated": "2026-12-24T21:38:25+07:00",
   "clip_seen": true,
   "liked": []
 }
