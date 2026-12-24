@@ -1,15 +1,15 @@
 {
   "id": "2026-12-24-sleeper-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-22T12:53:46+07:00",
   "comments": {
     "ad54d265b7df": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-24T19:07:19+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + PODCAST",
-        "คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + EP.1"
-      ]
+      "fallback": true,
+      "id": "1654019623407024_1428856602431312",
+      "at": "2026-12-24T20:37:22+07:00",
+      "target": "1104027839728906_1654019623407024"
     }
   },
   "notified": [],
@@ -20,7 +20,9 @@
     "2026-12-22T14:07:20+07:00 scheduled for 2026-12-24T15:00:00+07:00",
     "2026-12-22T14:07:20+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-24T15:07:23+07:00 live",
-    "2026-12-24T15:07:23+07:00 story posted 4125373094260688"
+    "2026-12-24T15:07:23+07:00 story posted 4125373094260688",
+    "2026-12-24T20:37:22+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + PODCAST; คลิปที่มีคำว่า ระฆังออกซ์ฟอร์ด + EP.1",
+    "2026-12-24T20:37:22+07:00 commented on 1104027839728906_1654019623407024"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง ระฆังออกซ์ฟอร์ด: ดังมากว่า 185 ปี… ไม่มีใครรู้ว่าข้างในคืออะไร",
@@ -32,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-22T12:53:46+07:00",
   "request_hash": "584036326c",
-  "updated": "2026-12-24T19:07:50+07:00",
+  "updated": "2026-12-24T20:37:44+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIEDmsqIWgcMhySWcAoJYw5t-V5oQrMAAL3FGsbYuRRVelcT4cZwtL1AQADAgADeQADPQQ",
     "msg": 1038,
