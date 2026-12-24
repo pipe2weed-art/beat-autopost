@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-27-lore-podcastclip",
+  "state": "comments",
+  "created": "2026-12-24T08:30:00+07:00",
+  "comments": {
+    "62750c50551b": {
+      "state": "pending"
+    },
+    "8a5777532af7": {
+      "state": "pending",
+      "since": "2026-12-24T08:30:00+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ดีเดย์ + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "lore",
+  "title": "คอมเมนต์ใต้คลิป PODCAST ดีเดย์ (ลงคลิปเอง)",
+  "file": "queue/2026-12-27/2026-12-27-lore-podcastclip.json",
+  "kind": "podcastclip",
+  "angle": "ต่างประเทศ · สงครามโลก",
+  "thumb": {},
+  "updated": "2026-12-24T08:31:38+07:00"
+}

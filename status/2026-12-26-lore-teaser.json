@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-26-lore-teaser",
+  "state": "wait_image",
+  "created": "2026-12-24T08:30:00+07:00",
+  "comments": {
+    "866c13722ff0": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-24T08:30:00+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "ทีเซอร์ ดีเดย์: ยกพลขึ้นบกครั้งใหญ่ที่สุดในประวัติศาสตร์… วันที่แม่ทัพเยอรมันกลับบ้าน",
+  "file": "queue/2026-12-26/2026-12-26-lore-teaser.json",
+  "kind": "teaser",
+  "angle": "ต่างประเทศ · สงครามโลก",
+  "last_hash": "55a4c542b61d379d",
+  "request_msg": 1171,
+  "request_open": true,
+  "request_at": "2026-12-24T08:30:00+07:00",
+  "request_hash": "9e3b3ad542",
+  "updated": "2026-12-24T08:32:14+07:00"
+}

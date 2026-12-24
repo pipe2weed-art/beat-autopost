@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-24-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-24T08:30:00+07:00",
+  "comments": {
+    "673efeb67293": {
+      "state": "pending"
+    },
+    "0a033af76cdb": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-24T08:30:00+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: เสียงเคาะประตูกลางดึก ห้ามเปิด",
+  "file": "queue/2026-12-24/2026-12-24-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "af72d50dee6eb1b5",
+  "request_msg": 1165,
+  "request_open": true,
+  "request_at": "2026-12-24T08:30:00+07:00",
+  "request_hash": "a31a87537c",
+  "updated": "2026-12-24T08:31:46+07:00"
+}

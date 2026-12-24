@@ -5184,6 +5184,96 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-23T22:23:18+07:00"
+    },
+    "1156": {
+      "job": "2026-12-24-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T08:30:37+07:00"
+    },
+    "1157": {
+      "job": "2026-12-24-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T08:30:47+07:00"
+    },
+    "1158": {
+      "job": "2026-12-24-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T08:31:08+07:00"
+    },
+    "1159": {
+      "job": "2026-12-24-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T08:31:12+07:00"
+    },
+    "1160": {
+      "job": "2026-12-24-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T08:31:13+07:00"
+    },
+    "1161": {
+      "job": "2026-12-24-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T08:31:17+07:00"
+    },
+    "1162": {
+      "job": "2026-12-24-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T08:31:18+07:00"
+    },
+    "1163": {
+      "job": "2026-12-24-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-24T08:31:22+07:00"
+    },
+    "1164": {
+      "job": "2026-12-24-lore-histcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-24T08:31:45+07:00"
+    },
+    "1165": {
+      "job": "2026-12-24-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-24T08:31:46+07:00"
+    },
+    "1167": {
+      "job": "2026-12-24-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-24T08:31:47+07:00"
+    },
+    "1169": {
+      "job": "2026-12-24-ghost-ghostcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-24T08:31:55+07:00"
+    },
+    "1170": {
+      "job": "2026-12-24-lore-treasure",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-24T08:32:13+07:00"
+    },
+    "1171": {
+      "job": "2026-12-26-lore-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-24T08:32:13+07:00"
+    },
+    "1173": {
+      "job": "2026-12-27-lore-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-24T08:32:15+07:00"
     }
   },
   "keys": {
@@ -7236,13 +7326,62 @@
       "mode": "live",
       "at": "2026-12-23T22:23:16+07:00",
       "msg": 1155
+    },
+    "7a1bc8a764": {
+      "act": "cancel",
+      "job": "2026-12-24-lore-histcard",
+      "mode": "live",
+      "at": "2026-12-24T08:31:44+07:00",
+      "msg": 1164
+    },
+    "ec9e269e10": {
+      "act": "skip",
+      "job": "2026-12-24-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-24T08:31:45+07:00",
+      "msg": 1165
+    },
+    "b528d4d98c": {
+      "act": "skip",
+      "job": "2026-12-24-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-24T08:31:46+07:00",
+      "msg": 1167
+    },
+    "914be0717a": {
+      "act": "cancel",
+      "job": "2026-12-24-ghost-ghostcard",
+      "mode": "live",
+      "at": "2026-12-24T08:31:54+07:00",
+      "msg": 1169
+    },
+    "b28592f74c": {
+      "act": "cancel",
+      "job": "2026-12-24-lore-treasure",
+      "mode": "live",
+      "at": "2026-12-24T08:32:11+07:00",
+      "msg": 1170
+    },
+    "2db90b0dd7": {
+      "act": "skip",
+      "job": "2026-12-26-lore-teaser",
+      "mode": "live",
+      "at": "2026-12-24T08:32:13+07:00",
+      "msg": 1171
+    },
+    "62ec13680d": {
+      "act": "skip",
+      "job": "2026-12-27-lore-storyency",
+      "mode": "live",
+      "at": "2026-12-24T08:32:14+07:00",
+      "msg": 1173
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-23",
   "report_week": "2026-W51",
-  "brief_date": "2026-12-23",
+  "brief_date": "2026-12-24",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",

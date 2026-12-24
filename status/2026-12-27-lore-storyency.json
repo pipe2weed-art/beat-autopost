@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-27-lore-storyency",
+  "state": "wait_image",
+  "created": "2026-12-24T08:30:00+07:00",
+  "comments": {
+    "0270ac8c3de2": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-24T08:30:00+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "สารานุกรมเรื่อง ดีเดย์ (ทดลองภาพเดียว)",
+  "file": "queue/2026-12-27/2026-12-27-lore-storyency.json",
+  "kind": "storyency",
+  "angle": "ต่างประเทศ · สงครามโลก",
+  "last_hash": "648a56ca16c181e2",
+  "request_msg": 1173,
+  "request_open": true,
+  "request_at": "2026-12-24T08:30:00+07:00",
+  "request_hash": "fc471918bd",
+  "updated": "2026-12-24T08:32:15+07:00"
+}

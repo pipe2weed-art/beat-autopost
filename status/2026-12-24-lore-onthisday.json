@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-24-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-24T08:30:00+07:00",
+  "comments": {
+    "8b0d4b1b2de1": {
+      "state": "pending"
+    },
+    "365d502e64ef": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-24T08:30:00+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: สงบศึกวันคริสต์มาส 1914",
+  "file": "queue/2026-12-24/2026-12-24-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "d441905501af79b4",
+  "request_msg": 1167,
+  "request_open": true,
+  "request_at": "2026-12-24T08:30:00+07:00",
+  "request_hash": "931bf31963",
+  "updated": "2026-12-24T08:31:48+07:00"
+}
