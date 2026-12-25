@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-30-sleeper-spacecard",
+  "state": "ready",
+  "created": "2026-12-25T12:17:17+07:00",
+  "comments": {
+    "4bfd93da3145": {
+      "state": "pending"
+    }
+  },
+  "notified": [
+    "media:598fd00135"
+  ],
+  "errors": [],
+  "log": [
+    "2026-12-25T12:17:17+07:00 image problem: ไฟล์นี้ไม่ใช่ภาพ หรือภาพเสีย"
+  ],
+  "page": "sleeper",
+  "title": "การ์ดปริศนาอวกาศ: หมีบนดาวอังคาร (การ์ดเต็มกรอบ)",
+  "file": "queue/2026-12-30/2026-12-30-sleeper-spacecard.json",
+  "kind": "spacecard",
+  "last_hash": "1fd7c7616173a296",
+  "updated": "2026-12-25T12:17:58+07:00"
+}

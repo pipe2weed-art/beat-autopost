@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-27-sleeper-spacecard",
+  "state": "ready",
+  "created": "2026-12-25T12:17:17+07:00",
+  "comments": {
+    "087e7ede43ab": {
+      "state": "pending"
+    }
+  },
+  "notified": [
+    "media:b6008ed6a9"
+  ],
+  "errors": [],
+  "log": [
+    "2026-12-25T12:17:17+07:00 image problem: ไฟล์นี้ไม่ใช่ภาพ หรือภาพเสีย"
+  ],
+  "page": "sleeper",
+  "title": "การ์ดปริศนาอวกาศ: ใบหน้าบนดาวอังคาร 1976 (การ์ดเต็มกรอบ)",
+  "file": "queue/2026-12-27/2026-12-27-sleeper-spacecard.json",
+  "kind": "spacecard",
+  "last_hash": "6b3d7094c1c03d19",
+  "updated": "2026-12-25T12:17:58+07:00"
+}
