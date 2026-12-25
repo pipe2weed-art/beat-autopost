@@ -5682,6 +5682,18 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-25T17:40:12+07:00"
+    },
+    "1260": {
+      "job": "2026-12-25-ghost-ghostcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T18:07:36+07:00"
+    },
+    "1261": {
+      "job": "2026-12-25-lore-person",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T18:07:51+07:00"
     }
   },
   "keys": {
