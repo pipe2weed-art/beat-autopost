@@ -17,6 +17,7 @@ Safety rules that the code below keeps:
 """
 import datetime as dt
 import hashlib
+import re
 import shutil
 import traceback
 
@@ -1650,16 +1651,30 @@ class Runner:
             out.append("ยังไม่มีงาน")
         return "\n".join(out)
 
+    @staticmethod
+    def story_name(j) -> str:
+        """Short story name for the brief, from the job title (e.g. "คลิปฉบับเต็ม บ้านผีญี่ปุ่น (ลงคลิปเอง)" → "บ้านผีญี่ปุ่น")."""
+        t = re.sub(r"\s*\([^)]*\)\s*$", "", j.title or "").strip()
+        m = re.match(r"(?:คอมเมนต์ใต้คลิป\s*(?:EP\.\d|PODCAST)|คลิปฉบับเต็ม)\s+(.+)", t)
+        if m:
+            return m.group(1).strip()
+        if ":" in t:
+            return t.split(":", 1)[1].strip()
+        return t
+
     def clip_rows(self, day) -> list[str]:
         jobs = sorted((j for j in self.jobs if not j.post and j.clip_at and j.clip_at.date() == day
                        and self.st[j.id]["state"] not in ("cancelled", "skipped", "moved")), key=lambda j: j.clip_at)
         rows = []
         for j in jobs:
-            first = (j.caption.strip().split("\n")[0] if j.caption.strip() else j.title).replace("🎧 PODCAST | ", "")
-            story = util.short(first.split(":")[0].split("|")[0].strip(), 32)
+            story = util.short(self.story_name(j), 32)
             kind = j.clip_label.replace("คลิป", "").strip() or j.clip_label
             todo = ("ทำใน NotebookLM" if "PODCAST" in kind else "ต่อ EP.1 กับ EP.2 ใน CapCut" if "ฉบับเต็ม" in kind
+                    else "ตัดจากคลิปทางการ (DVIDS) ตามข้อความขอคลิปในแชทนี้" if "UAP" in kind
+                    else "ต่อคลิปฉบับเต็มหลายเรื่องใน CapCut" if "รวม" in kind
                     else "เจนวิดีโอจากไฟล์ xlsx แล้วตัดใน CapCut")
+            if "UAP" in kind:
+                kind = "คลิป UAP"
             done = " ✅ ลงแล้ว" if self.st[j.id].get("clip_seen") else ""
             rows.append(f"🕒 <b>{j.clip_at:%H:%M}</b> · {e(config.PAGES.get(j.page, j.page))}{done}\n"
                         f"     {e(kind)} {e(story)} → {e(todo)}")

@@ -307,3 +307,6 @@ page), plus the line forbidding claims beyond that description. Never leave a "(
 - Repost of old top earners, 1-2 a month, after the main chat checks the old caption against today's rules.
 - Weekly official UAP clip ask (Saturdays, see the daily queue run) and a monthly earnings-CSV ask (1st of the month).
 - The bot's pin hint now also fires for comments carrying an official source link (DVIDS, NAVAIR, war.gov, AARO).
+
+## Morning brief story names (owner, 25 Dec 2026)
+The pinned brief names each clip by its short story name taken from the job title (e.g. "ฉบับเต็ม บ้านผีญี่ปุ่น"), never the caption's first line. UAP clips say "ตัดจากคลิปทางการ (DVIDS) ตามข้อความขอคลิปในแชทนี้", compilations "ต่อคลิปฉบับเต็มหลายเรื่องใน CapCut".

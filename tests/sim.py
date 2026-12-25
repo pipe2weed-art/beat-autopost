@@ -1271,16 +1271,17 @@ SCENARIOS += [scenario_r12_album, scenario_r13_ref_photo]
 
 def scenario_r14_morning_brief():
     s = Sim("morning brief: today's clips, tomorrow's clips to make, once a day")
-    for d, lab, cap in (("2026-11-29", "คลิป PODCAST", "🎧 PODCAST | เดรินคูยู: เมืองใต้ดิน"),
-                        ("2026-11-30", "คลิป EP.1", "เดรินคูยู: เมืองใต้ดิน EP.1/2")):
+    for d, lab, cap in (("2026-11-29", "คลิป PODCAST", "🏚️ ลึกลงไป 85 เมตรใต้ดิน…\nเดรินคูยู PODCAST"),
+                        ("2026-11-30", "คลิป EP.1", "🏚️ ใต้บ้านหลังหนึ่ง มีเมืองทั้งเมือง…\nเดรินคูยู EP.1/2")):
         s.job({"version": 1, "id": f"{d}-sleeper-{lab[-4:].lower()}clip", "page": "sleeper", "post": False,
-               "title": "x", "clip_at": f"{d}T19:00:00+07:00", "clip_label": lab, "caption": cap,
+               "title": f"คอมเมนต์ใต้คลิป {lab[5:]} เดรินคูยู (ลงคลิปเอง)", "clip_at": f"{d}T19:00:00+07:00", "clip_label": lab, "caption": cap,
                "comments": [{"text": "ดูต่อครับ", "on": ["เดรินคูยู"]}]})
     assert s.run("2026-11-29T08:07:00") == 0
     none(s.new_msgs(), "งานของคุณวันนี้")               # before 08:30
     assert s.run("2026-11-29T08:37:00") == 0
     m = find(s.new_msgs(), "งานของคุณวันนี้", "PODCAST", "ทำคลิปไว้สำหรับพรุ่งนี้", "EP.1")
     assert "19:00" in m["text"], m["text"]
+    assert "PODCAST เดรินคูยู" in m["text"] and "85 เมตร" not in m["text"], m["text"]   # owner 25 Dec: short story name, not the caption
     assert m["id"] in W["pins"], W["pins"]              # owner 24 Dec: the to-do list is pinned
     assert s.run("2026-11-29T09:07:00") == 0
     none(s.new_msgs(), "งานของคุณวันนี้")               # once a day
