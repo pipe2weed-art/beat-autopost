@@ -198,6 +198,7 @@ class Runner:
                     self.user_stop(st, req.get("act", "cancel"), req.get("reply_to"))
             self.orphans()
             self.morning_brief()
+            self.queue_check()
             self.podcast_srt_ask()
             self.daily_summary()
             self.weekly_report()
@@ -1714,6 +1715,24 @@ class Runner:
             rows.append(f"🕒 <b>{j.clip_at:%H:%M}</b> · {e(config.PAGES.get(j.page, j.page))}{done}\n"
                         f"     {e(kind)} {e(story)} → {e(todo)}")
         return rows
+
+    def queue_check(self) -> None:
+        """Owner, 26 Dec 2026: if Claude runs out of usage the 08:25 queue run does not happen. At 10:00, a page with no
+        post at all queued for today gets one alert, with the line to type in the main chat once usage is back."""
+        if config.EXAMPLES or config.DRY_RUN:
+            return
+        today = self.now.strftime("%Y-%m-%d")
+        if (self.now.hour, self.now.minute) < config.QUEUE_CHECK_AT or self.rt.data.get("queuecheck_date") == today:
+            return
+        self.rt.data["queuecheck_date"] = today
+        d = self.now.date()
+        missing = [config.PAGES[p] for p in config.PAGES
+                   if not any(j.page == p and j.post and j.publish_at and j.publish_at.date() == d for j in self.jobs)]
+        if not missing:
+            return
+        self.say("⚠️ <b>ยังไม่มีโพสต์ของวันนี้ในคิว</b>: " + ", ".join(util.esc(m) for m in missing) + "\n"
+                 "รอบเข้าคิว 08:25 อาจไม่ได้ทำงาน (เช่น เครดิต Claude หมด) โพสต์ที่เข้าคิวไว้แล้วยังลงตามปกติ\n"
+                 "พอเครดิตกลับมา พิมพ์ในแชทหลักของ Claude ว่า\n<pre>ทำงานต่อ</pre>")
 
     def morning_brief(self) -> None:
         """Every morning: which clips the owner posts today, which to make for tomorrow, which images are due."""

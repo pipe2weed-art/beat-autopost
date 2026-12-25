@@ -1326,6 +1326,22 @@ def scenario_r18_zoom():
 SCENARIOS += [scenario_r18_zoom]
 
 
+def scenario_r19_queue_check():
+    s = Sim("10:00 alert when a page has nothing queued today (Claude out of usage)")
+    s.job(news_job())                     # sleeper has a post on 2026-11-29; lore and ghost have none
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert not [m for m in s.new_msgs() if "ยังไม่มีโพสต์ของวันนี้" in m["text"]]
+    assert s.run("2026-11-29T10:10:00") == 0
+    m = find(s.new_msgs(), "ยังไม่มีโพสต์ของวันนี้")
+    assert "Lore Beat" in m["text"] and "Ghost Beat" in m["text"] and "Sleeper Beat" not in m["text"], m["text"]
+    assert "ทำงานต่อ" in m["text"]
+    assert s.run("2026-11-29T10:40:00") == 0
+    assert not [m for m in s.new_msgs() if "ยังไม่มีโพสต์ของวันนี้" in m["text"]]   # once a day
+
+
+SCENARIOS += [scenario_r19_queue_check]
+
+
 def scenario_r16_podcast_srt_ask():
     s = Sim("the day before a PODCAST clip: ask for the .srt with a copyable order, once")
     s.job({"version": 1, "id": "2026-11-30-sleeper-podcastclip", "page": "sleeper", "post": False, "title": "x",

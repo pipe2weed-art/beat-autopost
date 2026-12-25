@@ -56,6 +56,7 @@ TAKE_BACK_BEFORE_MIN = 3        # never pull a scheduled post back this close to
 STORY_KINDS = {"teaser", "storyency", "news", "spacecard", "spacecard2", "histcard", "ghostcard", "onthisday", "taboo", "ghostshort", "ghostspot", "ghostwhatif"}   # posts that also go up as a Page story (onthisday and taboo added 15 Dec 2026: Lore and Ghost had too few stories)
 STORY_WITHIN_HOURS = 6          # only post the story while the post is this fresh
 SUMMARY_HOUR = 22
+QUEUE_CHECK_AT = (10, 0)          # if a page has no daily post queued for today by then, alert the owner (Claude may be out of usage)
 BRIEF_AT = (8, 30)               # morning to-do list for the owner (first run after 08:30)
 COVER_ASK_HOURS = 30            # ask for a clip's own cover this long before the clip
 REPORT_WEEKDAY = 6                # weekly numbers report: Sunday (Monday = 0)
