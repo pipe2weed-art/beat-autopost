@@ -27,7 +27,7 @@
   "request_open": false,
   "request_at": "2026-12-23T08:29:02+07:00",
   "request_hash": "9422fa92c0",
-  "updated": "2026-12-25T18:07:58+07:00",
+  "updated": "2026-12-25T21:37:27+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIEXWsrT2oaI0hIuWA8Txtdecv4CKy4AAIWE2sbYuRhVQmVThro8TjMAQADAgADeQADPQQ",
     "msg": 1117,
@@ -49,5 +49,7 @@
     "id": "1143223828472884",
     "at": "2026-12-25T18:07:17+07:00"
   },
-  "liked": []
+  "liked": [
+    "1655010443307942_1706105871240995"
+  ]
 }
