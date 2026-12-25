@@ -5622,6 +5622,18 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-25T12:21:33+07:00"
+    },
+    "1250": {
+      "job": "2026-12-27-sleeper-spacecard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-25T12:40:11+07:00"
+    },
+    "1251": {
+      "job": "2026-12-30-sleeper-spacecard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-25T12:40:21+07:00"
     }
   },
   "keys": {
@@ -7858,6 +7870,20 @@
       "mode": "live",
       "at": "2026-12-25T12:21:31+07:00",
       "msg": 1249
+    },
+    "0266537326": {
+      "act": "cancel",
+      "job": "2026-12-27-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-25T12:40:09+07:00",
+      "msg": 1250
+    },
+    "e2220f5953": {
+      "act": "cancel",
+      "job": "2026-12-30-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-25T12:40:18+07:00",
+      "msg": 1251
     }
   },
   "alerts": {},
