@@ -321,3 +321,6 @@ The pinned brief names each clip by its short story name taken from the job titl
 
 ## Sleeper 12:00 card rule (owner's choice 25 Dec 2026, from the 18-24 Dec stats)
 The 12:00 card (and the 15:00 second space card) favours a REAL agency photo where something strange is clearly visible (Mars "jellyfish" 171,494 views vs 585-1,196 for generic space-fact cards). The Sleeper page task prompt has the full rule ("UPDATE 25 DEC 2026").
+
+## Lore 12:00 card is permanent (owner's choice 25 Dec 2026)
+The Lore 12:00 card (lore_news, news or history card) keeps running every day after 2 Jan 2027, no end date: this overrides the "20 Dec 2026 - 2 Jan 2027" window in the daily queue run text. Subjects favour real photos of warships, warplanes and war wrecks (HMS Hood 26,978 and Akutan Zero 14,170 views in 18-24 Dec). The treasure album (kind treasure) stays for now; owner wants to watch it longer (Phanom Rung album 104 views) — look at it again with the 1 Jan monthly CSV.
