@@ -318,3 +318,6 @@ The pinned brief names each clip by its short story name taken from the job titl
 - "zoom" below 1 (down to 0.5) makes the window bigger than the photo and fills the rest with black: use it to lift a subject that would sit under the card's banner (e.g. 2026-12-30 bear card, zoom 0.8).
 - Old photojournal.jpl.nasa.gov/jpeg/PIAxxxxx.jpg links now redirect to a web page, not the image: use https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia<first 2 digits>/pia<id>/PIA<id>.jpg instead.
 - The workspace can now download from NASA, ESA, Hubble/Webb CDNs, Wikimedia, ibiblio, Flickr and the Library of Congress (owner allowed them 25 Dec 2026): render real-photo cards locally with media.zoom + media.render_card and look at them before queuing.
+
+## Sleeper 12:00 card rule (owner's choice 25 Dec 2026, from the 18-24 Dec stats)
+The 12:00 card (and the 15:00 second space card) favours a REAL agency photo where something strange is clearly visible (Mars "jellyfish" 171,494 views vs 585-1,196 for generic space-fact cards). The Sleeper page task prompt has the full rule ("UPDATE 25 DEC 2026").
