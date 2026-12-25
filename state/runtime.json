@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909016,
+  "tg_offset": 237909019,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -5574,6 +5574,36 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-25T09:08:23+07:00"
+    },
+    "1242": {
+      "job": "2026-12-25-lore-histcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T12:07:49+07:00"
+    },
+    "1243": {
+      "job": "2026-12-25-sleeper-spacecard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T12:08:12+07:00"
+    },
+    "1244": {
+      "job": "2026-12-25-ghost-taboo",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-25T12:08:34+07:00"
+    },
+    "1245": {
+      "job": "2026-12-25-lore-person",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-25T12:08:42+07:00"
+    },
+    "1246": {
+      "job": "2026-12-28-sleeper-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-25T12:08:50+07:00"
     }
   },
   "keys": {
@@ -7782,6 +7812,27 @@
       "mode": "live",
       "at": "2026-12-25T09:08:21+07:00",
       "msg": 1238
+    },
+    "8f19e7d31c": {
+      "act": "cancel",
+      "job": "2026-12-25-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-25T12:08:32+07:00",
+      "msg": 1244
+    },
+    "b27b0d1797": {
+      "act": "cancel",
+      "job": "2026-12-25-lore-person",
+      "mode": "live",
+      "at": "2026-12-25T12:08:40+07:00",
+      "msg": 1245
+    },
+    "2952b908a5": {
+      "act": "cancel",
+      "job": "2026-12-28-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-25T12:08:48+07:00",
+      "msg": 1246
     }
   },
   "alerts": {},
