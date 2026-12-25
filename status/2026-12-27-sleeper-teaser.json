@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-27-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-25T08:30:59+07:00",
+  "comments": {
+    "441a4be07298": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-25T08:30:59+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ แบตเตอรี่แบกแดด: สร้างตามแบบแล้วมีไฟ… แต่ของจริงหายไปตั้งแต่ปี 2003",
+  "file": "queue/2026-12-27/2026-12-27-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อิรักโบราณ",
+  "last_hash": "8510f1987d6540da",
+  "request_msg": 1232,
+  "request_open": true,
+  "request_at": "2026-12-25T08:30:59+07:00",
+  "request_hash": "9a2ef6f8f8",
+  "updated": "2026-12-25T08:32:34+07:00"
+}

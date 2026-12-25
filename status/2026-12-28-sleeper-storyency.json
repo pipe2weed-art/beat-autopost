@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-28-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-25T08:30:59+07:00",
+  "comments": {
+    "858d6328092d": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-25T08:30:59+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง แบตเตอรี่แบกแดด (ภาพเดียว)",
+  "file": "queue/2026-12-28/2026-12-28-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อิรักโบราณ",
+  "last_hash": "7ca8e3b74896bc40",
+  "request_msg": 1230,
+  "request_open": true,
+  "request_at": "2026-12-25T08:30:59+07:00",
+  "request_hash": "ab84de0622",
+  "updated": "2026-12-25T08:32:33+07:00"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-25-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-25T08:30:59+07:00",
+  "comments": {
+    "fbdae84f2837": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-25T08:30:59+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: อี ซุน-ชิน",
+  "file": "queue/2026-12-25/2026-12-25-lore-person.json",
+  "kind": "person",
+  "last_hash": "23a5b3f65b2397b4",
+  "request_msg": 1228,
+  "request_open": true,
+  "request_at": "2026-12-25T08:30:59+07:00",
+  "request_hash": "54e0a8a160",
+  "updated": "2026-12-25T08:32:32+07:00"
+}

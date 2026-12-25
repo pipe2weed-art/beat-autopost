@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-28-sleeper-podcastclip",
+  "state": "comments",
+  "created": "2026-12-25T08:30:59+07:00",
+  "comments": {
+    "6427aa9fa72d": {
+      "state": "pending"
+    },
+    "250a52fdaba3": {
+      "state": "pending",
+      "since": "2026-12-25T08:30:59+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คอมเมนต์ใต้คลิป PODCAST แบตเตอรี่แบกแดด (ลงคลิปเอง)",
+  "file": "queue/2026-12-28/2026-12-28-sleeper-podcastclip.json",
+  "kind": "podcastclip",
+  "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อิรักโบราณ",
+  "thumb": {},
+  "updated": "2026-12-25T08:32:07+07:00"
+}

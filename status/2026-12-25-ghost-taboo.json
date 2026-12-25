@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-25-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-25T08:30:59+07:00",
+  "comments": {
+    "6c22ef764317": {
+      "state": "pending"
+    },
+    "0a033af76cdb": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-25T08:30:59+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามนอนทับตะวัน",
+  "file": "queue/2026-12-25/2026-12-25-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "8d34f60a9372b205",
+  "request_msg": 1223,
+  "request_open": true,
+  "request_at": "2026-12-25T08:30:59+07:00",
+  "request_hash": "dcade679db",
+  "updated": "2026-12-25T08:32:16+07:00"
+}

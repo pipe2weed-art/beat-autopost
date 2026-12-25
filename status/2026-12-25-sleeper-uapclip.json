@@ -18,13 +18,17 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-25T08:30:59+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คลิปสั้น UAP ทางการ: PR134 ตะวันออกกลาง 2025 (ทดลอง · ลงคลิปเอง)",
   "file": "queue/2026-12-25/2026-12-25-sleeper-uapclip.json",
   "kind": "uapclip",
   "angle": "UAP/แฟ้มทางการ · คลิปทางการ",
-  "updated": "2026-12-23T22:21:38+07:00"
+  "updated": "2026-12-25T08:31:54+07:00"
 }

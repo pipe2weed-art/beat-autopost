@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-25-ghost-ghostcard",
+  "state": "ready",
+  "created": "2026-12-25T08:30:59+07:00",
+  "comments": {
+    "30e48ab6df6b": {
+      "state": "pending"
+    }
+  },
+  "notified": [
+    "media:f7f687eb00"
+  ],
+  "errors": [],
+  "log": [
+    "2026-12-25T08:30:59+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)"
+  ],
+  "page": "ghost",
+  "title": "การ์ดภาพจริง: บ้านที่ศาลนิวยอร์กตัดสินว่ามีผี",
+  "file": "queue/2026-12-25/2026-12-25-ghost-ghostcard.json",
+  "kind": "ghostcard",
+  "last_hash": "e75c28fa141becfe",
+  "updated": "2026-12-25T08:32:31+07:00"
+}
