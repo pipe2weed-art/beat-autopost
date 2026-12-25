@@ -12,11 +12,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-25T08:30:59+07:00 clip reminder sent"
+    "2026-12-25T08:30:59+07:00 clip reminder sent",
+    "2026-12-25T20:07:21+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม บาบา วานก้า (ลงคลิปเอง)",
@@ -24,5 +26,5 @@
   "kind": "fullclip",
   "angle": "อวกาศ/วันสิ้นโลก · คำทำนาย",
   "thumb": {},
-  "updated": "2026-12-25T08:31:53+07:00"
+  "updated": "2026-12-25T20:07:56+07:00"
 }
