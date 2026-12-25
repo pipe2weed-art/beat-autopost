@@ -5568,6 +5568,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-25T08:32:33+07:00"
+    },
+    "1238": {
+      "job": "2026-12-25-ghost-ghostcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-25T09:08:23+07:00"
     }
   },
   "keys": {
@@ -7769,6 +7775,13 @@
       "mode": "live",
       "at": "2026-12-25T08:32:35+07:00",
       "msg": 1236
+    },
+    "9c37c66ad3": {
+      "act": "cancel",
+      "job": "2026-12-25-ghost-ghostcard",
+      "mode": "live",
+      "at": "2026-12-25T09:08:21+07:00",
+      "msg": 1238
     }
   },
   "alerts": {},
