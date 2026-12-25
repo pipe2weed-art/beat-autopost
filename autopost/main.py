@@ -11,6 +11,7 @@ from pathlib import Path
 
 from . import config, util
 
+DATE_DIR_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 URL_RE = re.compile(r"https?://|www\.|\b[\w-]+\.(com|net|org|th|io|co|gov|edu)\b", re.I)
 
 
@@ -25,10 +26,12 @@ def check(paths: list[str]) -> int:
     bad = 0
     ids = {}
     known_ids = set()
+    when_of = {}      # id -> its post/clip time text, for the date checks below (owner, 26 Dec 2026)
     for p in list(files) + sorted(config.QUEUE_DIR.rglob("*.json")):
         d = util.read_json(p)
         if isinstance(d, dict) and d.get("id"):
             known_ids.add(str(d["id"]).strip())
+            when_of[str(d["id"]).strip()] = str(d.get("publish_at") or d.get("clip_at") or "")
     for path in files:
         data = util.read_json(path)
         if not isinstance(data, dict):
@@ -41,9 +44,21 @@ def check(paths: list[str]) -> int:
         if job.id in ids:
             problems.append(f"id ซ้ำกับ {ids[job.id]}")
         ids[job.id] = str(path)
+        # date guards (owner, 26 Dec 2026, after a teaser was shifted a day by mistake)
+        when = job.publish_at or job.clip_at
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", job.id or "")
+        if when and m and when.strftime("%Y-%m-%d") != m.group(1):
+            problems.append(f"วันในชื่องาน ({m.group(1)}) ไม่ตรงกับเวลาโพสต์ ({when.strftime('%Y-%m-%d')})")
+        if when and DATE_DIR_RE.fullmatch(path.parent.name) and when.strftime("%Y-%m-%d") != path.parent.name:
+            problems.append(f"ไฟล์อยู่ในโฟลเดอร์ {path.parent.name} แต่เวลาโพสต์คือ {when.strftime('%Y-%m-%d')}")
+        if job.thumb_from and job.clip_at and when_of.get(job.thumb_from, "")[:10] and job.id.rsplit("-", 1)[-1] in ("ep1clip", "ep2clip", "podcastclip"):
+            import datetime as _dt
+            t_day = _dt.date.fromisoformat(when_of[job.thumb_from][:10])
+            if job.clip_at.date() != t_day + _dt.timedelta(days=1):
+                problems.append(f"คลิปต้องลงวันถัดจากทีเซอร์ ({job.thumb_from} ลง {t_day}) แต่ลง {job.clip_at.date()}")
         if job.post:
             if URL_RE.search(job.message):
-                warn.append("ข้อความโพสต์มีลิงก์/โดเมน (ทำให้ reach ลด) ย้ายไปไว้ในคอมเมนต์")
+                problems.append("ข้อความโพสต์มีลิงก์/โดเมน (ทำให้ reach ลด) ย้ายไปไว้ในคอมเมนต์ หรือตัด .com/.org ออกจากชื่อแหล่งข้อมูล")
             if re.search(r"youtube|ยูทูบ", job.message, re.I):
                 warn.append('ข้อความโพสต์มีคำว่า YouTube ให้ใช้ "บ้านแดง" แทน')
             if job.publish_at and job.publish_at < util.now():

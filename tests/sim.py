@@ -661,7 +661,7 @@ def scenario_check_cli():
     from autopost import main as cli
     importlib.reload(cli)
     code = cli.check([])
-    assert code == 0  # warnings only
+    assert code == 1  # a domain in the post text is a hard problem since 26 Dec 2026
 
 
 SCENARIOS = [scenario_normal_day, scenario_edits_and_cancel, scenario_late_and_missed, scenario_errors,
