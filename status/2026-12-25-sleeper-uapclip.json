@@ -1,36 +1,42 @@
 {
   "id": "2026-12-25-sleeper-uapclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-23T22:20:36+07:00",
   "comments": {
     "3c1645659a4a": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-23T22:20:36+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า PR134"
-      ]
+      "id": "2238520100882723_1409150161156898",
+      "at": "2026-12-25T15:13:46+07:00",
+      "target": "2238520100882723"
     },
     "275b4a044820": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-23T22:20:36+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า PR134"
-      ]
+      "id": "2238520100882723_2318678639053782",
+      "at": "2026-12-25T15:13:46+07:00",
+      "target": "2238520100882723"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:2238520100882723"
   ],
   "errors": [],
   "log": [
     "2026-12-25T08:30:59+07:00 clip reminder sent",
-    "2026-12-25T14:37:23+07:00 clip nudge sent"
+    "2026-12-25T14:37:23+07:00 clip nudge sent",
+    "2026-12-25T15:13:46+07:00 clip is on the page",
+    "2026-12-25T15:13:46+07:00 commented on 2238520100882723",
+    "2026-12-25T15:13:46+07:00 commented on 2238520100882723"
   ],
   "page": "sleeper",
   "title": "คลิปสั้น UAP ทางการ: PR134 ตะวันออกกลาง 2025 (ทดลอง · ลงคลิปเอง)",
   "file": "queue/2026-12-25/2026-12-25-sleeper-uapclip.json",
   "kind": "uapclip",
   "angle": "UAP/แฟ้มทางการ · คลิปทางการ",
-  "updated": "2026-12-25T14:38:03+07:00"
+  "updated": "2026-12-25T15:14:23+07:00",
+  "clip_seen": true,
+  "liked": []
 }
