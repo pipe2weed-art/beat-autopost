@@ -1,30 +1,40 @@
 {
   "id": "2026-12-25-ghost-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-20T08:28:47+07:00",
   "comments": {
     "fb2718ef6808": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-20T08:28:47+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า บ้านผีญี่ปุ่น + ฉบับเต็ม"
-      ]
+      "id": "1696308868628414_1108779542181349",
+      "at": "2026-12-25T20:37:23+07:00",
+      "target": "1696308868628414"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1696308868628414"
   ],
   "errors": [],
   "log": [
     "2026-12-25T08:30:59+07:00 clip reminder sent",
-    "2026-12-25T20:07:21+07:00 clip nudge sent"
+    "2026-12-25T20:07:21+07:00 clip nudge sent",
+    "2026-12-25T20:37:23+07:00 clip is on the page",
+    "2026-12-25T20:37:23+07:00 cover set on 1696308868628414",
+    "2026-12-25T20:37:23+07:00 commented on 1696308868628414"
   ],
   "page": "ghost",
   "title": "คลิปฉบับเต็ม บ้านผีญี่ปุ่น (ลงคลิปเอง)",
   "file": "queue/2026-12-25/2026-12-25-ghost-fullclip.json",
   "kind": "fullclip",
   "angle": "สะพาน · เงินกับผี",
-  "thumb": {},
-  "updated": "2026-12-25T20:07:43+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1696308868628414",
+    "at": "2026-12-25T20:37:23+07:00"
+  },
+  "updated": "2026-12-25T20:38:04+07:00",
+  "clip_seen": true,
+  "liked": []
 }

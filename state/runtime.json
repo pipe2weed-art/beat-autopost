@@ -5706,6 +5706,42 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-25T20:07:56+07:00"
+    },
+    "1264": {
+      "job": "2026-12-25-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T20:37:57+07:00"
+    },
+    "1265": {
+      "job": "2026-12-25-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T20:38:03+07:00"
+    },
+    "1266": {
+      "job": "2026-12-25-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T20:38:04+07:00"
+    },
+    "1267": {
+      "job": "2026-12-25-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T20:38:20+07:00"
+    },
+    "1268": {
+      "job": "2026-12-25-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T20:38:25+07:00"
+    },
+    "1269": {
+      "job": "2026-12-25-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T20:38:25+07:00"
     }
   },
   "keys": {

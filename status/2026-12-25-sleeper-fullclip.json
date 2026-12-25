@@ -1,30 +1,40 @@
 {
   "id": "2026-12-25-sleeper-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-19T08:30:17+07:00",
   "comments": {
     "4dc1d21201dc": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-19T08:30:17+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า วานก้า + ฉบับเต็ม"
-      ]
+      "id": "1505698778426194_1174280178542502",
+      "at": "2026-12-25T20:37:23+07:00",
+      "target": "1505698778426194"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1505698778426194"
   ],
   "errors": [],
   "log": [
     "2026-12-25T08:30:59+07:00 clip reminder sent",
-    "2026-12-25T20:07:21+07:00 clip nudge sent"
+    "2026-12-25T20:07:21+07:00 clip nudge sent",
+    "2026-12-25T20:37:23+07:00 clip is on the page",
+    "2026-12-25T20:37:23+07:00 cover set on 1505698778426194",
+    "2026-12-25T20:37:23+07:00 commented on 1505698778426194"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม บาบา วานก้า (ลงคลิปเอง)",
   "file": "queue/2026-12-25/2026-12-25-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "อวกาศ/วันสิ้นโลก · คำทำนาย",
-  "thumb": {},
-  "updated": "2026-12-25T20:07:56+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1505698778426194",
+    "at": "2026-12-25T20:37:23+07:00"
+  },
+  "updated": "2026-12-25T20:38:26+07:00",
+  "clip_seen": true,
+  "liked": []
 }
