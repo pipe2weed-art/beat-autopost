@@ -310,3 +310,7 @@ page), plus the line forbidding claims beyond that description. Never leave a "(
 
 ## Morning brief story names (owner, 25 Dec 2026)
 The pinned brief names each clip by its short story name taken from the job title (e.g. "ฉบับเต็ม บ้านผีญี่ปุ่น"), never the caption's first line. UAP clips say "ตัดจากคลิปทางการ (DVIDS) ตามข้อความขอคลิปในแชทนี้", compilations "ต่อคลิปฉบับเต็มหลายเรื่องใน CapCut".
+
+## Zoom on a point (owner, 25 Dec 2026)
+- Owner side: a photo sent to the bot with a caption starting "ซูม" (e.g. "ซูม ล่างขวา", "ซูมกลาง 3 เท่า"; words บน ล่าง ซ้าย ขวา กลาง บนซ้าย บนขวา ล่างซ้าย ล่างขวา; default 2x) is cropped to a 4:5 window around that point before the card or crop. Image requests for card jobs carry this hint.
+- Queue side: a job's image may carry "focus": {"x": 0-1, "y": 0-1, "zoom": 1-6} (x from the left, y from the top). Use it for real-photo cards whenever the subject is small in the frame and its place in the photo is known (e.g. the doc or the agency caption says where it is); leave it out when unsure. Big viral example: the Mars "jellyfish" card (24 Dec 2026, 167k views) only worked because the spot was cropped in.

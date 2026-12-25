@@ -283,20 +283,21 @@ class Runner:
         elif str(doc.get("mime_type", "")).startswith("image/"):
             file_id = doc.get("file_id")
         text = (m.get("text") or "").strip()
+        focus = media.parse_zoom(m.get("caption") or "") if file_id else None
         if file_id:
             ref = self.rt.lookup((m.get("reply_to_message") or {}).get("message_id"))
             if ref:
                 if self.other_mode(ref.get("mode"), u, mid):
                     return
-                self.attach(ref["job"], file_id, mid)
+                self.attach(ref["job"], file_id, mid, focus)
                 return
             waiting = [j for j in self.jobs if self.st[j.id]["state"] in ("wait_image", "ask_late")
                        and j.mode == "upload" and not self.st[j.id].get("image")]
             if len(waiting) == 1:
-                self.attach(waiting[0].id, file_id, mid)
+                self.attach(waiting[0].id, file_id, mid, focus)
             elif waiting:
                 rows = [[self.btn(util.short(f"{util.th_time(j.publish_at)} {j.title}", 40), "pick", j.id,
-                                  file=file_id, img_msg=mid)] for j in waiting[:8]]
+                                  file=file_id, img_msg=mid, focus=focus)] for j in waiting[:8]]
                 self.say("ภาพนี้ของโพสต์ไหน เลือกได้เลย", rows, reply_to=mid)
             else:
                 self.say("ได้ภาพแล้ว แต่ไม่รู้ว่าเป็นของโพสต์ไหน\n"
@@ -383,7 +384,7 @@ class Runner:
                 st["state"] = "new"
             self.log(st, "user said post now")
         elif act == "pick":
-            self.attach(job_id, payload.get("file"), payload.get("img_msg"))
+            self.attach(job_id, payload.get("file"), payload.get("img_msg"), payload.get("focus"))
         elif act == "srt_done":
             self.close_srt_ask(job_id, "✅ ได้ตารางภาพ PODCAST แล้ว")
         elif act == "answer":
@@ -391,7 +392,7 @@ class Runner:
             self.log(st, f"owner answered: {payload.get('choice', '')}")
             self.say(f"✅ รับทราบ: {e(payload.get('choice', ''))}\nClaude จะจัดการให้ในรอบเข้าคิวถัดไป", reply_to=msg_id)
 
-    def attach(self, job_id: str, file_id: str, msg_id) -> None:
+    def attach(self, job_id: str, file_id: str, msg_id, focus=None) -> None:
         job = self.by_id.get(job_id)
         st = self.st.get(job_id)
         if job is None or st is None:
@@ -420,8 +421,10 @@ class Runner:
         if state in ("missed", "failed"):
             st["state"], st["attempts"] = "new", 0
         st["image"] = {"file_id": file_id, "msg": msg_id, "at": util.iso(self.now)}
+        if focus:
+            st["image"]["focus"] = focus
         st["fresh_image"] = True
-        self.log(st, f"image from telegram msg {msg_id}")
+        self.log(st, f"image from telegram msg {msg_id}" + (f" zoom {focus}" if focus else ""))
 
     # ------------------------------------------------------------------ taking a scheduled post back
     def locate(self, st: dict):
@@ -750,6 +753,7 @@ class Runner:
                 f"ทำใน <b>{e(tool)}</b>" + (f" · {e(job.tool_note)}" if job.tool_note else "")]
         if job.template != "none":
             head.append("ระบบจะวางตัวหนังสือบนภาพให้เอง")
+            head.append("🔍 ถ้าของในภาพเล็ก ใส่คำบรรยายตอนส่งภาพ เช่น <b>ซูม ล่างขวา</b> หรือ <b>ซูมกลาง 3 เท่า</b> บอทจะครอปเข้าไปให้")
         if job.ref_url:
             head.append("📎 <b>แนบภาพจริงที่บอทส่งตามมาใต้ข้อความนี้</b> ไปพร้อม prompt")
         tail = "👉 ทำเสร็จแล้ว กด <b>ตอบกลับ (Reply)</b> ข้อความนี้ แล้วแนบภาพ (ส่งแบบไฟล์จะชัดกว่า)"
@@ -907,6 +911,9 @@ class Runner:
                 data = self.tg.download(st["image"]["file_id"])
             else:
                 data = media.download(job.url)
+            focus = (st.get("image") or {}).get("focus") or job.focus
+            if focus:
+                data = media.zoom(data, focus)
             jpeg = media.prepare(data, job.template, job.card, job.fit)
         except (MediaError, TGError) as err:
             if not keep_state:
@@ -1855,6 +1862,7 @@ class Runner:
 
 HELP = """🤖 <b>Beat Autopost</b>
 • ข้อความ 🎨 ขอภาพ → ทำภาพ แล้วกด <b>ตอบกลับ (Reply)</b> ข้อความนั้นพร้อมแนบภาพ
+• ภาพจริงที่ของอยู่เล็กในภาพ → ใส่คำบรรยายภาพตอนส่ง เช่น <b>ซูม ล่างขวา</b> หรือ <b>ซูมกลาง 3 เท่า</b> (บน ล่าง ซ้าย ขวา กลาง บนซ้าย บนขวา ล่างซ้าย ล่างขวา) บอทจะครอปเข้าไปให้
 • ภาพตัวอย่าง 📅 → กด 🗑 เพื่อยกเลิก หรือตอบกลับด้วยภาพใหม่เพื่อเปลี่ยนภาพ
 • ข้อความขอภาพที่ยังไม่ได้ส่งจะถูกปักหมุดไว้ด้านบน ส่งภาพแล้วจะย่อเหลือบรรทัดเดียว ✅
 • พิมพ์ ค้างภาพ (หรือ /pending) ดูโพสต์ที่ยังรอภาพ

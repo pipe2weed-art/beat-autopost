@@ -303,9 +303,11 @@ class Sim:
         W["updates"].append({"update_id": W["update_seq"], **body})
         W["update_seq"] += 1
 
-    def reply_photo(self, to_msg_id, chat=CHAT, as_document=False, bad=False):
+    def reply_photo(self, to_msg_id, chat=CHAT, as_document=False, bad=False, caption=""):
         W["seq"] += 1
         m = {"message_id": W["seq"], "chat": {"id": int(chat)}, "from": {"id": int(chat)}}
+        if caption:
+            m["caption"] = caption
         if to_msg_id:
             m["reply_to_message"] = {"message_id": to_msg_id}
         if as_document:
@@ -1291,6 +1293,25 @@ def scenario_r14_morning_brief():
 
 
 SCENARIOS += [scenario_r14_morning_brief]
+
+
+def scenario_r18_zoom():
+    s = Sim("zoom on a point: caption on the photo, or image.focus in the job")
+    s.job(upload_job(image={"mode": "upload", "prompt": "card", "fit": "crop",
+                            "card": {"template": "space_full", "label": "ภาพจริง", "lines": ["หัวข้อ"]}}))
+    assert s.run("2026-11-29T08:40:00") == 0
+    req = find(s.new_msgs(), "ขอภาพ")
+    s.reply_photo(req["id"], caption="ซูม ล่างขวา 3 เท่า")
+    assert s.run("2026-11-29T09:10:00") == 0
+    assert s.status("d1-ency")["image"]["focus"] == {"x": 0.75, "y": 0.75, "zoom": 3.0}, s.status("d1-ency")["image"]
+    assert s.status("d1-ency")["state"] == "scheduled", s.status("d1-ency")["state"]
+    s.job(news_job(id="d1-zoom", image={"mode": "photo_url", "url": "repo:examples/img/news.jpg", "fit": "crop",
+                                         "focus": {"x": 0.2, "y": 0.8, "zoom": 2}, "card": {"template": "none"}}))
+    assert s.run("2026-11-29T09:40:00") == 0
+    assert s.status("d1-zoom")["state"] == "scheduled", s.status("d1-zoom")
+
+
+SCENARIOS += [scenario_r18_zoom]
 
 
 def scenario_r16_podcast_srt_ask():

@@ -1,6 +1,7 @@
 """Images: download, fit to 4:5, and draw Thai text cards with a real browser (Chromium)."""
 import base64
 import io
+import re
 import subprocess
 import sys
 import tempfile
@@ -51,6 +52,45 @@ def download(url: str) -> bytes:
         data = r.content
     open_image(data)  # make sure it really is an image
     return data
+
+
+POSITIONS = {"บนซ้าย": (0.25, 0.25), "ซ้ายบน": (0.25, 0.25), "บนขวา": (0.75, 0.25), "ขวาบน": (0.75, 0.25),
+             "ล่างซ้าย": (0.25, 0.75), "ซ้ายล่าง": (0.25, 0.75), "ล่างขวา": (0.75, 0.75), "ขวาล่าง": (0.75, 0.75),
+             "บน": (0.5, 0.25), "ล่าง": (0.5, 0.75), "ซ้าย": (0.25, 0.5), "ขวา": (0.75, 0.5), "กลาง": (0.5, 0.5)}
+
+
+def parse_zoom(text: str):
+    """Owner's caption on a photo, e.g. "ซูม ล่างขวา", "ซูมกลาง 3 เท่า" → {"x","y","zoom"} or None."""
+    t = (text or "").replace(" ", "").lower()
+    if not (t.startswith("ซูม") or t.startswith("zoom")):
+        return None
+    t = t[3:] if t.startswith("ซูม") else t[4:]
+    m = re.search(r"(\d+(?:\.\d+)?)(?:เท่า|x)?", t)
+    z = min(max(float(m.group(1)), 1.2), 6) if m else 2.0
+    for word in sorted(POSITIONS, key=len, reverse=True):
+        if word in t:
+            x, y = POSITIONS[word]
+            return {"x": x, "y": y, "zoom": z}
+    return {"x": 0.5, "y": 0.5, "zoom": z}
+
+
+def zoom(data: bytes, focus: dict) -> bytes:
+    """Cut a 4:5 window around one point (x, y as 0-1 of the photo), `zoom` times closer than the widest 4:5 cut."""
+    img = open_image(data)
+    W, H = img.size
+    ar = config.CARD_W / config.CARD_H
+    bw, bh = (H * ar, H) if W / H > ar else (W, W / ar)
+    z = max(1.0, float(focus.get("zoom", 2)))
+    cw, ch = bw / z, bh / z
+    cx = min(max(float(focus["x"]) * W, cw / 2), W - cw / 2)
+    cy = min(max(float(focus["y"]) * H, ch / 2), H - ch / 2)
+    box = tuple(int(round(v)) for v in (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+    out = img.crop(box)
+    if out.height < config.CARD_H:
+        out = out.resize((config.CARD_W, config.CARD_H), Image.LANCZOS)
+    buf = io.BytesIO()
+    out.convert("RGB").save(buf, "JPEG", quality=95)
+    return buf.getvalue()
 
 
 def fit(data: bytes, how: str) -> Image.Image:
