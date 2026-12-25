@@ -5634,6 +5634,12 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-25T12:40:21+07:00"
+    },
+    "1252": {
+      "job": "2026-12-25-sleeper-uapclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-25T14:38:03+07:00"
     }
   },
   "keys": {
