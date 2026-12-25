@@ -62,6 +62,8 @@ POSITIONS = {"บนซ้าย": (0.25, 0.25), "ซ้ายบน": (0.25, 0.
 def parse_zoom(text: str):
     """Owner's caption on a photo, e.g. "ซูม ล่างขวา", "ซูมกลาง 3 เท่า" → {"x","y","zoom"} or None."""
     t = (text or "").replace(" ", "").lower()
+    if t.startswith("ไม่ซูม") or t.startswith("ภาพเต็ม"):
+        return {"x": 0.5, "y": 0.5, "zoom": 1.0}
     if not (t.startswith("ซูม") or t.startswith("zoom")):
         return None
     t = t[3:] if t.startswith("ซูม") else t[4:]

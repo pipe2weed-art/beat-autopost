@@ -1309,6 +1309,18 @@ def scenario_r18_zoom():
                                          "focus": {"x": 0.2, "y": 0.8, "zoom": 2}, "card": {"template": "none"}}))
     assert s.run("2026-11-29T09:40:00") == 0
     assert s.status("d1-zoom")["state"] == "scheduled", s.status("d1-zoom")
+    # owner replies "ซูม บนซ้าย" to the preview: the same photo is cropped again and the post replaced
+    prev = find(s.new_msgs(), "ตั้งเวลาแล้ว", "ครอปไม่ตรงจุด")
+    n = len(W["creates"])
+    W["seq"] += 1
+    s._upd({"message": {"message_id": W["seq"], "chat": {"id": int(CHAT)}, "from": {"id": int(CHAT)},
+                        "text": "ซูม บนซ้าย", "reply_to_message": {"message_id": prev["id"]}}})
+    assert s.run("2026-11-29T10:10:00") == 0
+    msgs = s.new_msgs()
+    find(msgs, "ครอปภาพใหม่")
+    find(msgs, "ตั้งเวลาแล้ว")                         # new preview of the re-cropped card
+    assert s.status("d1-zoom")["zoom"] == {"x": 0.25, "y": 0.25, "zoom": 2.0}
+    assert len(W["creates"]) == n + 1 and s.status("d1-zoom")["state"] == "scheduled", (len(W["creates"]), n, s.status("d1-zoom")["state"])
 
 
 SCENARIOS += [scenario_r18_zoom]

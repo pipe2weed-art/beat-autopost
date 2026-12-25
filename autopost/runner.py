@@ -308,6 +308,8 @@ class Runner:
             self.say("รับได้แค่ไฟล์ภาพ (jpg / png / webp)", reply_to=mid)
             return
         rid = (m.get("reply_to_message") or {}).get("message_id")
+        if rid and text and media.parse_zoom(text) and self.rezoom(rid, media.parse_zoom(text), mid):
+            return
         if rid and text and self.typed_button(u, m, rid, text):
             return
         low = text.lower()
@@ -319,6 +321,30 @@ class Runner:
             self.list_pending(mid)
         elif low.startswith("/start") or low.startswith("/help") or text == "วิธีใช้":
             self.say(HELP, reply_to=mid)
+
+    def rezoom(self, rid, focus: dict, mid) -> bool:
+        """Owner replies "ซูม ขวา" (or "ไม่ซูม") to a request or preview: crop the same photo again (owner, 25 Dec 2026)."""
+        ref = self.rt.lookup(rid)
+        job = self.by_id.get((ref or {}).get("job", ""))
+        st = self.st.get(job.id) if job else None
+        if not job or not st or not job.post:
+            return False
+        if st["state"] in ("live", "done"):
+            self.say(f"{self.title(job)} ขึ้นเพจไปแล้ว ครอปใหม่ไม่ได้", reply_to=mid)
+            return True
+        if job.mode == "upload" and not st.get("image"):
+            st["zoom"] = focus
+            self.say("🔍 จำจุดซูมไว้แล้ว ส่งภาพมาได้เลย (ตอบกลับข้อความขอภาพ)", reply_to=mid)
+            return True
+        st["zoom"] = focus
+        if st.get("image"):
+            st["image"].pop("focus", None)
+        if st["state"] == "scheduled":
+            st["replace"] = True
+        st["fresh_image"] = True
+        self.log(st, f"owner re-zoom {focus}")
+        self.say("🔍 รับแล้ว บอทจะครอปภาพใหม่และส่งภาพตัวอย่างมาให้ในรอบถัดไป (ราว 30 นาที)", reply_to=mid, job=job)
+        return True
 
     TYPED = {"now": ("โพสต์เลย", "โพสต์", "post"), "skip": ("ข้าม", "skip"), "cancel": ("ยกเลิก", "cancel"),
              "srt_done": ("ได้ตาราง", "ได้ตารางภาพแล้ว", "ได้แล้ว", "done"), "undo": ("เอากลับ", "undo")}
@@ -911,7 +937,7 @@ class Runner:
                 data = self.tg.download(st["image"]["file_id"])
             else:
                 data = media.download(job.url)
-            focus = (st.get("image") or {}).get("focus") or job.focus
+            focus = (st.get("image") or {}).get("focus") or st.get("zoom") or job.focus
             if focus:
                 data = media.zoom(data, focus)
             jpeg = media.prepare(data, job.template, job.card, job.fit)
@@ -1043,6 +1069,8 @@ class Runner:
             tips = "\n\n🗑 ยกเลิกได้ถึงราว 30 นาทีก่อนเวลาโพสต์ (ระบบเช็กทุก ~30 นาที)"
             if jpeg:
                 tips += "\n↩️ อยากเปลี่ยนภาพ: ตอบกลับข้อความนี้ด้วยภาพใหม่"
+                if job.template != "none" or job.fit == "crop":
+                    tips += "\n🔍 ครอปไม่ตรงจุด: ตอบกลับด้วยข้อความ เช่น ซูม ขวา / ซูมบนซ้าย 3 เท่า / ไม่ซูม"
         limit = 1000 if jpeg else 3800
         body_len = 480
         while True:
