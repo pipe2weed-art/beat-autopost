@@ -82,12 +82,14 @@ def zoom(data: bytes, focus: dict) -> bytes:
     W, H = img.size
     ar = config.CARD_W / config.CARD_H
     bw, bh = (H * ar, H) if W / H > ar else (W, W / ar)
-    z = max(1.0, float(focus.get("zoom", 2)))
+    z = max(0.5, float(focus.get("zoom", 2)))
     cw, ch = bw / z, bh / z
-    cx = min(max(float(focus["x"]) * W, cw / 2), W - cw / 2)
-    cy = min(max(float(focus["y"]) * H, ch / 2), H - ch / 2)
+    cx, cy = float(focus["x"]) * W, float(focus["y"]) * H
+    if z >= 1:  # stay inside the photo; below 1 the window is bigger than the photo and the rest is black
+        cx = min(max(cx, cw / 2), W - cw / 2)
+        cy = min(max(cy, ch / 2), H - ch / 2)
     box = tuple(int(round(v)) for v in (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
-    out = img.crop(box)
+    out = img.convert("RGB").crop(box)
     if out.height < config.CARD_H:
         out = out.resize((config.CARD_W, config.CARD_H), Image.LANCZOS)
     buf = io.BytesIO()

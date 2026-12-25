@@ -84,10 +84,10 @@ class Job:
         if fc is not None:
             try:
                 self.focus = {"x": float(fc["x"]), "y": float(fc["y"]), "zoom": float(fc.get("zoom", 2))}
-                if not (0 <= self.focus["x"] <= 1 and 0 <= self.focus["y"] <= 1 and 1 <= self.focus["zoom"] <= 6):
+                if not (0 <= self.focus["x"] <= 1 and 0 <= self.focus["y"] <= 1 and 0.5 <= self.focus["zoom"] <= 6):
                     raise ValueError
             except Exception:
-                self._bad.append("image.focus ต้องเป็น {\"x\": 0-1, \"y\": 0-1, \"zoom\": 1-6}")
+                self._bad.append("image.focus ต้องเป็น {\"x\": 0-1, \"y\": 0-1, \"zoom\": 0.5-6}")
                 self.focus = None
         card = img.get("card") or {}
         if not isinstance(card, dict):
