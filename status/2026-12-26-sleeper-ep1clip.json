@@ -7,14 +7,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-26T08:30:07+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 สัญญาณวิทยุ 16 วัน (ลงคลิปเอง)",
   "file": "queue/2026-12-26/2026-12-26-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "อวกาศ/วันสิ้นโลก · สัญญาณวิทยุปริศนา",
   "thumb": {},
-  "updated": "2026-12-23T08:29:36+07:00"
+  "updated": "2026-12-26T08:30:43+07:00"
 }

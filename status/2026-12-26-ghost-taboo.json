@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-26-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-26T08:30:07+07:00",
+  "comments": {
+    "64610a1748ef": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-26T08:30:07+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: เข้าป่าห้ามเรียกชื่อสัตว์ร้าย",
+  "file": "queue/2026-12-26/2026-12-26-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "b602d9729b1c0bd4",
+  "request_msg": 1283,
+  "request_open": true,
+  "request_at": "2026-12-26T08:30:07+07:00",
+  "request_hash": "6b6bb05c9f",
+  "updated": "2026-12-26T08:31:38+07:00"
+}

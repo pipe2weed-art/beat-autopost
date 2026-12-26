@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-26-ghost-ghostwhatif",
+  "state": "wait_image",
+  "created": "2026-12-26T08:30:07+07:00",
+  "comments": {
+    "2e2a5bc9eb97": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-26T08:30:07+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ถ้าเป็นคุณ: มือบนบ่าตอนตีหนึ่ง (ทดลองแบบใหม่)",
+  "file": "queue/2026-12-26/2026-12-26-ghost-ghostwhatif.json",
+  "kind": "ghostwhatif",
+  "last_hash": "7230f272f1d1d445",
+  "request_msg": 1286,
+  "request_open": true,
+  "request_at": "2026-12-26T08:30:07+07:00",
+  "request_hash": "d45c0d66d3",
+  "updated": "2026-12-26T08:31:47+07:00"
+}

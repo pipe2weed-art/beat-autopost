@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-31-ghost-fullclip",
+  "state": "comments",
+  "created": "2026-12-26T08:30:07+07:00",
+  "comments": {
+    "a499181c1bd8": {
+      "state": "pending",
+      "since": "2026-12-26T08:30:07+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แม่นางกวัก + ฉบับเต็ม",
+        "คลิปที่มีคำว่า แม่นางกวัก + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คลิปฉบับเต็ม แม่นางกวัก (ลงคลิปเอง)",
+  "file": "queue/2026-12-31/2026-12-31-ghost-fullclip.json",
+  "kind": "fullclip",
+  "angle": "สะพาน · เงินกับผี",
+  "thumb": {},
+  "updated": "2026-12-26T08:31:27+07:00"
+}

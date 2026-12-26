@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-28-ghost-teaser",
+  "state": "wait_image",
+  "created": "2026-12-26T08:30:07+07:00",
+  "comments": {
+    "0986d2d1c10e": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-26T08:30:07+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทีเซอร์ แม่นางกวัก: ร้านที่ปิดไป 3 ปี… ยังทอนเงินให้ลูกค้าตอนตีสอง",
+  "file": "queue/2026-12-28/2026-12-28-ghost-teaser.json",
+  "kind": "teaser",
+  "angle": "สะพาน · เงินกับผี",
+  "last_hash": "359f5273c3a7cc9b",
+  "request_msg": 1288,
+  "request_open": true,
+  "request_at": "2026-12-26T08:30:07+07:00",
+  "request_hash": "736e8a9824",
+  "updated": "2026-12-26T08:31:48+07:00"
+}
