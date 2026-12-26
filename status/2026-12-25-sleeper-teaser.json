@@ -1,17 +1,19 @@
 {
   "id": "2026-12-25-sleeper-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-23T08:29:02+07:00",
   "comments": {
     "341b1f5d8973": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-26T19:07:22+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า สัญญาณวิทยุ 16 วัน + EP.1"
-      ]
+      "id": "1655010443307942_1910068060151351",
+      "at": "2026-12-26T20:37:21+07:00",
+      "target": "1104027839728906_1655010443307942"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1655010443307942"
+  ],
   "errors": [],
   "log": [
     "2026-12-23T08:29:02+07:00 asked for the image",
@@ -19,7 +21,8 @@
     "2026-12-23T11:37:20+07:00 scheduled for 2026-12-25T18:00:00+07:00",
     "2026-12-23T11:37:20+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-25T18:07:17+07:00 live",
-    "2026-12-25T18:07:17+07:00 story posted 1143223828472884"
+    "2026-12-25T18:07:17+07:00 story posted 1143223828472884",
+    "2026-12-26T20:37:21+07:00 commented on 1104027839728906_1655010443307942"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ สัญญาณวิทยุ 16 วัน: มาตรงนัดจากอีกกาแล็กซี",
@@ -31,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-23T08:29:02+07:00",
   "request_hash": "9422fa92c0",
-  "updated": "2026-12-26T19:07:37+07:00",
+  "updated": "2026-12-26T20:37:42+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIEXWsrT2oaI0hIuWA8Txtdecv4CKy4AAIWE2sbYuRhVQmVThro8TjMAQADAgADeQADPQQ",
     "msg": 1117,
