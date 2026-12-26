@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909025,
+  "tg_offset": 237909030,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -5862,6 +5862,36 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-26T12:08:16+07:00"
+    },
+    "1304": {
+      "job": "2026-12-26-ghost-taboo",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-26T12:38:04+07:00"
+    },
+    "1305": {
+      "job": "2026-12-26-ghost-ghostwhatif",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-26T12:38:12+07:00"
+    },
+    "1306": {
+      "job": "2026-12-27-sleeper-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-26T12:38:21+07:00"
+    },
+    "1307": {
+      "job": "2026-12-28-ghost-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-26T12:38:28+07:00"
+    },
+    "1308": {
+      "job": "2026-12-29-ghost-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-26T12:38:36+07:00"
     }
   },
   "keys": {
@@ -8189,6 +8219,41 @@
       "mode": "live",
       "at": "2026-12-26T11:08:31+07:00",
       "msg": 1296
+    },
+    "79450537e6": {
+      "act": "cancel",
+      "job": "2026-12-26-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-26T12:38:03+07:00",
+      "msg": 1304
+    },
+    "e8021e1d10": {
+      "act": "cancel",
+      "job": "2026-12-26-ghost-ghostwhatif",
+      "mode": "live",
+      "at": "2026-12-26T12:38:10+07:00",
+      "msg": 1305
+    },
+    "c6a2bdfa8f": {
+      "act": "cancel",
+      "job": "2026-12-27-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-26T12:38:19+07:00",
+      "msg": 1306
+    },
+    "ffbf6b3dbf": {
+      "act": "cancel",
+      "job": "2026-12-28-ghost-teaser",
+      "mode": "live",
+      "at": "2026-12-26T12:38:27+07:00",
+      "msg": 1307
+    },
+    "d1a9855936": {
+      "act": "cancel",
+      "job": "2026-12-29-ghost-storyency",
+      "mode": "live",
+      "at": "2026-12-26T12:38:34+07:00",
+      "msg": 1308
     }
   },
   "alerts": {},
