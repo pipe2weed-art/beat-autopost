@@ -4,17 +4,24 @@
   "created": "2026-12-23T08:29:02+07:00",
   "comments": {
     "56b00ca4e8d0": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-26T19:07:22+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า สัญญาณวิทยุ 16 วัน + PODCAST",
+        "คลิปที่มีคำว่า สัญญาณวิทยุ 16 วัน + EP.1"
+      ]
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2026-12-26T08:30:07+07:00 clip reminder sent",
-    "2026-12-26T17:37:20+07:00 clip nudge sent"
+    "2026-12-26T17:37:20+07:00 clip nudge sent",
+    "2026-12-26T19:07:22+07:00 clip reminder sent (late)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST สัญญาณวิทยุ 16 วัน (ลงคลิปเอง)",
@@ -22,5 +29,5 @@
   "kind": "podcastclip",
   "angle": "อวกาศ/วันสิ้นโลก · สัญญาณวิทยุปริศนา",
   "thumb": {},
-  "updated": "2026-12-26T17:37:39+07:00"
+  "updated": "2026-12-26T19:07:46+07:00"
 }
