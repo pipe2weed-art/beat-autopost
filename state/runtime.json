@@ -5850,6 +5850,18 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-26T11:08:33+07:00"
+    },
+    "1297": {
+      "job": "2026-12-26-lore-histcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-26T12:07:43+07:00"
+    },
+    "1298": {
+      "job": "2026-12-26-sleeper-spacecard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-26T12:08:16+07:00"
     }
   },
   "keys": {
