@@ -1,14 +1,15 @@
 {
   "id": "2026-12-26-lore-teaser",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-24T08:30:00+07:00",
   "comments": {
     "866c13722ff0": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-27T19:07:20+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ดีเดย์ + EP.1"
-      ]
+      "fallback": true,
+      "id": "122146174329245138_1781389593351095",
+      "at": "2026-12-27T20:37:22+07:00",
+      "target": "909283928942786_122146174329245138"
     }
   },
   "notified": [],
@@ -19,7 +20,9 @@
     "2026-12-24T13:37:21+07:00 scheduled for 2026-12-26T18:00:00+07:00",
     "2026-12-24T13:37:21+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-26T18:07:17+07:00 live",
-    "2026-12-26T18:07:17+07:00 story posted 1613220390847778"
+    "2026-12-26T18:07:17+07:00 story posted 1613220390847778",
+    "2026-12-27T20:37:22+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ดีเดย์ + EP.1",
+    "2026-12-27T20:37:22+07:00 commented on 909283928942786_122146174329245138"
   ],
   "page": "lore",
   "title": "ทีเซอร์ ดีเดย์: ยกพลขึ้นบกครั้งใหญ่ที่สุดในประวัติศาสตร์… วันที่แม่ทัพเยอรมันกลับบ้าน",
@@ -31,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-24T08:30:00+07:00",
   "request_hash": "9e3b3ad542",
-  "updated": "2026-12-27T19:07:37+07:00",
+  "updated": "2026-12-27T20:37:49+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIEnWsst64kf362uI28DhIEmr6xKzduAAKiE2sbQohoVe6WrV2KIKfBAQADAgADeQADPQQ",
     "msg": 1181,
