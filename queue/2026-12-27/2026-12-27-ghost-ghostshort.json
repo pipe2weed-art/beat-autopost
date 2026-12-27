@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-27-ghost-ghostshort",
+  "page": "ghost",
+  "publish_at": "2026-12-27T18:00:00+07:00",
+  "title": "เรื่องสั้นตีสาม: ก้าวที่ไม่ใช่ของคุณ (ทดลองแบบใหม่)",
+  "message": "📱 เรื่องสั้นตีสาม: คุณหลับตั้งแต่สี่ทุ่ม… แต่มือถือนับได้ 1,204 ก้าว\n\nตีสามเจ็ดนาที คุณตื่นมาเพราะคอแห้ง\nห้องหอเงียบ ได้ยินแค่น้ำแอร์หยดลงกะละมังนอกหน้าต่าง 💧\n\nคุณเอื้อมไปหยิบมือถือที่ชาร์จไว้บนโต๊ะ\nแจ้งเตือนจากแอปนับก้าวเด้งขึ้นมา\n“เยี่ยมมาก! วันนี้คุณเดินแล้ว 1,204 ก้าว” 👣\n\nวันนี้… เพิ่งเริ่มได้สามชั่วโมงเอง\n\nกราฟบอกว่าทุกก้าวเกิดหลังเที่ยงคืน\nวนไปวนมาอยู่ในห้องนี้ ระหว่างตู้เสื้อผ้ากับโต๊ะ\n\nละเมอมั้ง คุณบอกตัวเอง\nแต่โซ่คล้องประตูยังคล้องอยู่จากด้านใน 🔒\n\nบนพื้นกระเบื้องมีรอยเท้าเปล่าชื้นๆ กลิ่นเหมือนดินหลังฝน\nรอยเล็กกว่าเท้าคุณเกือบครึ่ง\nเดินจากตู้ ไปที่โต๊ะ แล้วมาที่เตียง\n\nรอยสุดท้ายหยุดอยู่ข้างหมอนคุณ… และยังไม่มีรอยเดินกลับ\n\n📜 เรื่องแต่งจากเรื่องเล่ายามดึก\n\nถ้าเห็นรอยเท้าคู่สุดท้ายหยุดอยู่ข้างหมอนแบบนี้ คุณจะกล้านอนต่อในห้องนั้นไหม แล้วจะทำอะไรเป็นอย่างแรกครับ 💬\n\n#GhostBeat #เรื่องผี #เรื่องสั้นสยอง #เรื่องหลอน #เรื่องสั้นตีสาม #หอพัก",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "Vertical 4:5 image, 8K photorealistic, gritty realism, cinematic low-key lighting, cold blue-green color grade with deep shadows, thin night mist hanging low over the floor. Present-day small Thai dormitory room at 3:07 a.m.: a narrow single bed, a study desk with a smartphone glowing face-up on it (screen glow only, no readable text), a tall wardrobe with its door slightly open, a chain lock fastened on the inside of the door. A young Thai woman in a loose T-shirt and sleep shorts sits up in bed, phone light on her frightened face, staring down at the tiled floor beside her pillow. On the floor, a trail of small damp bare footprints leads from the wardrobe to the desk and ends right beside the bed. Next to the bed, only a vague, faint, child-sized pale shape at the edge of the shadows, no clear face. No gore, no blood, no monster face, no identifiable real people, no religious symbols or Buddha images. The image carries only this Thai text, stacked in a dark area at the top away from the edges: a small line 'เรื่องสั้นตีสาม', a large title 'ก้าวที่ไม่ใช่ของคุณ', plus a tiny label 'ภาพจำลอง' in the top right corner; bold clean Thai font, pale white with a faint cold blue-green glow; Thai text spelled exactly as written with no extra vowel or tone marks; no other text, no logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพ 18:00 ทดลองแบบใหม่ เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "👣 อีกอย่างที่คุณยังไม่ทันสังเกต… หลังคุณวางมือถือลงบนโต๊ะ แอปนับก้าวเพิ่มขึ้นอีก 3 ก้าว\n🎧 ถ้ายังไม่อยากหลับ ไปฟังเรื่องหลอนเต็มๆ ใน PODCAST ล่าสุดของ Ghost Beat ต่อได้เลยครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "👣 อีกอย่างที่คุณยังไม่ทันสังเกต… หลังคุณวางมือถือลงบนโต๊ะ แอปนับก้าวเพิ่มขึ้นอีก 3 ก้าว\n🎧 ถ้ายังไม่อยากหลับ ไปฟังเรื่องหลอนเต็มๆ ใน PODCAST ล่าสุดของ Ghost Beat ได้เลยครับ"
+    }
+  ]
+}
