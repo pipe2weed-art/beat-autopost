@@ -355,3 +355,9 @@ If Claude ran out of usage: the bot keeps posting everything already queued (it 
 ## Owner-picked subject (26 Dec 2026)
 - Next free Lore person slot (29 Dec 2026, L mod 6 = 3) = จักรพรรดิฉงเจิน (Chongzhen, last Ming emperor, 1611–1644): fall of the Ming, Manchu war, Yuan Chonghuan's execution (1630), Li Zicheng takes Beijing, death on Jingshan 25 Apr 1644. Usual one-image format, full fact-check. Delete this note once queued.
 - Never use the Rothschild family as a Lore subject (finance, not war; antisemitic conspiracy magnet).
+
+## Sleeper "ถ้า…" what-if card (owner's choice 27 Dec 2026, weekly test)
+- Once a week on the Sleeper no-clip day (D even) that falls on Thursday or Friday (exactly one per week), the 15:00 slot is a "ถ้า…" card instead of the doc's 15:00 item (skip the doc's ency/spacecard2/artifact that day; the 12:00 card stays). First one: 2026-12-31-sleeper-whatif (Saturn at the Moon's distance), hand-made 27 Dec.
+- The daily queue run makes it itself (the Sleeper page task does not): a space/science "what if" Thais share (planet at the Moon's distance, the Moon gone, Earth stops spinning, …), never the same subject twice; full daily-post fact-check, 2 sources per number; open on the consequence, not just the pretty view; one verified "เกร็ดที่คนส่วนใหญ่ไม่รู้" (a real-world case of it, like Dione); post rules as other Sleeper posts (no domains, refs by name, Sleeper hashtags incl. #ถ้าเกิดขึ้นจริง).
+- Image: AI upload one-image prompt like the Saturn job (Thai headline in the lower third, small 'ถ้า…' line, 'ภาพจำลอง' label), never the real-photo card or its "ภาพจริงจาก NASA" label. id <date>-sleeper-whatif (kind whatif is in STORY_KINDS). Comment: 🔍 เกร็ดเพิ่มเติม + PODCAST invite 👇.
+- Review with the weekly Sleeper CSV; drop it if it stays under the spacecard2/ency average.
