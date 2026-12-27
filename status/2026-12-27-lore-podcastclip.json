@@ -1,22 +1,22 @@
 {
   "id": "2026-12-27-lore-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-24T08:30:00+07:00",
   "comments": {
     "62750c50551b": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-27T19:07:20+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ดีเดย์ + PODCAST",
-        "คลิปที่มีคำว่า ดีเดย์ + EP.1"
-      ]
+      "fallback": true,
+      "id": "1894030788302996_29877386358557593",
+      "at": "2026-12-27T22:37:23+07:00",
+      "target": "1894030788302996"
     },
     "8a5777532af7": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-24T08:30:00+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ดีเดย์ + PODCAST"
-      ]
+      "id": "1894030788302996_1197024482772053",
+      "at": "2026-12-27T22:37:23+07:00",
+      "target": "1894030788302996"
     }
   },
   "notified": [
@@ -28,13 +28,24 @@
   "log": [
     "2026-12-27T08:37:20+07:00 clip reminder sent",
     "2026-12-27T17:37:19+07:00 clip nudge sent",
-    "2026-12-27T19:07:20+07:00 clip reminder sent (late)"
+    "2026-12-27T19:07:20+07:00 clip reminder sent (late)",
+    "2026-12-27T22:37:23+07:00 clip is on the page",
+    "2026-12-27T22:37:23+07:00 cover set on 1894030788302996",
+    "2026-12-27T22:37:23+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ดีเดย์ + EP.1",
+    "2026-12-27T22:37:23+07:00 commented on 1894030788302996",
+    "2026-12-27T22:37:23+07:00 commented on 1894030788302996"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST ดีเดย์ (ลงคลิปเอง)",
   "file": "queue/2026-12-27/2026-12-27-lore-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · สงครามโลก",
-  "thumb": {},
-  "updated": "2026-12-27T19:07:40+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1894030788302996",
+    "at": "2026-12-27T22:37:23+07:00"
+  },
+  "updated": "2026-12-27T22:38:10+07:00",
+  "clip_seen": true,
+  "liked": []
 }
