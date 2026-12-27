@@ -6,10 +6,11 @@
     "62750c50551b": {
       "state": "done",
       "since": "2026-12-27T19:07:20+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1894030788302996_29877386358557593",
       "at": "2026-12-27T22:37:23+07:00",
-      "target": "1894030788302996"
+      "target": "1894030788302996",
+      "upgraded_at": "2026-12-27T23:07:18+07:00"
     },
     "8a5777532af7": {
       "state": "done",
@@ -22,7 +23,8 @@
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1894030788302996"
   ],
   "errors": [],
   "log": [
@@ -33,7 +35,8 @@
     "2026-12-27T22:37:23+07:00 cover set on 1894030788302996",
     "2026-12-27T22:37:23+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ดีเดย์ + EP.1",
     "2026-12-27T22:37:23+07:00 commented on 1894030788302996",
-    "2026-12-27T22:37:23+07:00 commented on 1894030788302996"
+    "2026-12-27T22:37:23+07:00 commented on 1894030788302996",
+    "2026-12-27T23:07:18+07:00 fallback comment edited to add the clip link"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST ดีเดย์ (ลงคลิปเอง)",
@@ -45,7 +48,7 @@
     "video": "1894030788302996",
     "at": "2026-12-27T22:37:23+07:00"
   },
-  "updated": "2026-12-27T22:38:10+07:00",
+  "updated": "2026-12-27T23:08:15+07:00",
   "clip_seen": true,
   "liked": []
 }

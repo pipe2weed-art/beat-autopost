@@ -6,13 +6,16 @@
     "0270ac8c3de2": {
       "state": "done",
       "since": "2026-12-27T19:07:20+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "122146174779245138_1876740123578142",
       "at": "2026-12-27T20:37:22+07:00",
-      "target": "909283928942786_122146174779245138"
+      "target": "909283928942786_122146174779245138",
+      "upgraded_at": "2026-12-27T23:07:18+07:00"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:909283928942786_122146174779245138"
+  ],
   "errors": [],
   "log": [
     "2026-12-24T08:30:00+07:00 asked for the image",
@@ -22,7 +25,8 @@
     "2026-12-27T15:05:07+07:00 live",
     "2026-12-27T15:05:07+07:00 story posted 4836308899989230",
     "2026-12-27T20:37:22+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า ดีเดย์ + PODCAST; คลิปที่มีคำว่า ดีเดย์ + EP.1",
-    "2026-12-27T20:37:22+07:00 commented on 909283928942786_122146174779245138"
+    "2026-12-27T20:37:22+07:00 commented on 909283928942786_122146174779245138",
+    "2026-12-27T23:07:18+07:00 fallback comment edited to add the clip link"
   ],
   "page": "lore",
   "title": "สารานุกรมเรื่อง ดีเดย์ (ทดลองภาพเดียว)",
@@ -34,7 +38,7 @@
   "request_open": false,
   "request_at": "2026-12-24T08:30:00+07:00",
   "request_hash": "fc471918bd",
-  "updated": "2026-12-27T20:38:01+07:00",
+  "updated": "2026-12-27T23:07:57+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIEnmsst-2cKw9NsYqKSR2pq4hHhRSeAAKjE2sbQohoVTd3K4OtvdTaAQADAgADeQADPQQ",
     "msg": 1182,
