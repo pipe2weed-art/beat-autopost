@@ -4,7 +4,12 @@
   "created": "2026-12-24T08:30:00+07:00",
   "comments": {
     "62750c50551b": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-27T19:07:20+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ดีเดย์ + PODCAST",
+        "คลิปที่มีคำว่า ดีเดย์ + EP.1"
+      ]
     },
     "8a5777532af7": {
       "state": "pending",
@@ -16,12 +21,14 @@
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2026-12-27T08:37:20+07:00 clip reminder sent",
-    "2026-12-27T17:37:19+07:00 clip nudge sent"
+    "2026-12-27T17:37:19+07:00 clip nudge sent",
+    "2026-12-27T19:07:20+07:00 clip reminder sent (late)"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST ดีเดย์ (ลงคลิปเอง)",
@@ -29,5 +36,5 @@
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · สงครามโลก",
   "thumb": {},
-  "updated": "2026-12-27T17:37:39+07:00"
+  "updated": "2026-12-27T19:07:40+07:00"
 }

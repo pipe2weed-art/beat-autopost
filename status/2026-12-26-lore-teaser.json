@@ -4,7 +4,11 @@
   "created": "2026-12-24T08:30:00+07:00",
   "comments": {
     "866c13722ff0": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-27T19:07:20+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า ดีเดย์ + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-24T08:30:00+07:00",
   "request_hash": "9e3b3ad542",
-  "updated": "2026-12-26T18:07:47+07:00",
+  "updated": "2026-12-27T19:07:37+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIEnWsst64kf362uI28DhIEmr6xKzduAAKiE2sbQohoVe6WrV2KIKfBAQADAgADeQADPQQ",
     "msg": 1181,
