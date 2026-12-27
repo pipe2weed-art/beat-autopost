@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-31-sleeper-whatif",
+  "state": "wait_image",
+  "created": "2026-12-27T14:18:41+07:00",
+  "comments": {
+    "b69c8e422fb5": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-27T14:18:41+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ถ้า…: ดาวเสาร์อยู่ใกล้เท่าดวงจันทร์ (ทดลองการ์ดแบบใหม่)",
+  "file": "queue/2026-12-31/2026-12-31-sleeper-whatif.json",
+  "kind": "whatif",
+  "angle": "อวกาศ/วันสิ้นโลก · การ์ดถ้า…",
+  "last_hash": "e1374db76d8ce898",
+  "request_msg": 1363,
+  "request_open": true,
+  "request_at": "2026-12-27T14:18:41+07:00",
+  "request_hash": "e2f911e6af",
+  "updated": "2026-12-27T14:19:27+07:00"
+}
