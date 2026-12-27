@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-30-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-27T08:29:30+07:00",
+  "comments": {
+    "f4bcba2e4fe7": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-27T08:29:30+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง โรสเวลล์ (ภาพเดียว)",
+  "file": "queue/2026-12-30/2026-12-30-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "UAP/แฟ้มทางการ · ต่างประเทศ · โรสเวลล์ 1947 และแฟ้ม PURSUE 2026",
+  "last_hash": "92d9cc2df77cfebb",
+  "request_msg": 1337,
+  "request_open": true,
+  "request_at": "2026-12-27T08:29:30+07:00",
+  "request_hash": "64c4c01dc1",
+  "updated": "2026-12-27T08:30:33+07:00"
+}

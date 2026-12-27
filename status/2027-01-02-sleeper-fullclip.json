@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-02-sleeper-fullclip",
+  "state": "comments",
+  "created": "2026-12-27T08:29:30+07:00",
+  "comments": {
+    "88a3666e374c": {
+      "state": "pending",
+      "since": "2026-12-27T08:29:30+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า โรสเวลล์ + ฉบับเต็ม",
+        "คลิปที่มีคำว่า โรสเวลล์ + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คลิปฉบับเต็ม โรสเวลล์ (ลงคลิปเอง)",
+  "file": "queue/2027-01-02/2027-01-02-sleeper-fullclip.json",
+  "kind": "fullclip",
+  "angle": "UAP/แฟ้มทางการ · ต่างประเทศ · โรสเวลล์ 1947 และแฟ้ม PURSUE 2026",
+  "thumb": {},
+  "updated": "2026-12-27T08:30:02+07:00"
+}

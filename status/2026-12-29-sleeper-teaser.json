@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-29-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-27T08:29:30+07:00",
+  "comments": {
+    "1359856f49b8": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-27T08:29:30+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ โรสเวลล์: ประกาศว่าเก็บจานบินได้… ไม่ทันข้ามวันก็กลับคำ",
+  "file": "queue/2026-12-29/2026-12-29-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "UAP/แฟ้มทางการ · ต่างประเทศ · โรสเวลล์ 1947 และแฟ้ม PURSUE 2026",
+  "last_hash": "29aeb682f1d47f3c",
+  "request_msg": 1335,
+  "request_open": true,
+  "request_at": "2026-12-27T08:29:30+07:00",
+  "request_hash": "d735aad315",
+  "updated": "2026-12-27T08:30:32+07:00"
+}

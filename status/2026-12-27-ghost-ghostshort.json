@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-27-ghost-ghostshort",
+  "state": "wait_image",
+  "created": "2026-12-27T08:29:30+07:00",
+  "comments": {
+    "0ae00754e54a": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-27T08:29:30+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "เรื่องสั้นตีสาม: ก้าวที่ไม่ใช่ของคุณ (ทดลองแบบใหม่)",
+  "file": "queue/2026-12-27/2026-12-27-ghost-ghostshort.json",
+  "kind": "ghostshort",
+  "last_hash": "2b10ee2d45978a30",
+  "request_msg": 1333,
+  "request_open": true,
+  "request_at": "2026-12-27T08:29:30+07:00",
+  "request_hash": "eeaf670b07",
+  "updated": "2026-12-27T08:30:31+07:00"
+}
