@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-27T08:37:20+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม ระฆังออกซ์ฟอร์ด (ลงคลิปเอง)",
   "file": "queue/2026-12-27/2026-12-27-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · แบตเตอรี่ปริศนา",
   "thumb": {},
-  "updated": "2026-12-24T21:08:41+07:00"
+  "updated": "2026-12-27T08:38:26+07:00"
 }

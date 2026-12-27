@@ -14,14 +14,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-27T08:37:20+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST ดีเดย์ (ลงคลิปเอง)",
   "file": "queue/2026-12-27/2026-12-27-lore-podcastclip.json",
   "kind": "podcastclip",
   "angle": "ต่างประเทศ · สงครามโลก",
   "thumb": {},
-  "updated": "2026-12-24T08:31:38+07:00"
+  "updated": "2026-12-27T08:38:04+07:00"
 }
