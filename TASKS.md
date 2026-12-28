@@ -366,3 +366,6 @@ If Claude ran out of usage: the bot keeps posting everything already queued (it 
 - Ghost A-format days (G mod 6 = 2 or 5) alternate short and long: 27 Dec short (done), 30 Dec LONG, 2 Jan short, 5 Jan LONG, 8 Jan short.
 - On a LONG day the daily queue run rewrites the doc's "### เรื่องสั้นตีสาม" post itself before queuing: same idea, setting and final twist line, expanded to about 230-270 Thai words by adding 1-2 more scenes that build tension before the twist (sensory detail, short lines, no filler), keeping the first line hook, the 📜 fiction line, the question and the hashtags. Image prompt and comment stay as the doc gives them. Job title ends "(แบบยาว)"; short days end "(แบบสั้น)".
 - Compare views, comments, shares and average reading of long vs short in the 9 Jan Ghost CSV check (trig_015nzK8294MRdur99rA2dZTb).
+
+## Lore round-2 candidate (owner OK 28 Dec 2026)
+- If the Feb 2027 Lore round-1 check moves Lore to round 2 (ancient/medieval battles), include a full mini doc on ไฟกรีก (Greek fire): the lost Byzantine secret formula, Arab sieges of Constantinople (670s / 717-718). It was already a 18:00 weapon file, so tell it as a story with a new angle. When updating the story maker's LORE TOPICS for round 2, put this in the list.
