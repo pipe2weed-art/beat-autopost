@@ -15,11 +15,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-28T08:37:32+07:00 clip reminder sent"
+    "2026-12-28T08:37:32+07:00 clip reminder sent",
+    "2026-12-28T17:37:20+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST แบตเตอรี่แบกแดด (ลงคลิปเอง)",
@@ -27,5 +29,5 @@
   "kind": "podcastclip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อิรักโบราณ",
   "thumb": {},
-  "updated": "2026-12-28T08:38:35+07:00"
+  "updated": "2026-12-28T17:38:29+07:00"
 }
