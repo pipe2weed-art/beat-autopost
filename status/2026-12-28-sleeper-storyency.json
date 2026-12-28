@@ -1,17 +1,19 @@
 {
   "id": "2026-12-28-sleeper-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-25T08:30:59+07:00",
   "comments": {
     "858d6328092d": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-28T19:07:35+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + EP.1"
-      ]
+      "id": "1657436909731962_1238882489073742",
+      "at": "2026-12-28T20:07:24+07:00",
+      "target": "1104027839728906_1657436909731962"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1657436909731962"
+  ],
   "errors": [],
   "log": [
     "2026-12-25T08:30:59+07:00 asked for the image",
@@ -19,7 +21,8 @@
     "2026-12-25T12:07:21+07:00 scheduled for 2026-12-28T15:00:00+07:00",
     "2026-12-25T12:07:21+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-28T15:07:23+07:00 live",
-    "2026-12-28T15:07:23+07:00 story posted 1489625692662073"
+    "2026-12-28T15:07:23+07:00 story posted 1489625692662073",
+    "2026-12-28T20:07:24+07:00 commented on 1104027839728906_1657436909731962"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง แบตเตอรี่แบกแดด (ภาพเดียว)",
@@ -31,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-25T08:30:59+07:00",
   "request_hash": "ab84de0622",
-  "updated": "2026-12-28T19:37:46+07:00",
+  "updated": "2026-12-28T20:07:59+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIE2Wst9VtRuA4FeH5H7yVL-VVPoeyoAAKOEmsbQohwVSvn_eTwP_zhAQADAgADeQADPQQ",
     "msg": 1241,

@@ -1,29 +1,29 @@
 {
   "id": "2026-12-28-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-25T08:30:59+07:00",
   "comments": {
     "6427aa9fa72d": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-28T19:07:35+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + EP.1"
-      ]
+      "id": "3709158192594283_1503145705341538",
+      "at": "2026-12-28T20:07:24+07:00",
+      "target": "3709158192594283"
     },
     "250a52fdaba3": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-25T08:30:59+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + PODCAST"
-      ],
       "attempts": 1,
-      "unsure": true
+      "id": "3709158192594283_1879673373075040",
+      "at": "2026-12-28T20:07:24+07:00",
+      "target": "3709158192594283"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:3709158192594283"
   ],
   "errors": [],
   "log": [
@@ -32,7 +32,9 @@
     "2026-12-28T19:07:35+07:00 clip reminder sent (late)",
     "2026-12-28T19:37:22+07:00 clip is on the page",
     "2026-12-28T19:37:22+07:00 cover set on 3709158192594283",
-    "2026-12-28T19:37:22+07:00 comment error: Facebook ตอบว่า: An unknown error has occurred. (code 1)"
+    "2026-12-28T19:37:22+07:00 comment error: Facebook ตอบว่า: An unknown error has occurred. (code 1)",
+    "2026-12-28T20:07:24+07:00 commented on 3709158192594283",
+    "2026-12-28T20:07:24+07:00 commented on 3709158192594283"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST แบตเตอรี่แบกแดด (ลงคลิปเอง)",
@@ -44,6 +46,7 @@
     "video": "3709158192594283",
     "at": "2026-12-28T19:37:22+07:00"
   },
-  "updated": "2026-12-28T19:38:07+07:00",
-  "clip_seen": true
+  "updated": "2026-12-28T20:08:28+07:00",
+  "clip_seen": true,
+  "liked": []
 }
