@@ -7,7 +7,6 @@
       "state": "pending",
       "since": "2026-12-28T19:07:35+07:00",
       "waiting": [
-        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + PODCAST",
         "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + EP.1"
       ]
     },
@@ -16,7 +15,9 @@
       "since": "2026-12-25T08:30:59+07:00",
       "waiting": [
         "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + PODCAST"
-      ]
+      ],
+      "attempts": 1,
+      "unsure": true
     }
   },
   "notified": [
@@ -28,13 +29,21 @@
   "log": [
     "2026-12-28T08:37:32+07:00 clip reminder sent",
     "2026-12-28T17:37:20+07:00 clip nudge sent",
-    "2026-12-28T19:07:35+07:00 clip reminder sent (late)"
+    "2026-12-28T19:07:35+07:00 clip reminder sent (late)",
+    "2026-12-28T19:37:22+07:00 clip is on the page",
+    "2026-12-28T19:37:22+07:00 cover set on 3709158192594283",
+    "2026-12-28T19:37:22+07:00 comment error: Facebook ตอบว่า: An unknown error has occurred. (code 1)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST แบตเตอรี่แบกแดด (ลงคลิปเอง)",
   "file": "queue/2026-12-28/2026-12-28-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อิรักโบราณ",
-  "thumb": {},
-  "updated": "2026-12-28T19:08:15+07:00"
+  "thumb": {
+    "done": true,
+    "video": "3709158192594283",
+    "at": "2026-12-28T19:37:22+07:00"
+  },
+  "updated": "2026-12-28T19:38:07+07:00",
+  "clip_seen": true
 }

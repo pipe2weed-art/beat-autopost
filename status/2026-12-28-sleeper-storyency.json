@@ -7,7 +7,6 @@
       "state": "pending",
       "since": "2026-12-28T19:07:35+07:00",
       "waiting": [
-        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + PODCAST",
         "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + EP.1"
       ]
     }
@@ -32,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-25T08:30:59+07:00",
   "request_hash": "ab84de0622",
-  "updated": "2026-12-28T19:08:06+07:00",
+  "updated": "2026-12-28T19:37:46+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIE2Wst9VtRuA4FeH5H7yVL-VVPoeyoAAKOEmsbQohwVSvn_eTwP_zhAQADAgADeQADPQQ",
     "msg": 1241,
