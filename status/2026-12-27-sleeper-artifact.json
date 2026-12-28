@@ -1,6 +1,6 @@
 {
   "id": "2026-12-27-sleeper-artifact",
-  "state": "ask_late",
+  "state": "missed",
   "created": "2026-12-27T08:29:30+07:00",
   "comments": {
     "9533afa64253": {
@@ -39,12 +39,13 @@
     "2026-12-27T15:07:20+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)",
     "2026-12-27T15:37:23+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)",
     "2026-12-27T15:57:58+07:00 image problem: โหลดภาพจากลิงก์ไม่ได้ (HTTP 429)",
-    "2026-12-27T16:07:20+07:00 asked whether to post late"
+    "2026-12-27T16:07:20+07:00 asked whether to post late",
+    "2026-12-28T15:07:23+07:00 no answer to the late question"
   ],
   "page": "sleeper",
   "title": "วัตถุปริศนา: ทรงสิบสองหน้าแบบโรมัน",
   "file": "queue/2026-12-27/2026-12-27-sleeper-artifact.json",
   "kind": "artifact",
   "last_hash": "bd039d0c1641546f",
-  "updated": "2026-12-27T16:07:24+07:00"
+  "updated": "2026-12-28T15:07:25+07:00"
 }
