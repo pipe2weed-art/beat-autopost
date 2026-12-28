@@ -6330,6 +6330,36 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-27T23:38:08+07:00"
+    },
+    "1400": {
+      "job": "2026-12-28-lore-histcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-28T08:29:44+07:00"
+    },
+    "1401": {
+      "job": "2026-12-28-sleeper-spacecard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-28T08:29:52+07:00"
+    },
+    "1402": {
+      "job": "2026-12-28-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-28T08:29:52+07:00"
+    },
+    "1404": {
+      "job": "2026-12-28-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-28T08:29:54+07:00"
+    },
+    "1406": {
+      "job": "2026-12-28-lore-weapon",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-28T08:29:55+07:00"
     }
   },
   "keys": {
@@ -8783,6 +8813,41 @@
       "mode": "live",
       "at": "2026-12-27T16:07:24+07:00",
       "msg": 1366
+    },
+    "621de2b2df": {
+      "act": "cancel",
+      "job": "2026-12-28-lore-histcard",
+      "mode": "live",
+      "at": "2026-12-28T08:29:41+07:00",
+      "msg": 1400
+    },
+    "b872baba72": {
+      "act": "cancel",
+      "job": "2026-12-28-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-28T08:29:50+07:00",
+      "msg": 1401
+    },
+    "df133ba56d": {
+      "act": "skip",
+      "job": "2026-12-28-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-28T08:29:52+07:00",
+      "msg": 1402
+    },
+    "4169004138": {
+      "act": "skip",
+      "job": "2026-12-28-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-28T08:29:53+07:00",
+      "msg": 1404
+    },
+    "73edc1a632": {
+      "act": "skip",
+      "job": "2026-12-28-lore-weapon",
+      "mode": "live",
+      "at": "2026-12-28T08:29:55+07:00",
+      "msg": 1406
     }
   },
   "alerts": {},

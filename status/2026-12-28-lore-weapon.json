@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-28-lore-weapon",
+  "state": "wait_image",
+  "created": "2026-12-28T08:28:40+07:00",
+  "comments": {
+    "d1508349117d": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-28T08:28:40+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "แฟ้มอาวุธ: เรือรบ HMS Victory",
+  "file": "queue/2026-12-28/2026-12-28-lore-weapon.json",
+  "kind": "weapon",
+  "last_hash": "02b2c26c36cf9fae",
+  "request_msg": 1406,
+  "request_open": true,
+  "request_at": "2026-12-28T08:28:40+07:00",
+  "request_hash": "868acbbbc0",
+  "updated": "2026-12-28T08:29:56+07:00"
+}

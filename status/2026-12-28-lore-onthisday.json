@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-28-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-28T08:28:40+07:00",
+  "comments": {
+    "deda45fe194f": {
+      "state": "pending"
+    },
+    "f36b398dcfd9": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-28T08:28:40+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: ศึกออร์โตนา “สตาลินกราดน้อย” 1943",
+  "file": "queue/2026-12-28/2026-12-28-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "85e309ece6e8412e",
+  "request_msg": 1404,
+  "request_open": true,
+  "request_at": "2026-12-28T08:28:40+07:00",
+  "request_hash": "d57cb2d6f3",
+  "updated": "2026-12-28T08:29:55+07:00"
+}

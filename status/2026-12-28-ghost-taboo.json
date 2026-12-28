@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-28-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-28T08:28:40+07:00",
+  "comments": {
+    "f444908e4d39": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-28T08:28:40+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามกางร่มในบ้าน",
+  "file": "queue/2026-12-28/2026-12-28-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "ea1456eb4436d266",
+  "request_msg": 1402,
+  "request_open": true,
+  "request_at": "2026-12-28T08:28:40+07:00",
+  "request_hash": "2e636f2661",
+  "updated": "2026-12-28T08:29:53+07:00"
+}
