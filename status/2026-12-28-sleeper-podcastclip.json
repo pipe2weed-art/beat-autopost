@@ -4,7 +4,12 @@
   "created": "2026-12-25T08:30:59+07:00",
   "comments": {
     "6427aa9fa72d": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-28T19:07:35+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + PODCAST",
+        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + EP.1"
+      ]
     },
     "250a52fdaba3": {
       "state": "pending",
@@ -16,12 +21,14 @@
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2026-12-28T08:37:32+07:00 clip reminder sent",
-    "2026-12-28T17:37:20+07:00 clip nudge sent"
+    "2026-12-28T17:37:20+07:00 clip nudge sent",
+    "2026-12-28T19:07:35+07:00 clip reminder sent (late)"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST แบตเตอรี่แบกแดด (ลงคลิปเอง)",
@@ -29,5 +36,5 @@
   "kind": "podcastclip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อิรักโบราณ",
   "thumb": {},
-  "updated": "2026-12-28T17:38:29+07:00"
+  "updated": "2026-12-28T19:08:15+07:00"
 }
