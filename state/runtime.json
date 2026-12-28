@@ -6402,6 +6402,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-28T10:07:48+07:00"
+    },
+    "1419": {
+      "job": "2026-12-28-lore-histcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-28T12:07:54+07:00"
+    },
+    "1420": {
+      "job": "2026-12-28-sleeper-spacecard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-28T12:08:16+07:00"
     }
   },
   "keys": {
