@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909041,
+  "tg_offset": 237909044,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -6360,6 +6360,42 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-28T08:29:55+07:00"
+    },
+    "1408": {
+      "job": "2026-12-28-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-28T08:37:55+07:00"
+    },
+    "1409": {
+      "job": "2026-12-28-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-28T08:38:22+07:00"
+    },
+    "1410": {
+      "job": "2026-12-28-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-28T08:38:23+07:00"
+    },
+    "1411": {
+      "job": "2026-12-28-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-28T08:38:29+07:00"
+    },
+    "1412": {
+      "job": "2026-12-28-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-28T08:38:30+07:00"
+    },
+    "1413": {
+      "job": "2026-12-28-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-28T08:38:35+07:00"
     }
   },
   "keys": {
@@ -8848,13 +8884,20 @@
       "mode": "live",
       "at": "2026-12-28T08:29:55+07:00",
       "msg": 1406
+    },
+    "6406750d58": {
+      "act": "srt_done",
+      "job": "2026-12-29-ghost-podcastclip",
+      "mode": "live",
+      "at": "2026-12-28T08:39:01+07:00",
+      "msg": 1416
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-27",
   "report_week": "2026-W52",
-  "brief_date": "2026-12-27",
+  "brief_date": "2026-12-28",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -8870,14 +8913,19 @@
     "2026-12-24-sleeper-podcastclip",
     "2026-12-26-sleeper-podcastclip",
     "2026-12-27-lore-podcastclip",
-    "2026-12-28-sleeper-podcastclip"
+    "2026-12-28-sleeper-podcastclip",
+    "2026-12-29-ghost-podcastclip"
   ],
   "srt_pins": {
     "2026-12-28-sleeper-podcastclip": {
       "msg": 1350,
       "head": "Sleeper Beat · แบตเตอรี่แบกแดด: สร้างตามแบบแล้วมีไฟ… แต่ของจริงหายไปตั้งแต่ปี 2003"
+    },
+    "2026-12-29-ghost-podcastclip": {
+      "msg": 1416,
+      "head": "Ghost Beat · แม่นางกวัก: ร้านที่ปิดไป 3 ปี… ยังทอนเงินให้ลูกค้าตอนตีสอง"
     }
   },
-  "brief_msg": 1348,
+  "brief_msg": 1414,
   "queuecheck_date": "2026-12-27"
 }
