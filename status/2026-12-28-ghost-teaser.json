@@ -6,13 +6,16 @@
     "0986d2d1c10e": {
       "state": "done",
       "since": "2026-12-29T19:07:23+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "122134319211270316_2104814430180699",
       "at": "2026-12-29T21:07:24+07:00",
-      "target": "958253017377035_122134319211270316"
+      "target": "958253017377035_122134319211270316",
+      "upgraded_at": "2026-12-29T22:07:25+07:00"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:958253017377035_122134319211270316"
+  ],
   "errors": [],
   "log": [
     "2026-12-26T08:30:07+07:00 asked for the image",
@@ -22,7 +25,8 @@
     "2026-12-28T18:07:23+07:00 live",
     "2026-12-28T18:07:23+07:00 story posted 1157502556919663",
     "2026-12-29T21:07:24+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า แม่นางกวัก + EP.1",
-    "2026-12-29T21:07:24+07:00 commented on 958253017377035_122134319211270316"
+    "2026-12-29T21:07:24+07:00 commented on 958253017377035_122134319211270316",
+    "2026-12-29T22:07:25+07:00 fallback comment edited to add the clip link"
   ],
   "page": "ghost",
   "title": "ทีเซอร์ แม่นางกวัก: ร้านที่ปิดไป 3 ปี… ยังทอนเงินให้ลูกค้าตอนตีสอง",
@@ -34,7 +38,7 @@
   "request_open": false,
   "request_at": "2026-12-26T08:30:07+07:00",
   "request_hash": "736e8a9824",
-  "updated": "2026-12-29T21:07:46+07:00",
+  "updated": "2026-12-29T22:08:01+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIFFmsvULXweIgCGh-_pSOz2_yM5ub9AALYFGsbqHGBVUDbhFITOfO3AQADAgADeQADPQQ",
     "msg": 1302,

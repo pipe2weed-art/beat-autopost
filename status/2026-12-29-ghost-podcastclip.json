@@ -6,16 +6,18 @@
     "d8d8ac61437a": {
       "state": "done",
       "since": "2026-12-29T19:07:23+07:00",
-      "fallback": true,
+      "fallback": false,
       "id": "1212988778360450_928718387000340",
       "at": "2026-12-29T21:07:24+07:00",
-      "target": "1212988778360450"
+      "target": "1212988778360450",
+      "upgraded_at": "2026-12-29T22:07:25+07:00"
     }
   },
   "notified": [
     "clip_early",
     "clip_soon",
-    "clip_late"
+    "clip_late",
+    "pin:1212988778360450"
   ],
   "errors": [],
   "log": [
@@ -25,7 +27,8 @@
     "2026-12-29T20:37:22+07:00 clip is on the page",
     "2026-12-29T20:37:22+07:00 cover set on 1212988778360450",
     "2026-12-29T21:07:24+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า แม่นางกวัก + EP.1",
-    "2026-12-29T21:07:24+07:00 commented on 1212988778360450"
+    "2026-12-29T21:07:24+07:00 commented on 1212988778360450",
+    "2026-12-29T22:07:25+07:00 fallback comment edited to add the clip link"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST แม่นางกวัก (ลงคลิปเอง)",
@@ -37,7 +40,7 @@
     "video": "1212988778360450",
     "at": "2026-12-29T20:37:22+07:00"
   },
-  "updated": "2026-12-29T21:08:44+07:00",
+  "updated": "2026-12-29T22:09:03+07:00",
   "clip_seen": true,
   "liked": []
 }

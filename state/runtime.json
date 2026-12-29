@@ -6894,6 +6894,78 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-29T21:08:44+07:00"
+    },
+    "1524": {
+      "job": "2026-12-28-ghost-teaser",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:00+07:00"
+    },
+    "1525": {
+      "job": "2026-12-28-ghost-teaser",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:00+07:00"
+    },
+    "1526": {
+      "job": "2026-12-29-ghost-storyency",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:27+07:00"
+    },
+    "1527": {
+      "job": "2026-12-29-ghost-storyency",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:27+07:00"
+    },
+    "1528": {
+      "job": "2026-12-29-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:40+07:00"
+    },
+    "1529": {
+      "job": "2026-12-29-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:44+07:00"
+    },
+    "1530": {
+      "job": "2026-12-29-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:45+07:00"
+    },
+    "1531": {
+      "job": "2026-12-29-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:51+07:00"
+    },
+    "1532": {
+      "job": "2026-12-29-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:56+07:00"
+    },
+    "1533": {
+      "job": "2026-12-29-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:08:57+07:00"
+    },
+    "1534": {
+      "job": "2026-12-29-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:09:02+07:00"
+    },
+    "1535": {
+      "job": "2026-12-29-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T22:09:03+07:00"
     }
   },
   "keys": {
@@ -9605,7 +9677,7 @@
   },
   "alerts": {},
   "deferred": {},
-  "summary_date": "2026-12-28",
+  "summary_date": "2026-12-29",
   "report_week": "2026-W52",
   "brief_date": "2026-12-29",
   "srt_ask": [
