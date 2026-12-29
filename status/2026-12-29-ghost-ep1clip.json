@@ -8,11 +8,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2026-12-29T08:30:11+07:00 clip reminder sent"
+    "2026-12-29T08:30:11+07:00 clip reminder sent",
+    "2026-12-29T18:37:25+07:00 clip nudge sent"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป EP.1 แม่นางกวัก (ลงคลิปเอง)",
@@ -20,5 +22,5 @@
   "kind": "ep1clip",
   "angle": "สะพาน · เงินกับผี",
   "thumb": {},
-  "updated": "2026-12-29T08:30:40+07:00"
+  "updated": "2026-12-29T18:38:41+07:00"
 }
