@@ -6666,6 +6666,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-29T08:31:55+07:00"
+    },
+    "1476": {
+      "job": "2026-12-29-sleeper-repost",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T10:08:03+07:00"
     }
   },
   "keys": {
@@ -9289,5 +9295,5 @@
     }
   },
   "brief_msg": 1472,
-  "queuecheck_date": "2026-12-28"
+  "queuecheck_date": "2026-12-29"
 }
