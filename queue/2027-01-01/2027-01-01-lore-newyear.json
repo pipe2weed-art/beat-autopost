@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2027-01-01-lore-newyear",
+  "page": "lore",
+  "publish_at": "2027-01-01T00:05:00+07:00",
+  "title": "สวัสดีปีใหม่ 2027",
+  "message": "🎖️ สวัสดีปีใหม่ 2027 ครับ\n\nขอให้ปีนี้ทุกคนแข็งแรง มีแรงสู้ทุกศึกในชีวิต และได้กลับบ้านไปหาคนที่รักอย่างปลอดภัยทุกวันครับ ⚔️\n\n🙏 ขอบคุณที่ย้อนประวัติศาสตร์ไปด้วยกันตลอดปีที่ผ่านมา ปีนี้ Lore Beat เปิดปีด้วยเรื่องจริงของคนที่สู้ต่อทั้งที่สงครามจบไปนานแล้ว… รอติดตามกันนะครับ\n\n💬 ปีนี้คุณอยากฟังเรื่องสงครามหรือนักรบคนไหนมากที่สุดครับ\n\n#LoreBeat #สวัสดีปีใหม่2027 #ประวัติศาสตร์สงคราม",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "A single photorealistic vertical 4:5 image in 8K detail, cinematic: an old stone fortress wall on a hill at night, a row of warm lanterns along the battlements, golden New Year fireworks bursting in the dark sky beyond, thin smoke and haze, muted brown and desaturated steel-gray color grade with warm amber accents, no people, no flags, no insignia. Render this text in the lower third, written exactly in a bold clean Thai font, white, with '2027' in warm amber, spelled exactly with no extra vowel or tone marks: first line 'สวัสดีปีใหม่ 2027', second line 'ขอให้ชนะทุกศึกในชีวิต'. No other text, no logos, no watermarks, no credits, no borders, no real people. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพสวัสดีปีใหม่ เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🎧 ฟังเรื่องสงครามเต็มๆ ใน PODCAST ล่าสุดของ Lore Beat ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 ฟังเรื่องสงครามเต็มๆ ใน PODCAST ล่าสุดของ Lore Beat ได้เลยครับ"
+    }
+  ]
+}

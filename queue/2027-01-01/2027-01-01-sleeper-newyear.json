@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2027-01-01-sleeper-newyear",
+  "page": "sleeper",
+  "publish_at": "2027-01-01T00:05:00+07:00",
+  "title": "สวัสดีปีใหม่ 2027",
+  "message": "✨ สวัสดีปีใหม่ 2027 ครับ ✨\n\nขอให้ปีนี้ทุกคำถามในใจมีคำตอบ… ส่วนคำถามที่ยังไม่มีคำตอบ ให้ Sleeper Beat พาไปหาด้วยกันครับ 🔭\n\n🙏 ขอบคุณที่ติดตามกันมาตลอด ปีนี้เรามีปริศนาใหม่ทั้งอวกาศ โลกโบราณ และแฟ้มลับ รออยู่อีกเพียบ\n\n💬 ปีนี้คุณอยากให้ Sleeper Beat ไขปริศนาเรื่องอะไรเป็นเรื่องแรกครับ\n\n#SleeperBeat #สวัสดีปีใหม่2027 #เรื่องลึกลับ",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "A single photorealistic vertical 4:5 image in 8K detail, cinematic: a deep-navy night sky full of stars above dark hills, golden New Year fireworks bursting low on the horizon, a faint comet-like streak and a softly glowing full moon high above, teal-green base color grade with warm amber accent light, thin haze, no people. Render this text in the lower third, written exactly in a bold clean Thai font, white, with '2027' in warm amber-yellow, spelled exactly with no extra vowel or tone marks: first line 'สวัสดีปีใหม่ 2027', second line 'ปริศนาใหม่รออยู่'. No other text, no logos, no watermarks, no credits, no borders, no real people. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพสวัสดีปีใหม่ เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🎧 เปิดปีด้วยเรื่องลึกลับเต็มๆ ใน PODCAST ล่าสุดของ Sleeper Beat ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 เปิดปีด้วยเรื่องลึกลับเต็มๆ ใน PODCAST ล่าสุดของ Sleeper Beat ได้เลยครับ"
+    }
+  ]
+}

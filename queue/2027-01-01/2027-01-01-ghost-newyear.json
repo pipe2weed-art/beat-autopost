@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2027-01-01-ghost-newyear",
+  "page": "ghost",
+  "publish_at": "2027-01-01T00:05:00+07:00",
+  "title": "สวัสดีปีใหม่ 2027",
+  "message": "🕯️ สวัสดีปีใหม่ 2027 ครับ\n\nขอให้ปีนี้ทุกคนมีแต่เรื่องดีๆ เข้าบ้าน… ส่วนเรื่องหลอนๆ ขอให้เจอแค่ในเรื่องเล่าของ Ghost Beat ก็พอครับ 🌙\n\n🙏 ขอบคุณที่นั่งฟังเรื่องเล่ายามดึกด้วยกันมาตลอด ปีนี้เราจะพาไปฟังเรื่องสยองยุคใหม่ ที่ใกล้ตัวกว่าที่คิด\n\n💬 คืนข้ามปีนี้ คุณทำอะไรเพื่อเรียกโชคดีเข้าบ้านบ้างครับ\n\n#GhostBeat #สวัสดีปีใหม่2027 #เรื่องผี",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "A single photorealistic vertical 4:5 image in 8K detail, cinematic: a quiet Thai wooden house on a village road at midnight, warm yellow lanterns and a few small candles glowing on the porch, distant New Year fireworks lighting the misty sky in soft gold, cold blue-green color grade with deep shadows, thin night mist, cozy rather than scary, no people, no ghosts, no religious symbols. Render this text in the lower third, written exactly in a bold clean Thai font, pale white with a faint warm glow, with '2027' in warm amber, spelled exactly with no extra vowel or tone marks: first line 'สวัสดีปีใหม่ 2027', second line 'ขอให้มีแต่เรื่องดีเข้าบ้าน'. No other text, no logos, no watermarks, no credits, no borders, no real people. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพสวัสดีปีใหม่ เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🎧 ฟังเรื่องเล่ายามดึกเต็มๆ ใน PODCAST ล่าสุดของ Ghost Beat ได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 ฟังเรื่องเล่ายามดึกเต็มๆ ใน PODCAST ล่าสุดของ Ghost Beat ได้เลยครับ"
+    }
+  ]
+}
