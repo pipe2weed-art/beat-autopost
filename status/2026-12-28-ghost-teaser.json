@@ -4,7 +4,11 @@
   "created": "2026-12-26T08:30:07+07:00",
   "comments": {
     "0986d2d1c10e": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-29T19:07:23+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แม่นางกวัก + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +31,7 @@
   "request_open": false,
   "request_at": "2026-12-26T08:30:07+07:00",
   "request_hash": "736e8a9824",
-  "updated": "2026-12-28T18:08:13+07:00",
+  "updated": "2026-12-29T19:07:34+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIFFmsvULXweIgCGh-_pSOz2_yM5ub9AALYFGsbqHGBVUDbhFITOfO3AQADAgADeQADPQQ",
     "msg": 1302,

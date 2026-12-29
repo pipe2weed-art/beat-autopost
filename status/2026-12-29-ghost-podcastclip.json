@@ -4,17 +4,24 @@
   "created": "2026-12-26T08:30:07+07:00",
   "comments": {
     "d8d8ac61437a": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2026-12-29T19:07:23+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แม่นางกวัก + PODCAST",
+        "คลิปที่มีคำว่า แม่นางกวัก + EP.1"
+      ]
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2026-12-29T08:30:11+07:00 clip reminder sent",
-    "2026-12-29T17:37:21+07:00 clip nudge sent"
+    "2026-12-29T17:37:21+07:00 clip nudge sent",
+    "2026-12-29T19:07:23+07:00 clip reminder sent (late)"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST แม่นางกวัก (ลงคลิปเอง)",
@@ -22,5 +29,5 @@
   "kind": "podcastclip",
   "angle": "สะพาน · เงินกับผี",
   "thumb": {},
-  "updated": "2026-12-29T17:38:07+07:00"
+  "updated": "2026-12-29T19:08:06+07:00"
 }
