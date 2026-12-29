@@ -353,8 +353,8 @@ The scheduled message only says "DAILY QUEUE RUN — follow TASKS.md". Owner's a
 If Claude ran out of usage: the bot keeps posting everything already queued (it runs on GitHub, not on Claude). At 10:00 it alerts in Telegram when a page has nothing queued today. When the owner types "ทำงานต่อ" in the main chat: do the "Daily queue run" steps now (step 1 restores the 08:25 chain, step 2 catches up), then check list_triggers for page tasks or the story maker that failed while out of usage and, for a missing story whose teaser is ≤ 2 days away, fire_trigger the story maker once.
 
 ## Owner-picked subject (26 Dec 2026)
-- Next free Lore person slot (29 Dec 2026, L mod 6 = 3) = จักรพรรดิฉงเจิน (Chongzhen, last Ming emperor, 1611–1644): fall of the Ming, Manchu war, Yuan Chonghuan's execution (1630), Li Zicheng takes Beijing, death on Jingshan 25 Apr 1644. Usual one-image format, full fact-check. Delete this note once queued.
 - Never use the Rothschild family as a Lore subject (finance, not war; antisemitic conspiracy magnet).
+- (จักรพรรดิฉงเจิน queued 29 Dec 2026; the doc's นโปเลียน person file of 29 Dec is unused — the Lore page task will offer it again.)
 
 ## Sleeper "ถ้า…" what-if card (owner's choice 27 Dec 2026, weekly test)
 - Once a week on the Sleeper no-clip day (D even) that falls on Thursday or Friday (exactly one per week), the 15:00 slot is a "ถ้า…" card instead of the doc's 15:00 item (skip the doc's ency/spacecard2/artifact that day; the 12:00 card stays). First one: 2026-12-31-sleeper-whatif (Saturn at the Moon's distance), hand-made 27 Dec.
