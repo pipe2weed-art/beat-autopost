@@ -1,30 +1,40 @@
 {
   "id": "2026-12-29-lore-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-24T08:30:00+07:00",
   "comments": {
     "808e71803baa": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-24T08:30:00+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า ดีเดย์ + ฉบับเต็ม"
-      ]
+      "id": "2411448436343868_1451299330107635",
+      "at": "2026-12-29T20:37:22+07:00",
+      "target": "2411448436343868"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:2411448436343868"
   ],
   "errors": [],
   "log": [
     "2026-12-29T08:30:11+07:00 clip reminder sent",
-    "2026-12-29T20:07:23+07:00 clip nudge sent"
+    "2026-12-29T20:07:23+07:00 clip nudge sent",
+    "2026-12-29T20:37:22+07:00 clip is on the page",
+    "2026-12-29T20:37:22+07:00 cover set on 2411448436343868",
+    "2026-12-29T20:37:22+07:00 commented on 2411448436343868"
   ],
   "page": "lore",
   "title": "คลิปฉบับเต็ม ดีเดย์ (ลงคลิปเอง)",
   "file": "queue/2026-12-29/2026-12-29-lore-fullclip.json",
   "kind": "fullclip",
   "angle": "ต่างประเทศ · สงครามโลก",
-  "thumb": {},
-  "updated": "2026-12-29T20:08:14+07:00"
+  "thumb": {
+    "done": true,
+    "video": "2411448436343868",
+    "at": "2026-12-29T20:37:22+07:00"
+  },
+  "updated": "2026-12-29T20:38:40+07:00",
+  "clip_seen": true,
+  "liked": []
 }
