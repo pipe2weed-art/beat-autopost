@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909057,
+  "tg_offset": 237909059,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -6696,6 +6696,30 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-29T14:38:20+07:00"
+    },
+    "1484": {
+      "job": "2026-12-29-lore-onthisday",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T15:08:11+07:00"
+    },
+    "1485": {
+      "job": "2026-12-29-sleeper-spacecard2",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T15:08:41+07:00"
+    },
+    "1486": {
+      "job": "2026-12-29-lore-person",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-29T15:09:07+07:00"
+    },
+    "1487": {
+      "job": "2026-12-31-sleeper-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-29T15:09:18+07:00"
     }
   },
   "keys": {
@@ -9296,6 +9320,20 @@
       "mode": "live",
       "at": "2026-12-29T14:38:17+07:00",
       "msg": 1481
+    },
+    "0ee6c9d675": {
+      "act": "cancel",
+      "job": "2026-12-29-lore-person",
+      "mode": "live",
+      "at": "2026-12-29T15:09:05+07:00",
+      "msg": 1486
+    },
+    "608d824c38": {
+      "act": "cancel",
+      "job": "2026-12-31-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-29T15:09:16+07:00",
+      "msg": 1487
     }
   },
   "alerts": {},
