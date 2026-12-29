@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-01-sleeper-newyear",
+  "state": "wait_image",
+  "created": "2026-12-29T15:48:54+07:00",
+  "comments": {
+    "621ed2e07c99": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-29T15:48:54+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สวัสดีปีใหม่ 2027",
+  "file": "queue/2027-01-01/2027-01-01-sleeper-newyear.json",
+  "kind": "newyear",
+  "last_hash": "7cabf42a4f5cb210",
+  "request_msg": 1497,
+  "request_open": true,
+  "request_at": "2026-12-29T15:48:54+07:00",
+  "request_hash": "bf57aef994",
+  "updated": "2026-12-29T15:49:45+07:00"
+}

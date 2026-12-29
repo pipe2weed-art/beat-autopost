@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-01-ghost-newyear",
+  "state": "wait_image",
+  "created": "2026-12-29T15:48:54+07:00",
+  "comments": {
+    "7cb8338e65f5": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-29T15:48:54+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "สวัสดีปีใหม่ 2027",
+  "file": "queue/2027-01-01/2027-01-01-ghost-newyear.json",
+  "kind": "newyear",
+  "last_hash": "e0713183ec9b6021",
+  "request_msg": 1493,
+  "request_open": true,
+  "request_at": "2026-12-29T15:48:54+07:00",
+  "request_hash": "2b9bffeaeb",
+  "updated": "2026-12-29T15:49:42+07:00"
+}

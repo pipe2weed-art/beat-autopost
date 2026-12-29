@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-01-lore-newyear",
+  "state": "wait_image",
+  "created": "2026-12-29T15:48:54+07:00",
+  "comments": {
+    "8431dc5b7f42": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-29T15:48:54+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "สวัสดีปีใหม่ 2027",
+  "file": "queue/2027-01-01/2027-01-01-lore-newyear.json",
+  "kind": "newyear",
+  "last_hash": "b1c5c33367212b29",
+  "request_msg": 1495,
+  "request_open": true,
+  "request_at": "2026-12-29T15:48:54+07:00",
+  "request_hash": "7a22b81964",
+  "updated": "2026-12-29T15:49:43+07:00"
+}
