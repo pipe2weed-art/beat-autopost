@@ -1,14 +1,15 @@
 {
   "id": "2026-12-29-ghost-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-26T08:30:07+07:00",
   "comments": {
     "d8d8ac61437a": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-29T19:07:23+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แม่นางกวัก + EP.1"
-      ]
+      "fallback": true,
+      "id": "1212988778360450_928718387000340",
+      "at": "2026-12-29T21:07:24+07:00",
+      "target": "1212988778360450"
     }
   },
   "notified": [
@@ -22,7 +23,9 @@
     "2026-12-29T17:37:21+07:00 clip nudge sent",
     "2026-12-29T19:07:23+07:00 clip reminder sent (late)",
     "2026-12-29T20:37:22+07:00 clip is on the page",
-    "2026-12-29T20:37:22+07:00 cover set on 1212988778360450"
+    "2026-12-29T20:37:22+07:00 cover set on 1212988778360450",
+    "2026-12-29T21:07:24+07:00 link not found in time, posting the fallback comment: คลิปที่มีคำว่า แม่นางกวัก + EP.1",
+    "2026-12-29T21:07:24+07:00 commented on 1212988778360450"
   ],
   "page": "ghost",
   "title": "คอมเมนต์ใต้คลิป PODCAST แม่นางกวัก (ลงคลิปเอง)",
@@ -34,6 +37,7 @@
     "video": "1212988778360450",
     "at": "2026-12-29T20:37:22+07:00"
   },
-  "updated": "2026-12-29T20:38:29+07:00",
-  "clip_seen": true
+  "updated": "2026-12-29T21:08:44+07:00",
+  "clip_seen": true,
+  "liked": []
 }
