@@ -1,6 +1,6 @@
 {
   "id": "2026-12-29-sleeper-teaser",
-  "state": "scheduled",
+  "state": "live",
   "created": "2026-12-27T08:29:30+07:00",
   "comments": {
     "1359856f49b8": {
@@ -13,7 +13,9 @@
     "2026-12-27T08:29:30+07:00 asked for the image",
     "2026-12-27T12:37:20+07:00 image from telegram msg 1356",
     "2026-12-27T12:37:20+07:00 scheduled for 2026-12-29T18:00:00+07:00",
-    "2026-12-27T12:37:20+07:00 request closed: ✅ ได้ภาพแล้ว"
+    "2026-12-27T12:37:20+07:00 request closed: ✅ ได้ภาพแล้ว",
+    "2026-12-29T18:07:21+07:00 live",
+    "2026-12-29T18:07:21+07:00 story posted 2092237864809570"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ โรสเวลล์: ประกาศว่าเก็บจานบินได้… ไม่ทันข้ามวันก็กลับคำ",
@@ -25,7 +27,7 @@
   "request_open": false,
   "request_at": "2026-12-27T08:29:30+07:00",
   "request_hash": "d735aad315",
-  "updated": "2026-12-27T12:38:21+07:00",
+  "updated": "2026-12-29T18:08:15+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIFTGswnuwuHWYreJbSuw5wxloGhJbUAAILE2sbDk-IVV0fHEFRO1v-AQADAgADeQADPQQ",
     "msg": 1356,
@@ -38,8 +40,14 @@
   "posted_at": "2026-12-27T12:37:20+07:00",
   "dry": false,
   "attempts": 0,
-  "link": "",
+  "link": "https://www.facebook.com/1629946329147687/posts/1659608719514781",
   "fb_page": "sleeper",
   "msg_norm": "🛸 โรสเวลล์: ประกาศว่าเก็บจานบินได้… ไม่ทันข้ามวันก็กลับคำ 🛸 ถ้ามันเป็นแค่บอลลูนตรวจอากาศ… ทำไมฐานทัพถึงประกาศว่าเป็น “จานบิน” ตั้งแต่แรก? 📰 8 กรกฎาคม 1947 หนังสือพิมพ์ในเมืองโรสเวลล์ รัฐนิวเม็กซิโก ขึ้นหน้าหนึ่งว่า ฐานทัพอากาศจับจานบินได้ที่ฟาร์มในเขตโรสเวลล์… 🪖 ต้นเรื่องไม่ใช่ข่าวลือ แต่เป็นประกาศทางการจากฐานทัพอากาศของกองทัพสหรัฐฯ เอง 🧯 แต่ยังไม่ทันข้ามคืน นายพลจากอีกฐานหนึ่งก็ออกมาบอกนักข่าวว่า มันเป็นแค่บอลลูนตรวจอากาศ… 🌾 ของที่เก็บมาจากทุ่ง มีแค่แถบยาง กระดาษฟอยล์ กระดาษเหนียวๆ กับไม้เป็นท่อน รวมกันหนักราว 2 กิโลกรัม 🔎 จนถึงวันนี้ ยังไม่มีหลักฐานยืนยันว่ามียานจากนอกโลกตกที่โรสเวลล์… แต่ราวห้าสิบปีต่อมา กองทัพกลับออกคำอธิบายใหม่อีกถึงสองครั้ง 📁 และปี 2026 คำให้การที่ปิดผนึกไว้ของคนเขียนประกาศจานบิน ก็ไปโผล่อยู่ในแฟ้ม UFO ของเพนตากอน… 💬 ถ้าคุณเป็นนักข่าวในโรสเวลล์ปี 1947 คุณจะเชื่อประกาศฉบับแรก หรือคำแก้ฉบับที่สอง เพราะอะไรครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #โรสเวลล์ #ยูเอฟโอ #จานบิน #แฟ้มลับ #นิวเม็กซิโก 📚 แหล่งอ้างอิง 1. U.S. Air Force — Report of Air Force Research Regarding the Roswell Incident (1994) 2. U.S. Air Force — The Roswell Report: Case Closed (1997) 3. U.S. General Accounting Office — Government Records: Results of a Search for Records Concerning the 1947 Crash Near Roswell, New Mexico 4. Smithsonian Magazine — In 1947, A High-Altitude Balloon Crash Landed in Roswell. The Aliens Never Left 5. U.S. Department of War — PURSUE UAP Files, Release 07 6. Space — Pentagon UFO office finds “no empirical evidence” for alien technology in new report",
-  "preview_msg": 1360
+  "preview_msg": 1360,
+  "live_at": "2026-12-29T18:07:21+07:00",
+  "story": {
+    "id": "2092237864809570",
+    "at": "2026-12-29T18:07:21+07:00"
+  },
+  "liked": []
 }
