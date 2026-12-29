@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-29-sleeper-news",
+  "state": "wait_image",
+  "created": "2026-12-29T15:46:14+07:00",
+  "comments": {
+    "9ccd3392419c": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-29T15:46:14+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ข่าว: ลูกไฟเหนือเชียงใหม่ ปีนี้ 2 ครั้ง แต่ไม่ใช่ดาวตก",
+  "file": "queue/2026-12-29/2026-12-29-sleeper-news.json",
+  "kind": "news",
+  "angle": "ข่าว · ลูกไฟเหนือฟ้าไทย",
+  "last_hash": "45832164eab12983",
+  "request_msg": 1488,
+  "request_open": true,
+  "request_at": "2026-12-29T15:46:14+07:00",
+  "request_hash": "a1ce39de74",
+  "updated": "2026-12-29T15:47:06+07:00"
+}
