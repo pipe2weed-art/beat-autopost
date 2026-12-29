@@ -10,7 +10,9 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "remind:2026-12-29T15:00:00+07:00"
+  ],
   "errors": [],
   "log": [
     "2026-12-29T08:30:11+07:00 asked for the image"
@@ -24,5 +26,5 @@
   "request_open": true,
   "request_at": "2026-12-29T08:30:11+07:00",
   "request_hash": "fbc94a7a8d",
-  "updated": "2026-12-29T08:31:44+07:00"
+  "updated": "2026-12-29T14:08:08+07:00"
 }
