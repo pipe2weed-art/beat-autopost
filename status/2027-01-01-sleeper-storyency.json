@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-01-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-29T08:30:11+07:00",
+  "comments": {
+    "7488376f3c62": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-29T08:30:11+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง แจกันหินอียิปต์ (ภาพเดียว)",
+  "file": "queue/2027-01-01/2027-01-01-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อียิปต์ · แจกันหินยุคก่อนราชวงศ์",
+  "last_hash": "225de35d14192021",
+  "request_msg": 1470,
+  "request_open": true,
+  "request_at": "2026-12-29T08:30:11+07:00",
+  "request_hash": "ffa14b3e9c",
+  "updated": "2026-12-29T08:31:55+07:00"
+}

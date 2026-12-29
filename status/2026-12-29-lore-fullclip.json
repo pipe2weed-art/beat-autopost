@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-29T08:30:11+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คลิปฉบับเต็ม ดีเดย์ (ลงคลิปเอง)",
   "file": "queue/2026-12-29/2026-12-29-lore-fullclip.json",
   "kind": "fullclip",
   "angle": "ต่างประเทศ · สงครามโลก",
   "thumb": {},
-  "updated": "2026-12-27T22:38:43+07:00"
+  "updated": "2026-12-29T08:31:11+07:00"
 }

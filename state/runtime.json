@@ -6564,6 +6564,108 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-28T21:10:11+07:00"
+    },
+    "1451": {
+      "job": "2026-12-29-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:30:29+07:00"
+    },
+    "1452": {
+      "job": "2026-12-29-ghost-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:30:40+07:00"
+    },
+    "1453": {
+      "job": "2026-12-29-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:30:40+07:00"
+    },
+    "1454": {
+      "job": "2026-12-29-ghost-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:30:45+07:00"
+    },
+    "1455": {
+      "job": "2026-12-29-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:30:45+07:00"
+    },
+    "1456": {
+      "job": "2026-12-29-ghost-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:30:52+07:00"
+    },
+    "1457": {
+      "job": "2026-12-29-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:31:05+07:00"
+    },
+    "1458": {
+      "job": "2026-12-29-lore-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:31:11+07:00"
+    },
+    "1459": {
+      "job": "2026-12-29-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:31:24+07:00"
+    },
+    "1460": {
+      "job": "2026-12-29-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-29T08:31:28+07:00"
+    },
+    "1461": {
+      "job": "2026-12-29-lore-histcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-29T08:31:36+07:00"
+    },
+    "1462": {
+      "job": "2026-12-29-sleeper-spacecard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-29T08:31:43+07:00"
+    },
+    "1463": {
+      "job": "2026-12-29-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-29T08:31:44+07:00"
+    },
+    "1465": {
+      "job": "2026-12-29-sleeper-spacecard2",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-29T08:31:52+07:00"
+    },
+    "1466": {
+      "job": "2026-12-29-lore-person",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-29T08:31:53+07:00"
+    },
+    "1468": {
+      "job": "2026-12-31-sleeper-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-29T08:31:54+07:00"
+    },
+    "1470": {
+      "job": "2027-01-01-sleeper-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-29T08:31:55+07:00"
     }
   },
   "keys": {
@@ -9094,13 +9196,69 @@
       "mode": "live",
       "at": "2026-12-28T21:10:09+07:00",
       "msg": 1449
+    },
+    "d1acb71d17": {
+      "act": "cancel",
+      "job": "2026-12-29-lore-histcard",
+      "mode": "live",
+      "at": "2026-12-29T08:31:35+07:00",
+      "msg": 1461
+    },
+    "5909639d86": {
+      "act": "cancel",
+      "job": "2026-12-29-sleeper-spacecard",
+      "mode": "live",
+      "at": "2026-12-29T08:31:42+07:00",
+      "msg": 1462
+    },
+    "2cea79a60f": {
+      "act": "skip",
+      "job": "2026-12-29-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-29T08:31:43+07:00",
+      "msg": 1463
+    },
+    "71ccb0b081": {
+      "act": "cancel",
+      "job": "2026-12-29-sleeper-spacecard2",
+      "mode": "live",
+      "at": "2026-12-29T08:31:51+07:00",
+      "msg": 1465
+    },
+    "51f27afaa2": {
+      "act": "skip",
+      "job": "2026-12-29-lore-person",
+      "mode": "live",
+      "at": "2026-12-29T08:31:52+07:00",
+      "msg": 1466
+    },
+    "9b66499155": {
+      "act": "skip",
+      "job": "2026-12-31-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-29T08:31:53+07:00",
+      "msg": 1468
+    },
+    "a0b4fb58c6": {
+      "act": "skip",
+      "job": "2027-01-01-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-29T08:31:54+07:00",
+      "msg": 1470
+    },
+    "5ad0891783": {
+      "act": "srt_done",
+      "job": "2026-12-30-sleeper-podcastclip",
+      "mode": "live",
+      "at": "2026-12-29T08:31:57+07:00",
+      "msg": 1474
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-28",
   "report_week": "2026-W52",
-  "brief_date": "2026-12-28",
+  "brief_date": "2026-12-29",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -9117,14 +9275,19 @@
     "2026-12-26-sleeper-podcastclip",
     "2026-12-27-lore-podcastclip",
     "2026-12-28-sleeper-podcastclip",
-    "2026-12-29-ghost-podcastclip"
+    "2026-12-29-ghost-podcastclip",
+    "2026-12-30-sleeper-podcastclip"
   ],
   "srt_pins": {
     "2026-12-29-ghost-podcastclip": {
       "msg": 1416,
       "head": "Ghost Beat · แม่นางกวัก: ร้านที่ปิดไป 3 ปี… ยังทอนเงินให้ลูกค้าตอนตีสอง"
+    },
+    "2026-12-30-sleeper-podcastclip": {
+      "msg": 1474,
+      "head": "Sleeper Beat · โรสเวลล์: ประกาศว่าเก็บจานบินได้… ไม่ทันข้ามวันก็กลับคำ"
     }
   },
-  "brief_msg": 1414,
+  "brief_msg": 1472,
   "queuecheck_date": "2026-12-28"
 }

@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-29-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-29T08:30:11+07:00",
+  "comments": {
+    "5efb1e983d77": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-29T08:30:11+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: จักรพรรดิฉงเจิน ฮ่องเต้องค์สุดท้ายของราชวงศ์หมิง",
+  "file": "queue/2026-12-29/2026-12-29-lore-person.json",
+  "kind": "person",
+  "last_hash": "c504675f4cd2e7d9",
+  "request_msg": 1466,
+  "request_open": true,
+  "request_at": "2026-12-29T08:30:11+07:00",
+  "request_hash": "33aba8bf26",
+  "updated": "2026-12-29T08:31:53+07:00"
+}

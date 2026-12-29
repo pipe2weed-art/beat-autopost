@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-31-sleeper-teaser",
+  "state": "wait_image",
+  "created": "2026-12-29T08:30:11+07:00",
+  "comments": {
+    "9ba41979b2ff": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-29T08:30:11+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "ทีเซอร์ แจกันหินอียิปต์: กลมเพี้ยนน้อยกว่าเส้นผม… แต่ไม่มีใครรู้ว่าขุดได้จากที่ไหน",
+  "file": "queue/2026-12-31/2026-12-31-sleeper-teaser.json",
+  "kind": "teaser",
+  "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อียิปต์ · แจกันหินยุคก่อนราชวงศ์",
+  "last_hash": "49704a0353d627ed",
+  "request_msg": 1468,
+  "request_open": true,
+  "request_at": "2026-12-29T08:30:11+07:00",
+  "request_hash": "e39571947a",
+  "updated": "2026-12-29T08:31:54+07:00"
+}

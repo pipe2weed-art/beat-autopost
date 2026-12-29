@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-29-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-29T08:30:11+07:00",
+  "comments": {
+    "b5875a99b7c3": {
+      "state": "pending"
+    },
+    "dfe9f576f30a": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-29T08:30:11+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: คืนลอนดอนลุกเป็นไฟ 1940",
+  "file": "queue/2026-12-29/2026-12-29-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "624241ea84f093db",
+  "request_msg": 1463,
+  "request_open": true,
+  "request_at": "2026-12-29T08:30:11+07:00",
+  "request_hash": "fbc94a7a8d",
+  "updated": "2026-12-29T08:31:44+07:00"
+}
