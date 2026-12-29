@@ -1,6 +1,6 @@
 {
   "id": "2027-01-01-ghost-newyear",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-29T15:48:54+07:00",
   "comments": {
     "7cb8338e65f5": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-29T15:48:54+07:00 asked for the image"
+    "2026-12-29T15:48:54+07:00 asked for the image",
+    "2026-12-29T16:37:22+07:00 image from telegram msg 1499",
+    "2026-12-29T16:37:22+07:00 scheduled for 2027-01-01T00:05:00+07:00",
+    "2026-12-29T16:37:22+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "ghost",
   "title": "สวัสดีปีใหม่ 2027",
@@ -18,8 +21,24 @@
   "kind": "newyear",
   "last_hash": "e0713183ec9b6021",
   "request_msg": 1493,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-29T15:48:54+07:00",
   "request_hash": "2b9bffeaeb",
-  "updated": "2026-12-29T15:49:42+07:00"
+  "updated": "2026-12-29T16:38:31+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIF22szeXnn-CiDQOI745qVLpX-a8GJAAKiGGsb_PKhVTFGSeuvOB1GAQADAgADeQADPQQ",
+    "msg": 1499,
+    "at": "2026-12-29T16:37:22+07:00"
+  },
+  "object_id": "958253017377035_122134597899270316",
+  "post_id": "958253017377035_122134597899270316",
+  "hash": "e0713183ec9b6021",
+  "publish_ts": 1798736700,
+  "posted_at": "2026-12-29T16:37:22+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "ghost",
+  "msg_norm": "🕯️ สวัสดีปีใหม่ 2027 ครับ ขอให้ปีนี้ทุกคนมีแต่เรื่องดีๆ เข้าบ้าน… ส่วนเรื่องหลอนๆ ขอให้เจอแค่ในเรื่องเล่าของ Ghost Beat ก็พอครับ 🌙 🙏 ขอบคุณที่นั่งฟังเรื่องเล่ายามดึกด้วยกันมาตลอด ปีนี้เราจะพาไปฟังเรื่องสยองยุคใหม่ ที่ใกล้ตัวกว่าที่คิด 💬 คืนข้ามปีนี้ คุณทำอะไรเพื่อเรียกโชคดีเข้าบ้านบ้างครับ #GhostBeat #สวัสดีปีใหม่2027 #เรื่องผี",
+  "preview_msg": 1503
 }

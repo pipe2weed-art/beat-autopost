@@ -1,6 +1,6 @@
 {
   "id": "2027-01-01-lore-newyear",
-  "state": "wait_image",
+  "state": "scheduled",
   "created": "2026-12-29T15:48:54+07:00",
   "comments": {
     "8431dc5b7f42": {
@@ -10,7 +10,10 @@
   "notified": [],
   "errors": [],
   "log": [
-    "2026-12-29T15:48:54+07:00 asked for the image"
+    "2026-12-29T15:48:54+07:00 asked for the image",
+    "2026-12-29T16:37:22+07:00 image from telegram msg 1500",
+    "2026-12-29T16:37:22+07:00 scheduled for 2027-01-01T00:05:00+07:00",
+    "2026-12-29T16:37:22+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "lore",
   "title": "สวัสดีปีใหม่ 2027",
@@ -18,8 +21,24 @@
   "kind": "newyear",
   "last_hash": "b1c5c33367212b29",
   "request_msg": 1495,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-29T15:48:54+07:00",
   "request_hash": "7a22b81964",
-  "updated": "2026-12-29T15:49:43+07:00"
+  "updated": "2026-12-29T16:38:38+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIF3Gszebt8lPtac44MB5HiOBwnjGRAAAKkGGsb_PKhVazGTIzCPAvkAQADAgADeQADPQQ",
+    "msg": 1500,
+    "at": "2026-12-29T16:37:22+07:00"
+  },
+  "object_id": "909283928942786_122146721655245138",
+  "post_id": "909283928942786_122146721655245138",
+  "hash": "b1c5c33367212b29",
+  "publish_ts": 1798736700,
+  "posted_at": "2026-12-29T16:37:22+07:00",
+  "dry": false,
+  "attempts": 0,
+  "link": "",
+  "fb_page": "lore",
+  "msg_norm": "🎖️ สวัสดีปีใหม่ 2027 ครับ ขอให้ปีนี้ทุกคนแข็งแรง มีแรงสู้ทุกศึกในชีวิต และได้กลับบ้านไปหาคนที่รักอย่างปลอดภัยทุกวันครับ ⚔️ 🙏 ขอบคุณที่ย้อนประวัติศาสตร์ไปด้วยกันตลอดปีที่ผ่านมา ปีนี้ Lore Beat เปิดปีด้วยเรื่องจริงของคนที่สู้ต่อทั้งที่สงครามจบไปนานแล้ว… รอติดตามกันนะครับ 💬 ปีนี้คุณอยากฟังเรื่องสงครามหรือนักรบคนไหนมากที่สุดครับ #LoreBeat #สวัสดีปีใหม่2027 #ประวัติศาสตร์สงคราม",
+  "preview_msg": 1504
 }
