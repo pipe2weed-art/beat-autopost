@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909071,
+  "tg_offset": 237909073,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -7056,6 +7056,18 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-30T09:08:43+07:00"
+    },
+    "1558": {
+      "job": "2026-12-30-lore-histcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T12:07:53+07:00"
+    },
+    "1560": {
+      "job": "2026-12-30-sleeper-spacecard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T12:08:24+07:00"
     }
   },
   "keys": {
@@ -9636,13 +9648,6 @@
       "at": "2026-12-29T08:31:54+07:00",
       "msg": 1470
     },
-    "5ad0891783": {
-      "act": "srt_done",
-      "job": "2026-12-30-sleeper-podcastclip",
-      "mode": "live",
-      "at": "2026-12-29T08:31:57+07:00",
-      "msg": 1474
-    },
     "e299f6bb8c": {
       "act": "skip",
       "job": "2026-12-29-lore-onthisday",
@@ -9838,12 +9843,7 @@
     "2026-12-29-ghost-podcastclip",
     "2026-12-30-sleeper-podcastclip"
   ],
-  "srt_pins": {
-    "2026-12-30-sleeper-podcastclip": {
-      "msg": 1474,
-      "head": "Sleeper Beat · โรสเวลล์: ประกาศว่าเก็บจานบินได้… ไม่ทันข้ามวันก็กลับคำ"
-    }
-  },
+  "srt_pins": {},
   "brief_msg": 1555,
   "queuecheck_date": "2026-12-30"
 }
