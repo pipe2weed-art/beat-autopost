@@ -1,16 +1,21 @@
 {
   "id": "2027-01-01-sleeper-storyency",
-  "state": "wait_image",
+  "state": "ready",
   "created": "2026-12-29T08:30:11+07:00",
   "comments": {
     "7488376f3c62": {
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "media:a17639cf40"
+  ],
   "errors": [],
   "log": [
-    "2026-12-29T08:30:11+07:00 asked for the image"
+    "2026-12-29T08:30:11+07:00 asked for the image",
+    "2026-12-30T12:37:30+07:00 image from telegram msg 1559",
+    "2026-12-30T12:37:30+07:00 image problem: โหลดภาพจาก Telegram ไม่ได้ (ConnectionError)",
+    "2026-12-30T12:37:30+07:00 request closed: ✅ ได้ภาพแล้ว"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง แจกันหินอียิปต์ (ภาพเดียว)",
@@ -19,8 +24,13 @@
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อียิปต์ · แจกันหินยุคก่อนราชวงศ์",
   "last_hash": "225de35d14192021",
   "request_msg": 1470,
-  "request_open": true,
+  "request_open": false,
   "request_at": "2026-12-29T08:30:11+07:00",
   "request_hash": "ffa14b3e9c",
-  "updated": "2026-12-29T08:31:55+07:00"
+  "updated": "2026-12-30T12:38:59+07:00",
+  "image": {
+    "file_id": "AgACAgUAAxkBAAIGF2s0kbtuo1Gm_Y2KS-VR2aN5n8UIAAKOEmsbB9-oVZawdtLCcyZKAQADAgADeQADPQQ",
+    "msg": 1559,
+    "at": "2026-12-30T12:37:30+07:00"
+  }
 }
