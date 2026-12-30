@@ -7122,6 +7122,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-30T17:38:03+07:00"
+    },
+    "1574": {
+      "job": "2026-12-30-ghost-ghostshort",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T18:08:08+07:00"
+    },
+    "1575": {
+      "job": "2026-12-30-lore-treasure",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T18:08:13+07:00"
     }
   },
   "keys": {
