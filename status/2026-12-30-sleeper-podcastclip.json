@@ -1,33 +1,48 @@
 {
   "id": "2026-12-30-sleeper-podcastclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-27T08:29:30+07:00",
   "comments": {
     "376fbe2bdd0a": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-30T19:07:18+07:00",
+      "id": "1898302437846602_1664134249090971",
+      "at": "2026-12-30T19:07:18+07:00",
+      "target": "1898302437846602"
     },
     "72d314da8063": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-27T08:29:30+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า โรสเวลล์ + PODCAST"
-      ]
+      "id": "1898302437846602_1628078626007546",
+      "at": "2026-12-30T19:07:18+07:00",
+      "target": "1898302437846602"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1898302437846602"
   ],
   "errors": [],
   "log": [
     "2026-12-30T08:37:20+07:00 clip reminder sent",
-    "2026-12-30T17:37:22+07:00 clip nudge sent"
+    "2026-12-30T17:37:22+07:00 clip nudge sent",
+    "2026-12-30T19:07:18+07:00 clip is on the page",
+    "2026-12-30T19:07:18+07:00 cover set on 1898302437846602",
+    "2026-12-30T19:07:18+07:00 commented on 1898302437846602",
+    "2026-12-30T19:07:18+07:00 commented on 1898302437846602"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST โรสเวลล์ (ลงคลิปเอง)",
   "file": "queue/2026-12-30/2026-12-30-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "UAP/แฟ้มทางการ · ต่างประเทศ · โรสเวลล์ 1947 และแฟ้ม PURSUE 2026",
-  "thumb": {},
-  "updated": "2026-12-30T17:38:03+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1898302437846602",
+    "at": "2026-12-30T19:07:18+07:00"
+  },
+  "updated": "2026-12-30T19:08:40+07:00",
+  "clip_seen": true,
+  "liked": []
 }

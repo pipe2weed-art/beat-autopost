@@ -1,13 +1,19 @@
 {
   "id": "2026-12-30-sleeper-storyency",
-  "state": "live",
+  "state": "done",
   "created": "2026-12-27T08:29:30+07:00",
   "comments": {
     "f4bcba2e4fe7": {
-      "state": "pending"
+      "state": "done",
+      "since": "2026-12-30T19:07:18+07:00",
+      "id": "1659608842848102_2273383573224670",
+      "at": "2026-12-30T19:07:18+07:00",
+      "target": "1104027839728906_1659608842848102"
     }
   },
-  "notified": [],
+  "notified": [
+    "pin:1104027839728906_1659608842848102"
+  ],
   "errors": [],
   "log": [
     "2026-12-27T08:29:30+07:00 asked for the image",
@@ -15,7 +21,8 @@
     "2026-12-27T12:37:20+07:00 scheduled for 2026-12-30T15:00:00+07:00",
     "2026-12-27T12:37:20+07:00 request closed: ✅ ได้ภาพแล้ว",
     "2026-12-30T15:07:22+07:00 live",
-    "2026-12-30T15:07:22+07:00 story posted 1487570986872856"
+    "2026-12-30T15:07:22+07:00 story posted 1487570986872856",
+    "2026-12-30T19:07:18+07:00 commented on 1104027839728906_1659608842848102"
   ],
   "page": "sleeper",
   "title": "สารานุกรมเรื่อง โรสเวลล์ (ภาพเดียว)",
@@ -27,7 +34,7 @@
   "request_open": false,
   "request_at": "2026-12-27T08:29:30+07:00",
   "request_hash": "64c4c01dc1",
-  "updated": "2026-12-30T16:37:59+07:00",
+  "updated": "2026-12-30T19:08:21+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIFTWswnzKsdMAmRlTtCoz3PUYuSuZ1AAIME2sbDk-IVS_mDa57rk6HAQADAgADeQADPQQ",
     "msg": 1357,
