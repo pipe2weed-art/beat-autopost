@@ -14,14 +14,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-30T08:37:20+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST โรสเวลล์ (ลงคลิปเอง)",
   "file": "queue/2026-12-30/2026-12-30-sleeper-podcastclip.json",
   "kind": "podcastclip",
   "angle": "UAP/แฟ้มทางการ · ต่างประเทศ · โรสเวลล์ 1947 และแฟ้ม PURSUE 2026",
   "thumb": {},
-  "updated": "2026-12-27T08:30:02+07:00"
+  "updated": "2026-12-30T08:38:08+07:00"
 }

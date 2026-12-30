@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909066,
+  "tg_offset": 237909070,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -7014,6 +7014,42 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-30T08:30:57+07:00"
+    },
+    "1549": {
+      "job": "2026-12-30-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T08:37:49+07:00"
+    },
+    "1550": {
+      "job": "2026-12-30-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T08:37:58+07:00"
+    },
+    "1551": {
+      "job": "2026-12-30-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T08:37:58+07:00"
+    },
+    "1552": {
+      "job": "2026-12-30-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T08:38:03+07:00"
+    },
+    "1553": {
+      "job": "2026-12-30-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T08:38:03+07:00"
+    },
+    "1554": {
+      "job": "2026-12-30-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-30T08:38:08+07:00"
     }
   },
   "keys": {
@@ -9769,7 +9805,7 @@
   "deferred": {},
   "summary_date": "2026-12-29",
   "report_week": "2026-W52",
-  "brief_date": "2026-12-29",
+  "brief_date": "2026-12-30",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -9795,6 +9831,6 @@
       "head": "Sleeper Beat · โรสเวลล์: ประกาศว่าเก็บจานบินได้… ไม่ทันข้ามวันก็กลับคำ"
     }
   },
-  "brief_msg": 1472,
+  "brief_msg": 1555,
   "queuecheck_date": "2026-12-29"
 }
