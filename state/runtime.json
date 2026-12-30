@@ -6972,6 +6972,48 @@
       "kind": "missed",
       "mode": "live",
       "at": "2026-12-29T22:37:48+07:00"
+    },
+    "1538": {
+      "job": "2026-12-30-lore-histcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-30T08:30:43+07:00"
+    },
+    "1539": {
+      "job": "2026-12-30-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-30T08:30:45+07:00"
+    },
+    "1541": {
+      "job": "2026-12-30-lore-onthisday",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-30T08:30:53+07:00"
+    },
+    "1542": {
+      "job": "2026-12-30-ghost-ghostshort",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-30T08:30:53+07:00"
+    },
+    "1544": {
+      "job": "2026-12-30-lore-treasure",
+      "kind": "media_error",
+      "mode": "live",
+      "at": "2026-12-30T08:30:55+07:00"
+    },
+    "1545": {
+      "job": "2027-01-01-lore-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-30T08:30:55+07:00"
+    },
+    "1547": {
+      "job": "2027-01-02-lore-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2026-12-30T08:30:57+07:00"
     }
   },
   "keys": {
@@ -9679,6 +9721,48 @@
       "mode": "live",
       "at": "2026-12-29T19:38:24+07:00",
       "msg": 1511
+    },
+    "9cdbe369ce": {
+      "act": "cancel",
+      "job": "2026-12-30-lore-histcard",
+      "mode": "live",
+      "at": "2026-12-30T08:30:42+07:00",
+      "msg": 1538
+    },
+    "a711b84d4b": {
+      "act": "skip",
+      "job": "2026-12-30-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-30T08:30:43+07:00",
+      "msg": 1539
+    },
+    "eb7f6a3413": {
+      "act": "cancel",
+      "job": "2026-12-30-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-30T08:30:51+07:00",
+      "msg": 1541
+    },
+    "66da605ea3": {
+      "act": "skip",
+      "job": "2026-12-30-ghost-ghostshort",
+      "mode": "live",
+      "at": "2026-12-30T08:30:53+07:00",
+      "msg": 1542
+    },
+    "ea3b81fbf3": {
+      "act": "skip",
+      "job": "2027-01-01-lore-teaser",
+      "mode": "live",
+      "at": "2026-12-30T08:30:55+07:00",
+      "msg": 1545
+    },
+    "a45b4acf8f": {
+      "act": "skip",
+      "job": "2027-01-02-lore-storyency",
+      "mode": "live",
+      "at": "2026-12-30T08:30:56+07:00",
+      "msg": 1547
     }
   },
   "alerts": {},

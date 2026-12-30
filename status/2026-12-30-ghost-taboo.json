@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-30-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-30T08:29:49+07:00",
+  "comments": {
+    "0f53253c1337": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-30T08:29:49+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ไปค้างคืนที่แปลกถิ่น ต้องบอกเจ้าที่ก่อนนอน",
+  "file": "queue/2026-12-30/2026-12-30-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "a11ffdb991512699",
+  "request_msg": 1539,
+  "request_open": true,
+  "request_at": "2026-12-30T08:29:49+07:00",
+  "request_hash": "a458b0d520",
+  "updated": "2026-12-30T08:30:46+07:00"
+}

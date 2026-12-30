@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-04-lore-fullclip",
+  "state": "comments",
+  "created": "2026-12-30T08:29:49+07:00",
+  "comments": {
+    "fe7c5c93c7a3": {
+      "state": "pending",
+      "since": "2026-12-30T08:29:49+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า โอโนดะ + ฉบับเต็ม",
+        "คลิปที่มีคำว่า โอโนดะ + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "lore",
+  "title": "คลิปฉบับเต็ม ฮิโระ โอโนดะ (ลงคลิปเอง)",
+  "file": "queue/2027-01-04/2027-01-04-lore-fullclip.json",
+  "kind": "fullclip",
+  "angle": "รอบ 1 · เอาตัวรอดจริง",
+  "thumb": {},
+  "updated": "2026-12-30T08:30:33+07:00"
+}

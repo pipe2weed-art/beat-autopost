@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-02-lore-storyency",
+  "state": "wait_image",
+  "created": "2026-12-30T08:29:49+07:00",
+  "comments": {
+    "2c2dc912ee90": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-30T08:29:49+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "สารานุกรมเรื่อง ฮิโระ โอโนดะ (ภาพเดียว)",
+  "file": "queue/2027-01-02/2027-01-02-lore-storyency.json",
+  "kind": "storyency",
+  "angle": "รอบ 1 · เอาตัวรอดจริง",
+  "last_hash": "6fc110645514a4f3",
+  "request_msg": 1547,
+  "request_open": true,
+  "request_at": "2026-12-30T08:29:49+07:00",
+  "request_hash": "56374c0a27",
+  "updated": "2026-12-30T08:30:57+07:00"
+}

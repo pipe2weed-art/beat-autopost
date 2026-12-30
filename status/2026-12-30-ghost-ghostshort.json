@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-30-ghost-ghostshort",
+  "state": "wait_image",
+  "created": "2026-12-30T08:29:49+07:00",
+  "comments": {
+    "9d413ff1d7d9": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-30T08:29:49+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "เรื่องสั้นตีสาม: ลูกค้าตีสาม (แบบยาว)",
+  "file": "queue/2026-12-30/2026-12-30-ghost-ghostshort.json",
+  "kind": "ghostshort",
+  "last_hash": "c52dd8e0828755cb",
+  "request_msg": 1542,
+  "request_open": true,
+  "request_at": "2026-12-30T08:29:49+07:00",
+  "request_hash": "7f8c02dced",
+  "updated": "2026-12-30T08:30:54+07:00"
+}

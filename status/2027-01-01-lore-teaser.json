@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-01-lore-teaser",
+  "state": "wait_image",
+  "created": "2026-12-30T08:29:49+07:00",
+  "comments": {
+    "c32ed31af0dc": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-30T08:29:49+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "ทีเซอร์ ฮิโระ โอโนดะ: สงครามจบแล้ว… แต่เขายังรบต่ออีก 29 ปี",
+  "file": "queue/2027-01-01/2027-01-01-lore-teaser.json",
+  "kind": "teaser",
+  "angle": "รอบ 1 · เอาตัวรอดจริง",
+  "last_hash": "fb4563c549b19308",
+  "request_msg": 1545,
+  "request_open": true,
+  "request_at": "2026-12-30T08:29:49+07:00",
+  "request_hash": "be66567a11",
+  "updated": "2026-12-30T08:30:56+07:00"
+}
