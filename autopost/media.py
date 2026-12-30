@@ -43,13 +43,7 @@ def download(url: str) -> bytes:
             raise MediaError(f"ไม่มีไฟล์ {url[5:]} ใน repo")
         data = path.read_bytes()
     else:
-        try:
-            r = requests.get(url, headers={"User-Agent": UA, "Accept": "image/*,*/*;q=0.8"}, timeout=90)
-        except requests.RequestException as e:
-            raise MediaError(f"โหลดภาพจากลิงก์ไม่ได้ ({type(e).__name__})") from None
-        if r.status_code != 200:
-            raise MediaError(f"โหลดภาพจากลิงก์ไม่ได้ (HTTP {r.status_code})")
-        data = r.content
+        data = _fetch(url)
     open_image(data)  # make sure it really is an image
     return data
 
@@ -436,3 +430,48 @@ def render_card(template: str, data: bytes, card: dict) -> bytes:
             finally:
                 browser.close()
     return to_jpeg(open_image(png))
+
+
+# Wikimedia answers 429 to browser-like User-Agents from cloud hosts; its policy asks for a
+# descriptive one with a contact. It also throttles full-size originals, so on 429 we retry
+# after a pause and then fall back to a standard 1280px thumbnail of the same file.
+BOT_UA = "BeatAutopostBot/1.0 (https://github.com/pipe2weed-art/beat-autopost; Facebook page autoposter) python-requests"
+WIKI_HOSTS = ("upload.wikimedia.org", "commons.wikimedia.org", "wikipedia.org")
+
+
+def _wiki_thumb(url: str):
+    """https://upload.wikimedia.org/wikipedia/commons/a/ab/Name.jpg -> .../commons/thumb/a/ab/Name.jpg/1280px-Name.jpg"""
+    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/[^/]+)/([0-9a-f])/([0-9a-f]{2})/([^/?#]+)$", url)
+    if not m:
+        return None
+    base, a, ab, name = m.groups()
+    return f"{base}/thumb/{a}/{ab}/{name}/1280px-{name}"
+
+
+def _fetch(url: str) -> bytes:
+    import time
+    wiki = any(h in url for h in WIKI_HOSTS)
+    headers = {"User-Agent": BOT_UA if wiki else UA, "Accept": "image/*,*/*;q=0.8"}
+    tries = [url, url, url]
+    thumb = _wiki_thumb(url) if wiki else None
+    if thumb:
+        tries += [thumb, thumb]
+    last = None
+    for i, u in enumerate(tries):
+        try:
+            r = requests.get(u, headers=headers, timeout=90)
+        except requests.RequestException as e:
+            last = f"({type(e).__name__})"
+            continue
+        if r.status_code == 200:
+            return r.content
+        last = f"(HTTP {r.status_code})"
+        if r.status_code not in (429, 503) or i == len(tries) - 1:
+            if r.status_code not in (429, 503):
+                break
+        try:
+            wait = float(r.headers.get("Retry-After", "0"))
+        except ValueError:
+            wait = 0
+        time.sleep(min(max(wait, 5 * (i + 1)), 20))
+    raise MediaError(f"โหลดภาพจากลิงก์ไม่ได้ {last}")
