@@ -1,30 +1,40 @@
 {
   "id": "2026-12-30-sleeper-ep1clip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-27T08:29:30+07:00",
   "comments": {
     "149e0c463801": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-30T19:37:21+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า โรสเวลล์ + EP.1/2"
-      ]
+      "id": "4720815804822732_1198604369692539",
+      "at": "2026-12-30T20:07:25+07:00",
+      "target": "4720815804822732"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:4720815804822732"
   ],
   "errors": [],
   "log": [
     "2026-12-30T08:37:20+07:00 clip reminder sent",
-    "2026-12-30T18:37:18+07:00 clip nudge sent"
+    "2026-12-30T18:37:18+07:00 clip nudge sent",
+    "2026-12-30T20:07:25+07:00 clip is on the page",
+    "2026-12-30T20:07:25+07:00 cover set on 4720815804822732",
+    "2026-12-30T20:07:25+07:00 commented on 4720815804822732"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป EP.1 โรสเวลล์ (ลงคลิปเอง)",
   "file": "queue/2026-12-30/2026-12-30-sleeper-ep1clip.json",
   "kind": "ep1clip",
   "angle": "UAP/แฟ้มทางการ · ต่างประเทศ · โรสเวลล์ 1947 และแฟ้ม PURSUE 2026",
-  "thumb": {},
-  "updated": "2026-12-30T19:38:14+07:00"
+  "thumb": {
+    "done": true,
+    "video": "4720815804822732",
+    "at": "2026-12-30T20:07:25+07:00"
+  },
+  "updated": "2026-12-30T20:08:28+07:00",
+  "clip_seen": true,
+  "liked": []
 }
