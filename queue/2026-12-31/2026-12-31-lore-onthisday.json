@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-31-lore-onthisday",
+  "page": "lore",
+  "publish_at": "2026-12-31T15:00:00+07:00",
+  "title": "วันนี้ในอดีต: ศึกทะเลแบเรนตส์ 1942",
+  "message": "⚓ วันนี้ในอดีต 31 ธันวาคม 1942 ยุทธนาวีทะเลแบเรนตส์\nเยอรมันเสียเรือพิฆาตแค่ลำเดียว… แต่ทำไมฮิตเลอร์ถึงประกาศจะปลดเรือรบใหญ่ทิ้งทั้งกองเรือ?\n\n❄️ เมื่อ 84 ปีก่อน กลางความมืดของฤดูหนาวขั้วโลก ขบวนเรือ JW 51B ที่มีเรือสินค้า 14 ลำ กำลังขนยุทโธปกรณ์ไปให้สหภาพโซเวียต\n\n⚔️ เยอรมันส่งเรือลาดตระเวนหนัก Admiral Hipper เรือประจัญบานกระเป๋า Lützow และเรือพิฆาตอีก 6 ลำออกล่า ฝ่ายอังกฤษมีเรือพิฆาตคุ้มกันเพียง 6 ลำอยู่ข้างหน้า\n\n🎖️ นาวาเอกโรเบิร์ต เชอร์บรูก ผู้บัญชาการบนเรือ HMS Onslow ถูกสะเก็ดเหล็กกระแทกใบหน้าจนตาซ้ายบอด แต่ยังสั่งการต่อจนถูกพาลงไปรักษา ภายหลังเขาได้รับเหรียญวิกตอเรียครอส\n\n🚢 เมื่อเรือลาดตระเวน Sheffield และ Jamaica ของอังกฤษมาถึง Admiral Hipper ถูกยิงเสียหาย เรือพิฆาต Friedrich Eckoldt ถูกจม ส่วนอังกฤษเสียเรือพิฆาต Achates เรือกวาดทุ่นระเบิด Bramble และกำลังพลราว 250 นาย\n\n📦 ผลคือเรือสินค้าทั้ง 14 ลำถึงปลายทางโดยไม่เสียหาย\n\n💥 ความล้มเหลวครั้งนี้ทำให้ฮิตเลอร์โกรธจัด ถึงขั้นประกาศจะปลดเรือรบผิวน้ำขนาดใหญ่ทิ้ง พลเรือเอกแรเดอร์ ผู้บัญชาการทหารเรือเยอรมัน ขอลาออก และผู้บัญชาการกองเรือดำน้ำขึ้นรับตำแหน่งแทนในวันที่ 30 มกราคม 1943\n\nถ้าคุณเป็นผู้บัญชาการเรือพิฆาตที่ต้องเจอเรือใหญ่กว่าหลายเท่า คุณจะเลือกบุกเข้าใส่ หรือวางม่านควันถ่วงเวลาครับ เพราะอะไร?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #วันนี้ในอดีต #สงครามโลกครั้งที่2 #ยุทธนาวีทะเลแบเรนตส์ #ราชนาวีอังกฤษ\n\n📚 แหล่งอ้างอิง:\n• Wikipedia — Battle of the Barents Sea\n• U.S. Naval Institute — The Battle That Scuttled Hitler’s Surface Fleet\n• Wikipedia — Resignation and post-war life of Erich Raeder",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "Vertical 4:5 cover image, 8K photorealistic, gritty realism, cinematic low-key lighting. Arctic Barents Sea at dim polar twilight in winter 1942: a 1940s British destroyer plunges through heavy grey swells and snow squalls, spray freezing on its guns and rails, a thick black smoke screen trailing behind it; far on the horizon, the dark silhouette of a large 1940s heavy cruiser lit by orange muzzle flashes through falling snow. Anonymous sailors in duffel coats and steel helmets seen only as small silhouettes on deck. Muted brown and desaturated steel-gray color grade with warm amber accents from the gun flashes, thin atmospheric haze. No identifiable real people, no portraits, no flags, no military insignia or emblems, no extremist symbols, no gore. Add only this Thai text, spelled exactly with no extra vowel or tone marks, in a bold clean Thai font with strong contrast: small top line 'วันนี้ในอดีต', large title 'ศึกทะเลแบเรนตส์', date line '31 ธ.ค. 1942'. No other text, no logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกวันนี้ในอดีต (ภาพ AI) เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "คิดว่าคำสั่งของฮิตเลอร์หลังศึกครั้งนี้ ส่งผลดีหรือผลเสียต่อกองทัพเรือเยอรมันมากกว่ากันครับ เพราะอะไร? 🤔"
+    },
+    {
+      "text": "🎧 ชอบศึกทะเลแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 ชอบศึกทะเลแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ได้เลยครับ"
+    }
+  ]
+}

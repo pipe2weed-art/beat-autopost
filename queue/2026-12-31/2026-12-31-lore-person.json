@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-31-lore-person",
+  "page": "lore",
+  "publish_at": "2026-12-31T18:00:00+07:00",
+  "title": "บุคคลสำคัญ: โฮเรโช เนลสัน",
+  "message": "🎖️⚓ โฮเรโช เนลสัน แม่ทัพเรือผู้ชนะศึกทราฟัลการ์\nตาบอดข้างหนึ่ง แขนขาดข้างหนึ่ง เมาคลื่นมาทั้งชีวิต… ทำไมชาวอังกฤษยังจดจำเขามากว่า 200 ปี?\n\n🧭 เกิด–เสียชีวิต\nเกิด 29 กันยายน 1758 ที่เบิร์นแฮมธอร์ป อังกฤษ เข้าราชนาวีตั้งแต่อายุ 12 ปี เสียชีวิต 21 ตุลาคม 1805 กลางยุทธนาวีทราฟัลการ์ หลังถูกพลแม่นปืนฝรั่งเศสยิง\n\n🩹 ราคาของสนามรบ\nตาขวาบอดระหว่างการล้อมเมืองคาลวีบนเกาะคอร์ซิกาปี 1794 และแขนขวาถูกยิงแหลกในศึกซานตาครูซเดเตเนรีเฟปี 1797\n\n⚔️ ผลงานที่ทำให้มีชื่อ\n1 สิงหาคม 1798 เขาบุกกองเรือฝรั่งเศสในอ่าวอาบูกีร์ ในยุทธนาวีแม่น้ำไนล์ และก่อนศึกทราฟัลการ์ เขาส่งสัญญาณธงที่โด่งดังที่สุดของราชนาวี “England expects that every man will do his duty”\n\n🌊 เรื่องที่คนไม่คาดคิด\nแม่ทัพเรือคนนี้เมาคลื่นเรื้อรังมาทั้งชีวิต เขาเคยเขียนว่าป่วยทุกครั้งที่ลมแรง\n\n🔍 เกร็ดที่คนส่วนใหญ่ไม่รู้\nเนลสันไม่เคยใส่ผ้าปิดตา ดวงตาข้างที่บอดยังดูปกติ จนเจ้าหน้าที่สมัยนั้นดูไม่ออกว่าตาข้างนั้นบอด\n\n🏛️ สิ่งที่ยังเหลือถึงวันนี้\nร่างของเขาอยู่ในห้องใต้ดินของมหาวิหารเซนต์ปอล ลอนดอน ใต้โลงหินที่เดิมสร้างไว้ให้คาร์ดินัลวูลซีย์ตั้งแต่ศตวรรษที่ 16\n\nถ้าคุณเป็นทหารเรือในกองเรือของเนลสัน คุณคิดว่าอะไรทำให้คนยอมตามผู้นำที่บาดเจ็บหนักขนาดนี้ครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #บุคคลสำคัญ #โฮเรโชเนลสัน #ยุทธนาวีทราฟัลการ์ #ราชนาวีอังกฤษ\n\n📚 แหล่งอ้างอิง:\n• The Nelson Society — Frequently Asked Questions about Nelson\n• Royal Museums Greenwich — Nelson’s tomb in the crypt of St Paul’s\n• History Hit — 20 Facts About Horatio Nelson\n• History — How did Nelson lose his arm and other facts about Britain’s greatest naval commander\n• NBC News — Historian rips away Adm. Nelson’s eye patch\n• Wikipedia — Horatio Nelson, 1st Viscount Nelson",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "A single photorealistic vertical 4:5 image in 8K detail, gritty realism, cinematic low-key lighting, muted brown and desaturated steel-gray color grade with warm amber accents, thin haze. October 1805 at sea off Cape Trafalgar: a lone Royal Navy officer in a dark blue early-1800s naval coat with gold epaulettes and an empty pinned-up right sleeve, seen only from behind as a faceless silhouette, standing at the rail of the quarterdeck of a huge three-decked wooden warship, looking out at a line of enemy sailing warships through drifting gun smoke, sails and rigging above him, no other faces, no flags, no insignia. The figure and ships sit in the upper two thirds and the lower third is darker shadow. Render this headline in the lower third, written exactly line by line in a bold clean Thai font, white, with the phrase 'ทราฟัลการ์' in warm amber, spelled exactly with no extra vowel or tone marks: a small top line 'บุคคลสำคัญ', first line 'ตาบอดข้างหนึ่ง แขนขาดข้างหนึ่ง', second line 'แต่พาอังกฤษชนะศึกทราฟัลการ์'. Add a small 'ภาพจำลอง' label in the top right corner. No other text, no panels, no infographic boxes, no logos, no watermarks, no credits, no borders, no identifiable real people, no faces, no flags, no gore. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพเดียว + พาดหัวไทยตัวใหญ่ (ทดลองแทนอินโฟกราฟิก) เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… โลงศพของเนลสันทำจากเสากระโดงเรือธงฝรั่งเศส L’Orient ที่ถูกทำลายในยุทธนาวีแม่น้ำไนล์ ศัตรูเก่ากลายเป็นที่พักสุดท้ายของเขา\n⚓ ชอบประวัติศาสตร์ทะเลแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… โลงศพของเนลสันทำจากเสากระโดงเรือธงฝรั่งเศส L’Orient ที่ถูกทำลายในยุทธนาวีแม่น้ำไนล์ ศัตรูเก่ากลายเป็นที่พักสุดท้ายของเขา\n⚓ ชอบประวัติศาสตร์ทะเลแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ได้เลยครับ"
+    }
+  ]
+}

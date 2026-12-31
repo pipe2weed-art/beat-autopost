@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2026-12-31-ghost-ghostspot",
+  "page": "ghost",
+  "publish_at": "2026-12-31T18:00:00+07:00",
+  "title": "หาให้เจอ: ศาลาริมไร่อ้อย (ทดลองแบบใหม่)",
+  "message": "👁️ หาให้เจอ: ศาลานี้มีคนรอรถแค่คนเดียว… แต่ภาพนี้มีสองคน\n\nไฟนีออนดวงเดียวส่องลงมา… แต่แสงไม่ได้ตกแค่ที่ม้านั่ง\n\n🌾 คนแถวนั้นเล่าว่า ใครมานั่งรอรถที่ศาลาริมไร่อ้อยหลังสามทุ่ม มักได้ยินเสียงใบอ้อยเสียดสีกันอยู่ข้างหลัง\nทั้งที่คืนนั้นลมสงบนิ่ง\nหญิงสาวในภาพก็ได้ยิน… แต่เธอเลือกไม่หันไปมอง\n\n👀 คุณเห็น “อีกคน” อยู่ตรงไหนของภาพ แล้วเขากำลังทำอะไรอยู่ เล่าให้ฟังหน่อยครับ\n\n#GhostBeat #เรื่องผี #หาให้เจอ #เรื่องหลอน #ภาพหลอน #ศาลารอรถ",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "Vertical 4:5 image, 8K photorealistic, gritty realism, cinematic low-key lighting, cold blue-green color grade with deep shadows, thin night mist. Present-day rural Thailand at about 9 p.m., a clear still night: a small concrete roadside bus shelter with a corrugated metal roof beside an empty two-lane road, lit by one bare fluorescent tube under the roof. Behind the shelter, tall dark rows of sugarcane fill the background. On the bench sits one young Thai woman in her twenties, slim build, long black hair tied back, tired face lit by her phone screen, wearing a white office blouse, black trousers and flat shoes, a tote bag on her lap; she stares at her phone and does not look back. Hidden detail, hard but possible to find: in the right third of the frame, in the sugarcane just behind the shelter's right back pillar, at the height of a standing adult, one faint pale half-face and a single shoulder peek out between the cane leaves, about 15 percent visible, softly caught by the edge of the lamp light, blending into the mist, with no clear facial features; it seems to face the back of the woman's head. Everything else looks normal. No gore, no blood, no monster face, no identifiable real people, no religious symbols, no Buddha images. Thai text only, written exactly as given, kept small at the very top center away from the edges so it does not cover the hidden figure: a small line 'หาให้เจอ' and a slightly larger title 'ศาลารอรถ', plus a tiny label 'ภาพจำลอง' in the top left corner; bold clean Thai font, pale white with a faint cold blue-green glow; Thai text spelled exactly with no extra vowel or tone marks; no other text, no logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพ 18:00 หาให้เจอ: ต้องมีร่างซีดซ่อนในไร่อ้อยหลังเสาขวา เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "👀 เฉลย… อยู่ด้านขวาของภาพ ในแถวอ้อยหลังเสาศาลาต้นขวา สูงพอๆ กับคนยืน มีใบหน้าซีดครึ่งซีกกับไหล่ข้างเดียวโผล่ออกมาจากใบอ้อย และกำลังจ้องท้ายทอยของหญิงสาวอยู่\n\n🎧 หาเจอแล้วยังอยากขนลุกต่อ ไปฟังเรื่องเต็มใน PODCAST ล่าสุดของ Ghost Beat ได้เลยครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "👀 เฉลย… อยู่ด้านขวาของภาพ ในแถวอ้อยหลังเสาศาลาต้นขวา สูงพอๆ กับคนยืน มีใบหน้าซีดครึ่งซีกกับไหล่ข้างเดียวโผล่ออกมาจากใบอ้อย และกำลังจ้องท้ายทอยของหญิงสาวอยู่\n\n🎧 หาเจอแล้วยังอยากขนลุกต่อ ไปฟังเรื่องเต็มใน PODCAST ล่าสุดของ Ghost Beat ได้เลยครับ"
+    }
+  ]
+}

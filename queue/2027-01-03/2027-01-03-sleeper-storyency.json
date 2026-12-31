@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2027-01-03-sleeper-storyency",
+  "page": "sleeper",
+  "publish_at": "2027-01-03T15:00:00+07:00",
+  "title": "สารานุกรมเรื่อง คลื่นจากยานต่างดาว (ภาพเดียว)",
+  "message": "📂 แฟ้มลับ: ไดสันเดาไว้ว่าดาวนิวตรอนคู่ที่พุ่งชนกัน จะปล่อย “แสงวาบแรงโน้มถ่วง” ราว 200 รอบต่อวินาที… ตอนที่ยังไม่มีใครวัดคลื่นแบบนี้ได้สักครั้ง 📂\nคนที่ทำนายเสียงของดวงดาวได้ก่อนเครื่องวัดจะเกิด… ทำไมถึงบอกให้ใช้เสียงนี้ตามหาอารยธรรมอื่น?\n\n👤 ผู้ต้องสงสัย: ฟรีแมน ไดสัน นักฟิสิกส์ชื่อดัง กับบทความชื่อ “เครื่องจักรแรงโน้มถ่วง” ที่เขียนส่งประกวดของมูลนิธิวิจัยแรงโน้มถ่วงปี 1962 แล้วถูกพิมพ์รวมเล่มในหนังสือเรื่องการสื่อสารข้ามดวงดาวปี 1963\n\n🧩 ความคิดหลัก: อารยธรรมที่ล้ำหน้ามากๆ อาจใช้ดาวที่หนักและแน่นที่สุดเป็นเครื่องจักร และเครื่องจักรแบบนั้นจะปล่อยคลื่นความโน้มถ่วงออกมา\n\n📜 ประโยคสำคัญในบทความ: ในการค้นหาร่องรอยของสังคมที่ล้ำหน้าทางเทคโนโลยี ควรรวมการค้นหาแหล่งคลื่นความโน้มถ่วงที่แรงผิดปกติเข้าไปด้วย\n\n🕵️ เกร็ดที่คนส่วนใหญ่ไม่รู้: ไดสันคำนวณว่าดาวแคระขาวคู่ที่โคจรรอบกันทุก 100 วินาที จะปล่อยพลังงานเป็นคลื่นความโน้มถ่วงราว 5,000 เท่าของแสงจากดวงอาทิตย์\n\n❓ ปริศนาที่ยังไม่มีคำตอบ: ถ้าวันหนึ่งเจอคลื่นที่แรงผิดปกติจริง… เราจะรู้ได้อย่างไรว่าเป็นดวงดาว หรือเป็นเครื่องจักรของใครบางคน\n\n💬 ถ้าคุณเป็นนักวิทยาศาสตร์ในปี 1962 คุณจะกล้าเขียนเรื่องตามหาอารยธรรมอื่นลงในงานวิชาการไหม เพราะอะไรครับ?\n\n🎬 ติดตามคลิปเต็ม “คลื่นจากยานต่างดาว” ได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ\n\n#SleeperBeat #เรื่องลึกลับ #คลื่นความโน้มถ่วง #ยานต่างดาว #อวกาศ #LIGO #ฟิสิกส์\n\n📚 แหล่งอ้างอิง\n1. arXiv — Gravitational Machines (Freeman J. Dyson)\n2. Centauri Dreams — Freeman Dyson's Gravitational Machines\n3. LIGO Caltech — Gravitational Waves Detected 100 Years After Einstein's Prediction",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "A single photorealistic vertical 4:5 image in 8K detail, gritty realism, cinematic low-key lighting, deep-navy darkness with a teal-green base color grade and warm amber accent light, thin haze. One piece of evidence in deep space: two small, intensely bright white dwarf stars locked in a very tight orbit around each other, blurred slightly by their speed, with faint concentric ripples spreading outward through a fine starfield like waves on dark water, a distant galaxy glow behind, no spacecraft, no people. The stars sit in the upper two thirds and the lower third is darker space. Render this headline in the lower third, written exactly line by line in a bold clean Thai font, white, with the phrase 'ตามหาเอเลี่ยน' in warm amber-yellow, spelled exactly with no extra vowel or tone marks: first line 'ปี 1962 นักฟิสิกส์เสนอ', second line 'ใช้คลื่นแรงโน้มถ่วงตามหาเอเลี่ยน'. Add a small 'ภาพจำลอง' label in the top right corner. No other text, no panels, no infographic boxes, no logos, no watermarks, no credits, no borders, no real people, no imitation of real camera footage or documents. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพเดียว + พาดหัวไทยตัวใหญ่ (ทดลองแทนอินโฟกราฟิก) เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… ในการชนของหลุมดำที่ LIGO จับได้ครั้งแรกปี 2015 มวลราว 3 เท่าของดวงอาทิตย์ กลายเป็นพลังงานคลื่นความโน้มถ่วงภายในเสี้ยววินาที\n\n🔭 อยากรู้ว่าหลังบทความของไดสัน ต้องรออีกกี่ปีกว่าเครื่องวัดจะได้ยินคลื่นแบบนี้จริง ดู EP.1 ได้ที่นี่ 👇\n{link2}\n\n🎧 อยากฟังสองพิธีกรถกกันว่า ถ้าเครื่องวัดได้ยินเสียงแปลกๆ จะแยกยานกับดวงดาวได้อย่างไร ฟัง PODCAST ได้ที่นี่ 👇\n{link}",
+      "link_to_2": [
+        "คลื่น",
+        "EP.1"
+      ],
+      "link_to": [
+        "คลื่น",
+        "PODCAST"
+      ],
+      "after": "2027-01-03T19:00:00+07:00",
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… ในการชนของหลุมดำที่ LIGO จับได้ครั้งแรกปี 2015 มวลราว 3 เท่าของดวงอาทิตย์ กลายเป็นพลังงานคลื่นความโน้มถ่วงภายในเสี้ยววินาที\n\n🔔 ดู EP.1 และฟัง PODCAST เรื่องคลื่นจากยานต่างดาวได้บนเพจ Sleeper Beat ครับ"
+    }
+  ],
+  "angle": "UAP/อวกาศ · สัญญาณจากต่างดาว"
+}
