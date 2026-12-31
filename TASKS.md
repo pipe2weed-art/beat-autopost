@@ -403,3 +403,14 @@ Data 30 Nov-29 Dec: 12:00 real-photo cards ~60% of 420K views (median ~24K); nav
 2. Next Lore library stories: suggest naval topics first (Yamato, Bismarck, USS Indianapolis, …) when the owner/story maker picks the next Lore documentary.
 3. Real photo at 15:00: for onthisday (and weapon/person files when it fits), use a real public-domain photo of the event (NHHC/ibiblio, IWM non-commercial excluded, US gov, Library of Congress, Wikimedia PD) instead of the AI cover when one exists: card lore_news or lore_cover, render and look first, never colorized, footer credit. If no usable photo, keep the AI cover with 'ภาพจำลอง'.
 After 14 Jan 2027 compare naval vs non-naval and real-photo vs AI 15:00 views and report in the Telegram bot.
+
+## Ghost 30-day review decisions (owner approved 31 Dec 2026)
+Data 30 Nov-29 Dec: only 15.5K views in 61 posts, flat ~2-5K/week; nothing above 2.7K; best = PODCAST (median ~450, Okiku 2.6K), short story 481, taboo median ~190, encyclopedia ~140, EP ~170. Likely cause: AI-only images, no real-photo card that Facebook pushes to non-followers.
+1. NEW daily Ghost 12:00 card "ภาพผีจากภาพโบราณ" — one-week test 1-7 Jan 2027 (job id <date>-ghost-oldprint, kind = card like histcard; template lore_news-style card or space_full, label "ภาพจริงจากภาพพิมพ์โบราณ ไม่ใช่ AI" — for a woodblock print say "ภาพพิมพ์ญี่ปุ่นโบราณ ไม่ใช่ AI").
+   - Source: public-domain/CC0 museum images only — The Met Open Access (images.metmuseum.org is allowed since 31 Dec; find the image URL on the object page via WebFetch of metmuseum.org/art/collection/search/<id>, check "Public Domain"), Library of Congress (loc.gov item pages), or Wikimedia PD files (expect 429 → bot retries). Never images marked copyrighted, never photos of living people, no gore.
+   - Subjects: Japanese yūrei/yōkai prints first (Hokusai Hyaku monogatari: Okiku/Sara-yashiki, Oiwa lantern, Kohada Koheiji, Shūnen, Warai-hannya; Kuniyoshi, Yoshitoshi "New Forms of 36 Ghosts", Toriyama Sekien yokai books), then other Asian. One subject per day, never repeat.
+   - Post: name the ghost at once + one vivid detail (Ghost encyclopedia rule), 1-2 verified facts (artist, year, the story behind it), open question, page hashtags, no references (Ghost rule), comment opens "🔍 เกร็ดเพิ่มเติม…" + link_to PODCAST (prefer a matching PODCAST e.g. ["PODCAST","โอคิคุ"]).
+   - Always download, render and LOOK before queueing (crop to the ghost, keep the print uncolored/unaltered, footer "ภาพ: <museum> (สาธารณสมบัติ)").
+   - After 8 Jan compare with Ghost's old medians (~150-450) and ask the owner in the Telegram bot whether to keep it.
+2. Japanese/Asian ghosts first for the next Ghost library stories, PODCAST picks and encyclopedia files (Okiku and the Japanese haunted-house story were the page's best); Thai ghosts continue too.
+3. Keep the short-vs-long เรื่องสั้นตีสาม test as planned (compare on 9 Jan, ask in the bot).
