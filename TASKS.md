@@ -390,3 +390,9 @@ If Claude ran out of usage: the bot keeps posting everything already queued (it 
 
 ## 2 Jan 2027 Sleeper 15:00 = repost of the missed 27 Dec album (owner OK 31 Dec 2026)
 - 2027-01-02-sleeper-artifact (ทรงสิบสองหน้าแบบโรมัน, missed on 27 Dec because of Wikimedia HTTP 429) is queued by hand: skip the Sleeper doc's 15:00 item that day. After 15:10 check its status: tell the owner whether all 4 Wikimedia photos loaded (this is the first live test of the 429 fix).
+
+## Sleeper 30-day review decisions (owner approved 31 Dec 2026)
+Data 30 Nov-29 Dec: NASA real-photo cards = 22 posts but ~80% of 2.18M views (median ~138K since 24 Dec "shapes on Mars" cards); แฟ้มลับ / UFO-case / artifact posts at 15:00 median ~1.3K; teasers ~2.2K; EP clips ~2K; PODCAST best clip (~4.2K, ~3 min avg watch).
+1. 15:00 on Sleeper NO-CLIP days (D even), from 4 Jan 2027 for one week (4, 6, 8, 10 Jan): post a second NASA real-photo space card instead of the doc's แฟ้มลับ/UFO/artifact item. Exceptions: the weekly "ถ้า…" what-if card keeps its 15:00 slot; fixed one-offs already queued stay. Prefer "looks like something familiar" shapes (Mars/Moon pareidolia, odd terrain) — real NASA/JPL/ESA public-domain photos only, render and look before queueing, card space_full, label "ภาพจริงจาก NASA ไม่ใช่ AI". Never repeat a photo already used. After 11 Jan compare 15:00 views vs the old median (~1.3K) and ask the owner in the Telegram bot whether to keep it.
+2. Card comments: when the card's subject matches an existing Sleeper clip/PODCAST (Mars, Moon, signals, Area 51 …), point the comment to that PODCAST by name instead of the generic "PODCAST ล่าสุด" line (still link_to PODCAST, fallback text with no link).
+3. New Sleeper library stories: lean to space / Mars / signals-from-space / NASA-anomaly topics (what the audience now follows); keep UAP stories but fewer pure folklore-mystery ones.
