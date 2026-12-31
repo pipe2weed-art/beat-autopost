@@ -7398,6 +7398,42 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-31T20:07:58+07:00"
+    },
+    "1640": {
+      "job": "2026-12-31-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T20:37:49+07:00"
+    },
+    "1641": {
+      "job": "2026-12-31-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T20:37:54+07:00"
+    },
+    "1642": {
+      "job": "2026-12-31-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T20:37:54+07:00"
+    },
+    "1643": {
+      "job": "2026-12-31-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T20:38:12+07:00"
+    },
+    "1644": {
+      "job": "2026-12-31-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T20:38:16+07:00"
+    },
+    "1645": {
+      "job": "2026-12-31-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T20:38:16+07:00"
     }
   },
   "keys": {

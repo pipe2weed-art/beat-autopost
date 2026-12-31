@@ -1,30 +1,40 @@
 {
   "id": "2026-12-31-ghost-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-26T08:30:07+07:00",
   "comments": {
     "a499181c1bd8": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-26T08:30:07+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แม่นางกวัก + ฉบับเต็ม"
-      ]
+      "id": "4172761206363604_1094992316963522",
+      "at": "2026-12-31T20:37:18+07:00",
+      "target": "4172761206363604"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:4172761206363604"
   ],
   "errors": [],
   "log": [
     "2026-12-31T08:37:15+07:00 clip reminder sent",
-    "2026-12-31T20:07:17+07:00 clip nudge sent"
+    "2026-12-31T20:07:17+07:00 clip nudge sent",
+    "2026-12-31T20:37:18+07:00 clip is on the page",
+    "2026-12-31T20:37:18+07:00 cover set on 4172761206363604",
+    "2026-12-31T20:37:18+07:00 commented on 4172761206363604"
   ],
   "page": "ghost",
   "title": "คลิปฉบับเต็ม แม่นางกวัก (ลงคลิปเอง)",
   "file": "queue/2026-12-31/2026-12-31-ghost-fullclip.json",
   "kind": "fullclip",
   "angle": "สะพาน · เงินกับผี",
-  "thumb": {},
-  "updated": "2026-12-31T20:07:39+07:00"
+  "thumb": {
+    "done": true,
+    "video": "4172761206363604",
+    "at": "2026-12-31T20:37:18+07:00"
+  },
+  "updated": "2026-12-31T20:37:54+07:00",
+  "clip_seen": true,
+  "liked": []
 }

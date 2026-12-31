@@ -1,30 +1,40 @@
 {
   "id": "2026-12-31-sleeper-fullclip",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-25T08:30:59+07:00",
   "comments": {
     "9678652f6d9f": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-25T08:30:59+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า แบตเตอรี่แบกแดด + ฉบับเต็ม"
-      ]
+      "id": "1760757029107588_2256637211581474",
+      "at": "2026-12-31T20:37:18+07:00",
+      "target": "1760757029107588"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:1760757029107588"
   ],
   "errors": [],
   "log": [
     "2026-12-31T08:37:15+07:00 clip reminder sent",
-    "2026-12-31T20:07:17+07:00 clip nudge sent"
+    "2026-12-31T20:07:17+07:00 clip nudge sent",
+    "2026-12-31T20:37:18+07:00 clip is on the page",
+    "2026-12-31T20:37:18+07:00 cover set on 1760757029107588",
+    "2026-12-31T20:37:18+07:00 commented on 1760757029107588"
   ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม แบตเตอรี่แบกแดด (ลงคลิปเอง)",
   "file": "queue/2026-12-31/2026-12-31-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อิรักโบราณ",
-  "thumb": {},
-  "updated": "2026-12-31T20:07:58+07:00"
+  "thumb": {
+    "done": true,
+    "video": "1760757029107588",
+    "at": "2026-12-31T20:37:18+07:00"
+  },
+  "updated": "2026-12-31T20:38:16+07:00",
+  "clip_seen": true,
+  "liked": []
 }
