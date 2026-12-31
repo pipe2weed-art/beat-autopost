@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2026-12-31T08:37:15+07:00 clip reminder sent"
+  ],
   "page": "ghost",
   "title": "คลิปฉบับเต็ม แม่นางกวัก (ลงคลิปเอง)",
   "file": "queue/2026-12-31/2026-12-31-ghost-fullclip.json",
   "kind": "fullclip",
   "angle": "สะพาน · เงินกับผี",
   "thumb": {},
-  "updated": "2026-12-29T20:39:07+07:00"
+  "updated": "2026-12-31T08:38:10+07:00"
 }

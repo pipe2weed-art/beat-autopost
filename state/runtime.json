@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909078,
+  "tg_offset": 237909084,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -7284,6 +7284,30 @@
       "kind": "request",
       "mode": "live",
       "at": "2026-12-31T08:30:45+07:00"
+    },
+    "1608": {
+      "job": "2026-12-31-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T08:37:57+07:00"
+    },
+    "1609": {
+      "job": "2026-12-31-ghost-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T08:38:10+07:00"
+    },
+    "1610": {
+      "job": "2026-12-31-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T08:39:02+07:00"
+    },
+    "1611": {
+      "job": "2026-12-31-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2026-12-31T08:39:07+07:00"
     }
   },
   "keys": {
@@ -10131,13 +10155,20 @@
       "mode": "live",
       "at": "2026-12-31T08:30:45+07:00",
       "msg": 1606
+    },
+    "2c04d7e631": {
+      "act": "srt_done",
+      "job": "2027-01-01-sleeper-podcastclip",
+      "mode": "live",
+      "at": "2026-12-31T08:39:09+07:00",
+      "msg": 1614
     }
   },
   "alerts": {},
   "deferred": {},
   "summary_date": "2026-12-30",
   "report_week": "2026-W52",
-  "brief_date": "2026-12-30",
+  "brief_date": "2026-12-31",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -10155,9 +10186,15 @@
     "2026-12-27-lore-podcastclip",
     "2026-12-28-sleeper-podcastclip",
     "2026-12-29-ghost-podcastclip",
-    "2026-12-30-sleeper-podcastclip"
+    "2026-12-30-sleeper-podcastclip",
+    "2027-01-01-sleeper-podcastclip"
   ],
-  "srt_pins": {},
-  "brief_msg": 1555,
+  "srt_pins": {
+    "2027-01-01-sleeper-podcastclip": {
+      "msg": 1614,
+      "head": "Sleeper Beat · แจกันหินอียิปต์: กลมเพี้ยนน้อยกว่าเส้นผม… แต่ไม่มีใครรู้ว่าขุดได้จากที่ไหน"
+    }
+  },
+  "brief_msg": 1612,
   "queuecheck_date": "2026-12-30"
 }
