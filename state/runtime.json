@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909086,
+  "tg_offset": 237909088,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -7320,6 +7320,18 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-31T12:08:44+07:00"
+    },
+    "1620": {
+      "job": "2027-01-02-sleeper-teaser",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-31T13:08:20+07:00"
+    },
+    "1621": {
+      "job": "2027-01-03-sleeper-storyency",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-31T13:08:28+07:00"
     }
   },
   "keys": {
@@ -10174,6 +10186,20 @@
       "mode": "live",
       "at": "2026-12-31T08:39:09+07:00",
       "msg": 1614
+    },
+    "90d2d260aa": {
+      "act": "cancel",
+      "job": "2027-01-02-sleeper-teaser",
+      "mode": "live",
+      "at": "2026-12-31T13:08:18+07:00",
+      "msg": 1620
+    },
+    "929a382df7": {
+      "act": "cancel",
+      "job": "2027-01-03-sleeper-storyency",
+      "mode": "live",
+      "at": "2026-12-31T13:08:26+07:00",
+      "msg": 1621
     }
   },
   "alerts": {},
