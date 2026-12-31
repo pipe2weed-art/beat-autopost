@@ -7230,6 +7230,12 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-30T20:38:50+07:00"
+    },
+    "1593": {
+      "job": "2027-01-02-sleeper-artifact",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-31T08:22:42+07:00"
     }
   },
   "keys": {
@@ -10014,6 +10020,13 @@
       "mode": "live",
       "at": "2026-12-30T13:08:07+07:00",
       "msg": 1570
+    },
+    "cbc8fe5df5": {
+      "act": "cancel",
+      "job": "2027-01-02-sleeper-artifact",
+      "mode": "live",
+      "at": "2026-12-31T08:22:40+07:00",
+      "msg": 1593
     }
   },
   "alerts": {},
