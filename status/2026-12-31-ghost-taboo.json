@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-31-ghost-taboo",
+  "state": "wait_image",
+  "created": "2026-12-31T08:29:22+07:00",
+  "comments": {
+    "62a63825bfb0": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-31T08:29:22+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามสาดน้ำออกนอกบ้านตอนกลางคืนโดยไม่บอกกล่าว",
+  "file": "queue/2026-12-31/2026-12-31-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "a1ace5365d79438f",
+  "request_msg": 1596,
+  "request_open": true,
+  "request_at": "2026-12-31T08:29:22+07:00",
+  "request_hash": "b0a8a38dc8",
+  "updated": "2026-12-31T08:30:41+07:00"
+}

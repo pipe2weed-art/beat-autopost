@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-31-lore-person",
+  "state": "wait_image",
+  "created": "2026-12-31T08:29:22+07:00",
+  "comments": {
+    "06a29da2afe2": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-31T08:29:22+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "บุคคลสำคัญ: โฮเรโช เนลสัน",
+  "file": "queue/2026-12-31/2026-12-31-lore-person.json",
+  "kind": "person",
+  "last_hash": "3b9065006e04b18d",
+  "request_msg": 1602,
+  "request_open": true,
+  "request_at": "2026-12-31T08:29:22+07:00",
+  "request_hash": "4fb74a3251",
+  "updated": "2026-12-31T08:30:44+07:00"
+}

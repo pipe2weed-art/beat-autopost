@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-31-ghost-ghostspot",
+  "state": "wait_image",
+  "created": "2026-12-31T08:29:22+07:00",
+  "comments": {
+    "b5c41a002583": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-31T08:29:22+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "หาให้เจอ: ศาลาริมไร่อ้อย (ทดลองแบบใหม่)",
+  "file": "queue/2026-12-31/2026-12-31-ghost-ghostspot.json",
+  "kind": "ghostspot",
+  "last_hash": "5bfb19a453f55a05",
+  "request_msg": 1600,
+  "request_open": true,
+  "request_at": "2026-12-31T08:29:22+07:00",
+  "request_hash": "bf6ec4d8ab",
+  "updated": "2026-12-31T08:30:43+07:00"
+}

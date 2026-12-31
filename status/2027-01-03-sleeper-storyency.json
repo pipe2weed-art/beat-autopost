@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-03-sleeper-storyency",
+  "state": "wait_image",
+  "created": "2026-12-31T08:29:22+07:00",
+  "comments": {
+    "432db73b59cf": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-31T08:29:22+07:00 asked for the image"
+  ],
+  "page": "sleeper",
+  "title": "สารานุกรมเรื่อง คลื่นจากยานต่างดาว (ภาพเดียว)",
+  "file": "queue/2027-01-03/2027-01-03-sleeper-storyency.json",
+  "kind": "storyency",
+  "angle": "UAP/อวกาศ · สัญญาณจากต่างดาว",
+  "last_hash": "745a7131c7d2d934",
+  "request_msg": 1606,
+  "request_open": true,
+  "request_at": "2026-12-31T08:29:22+07:00",
+  "request_hash": "afc5f87356",
+  "updated": "2026-12-31T08:30:46+07:00"
+}

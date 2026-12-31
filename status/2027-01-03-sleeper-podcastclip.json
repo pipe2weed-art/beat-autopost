@@ -1,0 +1,27 @@
+{
+  "id": "2027-01-03-sleeper-podcastclip",
+  "state": "comments",
+  "created": "2026-12-31T08:29:22+07:00",
+  "comments": {
+    "07d04c4ada0c": {
+      "state": "pending"
+    },
+    "ba247f0e0e99": {
+      "state": "pending",
+      "since": "2026-12-31T08:29:22+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า คลื่น + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คอมเมนต์ใต้คลิป PODCAST คลื่นจากยานต่างดาว (ลงคลิปเอง)",
+  "file": "queue/2027-01-03/2027-01-03-sleeper-podcastclip.json",
+  "kind": "podcastclip",
+  "angle": "UAP/อวกาศ · สัญญาณจากต่างดาว",
+  "thumb": {},
+  "updated": "2026-12-31T08:30:09+07:00"
+}

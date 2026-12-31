@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-31-lore-onthisday",
+  "state": "wait_image",
+  "created": "2026-12-31T08:29:22+07:00",
+  "comments": {
+    "ec4b03b49fb5": {
+      "state": "pending"
+    },
+    "4e81d18c41a0": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2026-12-31T08:29:22+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: ศึกทะเลแบเรนตส์ 1942",
+  "file": "queue/2026-12-31/2026-12-31-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "f7e75411da214a1d",
+  "request_msg": 1598,
+  "request_open": true,
+  "request_at": "2026-12-31T08:29:22+07:00",
+  "request_hash": "90a0c382f7",
+  "updated": "2026-12-31T08:30:42+07:00"
+}

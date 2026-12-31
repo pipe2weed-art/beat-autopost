@@ -1,0 +1,24 @@
+{
+  "id": "2027-01-06-sleeper-fullclip",
+  "state": "comments",
+  "created": "2026-12-31T08:29:22+07:00",
+  "comments": {
+    "ff7eba7c8fc4": {
+      "state": "pending",
+      "since": "2026-12-31T08:29:22+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า คลื่น + ฉบับเต็ม"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "sleeper",
+  "title": "คลิปฉบับเต็ม คลื่นจากยานต่างดาว (ลงคลิปเอง)",
+  "file": "queue/2027-01-06/2027-01-06-sleeper-fullclip.json",
+  "kind": "fullclip",
+  "angle": "UAP/อวกาศ · สัญญาณจากต่างดาว",
+  "thumb": {},
+  "updated": "2026-12-31T08:30:09+07:00"
+}
