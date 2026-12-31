@@ -387,3 +387,6 @@ If Claude ran out of usage: the bot keeps posting everything already queued (it 
 - Photos: 3-5 museum open-access CC0 images of real wootz/Damascus blades (The Met Open Access, Art Institute of Chicago CC0, Smithsonian CC0, or Commons PD/CC BY): a full saber first, then a close-up of the watered pattern, then context. Never colorized or watermarked copies from other pages.
 - Angle: the name says Damascus but the steel came from south India and Sri Lanka (wootz); the watered pattern; the 2006 Nature paper (Reibold et al., TU Dresden) on carbon-nanotube-like structures and the later doubts (Verhoeven); why the method was lost; most "Damascus" knives sold today are pattern-welded, a different technique. Full fact-check, 2 sources each (check the last-production date before using it).
 - Another page posted this topic on 28 Dec 2026 (350 likes, 118 shares): tell it in our own words and order; do not copy their structure or lines.
+
+## 2 Jan 2027 Sleeper 15:00 = repost of the missed 27 Dec album (owner OK 31 Dec 2026)
+- 2027-01-02-sleeper-artifact (ทรงสิบสองหน้าแบบโรมัน, missed on 27 Dec because of Wikimedia HTTP 429) is queued by hand: skip the Sleeper doc's 15:00 item that day. After 15:10 check its status: tell the owner whether all 4 Wikimedia photos loaded (this is the first live test of the 429 fix).
