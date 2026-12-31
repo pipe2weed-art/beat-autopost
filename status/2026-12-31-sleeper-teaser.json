@@ -1,6 +1,6 @@
 {
   "id": "2026-12-31-sleeper-teaser",
-  "state": "scheduled",
+  "state": "live",
   "created": "2026-12-29T08:30:11+07:00",
   "comments": {
     "9ba41979b2ff": {
@@ -13,7 +13,9 @@
     "2026-12-29T08:30:11+07:00 asked for the image",
     "2026-12-29T15:07:29+07:00 image from telegram msg 1483",
     "2026-12-29T15:07:29+07:00 scheduled for 2026-12-31T18:00:00+07:00",
-    "2026-12-29T15:07:29+07:00 request closed: ✅ ได้ภาพแล้ว"
+    "2026-12-29T15:07:29+07:00 request closed: ✅ ได้ภาพแล้ว",
+    "2026-12-31T18:07:19+07:00 live",
+    "2026-12-31T18:07:19+07:00 story posted 1508841934725040"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ แจกันหินอียิปต์: กลมเพี้ยนน้อยกว่าเส้นผม… แต่ไม่มีใครรู้ว่าขุดได้จากที่ไหน",
@@ -25,7 +27,7 @@
   "request_open": false,
   "request_at": "2026-12-29T08:30:11+07:00",
   "request_hash": "e39571947a",
-  "updated": "2026-12-29T15:09:19+07:00",
+  "updated": "2026-12-31T18:08:04+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIFy2szY61Ld_sdzwSeonhDx0JALMRoAAJoGGsb_PKhVSEqDOuFtv0JAQADAgADeQADPQQ",
     "msg": 1483,
@@ -38,8 +40,14 @@
   "posted_at": "2026-12-29T15:07:29+07:00",
   "dry": false,
   "attempts": 0,
-  "link": "",
+  "link": "https://www.facebook.com/1629946329147687/posts/1661882295954090",
   "fb_page": "sleeper",
   "msg_norm": "🏺 แจกันหินอียิปต์: กลมเพี้ยนน้อยกว่าเส้นผม… แต่ไม่มีใครรู้ว่าขุดได้จากที่ไหน 🏺 ช่างยุคนั้นยังไม่มีเหล็กสักชิ้น… แล้วใครทำแจกันหินที่กลมเพี้ยนแค่ 0.015 มิลลิเมตร? 📏 ต้นปี 2025 มีการวัดแจกันหินจากคอลเลกชันส่วนตัวชุดหนึ่ง ใบที่แม่นที่สุดกลมเพี้ยนจากวงกลมแค่ราว 0.015 มิลลิเมตร… เล็กกว่าความหนาของเส้นผมคนหลายเท่า 🏛️ แจกันหินยุคนั้นไม่ได้หายาก ใต้พีระมิดขั้นบันไดของฟาโรห์โจเซอร์ นักโบราณคดีเจอภาชนะหินอัดแน่นอยู่ในอุโมงค์ราว 40,000 ใบ 🪨 บางใบทำจากแกรนิตและบะซอลต์ ที่แข็งกว่าเครื่องมือทองแดงของช่างยุคนั้นมาก… ปากแคบ แต่ข้างในถูกคว้านจนป่องกลวง 🔎 มีคนเชื่อว่านี่คือร่องรอยของเทคโนโลยีที่สาบสูญ ยังไม่มีหลักฐานยืนยันว่าเครื่องจักรแบบนั้นมีอยู่จริง… แต่ตัวเลขจากเครื่องสแกนก็ยังทำให้หลายคนสงสัย 📁 แล้วพอมีคนตามไปดูประวัติของแจกันใบที่แม่นที่สุด… กลับเจอช่องว่างที่ยังไม่มีใครเติมได้ 💬 ถ้าคุณได้ถือแจกันใบนั้นไว้ในมือ คุณจะเชื่อตัวเลขจากเครื่องสแกน หรือเชื่อว่าช่างโบราณเก่งพอจะทำได้ เพราะอะไรครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #อียิปต์โบราณ #แจกันหินอียิปต์ #เทคโนโลยีสาบสูญ #พีระมิด #ปริศนาโบราณ 📚 แหล่งอ้างอิง 1. npj Heritage Science — A metrological method for manufacturing quality assessment and classification of ancient Egyptian stone vessels 2. Max Fomitchev-Zamilov — Astonishing Precision of Predynastic Egyptian Stone Vessels: A Metrological Study 3. Art Institute of Chicago — Hard Stone Vessels, Predynastic Period 4. Live Science — Step Pyramid of Djoser: Egypt's First Pyramid 5. World History Encyclopedia — The Step Pyramid of Djoser at Saqqara 6. Antiquity — Making Stone Vessels in Ancient Mesopotamia and Egypt",
-  "preview_msg": 1487
+  "preview_msg": 1487,
+  "live_at": "2026-12-31T18:07:19+07:00",
+  "story": {
+    "id": "1508841934725040",
+    "at": "2026-12-31T18:07:19+07:00"
+  },
+  "liked": []
 }
