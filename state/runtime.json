@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909088,
+  "tg_offset": 237909092,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -7332,6 +7332,30 @@
       "kind": "preview",
       "mode": "live",
       "at": "2026-12-31T13:08:28+07:00"
+    },
+    "1626": {
+      "job": "2026-12-31-ghost-taboo",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-31T13:39:23+07:00"
+    },
+    "1627": {
+      "job": "2026-12-31-lore-onthisday",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-31T13:39:34+07:00"
+    },
+    "1628": {
+      "job": "2026-12-31-ghost-ghostspot",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-31T13:39:47+07:00"
+    },
+    "1629": {
+      "job": "2026-12-31-lore-person",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2026-12-31T13:39:57+07:00"
     }
   },
   "keys": {
@@ -10200,6 +10224,34 @@
       "mode": "live",
       "at": "2026-12-31T13:08:26+07:00",
       "msg": 1621
+    },
+    "c6b4bbf442": {
+      "act": "cancel",
+      "job": "2026-12-31-ghost-taboo",
+      "mode": "live",
+      "at": "2026-12-31T13:39:21+07:00",
+      "msg": 1626
+    },
+    "b261bb4b57": {
+      "act": "cancel",
+      "job": "2026-12-31-lore-onthisday",
+      "mode": "live",
+      "at": "2026-12-31T13:39:32+07:00",
+      "msg": 1627
+    },
+    "33a607bea7": {
+      "act": "cancel",
+      "job": "2026-12-31-ghost-ghostspot",
+      "mode": "live",
+      "at": "2026-12-31T13:39:45+07:00",
+      "msg": 1628
+    },
+    "e3201392ba": {
+      "act": "cancel",
+      "job": "2026-12-31-lore-person",
+      "mode": "live",
+      "at": "2026-12-31T13:39:55+07:00",
+      "msg": 1629
     }
   },
   "alerts": {},
