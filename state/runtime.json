@@ -7662,6 +7662,72 @@
       "kind": "info",
       "mode": "live",
       "at": "2027-01-01T20:08:03+07:00"
+    },
+    "1699": {
+      "job": "2026-12-31-sleeper-teaser",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:15+07:00"
+    },
+    "1700": {
+      "job": "2027-01-01-sleeper-storyency",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:23+07:00"
+    },
+    "1701": {
+      "job": "2027-01-01-sleeper-compilation",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:24+07:00"
+    },
+    "1702": {
+      "job": "2027-01-01-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:39+07:00"
+    },
+    "1703": {
+      "job": "2027-01-01-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:40+07:00"
+    },
+    "1704": {
+      "job": "2027-01-01-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:44+07:00"
+    },
+    "1705": {
+      "job": "2027-01-01-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:48+07:00"
+    },
+    "1706": {
+      "job": "2027-01-01-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:49+07:00"
+    },
+    "1707": {
+      "job": "2027-01-01-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:34:54+07:00"
+    },
+    "1708": {
+      "job": "2027-01-06-lore-detailcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T20:35:34+07:00"
+    },
+    "1709": {
+      "job": "2027-01-06-lore-detailcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2027-01-01T20:35:42+07:00"
     }
   },
   "keys": {
@@ -10663,6 +10729,13 @@
       "mode": "live",
       "at": "2027-01-01T17:10:04+07:00",
       "msg": 1692
+    },
+    "29b6798166": {
+      "act": "cancel",
+      "job": "2027-01-06-lore-detailcard",
+      "mode": "live",
+      "at": "2027-01-01T20:35:39+07:00",
+      "msg": 1709
     }
   },
   "alerts": {
