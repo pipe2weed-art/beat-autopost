@@ -418,3 +418,6 @@ Data 30 Nov-29 Dec: only 15.5K views in 61 posts, flat ~2-5K/week; nothing above
 
 ## Sleeper idea on hold: "ขยะอวกาศที่ตกให้คนเห็น" round-up (owner OK 31 Dec 2026)
 Post after the 15:00 NASA-card test ends (after 11 Jan 2027), on a free Sleeper 15:00, OR sooner as the hook if a NEW fireball/reentry makes news (2 sources). Content: 1 Dec 2026 fireball near Bagdarin, Buryatia ~07:00 local — Russian Academy of Sciences team: likely LandSpace Zhuque-2E 2nd stage (Newsweek Japan; China not confirmed); 16 Dec 2026 flash at Cape Chelyuskin, possible Long March 3B stage reentry, link unconfirmed (New Space Economy); + our 29 Dec Chiang Mai contrail post. Re-check facts before writing. AI image with 'ภาพจำลอง' (never reuse other people's clips). Hedge: "น่าจะเป็น", "ยังไม่ยืนยัน".
+
+## One-off: 5 Jan 2027 Sleeper 12:00 (owner OK 1 Jan 2027)
+2027-01-05-sleeper-spacecard is already queued by hand (White Sands footprints, USGS real photo, checked and cropped). The 5 Jan daily run skips the doc's Sleeper 12:00 card that day. Idea for later: more "real photo + ancient mystery" cards from US-gov public-domain sources (USGS/NPS) fit Sleeper's ปริศนาโบราณ group.
