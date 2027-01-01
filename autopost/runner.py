@@ -1318,7 +1318,7 @@ class Runner:
             data = self.tg.download(sst["image"]["file_id"]) if sst.get("image") else media.download(src_job.url) if src_job.url else None
             if not data:
                 return  # the story image is not in yet
-            title = (src_job.title or "").replace("ทีเซอร์", "").strip()
+            title = job.thumb_title or (src_job.title or "").replace("ทีเซอร์", "").strip()
             jpeg = media.render_card("thumb_wide" if job.thumb_label == "PODCAST" else "thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
         except _Ready as ready:
             jpeg = ready.jpeg
@@ -1409,7 +1409,7 @@ class Runner:
             data = self.tg.download(sst["image"]["file_id"]) if sst.get("image") else media.download(src_job.url) if src_job.url else None
             if not data:
                 return None
-            title = (src_job.title or "").replace("ทีเซอร์", "").strip()
+            title = job.thumb_title or (src_job.title or "").replace("ทีเซอร์", "").strip()
             jpeg = media.render_card("thumb_wide" if job.thumb_label == "PODCAST" else "thumb", data, {"label": job.thumb_label, "lines": [title] if title else []})
         except (MediaError, TGError, KeyError) as err:
             print(f"cover for {job.id} not made: {type(err).__name__}")

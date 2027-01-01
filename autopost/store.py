@@ -123,6 +123,7 @@ class Job:
         # cover for that clip: made from the image of another job (usually the story teaser) plus a label
         self.thumb_from = str(data.get("thumb_from") or "").strip()
         self.thumb_label = str(data.get("thumb_label") or "").strip() or self.clip_label.replace("คลิป", "").strip()
+        self.thumb_title = str(data.get("thumb_title") or "").strip()  # cover title line; default = the thumb_from job title
         # also post the image as a Page story once the post is live: on by default for the post kinds that
         # pull people to the clips or did best on the pages; "story": true/false in the file overrides it
         kind = self.id.rsplit("-", 1)[-1] if self.id else ""

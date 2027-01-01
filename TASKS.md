@@ -430,3 +430,6 @@ The workspace gets HTTP 429 from upload.wikimedia.org. Owner approved (1 Jan 202
 
 ## Met photo links: ALWAYS the original file
 Lesson 1 Jan 2027: the vase story's photo comments used images.metmuseum.org/CRDImages/.../web-additional/... (tiny ~100-200 px) → pixelated comments on the page. Always take primaryImage from collectionapi.metmuseum.org/public/collection/v1/objects/<id> (path /original/), check isPublicDomain, download it and look before queueing. The photo comment has no re-post, so a bad one must be fixed by hand on Facebook.
+
+## Monthly compilation clip cover (from 2 Jan 2027)
+Every <date>-<page>-compilation job gets a bot-made cover: "thumb_from" = the teaser job of the month's best story (its image is the background), "thumb_label" = "รวม 4 ปริศนา" (Sleeper) / "รวม 4 ศึกจริง" (Lore), "thumb_title" = "ปริศนาเดือน<เดือน>" / "ศึกจริงเดือน<เดือน>". thumb_title (new field) overrides the cover's title line, which otherwise is the thumb_from job's title.
