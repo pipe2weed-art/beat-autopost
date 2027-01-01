@@ -7452,6 +7452,24 @@
       "kind": "info",
       "mode": "live",
       "at": "2026-12-31T21:38:14+07:00"
+    },
+    "1650": {
+      "job": "2027-01-01-ghost-newyear",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:07:59+07:00"
+    },
+    "1651": {
+      "job": "2027-01-01-lore-newyear",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:08:27+07:00"
+    },
+    "1652": {
+      "job": "2027-01-01-sleeper-newyear",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:08:54+07:00"
     }
   },
   "keys": {
