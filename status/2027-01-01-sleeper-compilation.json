@@ -11,13 +11,17 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2027-01-01T08:37:18+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คลิปรวมเรื่อง: รวมปริศนาเดือนธันวาคม 2026 (ลงคลิปเอง · คลิปยาวรายเดือน)",
   "file": "queue/2027-01-01/2027-01-01-sleeper-compilation.json",
   "kind": "compilation",
   "angle": "รวมเรื่องรายเดือน · คลิปยาว",
-  "updated": "2026-12-25T18:10:44+07:00"
+  "updated": "2027-01-01T08:37:38+07:00"
 }

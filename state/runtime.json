@@ -1,5 +1,5 @@
 {
-  "tg_offset": 237909093,
+  "tg_offset": 237909098,
   "msg_map": {
     "4": {
       "job": "ex-5-clip-comment",
@@ -7512,6 +7512,48 @@
       "kind": "request",
       "mode": "live",
       "at": "2027-01-01T08:31:08+07:00"
+    },
+    "1665": {
+      "job": "2027-01-01-sleeper-compilation",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:37:38+07:00"
+    },
+    "1666": {
+      "job": "2027-01-01-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:37:38+07:00"
+    },
+    "1667": {
+      "job": "2027-01-01-sleeper-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:37:48+07:00"
+    },
+    "1668": {
+      "job": "2027-01-01-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:37:49+07:00"
+    },
+    "1669": {
+      "job": "2027-01-01-sleeper-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:37:54+07:00"
+    },
+    "1670": {
+      "job": "2027-01-01-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:37:54+07:00"
+    },
+    "1671": {
+      "job": "2027-01-01-sleeper-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T08:37:59+07:00"
     }
   },
   "keys": {
@@ -10457,6 +10499,13 @@
       "mode": "live",
       "at": "2027-01-01T08:31:07+07:00",
       "msg": 1663
+    },
+    "55dd046874": {
+      "act": "srt_done",
+      "job": "2027-01-02-lore-podcastclip",
+      "mode": "live",
+      "at": "2027-01-01T08:38:23+07:00",
+      "msg": 1674
     }
   },
   "alerts": {
@@ -10467,7 +10516,7 @@
   "deferred": {},
   "summary_date": "2026-12-31",
   "report_week": "2026-W52",
-  "brief_date": "2026-12-31",
+  "brief_date": "2027-01-01",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -10486,14 +10535,19 @@
     "2026-12-28-sleeper-podcastclip",
     "2026-12-29-ghost-podcastclip",
     "2026-12-30-sleeper-podcastclip",
-    "2027-01-01-sleeper-podcastclip"
+    "2027-01-01-sleeper-podcastclip",
+    "2027-01-02-lore-podcastclip"
   ],
   "srt_pins": {
     "2027-01-01-sleeper-podcastclip": {
       "msg": 1614,
       "head": "Sleeper Beat · แจกันหินอียิปต์: กลมเพี้ยนน้อยกว่าเส้นผม… แต่ไม่มีใครรู้ว่าขุดได้จากที่ไหน"
+    },
+    "2027-01-02-lore-podcastclip": {
+      "msg": 1674,
+      "head": "Lore Beat · ฮิโระ โอโนดะ: สงครามจบแล้ว… แต่เขายังรบต่ออีก 29 ปี"
     }
   },
-  "brief_msg": 1612,
+  "brief_msg": 1672,
   "queuecheck_date": "2026-12-31"
 }
