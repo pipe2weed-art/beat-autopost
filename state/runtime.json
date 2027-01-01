@@ -7554,6 +7554,24 @@
       "kind": "info",
       "mode": "live",
       "at": "2027-01-01T08:37:59+07:00"
+    },
+    "1676": {
+      "job": "2027-01-01-ghost-ghostcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T12:07:59+07:00"
+    },
+    "1677": {
+      "job": "2027-01-01-lore-histcard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T12:08:23+07:00"
+    },
+    "1678": {
+      "job": "2027-01-01-sleeper-spacecard",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-01T12:08:48+07:00"
     }
   },
   "keys": {
