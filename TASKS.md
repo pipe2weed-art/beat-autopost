@@ -427,3 +427,6 @@ Post after the 15:00 NASA-card test ends (after 11 Jan 2027), on a free Sleeper 
 
 ## Looking at Wikimedia (or any 429/blocked-but-public) images before queueing
 The workspace gets HTTP 429 from upload.wikimedia.org. Owner approved (1 Jan 2027) the fetch-images workflow: add the image link(s) to fetch/request.txt, commit, push → GitHub downloads them (autopost/fetchimg.py, same retry as the bot) into fetch/out/<sha1-12>.jpg (max 2400 px) and fetch/out/index.txt ("name WxH link", W x H = ORIGINAL size, or "name ERROR why link"). Wait ~1-2 min, git pull, then render with media.render_card(template, media.zoom(data, focus), card) and look. Reject files whose original short side is too small for the crop (<~1000 px). Public-domain/CC images only (the repo is public). Old lines in request.txt can stay; fetched links are skipped.
+
+## Met photo links: ALWAYS the original file
+Lesson 1 Jan 2027: the vase story's photo comments used images.metmuseum.org/CRDImages/.../web-additional/... (tiny ~100-200 px) → pixelated comments on the page. Always take primaryImage from collectionapi.metmuseum.org/public/collection/v1/objects/<id> (path /original/), check isPublicDomain, download it and look before queueing. The photo comment has no re-post, so a bad one must be fixed by hand on Facebook.
