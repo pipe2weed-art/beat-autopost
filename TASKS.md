@@ -305,7 +305,7 @@ page), plus the line forbidding claims beyond that description. Never leave a "(
 - Monthly compilation clip (kind compilation, post false, clip_label "คลิปรวมเรื่อง"): 3-4 ฉบับเต็ม OF THE PREVIOUS MONTH
   (owner, 25 Dec 2026: never the early-2026 conspiracy-leaning stories), best performer first, joined by the owner in
   CapCut, 15-20 min, posted on the 1st at 21:00. First: queue/2027-01-01/2027-01-01-sleeper-compilation.json
-  (December: เอเลี่ยนโบราณ, บาบา วานก้า, ระฆังออกซ์ฟอร์ด, เชื้อราซอมบี้). Pick next month's from the 1st-of-month CSV.
+  (December: เอเลี่ยนโบราณ, บาบา วานก้า, ระฆังออกซ์ฟอร์ด, เชื้อราซอมบี้). Pick next month's from the 1st-of-month CSV. LORE too from Jan 2027 (owner OK 1 Jan 2027): 4 best ฉบับเต็ม of last month, on the 3rd at 21:00 (first: 2027-01-03-lore-compilation, 300 สปาร์ตัน, อ่าวมะนาว, อินคา, ดีเดย์). Ghost: not yet (views too low) — revisit when Ghost clips grow.
 - Repost of old top earners, 1-2 a month, after the main chat checks the old caption against today's rules.
 - Weekly official UAP clip ask (Saturdays, see the daily queue run) and a monthly earnings-CSV ask (1st of the month).
 - The bot's pin hint now also fires for comments carrying an official source link (DVIDS, NAVAIR, war.gov, AARO).
