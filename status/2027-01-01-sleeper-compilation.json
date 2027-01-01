@@ -1,29 +1,34 @@
 {
   "id": "2027-01-01-sleeper-compilation",
-  "state": "comments",
+  "state": "done",
   "created": "2026-12-25T18:09:58+07:00",
   "comments": {
     "61ca9b4fea0a": {
-      "state": "pending",
+      "state": "done",
       "since": "2026-12-25T18:09:58+07:00",
-      "waiting": [
-        "คลิปที่มีคำว่า รวมปริศนาเดือนธันวาคม"
-      ]
+      "id": "2647594415724533_1815450246190406",
+      "at": "2027-01-01T21:37:16+07:00",
+      "target": "2647594415724533"
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "pin:2647594415724533"
   ],
   "errors": [],
   "log": [
     "2027-01-01T08:37:18+07:00 clip reminder sent",
-    "2027-01-01T20:33:49+07:00 clip nudge sent"
+    "2027-01-01T20:33:49+07:00 clip nudge sent",
+    "2027-01-01T21:37:16+07:00 clip is on the page",
+    "2027-01-01T21:37:16+07:00 commented on 2647594415724533"
   ],
   "page": "sleeper",
   "title": "คลิปรวมเรื่อง: รวมปริศนาเดือนธันวาคม 2026 (ลงคลิปเอง · คลิปยาวรายเดือน)",
   "file": "queue/2027-01-01/2027-01-01-sleeper-compilation.json",
   "kind": "compilation",
   "angle": "รวมเรื่องรายเดือน · คลิปยาว",
-  "updated": "2027-01-01T20:34:24+07:00"
+  "updated": "2027-01-01T21:37:41+07:00",
+  "clip_seen": true,
+  "liked": []
 }
