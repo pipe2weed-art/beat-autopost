@@ -15,11 +15,13 @@
     }
   },
   "notified": [
-    "clip_early"
+    "clip_early",
+    "clip_soon"
   ],
   "errors": [],
   "log": [
-    "2027-01-01T08:37:18+07:00 clip reminder sent"
+    "2027-01-01T08:37:18+07:00 clip reminder sent",
+    "2027-01-01T17:37:37+07:00 clip nudge sent"
   ],
   "page": "sleeper",
   "title": "คอมเมนต์ใต้คลิป PODCAST แจกันหินอียิปต์ (ลงคลิปเอง)",
@@ -27,5 +29,5 @@
   "kind": "podcastclip",
   "angle": "เทคโนโลยีที่เป็นไปไม่ได้/ปริศนาโบราณ · อียิปต์ · แจกันหินยุคก่อนราชวงศ์",
   "thumb": {},
-  "updated": "2027-01-01T08:37:59+07:00"
+  "updated": "2027-01-01T17:37:58+07:00"
 }
