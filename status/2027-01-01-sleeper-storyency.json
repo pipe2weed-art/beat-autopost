@@ -4,7 +4,12 @@
   "created": "2026-12-29T08:30:11+07:00",
   "comments": {
     "7488376f3c62": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2027-01-01T19:07:15+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า แจกันหินอียิปต์ + PODCAST",
+        "คลิปที่มีคำว่า แจกันหินอียิปต์ + EP.1"
+      ]
     }
   },
   "notified": [
@@ -30,7 +35,7 @@
   "request_open": false,
   "request_at": "2026-12-29T08:30:11+07:00",
   "request_hash": "ffa14b3e9c",
-  "updated": "2027-01-01T15:08:54+07:00",
+  "updated": "2027-01-01T19:07:45+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIGF2s0kbtuo1Gm_Y2KS-VR2aN5n8UIAAKOEmsbB9-oVZawdtLCcyZKAQADAgADeQADPQQ",
     "msg": 1559,
