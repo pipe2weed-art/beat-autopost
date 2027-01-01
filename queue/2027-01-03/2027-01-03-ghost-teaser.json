@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2027-01-03-ghost-teaser",
+  "page": "ghost",
+  "publish_at": "2027-01-03T18:00:00+07:00",
+  "title": "ทีเซอร์ UVB-76: สถานีเดิมถูกทิ้งร้าง… แต่เสียงของมันยังดังถึงทุกวันนี้",
+  "message": "📻 UVB-76: สถานีเดิมถูกทิ้งร้าง… แต่เสียงของมันยังดังถึงทุกวันนี้ 📻\nถ้าคืนนี้คุณเปิดวิทยุคลื่นสั้น แล้วเจอเสียงที่ดังมาราว 50 ปี… คุณจะกล้าฟังจนมันเงียบไหม?\n\n🏚️ บอม ยามกะดึกในโกดังชานเมือง ซื้อวิทยุคลื่นสั้นมือสองมาฟังแก้เหงา คืนหนึ่งเขาหมุนไปเจอคลื่น 4625… มีแต่เสียงออดแหบๆ ดังซ้ำทุกราวสองวินาที\n\n🎧 เสียงนี้มีอยู่จริง นักฟังวิทยุทั่วโลกเรียกมันว่า “เดอะบัซเซอร์” มันเริ่มดังราวทศวรรษ 1970 และจนวันนี้ ยังไม่มีทางการประเทศไหนออกมายืนยันว่าเป็นเจ้าของ\n\n🔇 แต่บางวัน เสียงออดจะหยุด… แล้วมีเสียงคนอ่านคำภาษารัสเซียกับตัวเลขขึ้นมาช้าๆ\n\n📝 คืนที่สาม บอมจดคำพวกนั้นลงสมุดบันทึกยาม เช้ามาเขาเอาไปเทียบกับบันทึกของนักฟังวิทยุ… มันตรงกันเกือบทุกตัว\n\n🌲 แล้วเขาก็รู้ว่า ฐานแห่งแรกของเสียงนี้ในป่าใกล้มอสโก ถูกทิ้งร้างไปตั้งแต่ปี 2010…\n\n💬 ถ้าคุณเป็นบอม คืนต่อไปคุณจะเปิดวิทยุเครื่องนั้นอีกไหม เพราะอะไรครับ?\n\n🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Ghost Beat เร็วๆ นี้ครับ\n\n(เรื่องของบอมเป็นเรื่องแต่ง ส่วนเรื่องคลื่น UVB-76 และฐานร้าง มาจากรายงานจริง)\n\n#GhostBeat #UVB76 #สัญญาณปริศนา #วิทยุคลื่นสั้น #เรื่องหลอน #เรื่องผี #สยองยุคใหม่",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "Cinematic horror movie poster, vertical 4:5 composition. Inside a small dark security guard booth at a warehouse on the outskirts of Bangkok on a humid drizzly night of the present day, thin haze: a Thai man, 29 years old, slim build of average height, short black crew-cut hair, thin black-framed rectangular glasses and a small pale scar on his chin, wearing a plain navy-blue security guard uniform shirt with blank grey shoulder patches and no badges or text, black trousers, black boots, and a silver wristwatch on his left wrist sits hunched at a metal desk, one hand frozen on the tuning knob of an old grey portable shortwave radio about 30 centimeters wide with a long silver telescopic antenna, a round tuning dial with a dim amber backlight behind a cracked clear plastic window, and a round black speaker grille, with no brand name, no logo and no readable numbers, its amber dial the only warm light, glowing on his glasses. Behind him, through the rain-streaked booth window, the night outside dissolves into a cold double-exposure of a pine forest in dense fog with tall rusted radio antenna masts and a low grey abandoned concrete building, faint and ghostly, no people. 8K photorealistic, gritty realism, cinematic low-key lighting, cold desaturated moonlit blue-green shadows with one warm amber glow from the radio, anamorphic lens, rim light on his shoulders. No blood, no gore, no corpses, no monster, no identifiable real people, no flags, no logos, no readable numbers on the radio. Bold Thai title at the top: \"คลื่นปริศนา UVB-76\". Smaller Thai tagline at the bottom: \"ฐานเดิมถูกทิ้งร้าง… แต่เสียงยังดังถึงวันนี้\". Clean, sharp Thai typography spelled exactly as written with no extra tone marks, no other text, no watermarks, no credits, no logos. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกทีเซอร์ (โปสเตอร์ 4:5) เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "📻 คลิปเต็ม “UVB-76” มาแล้วครับ อยากรู้ว่าคืนตีสามนั้น บอมได้ยินอะไรจากวิทยุเครื่องเก่า ดูได้ที่นี่ 👇",
+      "link_to": [
+        "UVB-76",
+        "EP.1"
+      ],
+      "after": "2027-01-04T19:00:00+07:00",
+      "fallback_text": "📻 คลิปเต็ม “UVB-76” มาแล้วครับ อยากรู้ว่าคืนตีสามนั้น บอมได้ยินอะไรจากวิทยุเครื่องเก่า ดูได้บนเพจ Ghost Beat ครับ"
+    }
+  ],
+  "angle": "รอบ 1 · สยองยุคใหม่"
+}

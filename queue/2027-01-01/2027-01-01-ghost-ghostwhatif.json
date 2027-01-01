@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2027-01-01-ghost-ghostwhatif",
+  "page": "ghost",
+  "publish_at": "2027-01-01T18:00:00+07:00",
+  "title": "ถ้าเป็นคุณ: จิ้งจกทักตอนตีสี่",
+  "message": "🦎 ถ้าเป็นคุณ: ถนนว่าง รถพร้อม… แต่เสียงตัวเล็กๆ ข้างหลังบอกให้รอ\n\nตีสี่ครึ่ง หน้าทาวน์เฮาส์ ซอยยังมืดสนิท 🛵\nคุณต้องไปเข้ากะเช้าให้ทัน เหลือเวลาอีกยี่สิบนาที\nน้ำค้างเกาะเบาะมอเตอร์ไซค์ กลิ่นดินเปียกลอยมาจากที่ว่างข้างบ้าน\n\nมือคุณเพิ่งแตะประตูรั้ว\n“จุ๊ จุ๊ จุ๊” จิ้งจกร้องขึ้น… จากผนังข้างหลังคุณพอดี\nถนนตรงหน้าว่างเปล่า ไม่มีอะไรขวางคุณเลย\n\n👵 คนโบราณเชื่อว่า จิ้งจกร้องทักตอนจะออกเดินทาง ให้ฟังว่าเสียงมาจากทางไหน\nถ้าดังจากข้างหลัง ถือเป็นลางไม่ดี ห้ามออกเดินทาง\n\nถ้าเป็นคุณ เสียงยังดังอยู่ข้างหลังแบบนี้ จะบิดกุญแจออกไปทันที หรือยอมยืนรอให้เงียบก่อน บอกเหตุผลหน่อยครับ 💬\n\n#GhostBeat #เรื่องผี #ถ้าเป็นคุณ #เรื่องหลอน #ความเชื่อไทย #จิ้งจกทัก",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "Vertical 4:5 image, 8K photorealistic, gritty realism, cinematic low-key lighting, cold blue-green color grade with deep shadows, thin pre-dawn mist over the street. The front of a present-day Thai townhouse at 4:30 a.m.: a metal sliding gate, a scooter with dew on its seat parked just outside, a dim wall lamp. A Thai shift worker in a plain work jacket, seen from behind at shoulder height, one hand on the gate latch, frozen and turning his head slightly back; on the pale wall behind him a small house gecko clings under the lamp. Far down the empty misty soi, only a vague pale shape stands under a dead streetlight, no clear face. No gore, no blood, no monster face, no identifiable real people, no religious symbols or Buddha images. The image carries only this Thai text, stacked in a dark area at the top away from the edges: a small line 'ถ้าเป็นคุณ', a large title 'จิ้งจกทักตอนตีสี่', plus a tiny label 'ภาพจำลอง' in the top right corner; bold clean Thai font, pale white with a faint cold blue-green glow; Thai text spelled exactly as written with no extra vowel or tone marks; no other text, no logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ภาพ 18:00 ถ้าเป็นคุณ: จิ้งจกบนผนังหลังคนยืนที่ประตูรั้ว เช็กว่าไม่มีตัวหนังสือแปลก",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "👵 ออกช้าลงแค่ครึ่งชั่วโมง… ผู้ใหญ่บางบ้านว่าแค่นั้นก็พอ ถ้าจิ้งจกทักจากข้างหลัง ให้รอสัก 15-30 นาทีก่อนค่อยออกเดินทาง แล้วขับให้ระวังกว่าปกติ\n\n🎧 ระหว่างนั่งรอ ไปฟัง PODCAST ตอนใหม่ล่าสุดของ Ghost Beat กันก่อนได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "👵 ออกช้าลงแค่ครึ่งชั่วโมง… ผู้ใหญ่บางบ้านว่าแค่นั้นก็พอ ถ้าจิ้งจกทักจากข้างหลัง ให้รอสัก 15-30 นาทีก่อนค่อยออกเดินทาง แล้วขับให้ระวังกว่าปกติ\n\n🎧 ระหว่างนั่งรอ ไปฟัง PODCAST ตอนใหม่ล่าสุดของ Ghost Beat กันก่อนได้เลยครับ"
+    }
+  ]
+}

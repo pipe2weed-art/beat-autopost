@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "ready",
+  "id": "2027-01-01-lore-onthisday",
+  "page": "lore",
+  "publish_at": "2027-01-01T15:00:00+07:00",
+  "title": "วันนี้ในอดีต: HMS Formidable จมคืนปีใหม่ 1915",
+  "message": "⚓ วันนี้ในอดีต 1 มกราคม 1915 คืนที่ HMS Formidable จมกลางพายุ\nทหารเรือที่ถูกวางรวมกับร่างผู้เสียชีวิต… ฟื้นขึ้นมาเพราะสุนัขตัวเดียว?\n\n🌊 112 ปีก่อน ในคืนวันขึ้นปีใหม่ เรือประจัญบานอังกฤษ HMS Formidable ออกลาดตระเวนในช่องแคบอังกฤษ คืนนั้นคลื่นลมแรง แทบไม่มีใครคิดว่าเรือดำน้ำจะกล้าโจมตี\n\n💥 แต่เรือดำน้ำเยอรมัน U-24 ยิงตอร์ปิโดเข้าใส่ราวตีสอง เรือค่อยๆ เอียงลงและจมราว 04:45 น. จากลูกเรือราว 780 นาย มีผู้เสียชีวิต 547 นาย รวมถึงกัปตันลอกซ์ลีย์ ที่ถูกพบเห็นครั้งสุดท้ายบนสะพานเดินเรือ\n\n🚣 เรือเล็กลำหนึ่งลอยฝ่าพายุอยู่ 22 ชั่วโมง กว่าจะถึงเมืองไลม์รีจิส ผู้รอดถูกพาเข้าผับไพล็อตโบ๊ต ส่วนคนที่ดูเหมือนเสียชีวิตแล้วถูกวางไว้ในห้องใต้ดิน\n\n🐕 เล่ากันว่า สุนัขคอลลี่ของเจ้าของผับชื่อ “ลาสซี่” เข้าไปเลียหน้าทหารเรือชื่อโคแวน… แล้วเขาก็เริ่มหายใจ คนในเมืองยังเชื่อกันว่าเรื่องนี้อาจเป็นแรงบันดาลใจให้นิยาย “ลาสซี่” ที่โด่งดังในเวลาต่อมา\n\nถ้าคุณอยู่บนเรือเล็กลำนั้น 22 ชั่วโมงกลางพายุ คุณคิดว่าอะไรจะทำให้คุณยังไม่ยอมแพ้ครับ?\n\n#LoreBeat #ประวัติศาสตร์สงคราม #วันนี้ในอดีต #สงครามโลกครั้งที่1 #HMSFormidable #เรือดำน้ำยูโบต\n\n📚 แหล่งอ้างอิง:\n• Western Front Association — Every man for himself: The Loss of HMS Formidable 1 January 1915\n• History of War — HMS Formidable\n• Wikipedia — HMS Formidable (1898)\n• Dorset Life — Lassie and the Formidable",
+  "image": {
+    "mode": "upload",
+    "url": "",
+    "prompt": "Vertical 4:5 cover image, 8K photorealistic, gritty realism, cinematic low-key lighting, muted brown and desaturated steel-gray color grade with warm amber accents, thin atmospheric haze. Night in the English Channel, 1 January 1915, a winter gale with heavy rain and towering dark waves. A pre-dreadnought British battleship of 1898 design with two tall funnels and twin gun turrets lists heavily to one side, smoke and steam pouring from her hull, a few amber lights still glowing on deck. In the foreground a small wooden open boat crowded with anonymous sailors in dark wool coats and oilskins fights through the spray, figures seen only as silhouettes from behind, no faces. Rim light from a pale moon breaking through storm clouds, spray frozen in the air. No identifiable real people, no portraits, no flags, no naval ensigns, no insignia or emblems, no gore. Short Thai text only, spelled exactly with no extra vowel or tone marks, in a bold clean Thai font with strong contrast, kept away from the edges: small top line 'วันนี้ในอดีต', large title 'เรือจมคืนปีใหม่', date line '1 ม.ค. 1915'. No other text, no logos, no watermarks, no credits, no borders. aspect_ratio: 4:5",
+    "tool": "chatgpt",
+    "tool_note": "ปกวันนี้ในอดีต (ภาพ AI) ติดป้ายภาพจำลอง เช็กตัวสะกด",
+    "fit": "original",
+    "card": {
+      "template": "none"
+    }
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… กลางพายุคืนนั้น เรือประมงจากบริกซัมชื่อ Provident ฝ่าคลื่นเข้าไปช่วยผู้รอดชีวิตได้ราว 70 คน\nถ้าเป็นคุณ จะกล้าพาเรือประมงเล็กๆ ออกไปกลางพายุแบบนั้นไหมครับ?"
+    },
+    {
+      "text": "🎧 ชอบเรื่องจริงกลางทะเลแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🎧 ชอบเรื่องจริงกลางทะเลแบบนี้ ไปฟัง PODCAST เรื่องล่าสุดของ Lore Beat ได้เลยครับ"
+    }
+  ]
+}
