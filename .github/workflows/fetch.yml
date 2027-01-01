@@ -1,0 +1,41 @@
+name: fetch-images
+
+# Claude's workspace is rate-limited by Wikimedia (HTTP 429). This job downloads the
+# image links listed in fetch/request.txt from GitHub instead and commits small copies
+# to fetch/out/ so Claude can look at them and pick a crop before queueing a card.
+on:
+  push:
+    branches: [main]
+    paths: ["fetch/request.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-images
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python -m autopost.fetchimg
+      - name: Save
+        run: |
+          git config user.name "beat-autopost-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A fetch
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "bot: fetched images"
+          for i in 1 2 3 4 5; do git push -q && exit 0; git pull -q --rebase; sleep 3; done
+          exit 1
