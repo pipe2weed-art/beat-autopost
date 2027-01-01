@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-04-ghost-ep2clip",
+  "state": "comments",
+  "created": "2027-01-01T08:29:38+07:00",
+  "comments": {
+    "9025b58a34d8": {
+      "state": "pending",
+      "since": "2027-01-01T08:29:38+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า UVB-76 + EP.2/2",
+        "คลิปที่มีคำว่า UVB-76 + PODCAST",
+        "คลิปที่มีคำว่า UVB-76 + EP.1"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คอมเมนต์ใต้คลิป EP.2 UVB-76 (ลงคลิปเอง)",
+  "file": "queue/2027-01-04/2027-01-04-ghost-ep2clip.json",
+  "kind": "ep2clip",
+  "angle": "รอบ 1 · สยองยุคใหม่",
+  "thumb": {},
+  "updated": "2027-01-01T08:30:28+07:00"
+}

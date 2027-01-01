@@ -7470,6 +7470,48 @@
       "kind": "info",
       "mode": "live",
       "at": "2027-01-01T08:08:54+07:00"
+    },
+    "1653": {
+      "job": "2027-01-01-ghost-ghostcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2027-01-01T08:30:52+07:00"
+    },
+    "1654": {
+      "job": "2027-01-01-lore-histcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2027-01-01T08:31:01+07:00"
+    },
+    "1655": {
+      "job": "2027-01-01-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2027-01-01T08:31:02+07:00"
+    },
+    "1657": {
+      "job": "2027-01-01-lore-onthisday",
+      "kind": "request",
+      "mode": "live",
+      "at": "2027-01-01T08:31:03+07:00"
+    },
+    "1659": {
+      "job": "2027-01-01-ghost-ghostwhatif",
+      "kind": "request",
+      "mode": "live",
+      "at": "2027-01-01T08:31:05+07:00"
+    },
+    "1661": {
+      "job": "2027-01-03-ghost-teaser",
+      "kind": "request",
+      "mode": "live",
+      "at": "2027-01-01T08:31:06+07:00"
+    },
+    "1663": {
+      "job": "2027-01-04-ghost-storyency",
+      "kind": "request",
+      "mode": "live",
+      "at": "2027-01-01T08:31:08+07:00"
     }
   },
   "keys": {
@@ -10366,6 +10408,55 @@
       "mode": "live",
       "at": "2026-12-31T13:39:55+07:00",
       "msg": 1629
+    },
+    "b08e801de4": {
+      "act": "cancel",
+      "job": "2027-01-01-ghost-ghostcard",
+      "mode": "live",
+      "at": "2027-01-01T08:30:50+07:00",
+      "msg": 1653
+    },
+    "8eb4d9eee7": {
+      "act": "cancel",
+      "job": "2027-01-01-lore-histcard",
+      "mode": "live",
+      "at": "2027-01-01T08:30:59+07:00",
+      "msg": 1654
+    },
+    "6d0fc148b9": {
+      "act": "skip",
+      "job": "2027-01-01-ghost-taboo",
+      "mode": "live",
+      "at": "2027-01-01T08:31:01+07:00",
+      "msg": 1655
+    },
+    "a9668d842f": {
+      "act": "skip",
+      "job": "2027-01-01-lore-onthisday",
+      "mode": "live",
+      "at": "2027-01-01T08:31:03+07:00",
+      "msg": 1657
+    },
+    "d6059f231b": {
+      "act": "skip",
+      "job": "2027-01-01-ghost-ghostwhatif",
+      "mode": "live",
+      "at": "2027-01-01T08:31:04+07:00",
+      "msg": 1659
+    },
+    "04b7fe7648": {
+      "act": "skip",
+      "job": "2027-01-03-ghost-teaser",
+      "mode": "live",
+      "at": "2027-01-01T08:31:05+07:00",
+      "msg": 1661
+    },
+    "9e791dfcc7": {
+      "act": "skip",
+      "job": "2027-01-04-ghost-storyency",
+      "mode": "live",
+      "at": "2027-01-01T08:31:07+07:00",
+      "msg": 1663
     }
   },
   "alerts": {

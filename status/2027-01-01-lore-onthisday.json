@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-01-lore-onthisday",
+  "state": "wait_image",
+  "created": "2027-01-01T08:29:38+07:00",
+  "comments": {
+    "a7f31c5327a9": {
+      "state": "pending"
+    },
+    "a20f2c460d16": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2027-01-01T08:29:38+07:00 asked for the image"
+  ],
+  "page": "lore",
+  "title": "วันนี้ในอดีต: HMS Formidable จมคืนปีใหม่ 1915",
+  "file": "queue/2027-01-01/2027-01-01-lore-onthisday.json",
+  "kind": "onthisday",
+  "last_hash": "77015ba9c70ddd6f",
+  "request_msg": 1657,
+  "request_open": true,
+  "request_at": "2027-01-01T08:29:38+07:00",
+  "request_hash": "5b64e7acf6",
+  "updated": "2027-01-01T08:31:04+07:00"
+}

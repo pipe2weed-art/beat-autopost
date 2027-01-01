@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-01-ghost-ghostwhatif",
+  "state": "wait_image",
+  "created": "2027-01-01T08:29:38+07:00",
+  "comments": {
+    "d6f4a3e21f31": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2027-01-01T08:29:38+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ถ้าเป็นคุณ: จิ้งจกทักตอนตีสี่",
+  "file": "queue/2027-01-01/2027-01-01-ghost-ghostwhatif.json",
+  "kind": "ghostwhatif",
+  "last_hash": "54f15bd59dea3b17",
+  "request_msg": 1659,
+  "request_open": true,
+  "request_at": "2027-01-01T08:29:38+07:00",
+  "request_hash": "b2b1879e71",
+  "updated": "2027-01-01T08:31:05+07:00"
+}

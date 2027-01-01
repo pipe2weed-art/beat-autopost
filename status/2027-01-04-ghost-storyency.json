@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-04-ghost-storyency",
+  "state": "wait_image",
+  "created": "2027-01-01T08:29:38+07:00",
+  "comments": {
+    "724e572cf9e6": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2027-01-01T08:29:38+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "สารานุกรมเรื่อง UVB-76 (ภาพเดียว)",
+  "file": "queue/2027-01-04/2027-01-04-ghost-storyency.json",
+  "kind": "storyency",
+  "angle": "รอบ 1 · สยองยุคใหม่",
+  "last_hash": "632892131cded687",
+  "request_msg": 1663,
+  "request_open": true,
+  "request_at": "2027-01-01T08:29:38+07:00",
+  "request_hash": "2736f54be3",
+  "updated": "2027-01-01T08:31:08+07:00"
+}

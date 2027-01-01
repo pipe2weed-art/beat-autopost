@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-06-ghost-fullclip",
+  "state": "comments",
+  "created": "2027-01-01T08:29:38+07:00",
+  "comments": {
+    "f75f2c7a5ad4": {
+      "state": "pending",
+      "since": "2027-01-01T08:29:38+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า UVB-76 + ฉบับเต็ม",
+        "คลิปที่มีคำว่า UVB-76 + PODCAST"
+      ]
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คลิปฉบับเต็ม UVB-76 (ลงคลิปเอง)",
+  "file": "queue/2027-01-06/2027-01-06-ghost-fullclip.json",
+  "kind": "fullclip",
+  "angle": "รอบ 1 · สยองยุคใหม่",
+  "thumb": {},
+  "updated": "2027-01-01T08:30:28+07:00"
+}

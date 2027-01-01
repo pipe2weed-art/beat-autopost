@@ -1,0 +1,20 @@
+{
+  "id": "2027-01-04-ghost-podcastclip",
+  "state": "comments",
+  "created": "2027-01-01T08:29:38+07:00",
+  "comments": {
+    "8b79cef1f60f": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [],
+  "page": "ghost",
+  "title": "คอมเมนต์ใต้คลิป PODCAST UVB-76 (ลงคลิปเอง)",
+  "file": "queue/2027-01-04/2027-01-04-ghost-podcastclip.json",
+  "kind": "podcastclip",
+  "angle": "รอบ 1 · สยองยุคใหม่",
+  "thumb": {},
+  "updated": "2027-01-01T08:30:28+07:00"
+}

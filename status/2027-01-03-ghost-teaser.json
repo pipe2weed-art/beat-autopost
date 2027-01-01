@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-03-ghost-teaser",
+  "state": "wait_image",
+  "created": "2027-01-01T08:29:38+07:00",
+  "comments": {
+    "c99f15afa86c": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2027-01-01T08:29:38+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ทีเซอร์ UVB-76: สถานีเดิมถูกทิ้งร้าง… แต่เสียงของมันยังดังถึงทุกวันนี้",
+  "file": "queue/2027-01-03/2027-01-03-ghost-teaser.json",
+  "kind": "teaser",
+  "angle": "รอบ 1 · สยองยุคใหม่",
+  "last_hash": "19ccdb9ebfce3835",
+  "request_msg": 1661,
+  "request_open": true,
+  "request_at": "2027-01-01T08:29:38+07:00",
+  "request_hash": "972b0f3c31",
+  "updated": "2027-01-01T08:31:07+07:00"
+}

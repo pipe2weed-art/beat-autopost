@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-01-ghost-taboo",
+  "state": "wait_image",
+  "created": "2027-01-01T08:29:38+07:00",
+  "comments": {
+    "dcd1d2814d1f": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2027-01-01T08:29:38+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามวางรองเท้าหันหัวเข้าหาเตียง",
+  "file": "queue/2027-01-01/2027-01-01-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "2207b12641995cfa",
+  "request_msg": 1655,
+  "request_open": true,
+  "request_at": "2027-01-01T08:29:38+07:00",
+  "request_hash": "91f24d9a6c",
+  "updated": "2027-01-01T08:31:03+07:00"
+}
