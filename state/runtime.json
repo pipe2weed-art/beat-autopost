@@ -7596,6 +7596,12 @@
       "kind": "preview",
       "mode": "live",
       "at": "2027-01-01T14:08:43+07:00"
+    },
+    "1688": {
+      "job": "2027-01-05-sleeper-spacecard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2027-01-01T14:35:22+07:00"
     }
   },
   "keys": {
@@ -10576,6 +10582,13 @@
       "mode": "live",
       "at": "2027-01-01T14:08:41+07:00",
       "msg": 1687
+    },
+    "4675181fe2": {
+      "act": "cancel",
+      "job": "2027-01-05-sleeper-spacecard",
+      "mode": "live",
+      "at": "2027-01-01T14:35:19+07:00",
+      "msg": 1688
     }
   },
   "alerts": {
