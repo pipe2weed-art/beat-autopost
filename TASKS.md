@@ -433,3 +433,6 @@ Lesson 1 Jan 2027: the vase story's photo comments used images.metmuseum.org/CRD
 
 ## Monthly compilation clip cover (from 2 Jan 2027)
 Every <date>-<page>-compilation job gets a bot-made cover: "thumb_from" = the teaser job of the month's best story (its image is the background), "thumb_label" = "รวม 4 ปริศนา" (Sleeper) / "รวม 4 ศึกจริง" (Lore), "thumb_title" = "ปริศนาเดือน<เดือน>" / "ศึกจริงเดือน<เดือน>". thumb_title (new field) overrides the cover's title line, which otherwise is the thumb_from job's title.
+
+## 4 Jan 2027 Sleeper 15:00
+2027-01-04-sleeper-spacecard2 already queued on 2 Jan (Mars "flower" PIA25077, checked) — the first day of the 15:00 NASA-card test. The 4 Jan run does not make another 15:00 Sleeper post.
