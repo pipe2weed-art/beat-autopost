@@ -3,7 +3,7 @@
 Each link becomes fetch/out/<12-char sha1 of the link>.jpg, at most 2400 px on the long side
 (enough to judge a crop; the real post still downloads the original), plus a line in
 fetch/out/index.txt: "<name> <width>x<height of the ORIGINAL> <link>" or "<name> ERROR <why> <link>".
-Links already fetched are skipped. Runs on GitHub Actions (Claude's workspace gets 429)."""
+Links with /w/api.php (Commons API) are saved as .txt instead. Links already fetched are skipped. Runs on GitHub Actions (Claude's workspace gets 429)."""
 import hashlib
 import io
 import time
@@ -30,9 +30,16 @@ def main():
     for url in urls:
         if url in done:
             continue
-        name = hashlib.sha1(url.encode()).hexdigest()[:12] + ".jpg"
+        is_api = "/w/api.php" in url  # Commons API lookups (licence, file URL) are saved as text
+        name = hashlib.sha1(url.encode()).hexdigest()[:12] + (".txt" if is_api else ".jpg")
         try:
             data = media._fetch(url)
+            if is_api:
+                (OUT / name).write_bytes(data)
+                new.append(f"{name} TEXT {url}")
+                print("ok", name, "text")
+                time.sleep(2)
+                continue
             img = Image.open(io.BytesIO(data))
             w, h = img.size
             img = img.convert("RGB")
