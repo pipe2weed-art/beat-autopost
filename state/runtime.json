@@ -7878,6 +7878,12 @@
       "kind": "request",
       "mode": "live",
       "at": "2027-01-02T16:33:13+07:00"
+    },
+    "1759": {
+      "job": "2027-01-02-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T17:37:47+07:00"
     }
   },
   "keys": {
