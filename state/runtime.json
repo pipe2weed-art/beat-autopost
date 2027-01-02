@@ -1,18 +1,6 @@
 {
   "tg_offset": 237909112,
   "msg_map": {
-    "16": {
-      "job": "2026-11-29-ghost-systemtest2",
-      "kind": "info",
-      "mode": "live",
-      "at": "2026-11-28T13:38:58+07:00"
-    },
-    "17": {
-      "job": "2026-11-29-ghost-systemtest",
-      "kind": "info",
-      "mode": "live",
-      "at": "2026-11-28T13:39:06+07:00"
-    },
     "18": {
       "job": "2026-11-28-ghost-teaser",
       "kind": "request",
@@ -7875,20 +7863,6 @@
     }
   },
   "keys": {
-    "cbffdf7b53": {
-      "act": "undo",
-      "job": "2026-11-29-ghost-systemtest2",
-      "mode": "live",
-      "at": "2026-11-28T13:38:57+07:00",
-      "msg": 16
-    },
-    "fc59b9eed4": {
-      "act": "undo",
-      "job": "2026-11-29-ghost-systemtest",
-      "mode": "live",
-      "at": "2026-11-28T13:39:05+07:00",
-      "msg": 17
-    },
     "850e809f5c": {
       "act": "skip",
       "job": "2026-11-28-ghost-teaser",
