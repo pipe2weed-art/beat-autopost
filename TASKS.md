@@ -436,3 +436,6 @@ Every <date>-<page>-compilation job gets a bot-made cover: "thumb_from" = the te
 
 ## 4 Jan 2027 Sleeper 15:00
 2027-01-04-sleeper-spacecard2 already queued on 2 Jan (Mars "flower" PIA25077, checked) — the first day of the 15:00 NASA-card test. The 4 Jan run does not make another 15:00 Sleeper post.
+
+## Story encyclopedia vs teaser (owner approved 2 Jan 2027, test)
+Teaser = the story (hook, characters, stops at the cliffhanger, AI poster). storyency = the evidence file: (1) no fact/number/quote that the teaser already used, (2) a REAL public-domain photo of the object/place/person when one exists (museum/NASA/US-gov; look and crop first; card template of the page), else the one-image AI prompt, (3) ends with "🎬 คลิป “<short title>” EP.1 ขึ้นคืนนี้ 19:00 ที่เพจ <page> ครับ" (it posts on clip day; this one line is the exception to "no time promise"), (4) its hashtag set differs from the teaser's (keep the page tag first, swap the rest for evidence words). When queueing a library story, check this and rewrite the storyency message if needed. Compare storyency views vs the old median (Sleeper แฟ้มลับ ~1.3K) after ~5 stories and report in the bot.
