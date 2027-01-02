@@ -16,7 +16,7 @@
       "waiting": [
         "คลิปที่มีคำว่า โอโนดะ + EP.2/2"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "unsure": true
     },
     "6f7fe0e4ffcc": {
@@ -40,7 +40,8 @@
     "2027-01-02T20:37:11+07:00 cover set on 2860667650974337",
     "2027-01-02T20:37:11+07:00 commented on 2860667650974337",
     "2027-01-02T20:37:11+07:00 comment error: Facebook ตอบว่า: An unknown error has occurred. (code 1)",
-    "2027-01-02T20:37:11+07:00 commented on 2860667650974337"
+    "2027-01-02T20:37:11+07:00 commented on 2860667650974337",
+    "2027-01-02T20:55:49+07:00 comment error: Facebook ตอบว่า: An unknown error has occurred. (code 1)"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.2 ฮิโระ โอโนดะ (ลงคลิปเอง)",
@@ -52,7 +53,7 @@
     "video": "2860667650974337",
     "at": "2027-01-02T20:37:11+07:00"
   },
-  "updated": "2027-01-02T20:37:52+07:00",
+  "updated": "2027-01-02T20:56:11+07:00",
   "clip_seen": true,
   "liked": []
 }
