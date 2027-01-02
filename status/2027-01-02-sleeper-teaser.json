@@ -1,6 +1,6 @@
 {
   "id": "2027-01-02-sleeper-teaser",
-  "state": "scheduled",
+  "state": "live",
   "created": "2026-12-31T08:29:22+07:00",
   "comments": {
     "909c48a4bbf7": {
@@ -13,7 +13,9 @@
     "2026-12-31T08:29:22+07:00 asked for the image",
     "2026-12-31T13:07:20+07:00 image from telegram msg 1619",
     "2026-12-31T13:07:20+07:00 scheduled for 2027-01-02T18:00:00+07:00",
-    "2026-12-31T13:07:20+07:00 request closed: ✅ ได้ภาพแล้ว"
+    "2026-12-31T13:07:20+07:00 request closed: ✅ ได้ภาพแล้ว",
+    "2027-01-02T18:07:27+07:00 live",
+    "2027-01-02T18:07:27+07:00 story posted 1685730796622215"
   ],
   "page": "sleeper",
   "title": "ทีเซอร์ คลื่นจากยานต่างดาว: ถ้ามีใครขับยานข้ามจักรวาล… โลกอาจได้ยินเสียงมัน",
@@ -25,7 +27,7 @@
   "request_open": false,
   "request_at": "2026-12-31T08:29:22+07:00",
   "request_hash": "8d41e68cab",
-  "updated": "2026-12-31T13:08:21+07:00",
+  "updated": "2027-01-02T18:08:02+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIGU2s18J59ZV3-yBo2kB5iHM2b7nlYAAJPFGsbB9-wVb_Bu4IH84KsAQADAgADeQADPQQ",
     "msg": 1619,
@@ -38,8 +40,14 @@
   "posted_at": "2026-12-31T13:07:20+07:00",
   "dry": false,
   "attempts": 0,
-  "link": "",
+  "link": "https://www.facebook.com/1629946329147687/posts/1664203119055341",
   "fb_page": "sleeper",
   "msg_norm": "🌌 คลื่นจากยานต่างดาว: ถ้ามีใครขับยานข้ามจักรวาล… โลกอาจได้ยินเสียงมัน 🌌 นักฟิสิกส์ห้องแล็บหนึ่งบอกว่าเครื่องวัดบนโลกอาจได้ยินยานยักษ์… แล้วทำไมห้องแล็บเดียวกันถึงเพิ่งออกแบบเครื่องยนต์แบบนั้นเอง? 🛸 ปี 2022 ทีมนักฟิสิกส์ที่นำโดยห้องแล็บแห่งหนึ่งในนิวยอร์กคำนวณว่า ถ้ามียานหนักเท่าดาวพฤหัสเร่งความเร็วขึ้นราว 30% ของความเร็วแสง… เครื่องวัด LIGO อาจได้ยินมันจากแทบทุกมุมของกาแล็กซีทางช้างเผือก 🌊 สิ่งที่เครื่องวัดฟังคือคลื่นความโน้มถ่วง ระลอกในกาลอวกาศที่เกิดเมื่อของหนักมากๆ เร่งหรือโคจรรอบกัน 📜 ไอเดียนี้ไม่ใหม่ ในบทความที่ตีพิมพ์ปี 1963 ฟรีแมน ไดสัน เขียนไว้ว่า ถ้าจะตามหาอารยธรรมที่ล้ำหน้า ควรค้นหาแหล่งคลื่นความโน้มถ่วงที่แรงผิดปกติด้วย 🔭 ถึงวันนี้ยังไม่มีหลักฐานยืนยันว่ามีใครเคยจับสัญญาณจากยานต่างดาวได้… แต่สิ่งมีชีวิตนอกโลกยังเป็นคำถามที่นักวิทยาศาสตร์ค้นหาอยู่จริงจัง ⚙️ แล้วเมื่อเดือนธันวาคม 2026 ห้องแล็บเดียวกันนั้นก็ปล่อยแบบเครื่องยนต์ที่ขับด้วยคลื่นความโน้มถ่วงออกมา… เครื่องยนต์แบบนี้จะส่งเสียงต่างจากหลุมดำตรงไหน? 💬 ถ้าวันหนึ่งเครื่องวัดได้ยินเสียงที่ไม่เหมือนเสียงจากธรรมชาติ คุณอยากให้นักวิทยาศาสตร์ทำอะไรเป็นอย่างแรกครับ? 🎬 รอติดตามชมคลิปเต็มได้ที่เพจ Sleeper Beat เร็วๆ นี้ครับ #SleeperBeat #เรื่องลึกลับ #คลื่นความโน้มถ่วง #ยานต่างดาว #อวกาศ #LIGO #ฟิสิกส์ 📚 แหล่งอ้างอิง 1. arXiv — Searching for Intelligent Life in Gravitational Wave Signals Part I: Present Capabilities and Future Horizons 2. IFLScience — LIGO Could Detect Gravitational Waves From An Alien Spacecraft, But There's A Catch 3. arXiv — Gravitational Machines (Freeman J. Dyson) 4. Centauri Dreams — Freeman Dyson's Gravitational Machines 5. arXiv — The Gravitational Engine: Generating Steady Thrust from Asymmetric Gravitational Wave Emission 6. ScienceAlert — A Physicist Has Designed a Theoretical Engine That Runs on Gravitational Waves",
-  "preview_msg": 1620
+  "preview_msg": 1620,
+  "live_at": "2027-01-02T18:07:27+07:00",
+  "story": {
+    "id": "1685730796622215",
+    "at": "2027-01-02T18:07:27+07:00"
+  },
+  "liked": []
 }
