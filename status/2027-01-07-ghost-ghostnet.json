@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-07-ghost-ghostnet",
+  "state": "wait_image",
+  "created": "2027-01-02T16:32:16+07:00",
+  "comments": {
+    "2be7aed73ded": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2027-01-02T16:32:16+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ตำนานอินเทอร์เน็ต: เดอะแบ็กรูมส์ (ทดลองแนวครีปปี้พาสต้า)",
+  "file": "queue/2027-01-07/2027-01-07-ghost-ghostnet.json",
+  "kind": "ghostnet",
+  "last_hash": "db681fd3fccd1c9d",
+  "request_msg": 1757,
+  "request_open": true,
+  "request_at": "2027-01-02T16:32:16+07:00",
+  "request_hash": "51768e9d7e",
+  "updated": "2027-01-02T16:33:14+07:00"
+}
