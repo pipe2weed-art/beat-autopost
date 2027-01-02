@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-02-ghost-taboo",
+  "state": "wait_image",
+  "created": "2027-01-02T08:30:05+07:00",
+  "comments": {
+    "056cc828abbb": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2027-01-02T08:30:05+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "ข้อห้ามยามค่ำ: ห้ามตีผีเสื้อกลางคืนที่บินเข้าบ้าน",
+  "file": "queue/2027-01-02/2027-01-02-ghost-taboo.json",
+  "kind": "taboo",
+  "last_hash": "7fdee96bf7edc7e7",
+  "request_msg": 1733,
+  "request_open": true,
+  "request_at": "2027-01-02T08:30:05+07:00",
+  "request_hash": "249adabda8",
+  "updated": "2027-01-02T08:31:51+07:00"
+}

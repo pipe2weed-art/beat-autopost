@@ -7,14 +7,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2027-01-02T08:30:05+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป EP.1 ฮิโระ โอโนดะ (ลงคลิปเอง)",
   "file": "queue/2027-01-02/2027-01-02-lore-ep1clip.json",
   "kind": "ep1clip",
   "angle": "รอบ 1 · เอาตัวรอดจริง",
   "thumb": {},
-  "updated": "2026-12-30T08:30:33+07:00"
+  "updated": "2027-01-02T08:30:40+07:00"
 }

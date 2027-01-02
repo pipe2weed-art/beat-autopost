@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-02-ghost-ghostshort",
+  "state": "wait_image",
+  "created": "2027-01-02T08:30:05+07:00",
+  "comments": {
+    "3be67b685d28": {
+      "state": "pending"
+    }
+  },
+  "notified": [],
+  "errors": [],
+  "log": [
+    "2027-01-02T08:30:05+07:00 asked for the image"
+  ],
+  "page": "ghost",
+  "title": "เรื่องสั้นตีสาม (แบบสั้น): วินเบอร์ 17",
+  "file": "queue/2027-01-02/2027-01-02-ghost-ghostshort.json",
+  "kind": "ghostshort",
+  "last_hash": "4bb402a4fa254398",
+  "request_msg": 1735,
+  "request_open": true,
+  "request_at": "2027-01-02T08:30:05+07:00",
+  "request_hash": "929acc2af2",
+  "updated": "2027-01-02T08:31:52+07:00"
+}

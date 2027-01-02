@@ -7800,6 +7800,84 @@
       "kind": "info",
       "mode": "live",
       "at": "2027-01-01T21:42:34+07:00"
+    },
+    "1723": {
+      "job": "2027-01-02-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T08:30:30+07:00"
+    },
+    "1724": {
+      "job": "2027-01-02-lore-ep1clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T08:30:40+07:00"
+    },
+    "1725": {
+      "job": "2027-01-02-lore-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T08:30:41+07:00"
+    },
+    "1726": {
+      "job": "2027-01-02-lore-ep2clip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T08:30:46+07:00"
+    },
+    "1727": {
+      "job": "2027-01-02-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T08:30:46+07:00"
+    },
+    "1728": {
+      "job": "2027-01-02-lore-podcastclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T08:30:51+07:00"
+    },
+    "1729": {
+      "job": "2027-01-02-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T08:31:11+07:00"
+    },
+    "1730": {
+      "job": "2027-01-02-sleeper-fullclip",
+      "kind": "info",
+      "mode": "live",
+      "at": "2027-01-02T08:31:16+07:00"
+    },
+    "1731": {
+      "job": "2027-01-02-ghost-ghostcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2027-01-02T08:31:42+07:00"
+    },
+    "1732": {
+      "job": "2027-01-02-lore-histcard",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2027-01-02T08:31:50+07:00"
+    },
+    "1733": {
+      "job": "2027-01-02-ghost-taboo",
+      "kind": "request",
+      "mode": "live",
+      "at": "2027-01-02T08:31:51+07:00"
+    },
+    "1735": {
+      "job": "2027-01-02-ghost-ghostshort",
+      "kind": "request",
+      "mode": "live",
+      "at": "2027-01-02T08:31:52+07:00"
+    },
+    "1737": {
+      "job": "2027-01-04-sleeper-spacecard2",
+      "kind": "preview",
+      "mode": "live",
+      "at": "2027-01-02T08:32:03+07:00"
     }
   },
   "keys": {
@@ -10808,6 +10886,48 @@
       "mode": "live",
       "at": "2027-01-01T20:35:39+07:00",
       "msg": 1709
+    },
+    "24978b8656": {
+      "act": "cancel",
+      "job": "2027-01-02-ghost-ghostcard",
+      "mode": "live",
+      "at": "2027-01-02T08:31:40+07:00",
+      "msg": 1731
+    },
+    "273df78293": {
+      "act": "cancel",
+      "job": "2027-01-02-lore-histcard",
+      "mode": "live",
+      "at": "2027-01-02T08:31:49+07:00",
+      "msg": 1732
+    },
+    "745c37fe73": {
+      "act": "skip",
+      "job": "2027-01-02-ghost-taboo",
+      "mode": "live",
+      "at": "2027-01-02T08:31:50+07:00",
+      "msg": 1733
+    },
+    "57a2278b59": {
+      "act": "skip",
+      "job": "2027-01-02-ghost-ghostshort",
+      "mode": "live",
+      "at": "2027-01-02T08:31:51+07:00",
+      "msg": 1735
+    },
+    "287cb5a776": {
+      "act": "cancel",
+      "job": "2027-01-04-sleeper-spacecard2",
+      "mode": "live",
+      "at": "2027-01-02T08:32:01+07:00",
+      "msg": 1737
+    },
+    "c376525131": {
+      "act": "srt_done",
+      "job": "2027-01-03-sleeper-podcastclip",
+      "mode": "live",
+      "at": "2027-01-02T08:32:05+07:00",
+      "msg": 1740
     }
   },
   "alerts": {
@@ -10818,7 +10938,7 @@
   "deferred": {},
   "summary_date": "2027-01-01",
   "report_week": "2026-W52",
-  "brief_date": "2027-01-01",
+  "brief_date": "2027-01-02",
   "srt_ask": [
     "2026-12-13-lore-podcastclip",
     "2026-12-14-sleeper-podcastclip",
@@ -10838,14 +10958,19 @@
     "2026-12-29-ghost-podcastclip",
     "2026-12-30-sleeper-podcastclip",
     "2027-01-01-sleeper-podcastclip",
-    "2027-01-02-lore-podcastclip"
+    "2027-01-02-lore-podcastclip",
+    "2027-01-03-sleeper-podcastclip"
   ],
   "srt_pins": {
     "2027-01-02-lore-podcastclip": {
       "msg": 1674,
       "head": "Lore Beat · ฮิโระ โอโนดะ: สงครามจบแล้ว… แต่เขายังรบต่ออีก 29 ปี"
+    },
+    "2027-01-03-sleeper-podcastclip": {
+      "msg": 1740,
+      "head": "Sleeper Beat · คลื่นจากยานต่างดาว: ถ้ามีใครขับยานข้ามจักรวาล… โลกอาจได้ยินเสียงมัน"
     }
   },
-  "brief_msg": 1672,
+  "brief_msg": 1738,
   "queuecheck_date": "2027-01-01"
 }

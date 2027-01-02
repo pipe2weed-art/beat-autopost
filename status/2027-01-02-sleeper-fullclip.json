@@ -11,14 +11,18 @@
       ]
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2027-01-02T08:30:05+07:00 clip reminder sent"
+  ],
   "page": "sleeper",
   "title": "คลิปฉบับเต็ม โรสเวลล์ (ลงคลิปเอง)",
   "file": "queue/2027-01-02/2027-01-02-sleeper-fullclip.json",
   "kind": "fullclip",
   "angle": "UAP/แฟ้มทางการ · ต่างประเทศ · โรสเวลล์ 1947 และแฟ้ม PURSUE 2026",
   "thumb": {},
-  "updated": "2026-12-30T19:08:52+07:00"
+  "updated": "2027-01-02T08:31:16+07:00"
 }

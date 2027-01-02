@@ -7,14 +7,18 @@
       "state": "pending"
     }
   },
-  "notified": [],
+  "notified": [
+    "clip_early"
+  ],
   "errors": [],
-  "log": [],
+  "log": [
+    "2027-01-02T08:30:05+07:00 clip reminder sent"
+  ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST ฮิโระ โอโนดะ (ลงคลิปเอง)",
   "file": "queue/2027-01-02/2027-01-02-lore-podcastclip.json",
   "kind": "podcastclip",
   "angle": "รอบ 1 · เอาตัวรอดจริง",
   "thumb": {},
-  "updated": "2026-12-30T08:30:33+07:00"
+  "updated": "2027-01-02T08:30:51+07:00"
 }
