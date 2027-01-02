@@ -4,7 +4,12 @@
   "created": "2026-12-30T08:29:49+07:00",
   "comments": {
     "2c2dc912ee90": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2027-01-02T19:07:14+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า โอโนดะ + PODCAST",
+        "คลิปที่มีคำว่า โอโนดะ + EP.1"
+      ]
     }
   },
   "notified": [],
@@ -27,7 +32,7 @@
   "request_open": false,
   "request_at": "2026-12-30T08:29:49+07:00",
   "request_hash": "56374c0a27",
-  "updated": "2027-01-02T15:08:36+07:00",
+  "updated": "2027-01-02T19:07:42+07:00",
   "image": {
     "file_id": "AgACAgUAAxkBAAIGHGs0lSCFxtdZtciRib73dD4sdqwGAAKYEmsbB9-oVTp6GynkahI6AQADAgADeQADPQQ",
     "msg": 1564,

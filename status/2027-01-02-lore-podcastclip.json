@@ -4,17 +4,24 @@
   "created": "2026-12-30T08:29:49+07:00",
   "comments": {
     "8016492ed471": {
-      "state": "pending"
+      "state": "pending",
+      "since": "2027-01-02T19:07:14+07:00",
+      "waiting": [
+        "คลิปที่มีคำว่า โอโนดะ + PODCAST",
+        "คลิปที่มีคำว่า โอโนดะ + EP.1"
+      ]
     }
   },
   "notified": [
     "clip_early",
-    "clip_soon"
+    "clip_soon",
+    "clip_late"
   ],
   "errors": [],
   "log": [
     "2027-01-02T08:30:05+07:00 clip reminder sent",
-    "2027-01-02T17:37:14+07:00 clip nudge sent"
+    "2027-01-02T17:37:14+07:00 clip nudge sent",
+    "2027-01-02T19:07:14+07:00 clip reminder sent (late)"
   ],
   "page": "lore",
   "title": "คอมเมนต์ใต้คลิป PODCAST ฮิโระ โอโนดะ (ลงคลิปเอง)",
@@ -22,5 +29,5 @@
   "kind": "podcastclip",
   "angle": "รอบ 1 · เอาตัวรอดจริง",
   "thumb": {},
-  "updated": "2027-01-02T17:37:47+07:00"
+  "updated": "2027-01-02T19:07:46+07:00"
 }
