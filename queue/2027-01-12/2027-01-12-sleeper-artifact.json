@@ -10,15 +10,29 @@
   "image": {
     "mode": "photo_url",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/NHM_-_Pallasit_Fukang.jpg",
-    "fit": "pad",
+    "fit": "crop",
     "card": {
-      "template": "none"
+      "template": "space_full",
+      "label": "ภาพจริง ไม่ใช่ AI",
+      "lines": [
+        "หินจากอวกาศ",
+        "ส่องแดดแล้วเป็นกระจกสี"
+      ],
+      "highlight": [
+        "กระจกสี"
+      ],
+      "footer": "ภาพ: Wolfgang Sauber / Wikimedia Commons"
     },
     "more": [
       "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fukang%2C_pallasite-PMG_-_Center_for_Meteorite_Studies_-_Arizona_State_University_-_Tempe%2C_AZ_-_DSC05835.JPG",
       "https://upload.wikimedia.org/wikipedia/commons/0/03/Main_Mass_of_the_Fukang_Meteorite.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/2/20/Fukang_meteorite%2C_pallasite_%2814772700996%29.jpg"
-    ]
+    ],
+    "focus": {
+      "x": 0.5,
+      "y": 0.53,
+      "zoom": 1.1
+    }
   },
   "comments": [
     {
