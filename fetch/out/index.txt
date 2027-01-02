@@ -6,3 +6,4 @@
 5d60658bc491.jpg 4582x3408 https://upload.wikimedia.org/wikipedia/commons/b/b7/Fukang%2C_pallasite-PMG_-_Center_for_Meteorite_Studies_-_Arizona_State_University_-_Tempe%2C_AZ_-_DSC05835.JPG
 d2093b5406d9.jpg 2476x3200 https://upload.wikimedia.org/wikipedia/commons/b/b8/Fukang_005.jpg
 95c4a7c44cf5.jpg 3000x2002 https://upload.wikimedia.org/wikipedia/commons/e/e0/Fukang_006.jpg
+9b92c39ef239.txt TEXT https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist&titles=File%3AMain%20Mass%20of%20the%20Fukang%20Meteorite.jpg%7CFile%3AFukang%20meteorite%2C%20pallasite%20%2814772700996%29.jpg%7CFile%3ANHM%20-%20Pallasit%20Fukang.jpg%7CFile%3AFukang%2C%20pallasite-PMG%20-%20Center%20for%20Meteorite%20Studies%20-%20Arizona%20State%20University%20-%20Tempe%2C%20AZ%20-%20DSC05835.JPG
