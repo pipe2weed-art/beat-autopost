@@ -8,16 +8,18 @@
     }
   },
   "notified": [
-    "hold:afd2b82266692be5"
+    "hold:afd2b82266692be5",
+    "hold:794b743802c5ccf6"
   ],
   "errors": [],
   "log": [
-    "2027-01-02T20:55:49+07:00 on hold"
+    "2027-01-02T20:55:49+07:00 on hold",
+    "2027-01-02T20:59:24+07:00 on hold"
   ],
   "page": "sleeper",
   "title": "หินจากอวกาศ: อุกกาบาตฟู่คัง (อัลบั้มภาพจริง)",
   "file": "queue/2027-01-12/2027-01-12-sleeper-artifact.json",
   "kind": "artifact",
-  "last_hash": "afd2b82266692be5",
-  "updated": "2027-01-02T20:56:37+07:00"
+  "last_hash": "794b743802c5ccf6",
+  "updated": "2027-01-02T21:00:10+07:00"
 }
