@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "post": true,
+  "status": "hold",
+  "id": "2027-01-12-sleeper-artifact",
+  "page": "sleeper",
+  "publish_at": "2027-01-12T15:00:00+07:00",
+  "title": "หินจากอวกาศ: อุกกาบาตฟู่คัง (อัลบั้มภาพจริง)",
+  "message": "💎 หินหนักราว 1 ตันจากทะเลทรายโกบี… พอฝานเป็นแผ่นบางแล้วยกส่องแดด ข้างในกลับเรืองแสงเหมือนกระจกสีในโบสถ์\n\nหินก้อนนี้มาจากไหน ทำไมนักสะสมทั้งโลกถึงอยากได้สักชิ้น? ✨\n\n🏜️ ปี 2000 มีคนนิรนามพบหินก้อนใหญ่บนเขาใกล้เมืองฟู่คัง มณฑลซินเจียง ทางตะวันตกของจีน หนักราว 1,003 กิโลกรัม ว่ากันว่าคนที่พบเคยนั่งพักกินข้าวบนมันมาหลายครั้ง โดยไม่รู้ว่ามันตกมาจากอวกาศ\n\n☄️ มันคือ \"อุกกาบาตฟู่คัง\" ชนิดพาลลาไซต์ ซึ่งมีไม่ถึง 1% ของอุกกาบาตที่พบทั้งหมด เนื้อในเป็นโครงเหล็ก-นิกเกิลที่โอบผลึกโอลิวีน หรือที่คนทำเครื่องประดับเรียกว่า \"เพอริดอต\" บางกลุ่มผลึกกว้างถึง 11 เซนติเมตร และนักวิทยาศาสตร์ประเมินว่ามันเกิดมาพร้อมระบบสุริยะเมื่อราว 4,500 ล้านปีก่อน\n\n🔬 ต่อมามันถูกส่งไปศึกษาที่มหาวิทยาลัยแอริโซนา สหรัฐฯ แล้วถูกผ่าครึ่ง ครึ่งหนึ่งถูกฝานเป็นแผ่นเข้าสู่ตลาดนักสะสม\n\n💰 เมษายน 2008 ก้อนหลักที่เหลือราว 420 กิโลกรัมขึ้นประมูลที่นิวยอร์ก ตั้งความหวังไว้กว่า 2 ล้านดอลลาร์… แต่สุดท้ายไม่มีใครซื้อ\n\nถ้าคุณได้ถือแผ่นฟู่คังไว้ในมือหนึ่งแผ่น คุณจะเก็บไว้เอง หรือยกให้พิพิธภัณฑ์ครับ?\n\n#SleeperBeat #อุกกาบาต #อุกกาบาตฟู่คัง #พาลลาไซต์ #หินจากอวกาศ #ดาราศาสตร์\n\n📚 แหล่งข้อมูล:\n• Science Friday — Fukang Pallasite: One of the Rarest Types of Meteorite\n• The Register (รายงานจาก Reuters) — 'Space gemstone' meteorite crashes at auction\n• Meteoritics & Planetary Science — The Fukang pallasite: Characterization and implications for the history of the Main-group parent body\n• Michigan State University Abrams Planetarium — Fukang\n• Wikipedia — Fukang meteorite\n\n📷 ภาพ: Wolfgang Sauber, Daderot, Nicholas Silvestri, James St. John (Wikimedia Commons)",
+  "image": {
+    "mode": "photo_url",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/NHM_-_Pallasit_Fukang.jpg",
+    "fit": "pad",
+    "card": {
+      "template": "none"
+    },
+    "more": [
+      "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fukang%2C_pallasite-PMG_-_Center_for_Meteorite_Studies_-_Arizona_State_University_-_Tempe%2C_AZ_-_DSC05835.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/0/03/Main_Mass_of_the_Fukang_Meteorite.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/2/20/Fukang_meteorite%2C_pallasite_%2814772700996%29.jpg"
+    ]
+  },
+  "comments": [
+    {
+      "text": "🔍 เกร็ดเพิ่มเติม… ฟู่คังถูกฝานขายไปทั่วโลกมากจนนักวิทยาศาสตร์ที่ศึกษามันบอกว่า ถ้าคุณเจอพาลลาไซต์วางขายในงานแสดงแร่ มีโอกาสสูงที่มันจะเป็นชิ้นหนึ่งของฟู่คัง\n🎧 ใครชอบเรื่องหินจากอวกาศ ไปฟัง PODCAST ปริศนาของ Sleeper Beat ต่อได้ที่นี่ครับ 👇",
+      "link_to": [
+        "PODCAST"
+      ],
+      "fallback_text": "🔍 เกร็ดเพิ่มเติม… ฟู่คังถูกฝานขายไปทั่วโลกมากจนนักวิทยาศาสตร์ที่ศึกษามันบอกว่า ถ้าคุณเจอพาลลาไซต์วางขายในงานแสดงแร่ มีโอกาสสูงที่มันจะเป็นชิ้นหนึ่งของฟู่คัง\n🎧 ใครชอบเรื่องหินจากอวกาศ ไปฟัง PODCAST ปริศนาของ Sleeper Beat ได้เลยครับ"
+    }
+  ]
+}
