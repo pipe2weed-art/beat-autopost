@@ -1,60 +1,6 @@
 {
   "tg_offset": 237909112,
   "msg_map": {
-    "4": {
-      "job": "ex-5-clip-comment",
-      "kind": "info",
-      "mode": "examples",
-      "at": "2026-11-28T12:45:10+07:00"
-    },
-    "5": {
-      "job": "ex-1-news-now",
-      "kind": "preview",
-      "mode": "examples",
-      "at": "2026-11-28T12:45:30+07:00"
-    },
-    "6": {
-      "job": "ex-1-news-now",
-      "kind": "info",
-      "mode": "examples",
-      "at": "2026-11-28T12:45:31+07:00"
-    },
-    "7": {
-      "job": "ex-2-space-scheduled",
-      "kind": "preview",
-      "mode": "examples",
-      "at": "2026-11-28T12:45:34+07:00"
-    },
-    "8": {
-      "job": "ex-3-lore-upload",
-      "kind": "request",
-      "mode": "examples",
-      "at": "2026-11-28T12:45:35+07:00"
-    },
-    "9": {
-      "job": "ex-4-ghost-upload",
-      "kind": "request",
-      "mode": "examples",
-      "at": "2026-11-28T12:45:36+07:00"
-    },
-    "11": {
-      "job": "ex-2-space-scheduled",
-      "kind": "info",
-      "mode": "examples",
-      "at": "2026-11-28T13:00:57+07:00"
-    },
-    "12": {
-      "job": "ex-3-lore-upload",
-      "kind": "preview",
-      "mode": "examples",
-      "at": "2026-11-28T13:01:13+07:00"
-    },
-    "13": {
-      "job": "2026-11-29-ghost-systemtest",
-      "kind": "preview",
-      "mode": "dry",
-      "at": "2026-11-28T13:04:00+07:00"
-    },
     "14": {
       "job": "2026-11-29-ghost-systemtest",
       "kind": "preview",
@@ -7941,41 +7887,6 @@
     }
   },
   "keys": {
-    "8fe36591d5": {
-      "act": "skip",
-      "job": "ex-3-lore-upload",
-      "mode": "examples",
-      "at": "2026-11-28T12:45:34+07:00",
-      "msg": 8
-    },
-    "eed3da361f": {
-      "act": "skip",
-      "job": "ex-4-ghost-upload",
-      "mode": "examples",
-      "at": "2026-11-28T12:45:35+07:00",
-      "msg": 9
-    },
-    "f40a659b66": {
-      "act": "undo",
-      "job": "ex-2-space-scheduled",
-      "mode": "examples",
-      "at": "2026-11-28T13:00:56+07:00",
-      "msg": 11
-    },
-    "493bf73cbf": {
-      "act": "cancel",
-      "job": "ex-3-lore-upload",
-      "mode": "examples",
-      "at": "2026-11-28T13:01:11+07:00",
-      "msg": 12
-    },
-    "b4fa3292b9": {
-      "act": "cancel",
-      "job": "2026-11-29-ghost-systemtest",
-      "mode": "dry",
-      "at": "2026-11-28T13:03:59+07:00",
-      "msg": 13
-    },
     "cbffdf7b53": {
       "act": "undo",
       "job": "2026-11-29-ghost-systemtest2",
